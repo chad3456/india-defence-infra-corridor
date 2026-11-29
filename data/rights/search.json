@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-11-29T13:50:24.110Z",
+  "builtAt": "2026-11-29T22:57:01.310Z",
   "source": "Google News and Bing News keyless RSS, queried separately per tier, three seconds apart, merged across runs. Each item carries the outlet the index names as its source.",
   "method": "Queries are asked separately rather than as one broad search, so the rarest tier — a court finding a complaint false — is reached instead of being buried under the commonest. Every item is classified from its own headline, not from the query that returned it, and an item whose headline is not on subject is dropped and counted.",
   "refusal": "An item here is evidence that an outlet published a headline on a date. It is not a verified fact and it is not a sample of coverage. No rate of any kind is computed from these.",
@@ -10,25 +10,25 @@
     "That a headline is accurate. The register records that it was published, by whom, and when. The link is there so a reader goes and reads it."
   ],
   "counts": {
-    "items": 1502,
-    "addedThisRun": 1,
-    "carriedFromEarlierRuns": 1501,
-    "withOutlet": 1383,
+    "items": 1507,
+    "addedThisRun": 5,
+    "carriedFromEarlierRuns": 1502,
+    "withOutlet": 1388,
     "bySubject": {
-      "scst": 1020,
+      "scst": 1025,
       "pmshri": 482
     },
     "queriesAsked": 20,
-    "offSubjectDropped": 183
+    "offSubjectDropped": 172
   },
   "byFacet": [
     {
       "key": "unclassified",
-      "n": 743
+      "n": 747
     },
     {
       "key": "use",
-      "n": 526
+      "n": 527
     },
     {
       "key": "acquittal",
@@ -50,11 +50,11 @@
   "byOutlet": [
     {
       "key": "The Times of India",
-      "n": 121
+      "n": 122
     },
     {
       "key": "Lawtext",
-      "n": 116
+      "n": 118
     },
     {
       "key": "The Indian Express",
@@ -153,6 +153,10 @@
       "n": 12
     },
     {
+      "key": "Wansom AI",
+      "n": 11
+    },
+    {
       "key": "The Economic Times",
       "n": 11
     },
@@ -162,10 +166,6 @@
     },
     {
       "key": "ndtv.com",
-      "n": 10
-    },
-    {
-      "key": "Wansom AI",
       "n": 10
     },
     {
@@ -297,7 +297,7 @@
       "expect": "use",
       "google": 100,
       "bing": 0,
-      "kept": 0,
+      "kept": 2,
       "offSubject": 8
     },
     {
@@ -305,30 +305,30 @@
       "label": "Cases registered",
       "subject": "scst",
       "expect": "use",
-      "google": 41,
+      "google": 100,
       "bing": 1,
-      "kept": 0,
-      "offSubject": 3
+      "kept": 2,
+      "offSubject": 13
     },
     {
       "id": "act-convicted",
       "label": "Convictions",
       "subject": "scst",
       "expect": "use",
-      "google": 95,
+      "google": 26,
       "bing": 0,
       "kept": 0,
-      "offSubject": 42
+      "offSubject": 7
     },
     {
       "id": "act-atrocity",
       "label": "Atrocities reported",
       "subject": "scst",
       "expect": "use",
-      "google": 52,
-      "bing": 4,
-      "kept": 1,
-      "offSubject": 9
+      "google": 10,
+      "bing": 5,
+      "kept": 0,
+      "offSubject": 2
     },
     {
       "id": "act-compensation",
@@ -345,17 +345,17 @@
       "label": "Pendency and special courts",
       "subject": "scst",
       "expect": "use",
-      "google": 11,
+      "google": 55,
       "bing": 0,
-      "kept": 0,
-      "offSubject": 1
+      "kept": 1,
+      "offSubject": 18
     },
     {
       "id": "act-acquittal",
       "label": "Acquittals",
       "subject": "scst",
       "expect": "acquittal",
-      "google": 30,
+      "google": 29,
       "bing": 1,
       "kept": 0,
       "offSubject": 5
@@ -365,20 +365,20 @@
       "label": "Hostile witnesses",
       "subject": "scst",
       "expect": "acquittal",
-      "google": 10,
+      "google": 24,
       "bing": 0,
       "kept": 0,
-      "offSubject": 4
+      "offSubject": 9
     },
     {
       "id": "act-misuse-claim",
       "label": "Misuse alleged",
       "subject": "scst",
       "expect": "allegation",
-      "google": 47,
+      "google": 10,
       "bing": 0,
       "kept": 0,
-      "offSubject": 9
+      "offSubject": 1
     },
     {
       "id": "act-dilution",
@@ -395,8 +395,8 @@
       "label": "Complaints found false",
       "subject": "scst",
       "expect": "false-finding",
-      "google": 20,
-      "bing": 0,
+      "google": 21,
+      "bing": 1,
       "kept": 0,
       "offSubject": 4
     },
@@ -405,20 +405,20 @@
       "label": "Fabricated complaints",
       "subject": "scst",
       "expect": "false-finding",
-      "google": 31,
+      "google": 9,
       "bing": 0,
       "kept": 0,
-      "offSubject": 19
+      "offSubject": 3
     },
     {
       "id": "shri-general",
       "label": "The scheme generally",
       "subject": "pmshri",
       "expect": "use",
-      "google": 100,
-      "bing": 6,
+      "google": 34,
+      "bing": 7,
       "kept": 0,
-      "offSubject": 5
+      "offSubject": 3
     },
     {
       "id": "shri-sanctioned",
@@ -435,20 +435,20 @@
       "label": "Funds released",
       "subject": "pmshri",
       "expect": "use",
-      "google": 10,
+      "google": 62,
       "bing": 0,
       "kept": 0,
-      "offSubject": 8
+      "offSubject": 20
     },
     {
       "id": "shri-upgrade",
       "label": "Upgrades and facilities",
       "subject": "pmshri",
       "expect": "use",
-      "google": 10,
+      "google": 47,
       "bing": 1,
       "kept": 0,
-      "offSubject": 1
+      "offSubject": 13
     },
     {
       "id": "shri-mou",
@@ -458,17 +458,17 @@
       "google": 43,
       "bing": 1,
       "kept": 0,
-      "offSubject": 4
+      "offSubject": 3
     },
     {
       "id": "shri-withheld",
       "label": "Funds withheld",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 19,
-      "bing": 0,
+      "google": 22,
+      "bing": 1,
       "kept": 0,
-      "offSubject": 6
+      "offSubject": 8
     },
     {
       "id": "shri-nep",
@@ -25070,6 +25070,88 @@
       "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPVFdzbGhMNGhweUxhN1kwX0NiMTZ1MndYNUNHb1NNeFVIYzhrMG5PN2N3azNMSFpJZFp4Tl82dlZBRWN2dXkyUFlHTTdKNGtfUU9wMUZuUXo1dXgtMjFmTV9zQ19COWRPZWExbVZ2dHNrN2dXZnQwZy1mbE9VT1lLRWdUdzdjUDBtMnEyNGdicGRnS2NkTGJ2M1Fxank3NlZnS21rNTZmMjJ5U3JLcTYxWWdPdUg3RVcxNnQ3bWRKb0Z4bUdvSjd6RXUzOUJ5eXZ4YmdORzJTVWNIT3JnUUxRZDFkZGZralY4aXhYMC0tWjlTejhsRDQ5UlVBU3d4MlFBOTIxUnRoZXdtRng5TjU1LUVsaVVsbHBFM3NfUndWLTZWUHV1QVhSTkJ4YTMxaTQ0aUVLSmNNdlJXZmlyVDVR?oc=5",
       "queries": [
         "act-atrocity"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-11-29"
+    },
+    {
+      "id": "journo granted anticipatory bail in sc st act case over fb posts against ex cong mla",
+      "headline": "Journo granted anticipatory bail in SC/ST Act case over FB posts against ex-Cong MLA",
+      "subject": "scst",
+      "facet": "unclassified",
+      "outlet": "The Times of India",
+      "published": "2026-11-29",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNTEthZ1VWbGZXYy1ELWMxT2dZTWZsWXZTbmdQWmpITDQwSXVpWXZRS3hXZWlvbXA4RmZ6VmtsX0haWHNPX01NYU9EakMwM2t3SGVPdjN3V3Jjd0c2VFZ5U3RjX1g3Qmt5X2dpLVVEbXlBbW5QUjVRNWNGbWx1TU54X1R4UWZKc285SVhvMjMyOXJwUThIWEV1empYZ2IwbUN3RXdib3NtOHpBX0FDZEw2Qng1azhmaTNOeXJrWVV5NHJmWFRrRDJyMFZ6ZjRYd3JnR3dMUjIyTHZGeFBfS1dObEhJV19ma1NMOVc5SXpva9IB9AFBVV95cUxOS2QwbUJFODhXMDhmVEtPVktTNEMzSThTcnQ5ek5IcFJIUnlxSmlkSXg3Q21CRk9lc2xJdFFLR2hSWjlyZ3BudUhtN0xGQ0RxUFhmdWRPU3FIVzN5M1hCNDFjMHdLTEd0Z291eVR3N09abGVPQjJwejZHR1hUeWhkNVRaYjVnSzhfbjNRVENkUU1xMmxTWDFCejV0WU5naldLcGlENy1TTzM5TTFxdmhNWVZPSXZfemlrcnd1ZlhEOTVrV1lDSm9aT2UtNExuRVA0dEVFdEd2MkI2X2hpTWlqRnAyNlVEVjFiTTA5UmRwT3RBX0dl?oc=5",
+      "queries": [
+        "act-general"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-11-29"
+    },
+    {
+      "id": "p h high court quashes sc st act case finds no intentional insult",
+      "headline": "P&H High Court: Quashes SC/ST Act Case, Finds No Intentional Insult",
+      "subject": "scst",
+      "facet": "unclassified",
+      "outlet": "Wansom AI",
+      "published": "2026-11-27",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSG9iYkZ4THNWZVZkUWppaGhBX0hzdzRybm9mcEJla0pxVmJ1MmlaQmNqTUpRdGM2bzRQUlZQTklndzRFMnZuMXB6cFJTOGhCWGFxeWVaTjVieUxRRmNPMVZMLVhDSW9VVzA0VnBjLTBQRXBSX1hfaWt4WTlEQ3RxR0JEMmJ5WjFPeVB0RUVjTXY5b2JsNVI4SUtvSDZyOEU2LXhCRk9SLXpRNUdiWVBVeXBISmlCalFxLUh3?oc=5",
+      "queries": [
+        "act-general"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-11-29"
+    },
+    {
+      "id": "fir filed against five for assaulting molesting dalit woman in bhadohi",
+      "headline": "FIR Filed Against Five For Assaulting, Molesting Dalit Woman In Bhadohi",
+      "subject": "scst",
+      "facet": "use",
+      "outlet": "Rediff.com",
+      "published": "2026-11-29",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSloydXhyeGdZdExrSXF1UzBuWUZLZW9QcnhZeFR2clc2ZEVfYzNOdmZkV2RtTGxGLTFNZ3dKZDdDN1hFd2hqY05ldW9mV0xSREZ2SkhVVFpyUmdoMGZHMHZBc0Zfa3ZtajJQS3E0ZzRIMFEzQk9uUjNFYjlQY1p2Z1lVOGVhUGdoamx1b2lpQmU4WnEyQ3pwOWVxdFB0ZHVmYlZDWXVXMXB6NWvSAa4BQVVfeXFMUHB1ZTQwZGxEY0RNVjdIRnFYMHh5UnZlRktIaC11a09XaVp5X0NRZUxVRlpDcXdUOHY0ZzNJSm9LX21ZWmptV1NnZDF3RzN3MVFxdkVtal9acVZ1RHVxbmQ3Yjh4a2pFeHd4bUg3dXVNTXpJMzlRZ1praU5rUDItb1NaRWNCd3pRSnYyTFRSbkZNa05RUzg5LVJBNlBNLWlyTmpOSmwxYXJCVk9uX013?oc=5",
+      "queries": [
+        "act-registered",
+        "act-atrocity"
+      ],
+      "indexes": [
+        "google",
+        "bing"
+      ],
+      "firstSeen": "2026-11-29"
+    },
+    {
+      "id": "high court dismisses appeal for anticipatory bail in sc st act case appellant s absconding",
+      "headline": "High Court Dismisses Appeal for Anticipatory Bail in SC/ST Act Case — Appellant's Absconding Status and Evidence Necessity Cited.",
+      "subject": "scst",
+      "facet": "unclassified",
+      "outlet": "Lawtext",
+      "published": "2026-11-27",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBZWEFtQ25sdlo2SWZnN1YySzVMUFRDbHVGYl9maUhsejhTM19GaEFhM1AzbHpPdEVxX1ItV3lNMUk4Z1VCU2hEbm9tV2l6bFUxSHRINlE2dHpkb1dwbUJqZG1uWTI5Zw?oc=5",
+      "queries": [
+        "act-registered"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-11-29"
+    },
+    {
+      "id": "bombay high court quashes criminal proceedings against public servants in sc st act case f",
+      "headline": "Bombay High Court Quashes Criminal Proceedings Against Public Servants in SC/ST Act Case for Lack of Sanction Under Section 197 CrPC. Cognizance of Offences Under Sections 504, 506 IPC and Sections 3(1)(x), 3(1)(xi) of SC/ST Act Set Aside as Mand",
+      "subject": "scst",
+      "facet": "unclassified",
+      "outlet": "Lawtext",
+      "published": "2026-07-25",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5CN1dEeXd6Tm0tZ24yMFVvMjZxZUZ2d1FwNmFTSEpCVmZRX3Vqd3AzMDJUdXZOeTNqTUN1cW1oQ2s0bW9CNXh4MUdEcy04MTlDSm9Sa1JNU0FvNG5yMGgza1Zub296UQ?oc=5",
+      "queries": [
+        "act-pendency"
       ],
       "indexes": [
         "google"
