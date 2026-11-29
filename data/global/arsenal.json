@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-11-28T22:56:48.602Z",
+ "builtAt": "2026-11-29T14:33:12.162Z",
  "egress": "Direct fetch only. No unblocker is configured, so hosts that refuse a direct fetch are simply absent.",
  "note": "Publicly announced procurement and publicly catalogued inventories. Not an order of battle: nobody publishes how many of each system a country holds, and no count is estimated here.",
  "gap": "SIPRI arms-transfer values (TIV) are not reachable — fourteen candidate slugs were probed across two rounds and all returned 404, and SIPRI's own database sits behind a query form. Deal values come from the news layer with a corroboration grade rather than from SIPRI.",
@@ -206526,7 +206526,7 @@
    "outlet": "Naval News",
    "ok": true,
    "items": 10,
-   "kept": 3,
+   "kept": 2,
    "via": "direct"
   },
   {
@@ -206538,6 +206538,24 @@
   }
  ],
  "events": [
+  {
+   "id": "ev-1kjkg79",
+   "kind": "order",
+   "systems": [],
+   "countries": [
+    "Ukraine"
+   ],
+   "value": {
+    "amount": 493000000,
+    "currency": "USD",
+    "asWritten": "$493M"
+   },
+   "date": "2026-11-29",
+   "outlet": "Defence Blog",
+   "url": "https://defence-blog.com/saab-to-supply-ukraine-with-giraffe-1x-radars-in-493m-deal/",
+   "headline": "Saab to supply Ukraine with Giraffe 1X radars in $493M deal",
+   "primary": false
+  },
   {
    "id": "ev-1m8jfil",
    "kind": "order",
@@ -208578,6 +208596,101 @@
  ],
  "groups": [
   {
+   "key": "order||ukraine",
+   "systems": [],
+   "countries": [
+    "Ukraine"
+   ],
+   "kind": "order",
+   "events": [
+    {
+     "id": "ev-1kjkg79",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "Ukraine"
+     ],
+     "value": {
+      "amount": 493000000,
+      "currency": "USD",
+      "asWritten": "$493M"
+     },
+     "date": "2026-11-29",
+     "outlet": "Defence Blog",
+     "url": "https://defence-blog.com/saab-to-supply-ukraine-with-giraffe-1x-radars-in-493m-deal/",
+     "headline": "Saab to supply Ukraine with Giraffe 1X radars in $493M deal",
+     "primary": false
+    },
+    {
+     "id": "ev-goj1hl",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "Ukraine"
+     ],
+     "value": null,
+     "date": "2026-11-05",
+     "outlet": "Breaking Defense",
+     "url": "https://breakingdefense.com/2026/11/ukraine-eyeing-new-spacex-starshield-deal-by-mid-2027-still-no-answers-about-october-problems/",
+     "headline": "Ukraine eyeing new SpaceX Starshield deal by mid-2027, still no answers about October problems",
+     "primary": false
+    },
+    {
+     "id": "ev-1kbojfa",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "Ukraine"
+     ],
+     "value": null,
+     "date": "2026-10-31",
+     "outlet": "Defence Blog",
+     "url": "https://defence-blog.com/patriot-sale-to-ukraine-approved-but-first-missiles-may-be-years-away/",
+     "headline": "Patriot sale to Ukraine approved, but first missiles may be years away",
+     "primary": false
+    },
+    {
+     "id": "ev-4dr95f",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "Ukraine"
+     ],
+     "value": null,
+     "date": "2026-10-23",
+     "outlet": "Breaking Defense",
+     "url": "https://breakingdefense.com/2026/10/kyiv-eyes-purchase-of-planned-iceye-nokia-sovereign-communication-sats/",
+     "headline": "Kyiv eyes purchase of planned ICEYE, Nokia &#8216;sovereign&#8217; communication sats",
+     "primary": false
+    },
+    {
+     "id": "ev-13siez9",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "Ukraine"
+     ],
+     "value": null,
+     "date": "2026-10-16",
+     "outlet": "Defense News",
+     "url": "https://www.defensenews.com/pentagon/2026/10/16/order-to-limit-starshield-for-ukraine-came-from-inside-white-house-sources-say/",
+     "headline": "Order to limit Starshield for Ukraine came from inside White House, sources say",
+     "primary": false
+    }
+   ],
+   "outlets": [
+    "Defence Blog",
+    "Breaking Defense",
+    "Defense News"
+   ],
+   "value": {
+    "amount": 493000000,
+    "currency": "USD",
+    "asWritten": "$493M"
+   },
+   "verdict": "corroborated by independent outlets"
+  },
+  {
    "key": "order||italy",
    "systems": [],
    "countries": [
@@ -210003,79 +210116,6 @@
    ],
    "value": null,
    "verdict": "a single report, uncorroborated"
-  },
-  {
-   "key": "order||ukraine",
-   "systems": [],
-   "countries": [
-    "Ukraine"
-   ],
-   "kind": "order",
-   "events": [
-    {
-     "id": "ev-goj1hl",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "Ukraine"
-     ],
-     "value": null,
-     "date": "2026-11-05",
-     "outlet": "Breaking Defense",
-     "url": "https://breakingdefense.com/2026/11/ukraine-eyeing-new-spacex-starshield-deal-by-mid-2027-still-no-answers-about-october-problems/",
-     "headline": "Ukraine eyeing new SpaceX Starshield deal by mid-2027, still no answers about October problems",
-     "primary": false
-    },
-    {
-     "id": "ev-1kbojfa",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "Ukraine"
-     ],
-     "value": null,
-     "date": "2026-10-31",
-     "outlet": "Defence Blog",
-     "url": "https://defence-blog.com/patriot-sale-to-ukraine-approved-but-first-missiles-may-be-years-away/",
-     "headline": "Patriot sale to Ukraine approved, but first missiles may be years away",
-     "primary": false
-    },
-    {
-     "id": "ev-4dr95f",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "Ukraine"
-     ],
-     "value": null,
-     "date": "2026-10-23",
-     "outlet": "Breaking Defense",
-     "url": "https://breakingdefense.com/2026/10/kyiv-eyes-purchase-of-planned-iceye-nokia-sovereign-communication-sats/",
-     "headline": "Kyiv eyes purchase of planned ICEYE, Nokia &#8216;sovereign&#8217; communication sats",
-     "primary": false
-    },
-    {
-     "id": "ev-13siez9",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "Ukraine"
-     ],
-     "value": null,
-     "date": "2026-10-16",
-     "outlet": "Defense News",
-     "url": "https://www.defensenews.com/pentagon/2026/10/16/order-to-limit-starshield-for-ukraine-came-from-inside-white-house-sources-say/",
-     "headline": "Order to limit Starshield for Ukraine came from inside White House, sources say",
-     "primary": false
-    }
-   ],
-   "outlets": [
-    "Breaking Defense",
-    "Defence Blog",
-    "Defense News"
-   ],
-   "value": null,
-   "verdict": "corroborated by independent outlets"
   },
   {
    "key": "order||jordan+united states",
