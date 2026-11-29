@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-11-28T17:14:20.931Z",
+  "builtAt": "2026-11-29T01:42:35.491Z",
   "source": "Google News and Bing News keyless RSS, queried separately per tier, three seconds apart, merged across runs. Each item carries the outlet the index names as its source.",
   "method": "Queries are asked separately rather than as one broad search, so the rarest tier — a court finding a complaint false — is reached instead of being buried under the commonest. Every item is classified from its own headline, not from the query that returned it, and an item whose headline is not on subject is dropped and counted.",
   "refusal": "An item here is evidence that an outlet published a headline on a date. It is not a verified fact and it is not a sample of coverage. No rate of any kind is computed from these.",
@@ -10,21 +10,21 @@
     "That a headline is accurate. The register records that it was published, by whom, and when. The link is there so a reader goes and reads it."
   ],
   "counts": {
-    "items": 1500,
+    "items": 1501,
     "addedThisRun": 1,
-    "carriedFromEarlierRuns": 1499,
-    "withOutlet": 1381,
+    "carriedFromEarlierRuns": 1500,
+    "withOutlet": 1382,
     "bySubject": {
-      "scst": 1018,
+      "scst": 1019,
       "pmshri": 482
     },
     "queriesAsked": 20,
-    "offSubjectDropped": 193
+    "offSubjectDropped": 155
   },
   "byFacet": [
     {
       "key": "unclassified",
-      "n": 742
+      "n": 743
     },
     {
       "key": "use",
@@ -86,7 +86,7 @@
     },
     {
       "key": "LawChakra",
-      "n": 25
+      "n": 26
     },
     {
       "key": "ThePrint",
@@ -315,20 +315,20 @@
       "label": "Convictions",
       "subject": "scst",
       "expect": "use",
-      "google": 98,
+      "google": 96,
       "bing": 0,
       "kept": 0,
-      "offSubject": 44
+      "offSubject": 43
     },
     {
       "id": "act-atrocity",
       "label": "Atrocities reported",
       "subject": "scst",
       "expect": "use",
-      "google": 52,
-      "bing": 4,
+      "google": 53,
+      "bing": 3,
       "kept": 0,
-      "offSubject": 9
+      "offSubject": 8
     },
     {
       "id": "act-compensation",
@@ -345,57 +345,57 @@
       "label": "Pendency and special courts",
       "subject": "scst",
       "expect": "use",
-      "google": 13,
+      "google": 57,
       "bing": 0,
       "kept": 0,
-      "offSubject": 1
+      "offSubject": 19
     },
     {
       "id": "act-acquittal",
       "label": "Acquittals",
       "subject": "scst",
       "expect": "acquittal",
-      "google": 98,
+      "google": 29,
       "bing": 1,
       "kept": 0,
-      "offSubject": 45
+      "offSubject": 5
     },
     {
       "id": "act-hostile",
       "label": "Hostile witnesses",
       "subject": "scst",
       "expect": "acquittal",
-      "google": 9,
+      "google": 25,
       "bing": 0,
       "kept": 0,
-      "offSubject": 4
+      "offSubject": 9
     },
     {
       "id": "act-misuse-claim",
       "label": "Misuse alleged",
       "subject": "scst",
       "expect": "allegation",
-      "google": 10,
+      "google": 48,
       "bing": 0,
-      "kept": 0,
-      "offSubject": 1
+      "kept": 1,
+      "offSubject": 10
     },
     {
       "id": "act-dilution",
       "label": "Dilution and amendment",
       "subject": "scst",
       "expect": "allegation",
-      "google": 17,
+      "google": 24,
       "bing": 0,
       "kept": 0,
-      "offSubject": 0
+      "offSubject": 2
     },
     {
       "id": "act-false",
       "label": "Complaints found false",
       "subject": "scst",
       "expect": "false-finding",
-      "google": 20,
+      "google": 21,
       "bing": 1,
       "kept": 0,
       "offSubject": 4
@@ -405,20 +405,20 @@
       "label": "Fabricated complaints",
       "subject": "scst",
       "expect": "false-finding",
-      "google": 30,
+      "google": 9,
       "bing": 0,
       "kept": 0,
-      "offSubject": 18
+      "offSubject": 3
     },
     {
       "id": "shri-general",
       "label": "The scheme generally",
       "subject": "pmshri",
       "expect": "use",
-      "google": 33,
-      "bing": 5,
+      "google": 100,
+      "bing": 6,
       "kept": 0,
-      "offSubject": 1
+      "offSubject": 5
     },
     {
       "id": "shri-sanctioned",
@@ -435,10 +435,10 @@
       "label": "Funds released",
       "subject": "pmshri",
       "expect": "use",
-      "google": 10,
+      "google": 63,
       "bing": 0,
       "kept": 0,
-      "offSubject": 8
+      "offSubject": 20
     },
     {
       "id": "shri-upgrade",
@@ -446,29 +446,29 @@
       "subject": "pmshri",
       "expect": "use",
       "google": 10,
-      "bing": 1,
+      "bing": 0,
       "kept": 0,
-      "offSubject": 1
+      "offSubject": 0
     },
     {
       "id": "shri-mou",
       "label": "States and the memorandum",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 44,
+      "google": 15,
       "bing": 1,
-      "kept": 1,
-      "offSubject": 4
+      "kept": 0,
+      "offSubject": 0
     },
     {
       "id": "shri-withheld",
       "label": "Funds withheld",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 18,
+      "google": 19,
       "bing": 1,
       "kept": 0,
-      "offSubject": 6
+      "offSubject": 7
     },
     {
       "id": "shri-nep",
@@ -485,10 +485,10 @@
       "label": "Criticism of the scheme",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 45,
+      "google": 10,
       "bing": 1,
       "kept": 0,
-      "offSubject": 34
+      "offSubject": 7
     }
   ],
   "items": [
@@ -23452,10 +23452,12 @@
       "published": "2026-06-08",
       "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6afaaecb117f46718721282c17275034&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2findia%2fudf-govt-attempting-to-implement-pm-shri-scheme-alleges-cpi-m-leader-sivankutty%2far-AA255LUF&c=18254042066559266758&mkt=en-ca",
       "queries": [
-        "shri-general"
+        "shri-general",
+        "shri-nep"
       ],
       "indexes": [
-        "bing"
+        "bing",
+        "google"
       ],
       "firstSeen": "2026-11-16"
     },
@@ -25040,6 +25042,22 @@
         "google"
       ],
       "firstSeen": "2026-11-28"
+    },
+    {
+      "id": "breaking supreme court quashes sc st act case no public view no offense",
+      "headline": "BREAKING | Supreme Court Quashes SC/ST Act Case: \"No Public View, No Offense!\"",
+      "subject": "scst",
+      "facet": "unclassified",
+      "outlet": "LawChakra",
+      "published": "2025-01-31",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5XUm1OemxXRWhJOTltQWN4R3FENHd1VTNWRHFObGJLY09SVFdjZW9HbFJhN0w0ZVZqUE0zVnJSZXhhTDd3QmNCSUxxLXp0azFzdU5RWFNnS0NvUm1ETUpySEdJM2xsYWV2ZS1NclZuQW1zZw?oc=5",
+      "queries": [
+        "act-misuse-claim"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-11-29"
     }
   ]
 }
