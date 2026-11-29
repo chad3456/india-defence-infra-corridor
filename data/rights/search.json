@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-11-29T01:42:35.491Z",
+  "builtAt": "2026-11-29T13:50:24.110Z",
   "source": "Google News and Bing News keyless RSS, queried separately per tier, three seconds apart, merged across runs. Each item carries the outlet the index names as its source.",
   "method": "Queries are asked separately rather than as one broad search, so the rarest tier — a court finding a complaint false — is reached instead of being buried under the commonest. Every item is classified from its own headline, not from the query that returned it, and an item whose headline is not on subject is dropped and counted.",
   "refusal": "An item here is evidence that an outlet published a headline on a date. It is not a verified fact and it is not a sample of coverage. No rate of any kind is computed from these.",
@@ -10,16 +10,16 @@
     "That a headline is accurate. The register records that it was published, by whom, and when. The link is there so a reader goes and reads it."
   ],
   "counts": {
-    "items": 1501,
+    "items": 1502,
     "addedThisRun": 1,
-    "carriedFromEarlierRuns": 1500,
-    "withOutlet": 1382,
+    "carriedFromEarlierRuns": 1501,
+    "withOutlet": 1383,
     "bySubject": {
-      "scst": 1019,
+      "scst": 1020,
       "pmshri": 482
     },
     "queriesAsked": 20,
-    "offSubjectDropped": 155
+    "offSubjectDropped": 183
   },
   "byFacet": [
     {
@@ -28,7 +28,7 @@
     },
     {
       "key": "use",
-      "n": 525
+      "n": 526
     },
     {
       "key": "acquittal",
@@ -237,6 +237,10 @@
       "n": 7
     },
     {
+      "key": "OpIndia",
+      "n": 7
+    },
+    {
       "key": "organiser.org",
       "n": 6
     },
@@ -258,10 +262,6 @@
     },
     {
       "key": "Moneycontrol.com",
-      "n": 6
-    },
-    {
-      "key": "OpIndia",
       "n": 6
     },
     {
@@ -295,17 +295,17 @@
       "label": "The Act generally",
       "subject": "scst",
       "expect": "use",
-      "google": 34,
+      "google": 100,
       "bing": 0,
       "kept": 0,
-      "offSubject": 0
+      "offSubject": 8
     },
     {
       "id": "act-registered",
       "label": "Cases registered",
       "subject": "scst",
       "expect": "use",
-      "google": 43,
+      "google": 41,
       "bing": 1,
       "kept": 0,
       "offSubject": 3
@@ -315,47 +315,47 @@
       "label": "Convictions",
       "subject": "scst",
       "expect": "use",
-      "google": 96,
+      "google": 95,
       "bing": 0,
       "kept": 0,
-      "offSubject": 43
+      "offSubject": 42
     },
     {
       "id": "act-atrocity",
       "label": "Atrocities reported",
       "subject": "scst",
       "expect": "use",
-      "google": 53,
-      "bing": 3,
-      "kept": 0,
-      "offSubject": 8
+      "google": 52,
+      "bing": 4,
+      "kept": 1,
+      "offSubject": 9
     },
     {
       "id": "act-compensation",
       "label": "Compensation and relief",
       "subject": "scst",
       "expect": "use",
-      "google": 7,
+      "google": 46,
       "bing": 0,
       "kept": 0,
-      "offSubject": 2
+      "offSubject": 13
     },
     {
       "id": "act-pendency",
       "label": "Pendency and special courts",
       "subject": "scst",
       "expect": "use",
-      "google": 57,
+      "google": 11,
       "bing": 0,
       "kept": 0,
-      "offSubject": 19
+      "offSubject": 1
     },
     {
       "id": "act-acquittal",
       "label": "Acquittals",
       "subject": "scst",
       "expect": "acquittal",
-      "google": 29,
+      "google": 30,
       "bing": 1,
       "kept": 0,
       "offSubject": 5
@@ -365,38 +365,38 @@
       "label": "Hostile witnesses",
       "subject": "scst",
       "expect": "acquittal",
-      "google": 25,
+      "google": 10,
       "bing": 0,
       "kept": 0,
-      "offSubject": 9
+      "offSubject": 4
     },
     {
       "id": "act-misuse-claim",
       "label": "Misuse alleged",
       "subject": "scst",
       "expect": "allegation",
-      "google": 48,
+      "google": 47,
       "bing": 0,
-      "kept": 1,
-      "offSubject": 10
+      "kept": 0,
+      "offSubject": 9
     },
     {
       "id": "act-dilution",
       "label": "Dilution and amendment",
       "subject": "scst",
       "expect": "allegation",
-      "google": 24,
+      "google": 18,
       "bing": 0,
       "kept": 0,
-      "offSubject": 2
+      "offSubject": 0
     },
     {
       "id": "act-false",
       "label": "Complaints found false",
       "subject": "scst",
       "expect": "false-finding",
-      "google": 21,
-      "bing": 1,
+      "google": 20,
+      "bing": 0,
       "kept": 0,
       "offSubject": 4
     },
@@ -405,10 +405,10 @@
       "label": "Fabricated complaints",
       "subject": "scst",
       "expect": "false-finding",
-      "google": 9,
+      "google": 31,
       "bing": 0,
       "kept": 0,
-      "offSubject": 3
+      "offSubject": 19
     },
     {
       "id": "shri-general",
@@ -435,10 +435,10 @@
       "label": "Funds released",
       "subject": "pmshri",
       "expect": "use",
-      "google": 63,
+      "google": 10,
       "bing": 0,
       "kept": 0,
-      "offSubject": 20
+      "offSubject": 8
     },
     {
       "id": "shri-upgrade",
@@ -446,19 +446,19 @@
       "subject": "pmshri",
       "expect": "use",
       "google": 10,
-      "bing": 0,
+      "bing": 1,
       "kept": 0,
-      "offSubject": 0
+      "offSubject": 1
     },
     {
       "id": "shri-mou",
       "label": "States and the memorandum",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 15,
+      "google": 43,
       "bing": 1,
       "kept": 0,
-      "offSubject": 0
+      "offSubject": 4
     },
     {
       "id": "shri-withheld",
@@ -466,9 +466,9 @@
       "subject": "pmshri",
       "expect": "dispute",
       "google": 19,
-      "bing": 1,
+      "bing": 0,
       "kept": 0,
-      "offSubject": 7
+      "offSubject": 6
     },
     {
       "id": "shri-nep",
@@ -485,10 +485,10 @@
       "label": "Criticism of the scheme",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 10,
-      "bing": 1,
+      "google": 45,
+      "bing": 0,
       "kept": 0,
-      "offSubject": 7
+      "offSubject": 34
     }
   ],
   "items": [
@@ -3035,7 +3035,8 @@
       "published": "2026-04-29",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4weldHYUJHQmJOaFRiS0VxY2RBeVZMQkVXdUMwbXhxTFNwcm41eGVLYXZfN21PQVJ4ZjBFSWNWMXE2U3pTSTVyLVk3T041Ykk2R3dGQmJVQWhSV0pvQnQ4V2IwbWE1WEZMNC1fOG9CLWdiLXVic0t1RnMtS3Y1ZGs?oc=5",
       "queries": [
-        "act-registered"
+        "act-registered",
+        "act-misuse-claim"
       ],
       "indexes": [
         "google"
@@ -25053,6 +25054,22 @@
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5XUm1OemxXRWhJOTltQWN4R3FENHd1VTNWRHFObGJLY09SVFdjZW9HbFJhN0w0ZVZqUE0zVnJSZXhhTDd3QmNCSUxxLXp0azFzdU5RWFNnS0NvUm1ETUpySEdJM2xsYWV2ZS1NclZuQW1zZw?oc=5",
       "queries": [
         "act-misuse-claim"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-11-29"
+    },
+    {
+      "id": "muslim mob attacks hindu dalit youths in gujarat s bhagal village where jem terrorists wer",
+      "headline": "Muslim mob attacks Hindu Dalit youths in Gujarat’s Bhagal village where JeM terrorists were arrested: Atrocities case filed, but Congress MLA Jignesh Mevani remains silent – Exclusive Ground Report",
+      "subject": "scst",
+      "facet": "use",
+      "outlet": "OpIndia",
+      "published": "2026-11-24",
+      "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPVFdzbGhMNGhweUxhN1kwX0NiMTZ1MndYNUNHb1NNeFVIYzhrMG5PN2N3azNMSFpJZFp4Tl82dlZBRWN2dXkyUFlHTTdKNGtfUU9wMUZuUXo1dXgtMjFmTV9zQ19COWRPZWExbVZ2dHNrN2dXZnQwZy1mbE9VT1lLRWdUdzdjUDBtMnEyNGdicGRnS2NkTGJ2M1Fxank3NlZnS21rNTZmMjJ5U3JLcTYxWWdPdUg3RVcxNnQ3bWRKb0Z4bUdvSjd6RXUzOUJ5eXZ4YmdORzJTVWNIT3JnUUxRZDFkZGZralY4aXhYMC0tWjlTejhsRDQ5UlVBU3d4MlFBOTIxUnRoZXdtRng5TjU1LUVsaVVsbHBFM3NfUndWLTZWUHV1QVhSTkJ4YTMxaTQ0aUVLSmNNdlJXZmlyVDVR?oc=5",
+      "queries": [
+        "act-atrocity"
       ],
       "indexes": [
         "google"
