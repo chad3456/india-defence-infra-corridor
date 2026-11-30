@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-11-29T20:51:25.425Z",
+  "builtAt": "2026-11-30T02:55:26.426Z",
   "source": "adsb.lol and adsb.fi, two independent community ADS-B aggregators, each reading its /v2/mil endpoint. Both decide for themselves which ICAO addresses are military, from community-maintained lists that do not agree with each other.",
   "method": "Both feeds are read at each snapshot and combined by ICAO hex. How far they agree is recorded rather than averaged away. Positions are rounded to a tenth of a degree — about eleven kilometres — which is the resolution the claim 'there is military air activity over this region' can carry. Registrations are not kept, and no aircraft is counted against a named installation.",
   "refusal": "Absence from these feeds is not absence from the sky, and nothing here may be read as a count of what is flying. Military aircraft are not obliged to broadcast ADS-B and routinely do not.",
@@ -9,7 +9,7 @@
     "Anything about a specific airfield. At this sample size a count near any one place is small enough to be noise and precise enough to be believed, which is the worst combination a statistic can have.",
     "What an aircraft is. The type code comes from the feed and is only as good as the community database behind it; a blank or wrong type is common and is left blank rather than guessed."
   ],
-  "keptSnapshots": 319,
+  "keptSnapshots": 320,
   "keepLimit": 336,
   "snapshots": [
     {
@@ -289677,6 +289677,435 @@
         [
           -71.3,
           42.5
+        ]
+      ]
+    },
+    {
+      "at": "2026-11-30T02:55:26.400Z",
+      "perFeed": [
+        {
+          "id": "adsb.lol",
+          "ok": true,
+          "aircraft": 85,
+          "withPosition": 47
+        },
+        {
+          "id": "adsb.fi",
+          "ok": true,
+          "aircraft": 87,
+          "withPosition": 56
+        }
+      ],
+      "agreement": {
+        "both": 74,
+        "onlyFirst": 11,
+        "onlySecond": 13
+      },
+      "aircraft": 98,
+      "byRegion": [
+        {
+          "region": "Pacific",
+          "n": 17
+        },
+        {
+          "region": "East Asia",
+          "n": 14
+        },
+        {
+          "region": "North America",
+          "n": 9
+        },
+        {
+          "region": "Southeast Asia and Australasia",
+          "n": 5
+        },
+        {
+          "region": "South Asia",
+          "n": 4
+        },
+        {
+          "region": "Europe",
+          "n": 2
+        },
+        {
+          "region": "West Asia and the Gulf",
+          "n": 1
+        },
+        {
+          "region": "Northern Eurasia",
+          "n": 1
+        }
+      ],
+      "byType": [
+        {
+          "type": "PC21",
+          "n": 7
+        },
+        {
+          "type": "TWR",
+          "n": 6
+        },
+        {
+          "type": "C17",
+          "n": 5
+        },
+        {
+          "type": "C130",
+          "n": 5
+        },
+        {
+          "type": "H60",
+          "n": 4
+        },
+        {
+          "type": "B350",
+          "n": 4
+        },
+        {
+          "type": "EC35",
+          "n": 4
+        },
+        {
+          "type": "K35R",
+          "n": 2
+        },
+        {
+          "type": "C30J",
+          "n": 2
+        },
+        {
+          "type": "B762",
+          "n": 2
+        },
+        {
+          "type": "TEX2",
+          "n": 2
+        },
+        {
+          "type": "CT4",
+          "n": 2
+        },
+        {
+          "type": "BE20",
+          "n": 2
+        },
+        {
+          "type": "C27J",
+          "n": 2
+        },
+        {
+          "type": "HAWK",
+          "n": 2
+        },
+        {
+          "type": "EC45",
+          "n": 1
+        },
+        {
+          "type": "R135",
+          "n": 1
+        },
+        {
+          "type": "A332",
+          "n": 1
+        },
+        {
+          "type": "B737",
+          "n": 1
+        },
+        {
+          "type": "DA40",
+          "n": 1
+        },
+        {
+          "type": "A319",
+          "n": 1
+        },
+        {
+          "type": "A139",
+          "n": 1
+        },
+        {
+          "type": "C560",
+          "n": 1
+        },
+        {
+          "type": "P1",
+          "n": 1
+        },
+        {
+          "type": "GLF5",
+          "n": 1
+        },
+        {
+          "type": "NH90",
+          "n": 1
+        },
+        {
+          "type": "CRJ2",
+          "n": 1
+        },
+        {
+          "type": "KC2",
+          "n": 1
+        },
+        {
+          "type": "DHC6",
+          "n": 1
+        },
+        {
+          "type": "AN32",
+          "n": 1
+        },
+        {
+          "type": "PC7",
+          "n": 1
+        },
+        {
+          "type": "CRJ7",
+          "n": 1
+        },
+        {
+          "type": "D328",
+          "n": 1
+        },
+        {
+          "type": "B788",
+          "n": 1
+        },
+        {
+          "type": "E35L",
+          "n": 1
+        },
+        {
+          "type": "MI8",
+          "n": 1
+        },
+        {
+          "type": "P8",
+          "n": 1
+        },
+        {
+          "type": "C295",
+          "n": 1
+        },
+        {
+          "type": "D228",
+          "n": 1
+        }
+      ],
+      "points": [
+        [
+          -149,
+          64.2
+        ],
+        [
+          -146.9,
+          64.4
+        ],
+        [
+          -131.3,
+          54.8
+        ],
+        [
+          -102.5,
+          24.4
+        ],
+        [
+          -100.5,
+          28.8
+        ],
+        [
+          -99.5,
+          42.4
+        ],
+        [
+          -96.3,
+          37.2
+        ],
+        [
+          -89.2,
+          50.1
+        ],
+        [
+          -74.7,
+          39.1
+        ],
+        [
+          0.5,
+          52.4
+        ],
+        [
+          39.1,
+          41
+        ],
+        [
+          55.4,
+          24.6
+        ],
+        [
+          87.1,
+          26.2
+        ],
+        [
+          99.9,
+          13.7
+        ],
+        [
+          100.1,
+          13.8
+        ],
+        [
+          100.4,
+          14.1
+        ],
+        [
+          112.3,
+          -7.1
+        ],
+        [
+          115,
+          40.1
+        ],
+        [
+          115.8,
+          -31.5
+        ],
+        [
+          115.9,
+          -31.5
+        ],
+        [
+          115.9,
+          -31.7
+        ],
+        [
+          116,
+          -31.7
+        ],
+        [
+          116.1,
+          6
+        ],
+        [
+          126.6,
+          34.4
+        ],
+        [
+          128.6,
+          27.3
+        ],
+        [
+          136.9,
+          35.2
+        ],
+        [
+          138.9,
+          38.4
+        ],
+        [
+          139.4,
+          35.7
+        ],
+        [
+          139.4,
+          35.4
+        ],
+        [
+          140.5,
+          37.3
+        ],
+        [
+          147,
+          -38.3
+        ],
+        [
+          147.2,
+          -38.1
+        ],
+        [
+          147.4,
+          -38
+        ],
+        [
+          149.4,
+          -34.8
+        ],
+        [
+          150.2,
+          -35.2
+        ],
+        [
+          150.3,
+          -34.6
+        ],
+        [
+          150.4,
+          -26.3
+        ],
+        [
+          150.6,
+          -19.7
+        ],
+        [
+          150.6,
+          -34.8
+        ],
+        [
+          150.7,
+          -35
+        ],
+        [
+          151.2,
+          -32
+        ],
+        [
+          151.5,
+          -32.7
+        ],
+        [
+          152.7,
+          -27.6
+        ],
+        [
+          154.9,
+          -33
+        ],
+        [
+          175.1,
+          -39
+        ],
+        [
+          175.4,
+          -40.2
+        ],
+        [
+          175.4,
+          -40.1
+        ],
+        [
+          67.1,
+          38.7
+        ],
+        [
+          75.1,
+          26.5
+        ],
+        [
+          91.8,
+          22.2
+        ],
+        [
+          101.5,
+          3.2
+        ],
+        [
+          114.7,
+          4.9
+        ],
+        [
+          129.2,
+          35.1
         ]
       ]
     }
