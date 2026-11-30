@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-11-23T14:44:04.888Z",
+  "builtAt": "2026-11-30T15:32:25.064Z",
   "source": "English Wikipedia's per-force 'List of active … aircraft' articles, read header-first. Those articles compile mostly from IISS's Military Balance and FlightGlobal's World Air Forces, and carry those publications' lag and their disagreements.",
   "method": "Tables are matched on their headers, never on column position. A table without both an aircraft column and a quantity column is skipped and counted rather than read by guessing. A quantity cell yields a number only when it carries one unambiguously; a range, a dash or prose yields null, which is counted separately and never treated as zero. A force whose quantity cells parsed less than sixty per cent of the time has its fleet total withheld while its list of types is kept.",
   "refusal": "No fleet total is reconciled against another catalogue, and no aircraft is resolved to a base. Every number here says 'a public catalogue lists this many', which is a weaker claim than 'this country has this many' and is the only one the source supports.",
@@ -11,8 +11,8 @@
   ],
   "counts": {
     "forces": 13,
-    "types": 793,
-    "counted": 647,
+    "types": 788,
+    "counted": 642,
     "unreadable": 146,
     "totalsWithheld": 1,
     "failed": 1
@@ -73,7 +73,7 @@
           "typeAt": 0,
           "serviceAt": 4,
           "used": true,
-          "filled": 17
+          "filled": 18
         },
         {
           "headers": [
@@ -92,9 +92,9 @@
         }
       ],
       "types": 98,
-      "counted": 83,
-      "unreadable": 15,
-      "total": 2792,
+      "counted": 84,
+      "unreadable": 14,
+      "total": 2782,
       "tablesRead": 4,
       "tablesSkipped": 0
     },
@@ -315,11 +315,11 @@
             "Inventory",
             "Notes"
           ],
-          "rows": 28,
+          "rows": 23,
           "typeAt": 0,
           "serviceAt": 7,
           "used": true,
-          "filled": 25
+          "filled": 21
         },
         {
           "headers": [
@@ -396,10 +396,10 @@
           "filled": 1
         }
       ],
-      "types": 185,
-      "counted": 137,
-      "unreadable": 48,
-      "total": 11103,
+      "types": 180,
+      "counted": 131,
+      "unreadable": 49,
+      "total": 11414,
       "tablesRead": 6,
       "tablesSkipped": 0
     },
@@ -802,7 +802,7 @@
       "types": 34,
       "counted": 30,
       "unreadable": 4,
-      "total": 859,
+      "total": 809,
       "tablesRead": 1,
       "tablesSkipped": 0
     },
@@ -1214,17 +1214,6 @@
       "iso": "IND",
       "country": "India",
       "force": "India (all services)",
-      "type": "Airbus A330 MRTT",
-      "origin": "France",
-      "role": "",
-      "variant": "A330 MRTT",
-      "inService": null,
-      "inServiceRaw": "-"
-    },
-    {
-      "iso": "IND",
-      "country": "India",
-      "force": "India (all services)",
       "type": "Boeing KC-135",
       "origin": "United States",
       "role": "",
@@ -1242,6 +1231,17 @@
       "variant": "Il-78MKI",
       "inService": 6,
       "inServiceRaw": "6"
+    },
+    {
+      "iso": "IND",
+      "country": "India",
+      "force": "India (all services)",
+      "type": "Boeing KC-767",
+      "origin": "Israel / India",
+      "role": "",
+      "variant": "KC-767 MMTT",
+      "inService": null,
+      "inServiceRaw": "-"
     },
     {
       "iso": "IND",
@@ -1889,8 +1889,8 @@
       "origin": "United Kingdom",
       "role": "",
       "variant": "WS-61 Mk 42B",
-      "inService": 25,
-      "inServiceRaw": "25"
+      "inService": 3,
+      "inServiceRaw": "3"
     },
     {
       "iso": "IND",
@@ -1900,8 +1900,8 @@
       "origin": "United Kingdom",
       "role": "",
       "variant": "WS-61 Mk 42C",
-      "inService": null,
-      "inServiceRaw": "(shared with the row above)"
+      "inService": 10,
+      "inServiceRaw": "10"
     },
     {
       "iso": "IND",
@@ -1922,8 +1922,8 @@
       "origin": "United States",
       "role": "",
       "variant": "MH-60R",
-      "inService": 22,
-      "inServiceRaw": "22"
+      "inService": 24,
+      "inServiceRaw": "24"
     },
     {
       "iso": "IND",
@@ -4518,19 +4518,8 @@
       "origin": "Beechcraft",
       "role": "Cargo/Transport",
       "variant": "",
-      "inService": 95,
-      "inServiceRaw": "95"
-    },
-    {
-      "iso": "USA",
-      "country": "United States",
-      "force": "United States (all services)",
-      "type": "MC/RC-12D/H/K",
-      "origin": "Beechcraft",
-      "role": "Reconnaissance",
-      "variant": "",
-      "inService": 95,
-      "inServiceRaw": "95"
+      "inService": 92,
+      "inServiceRaw": "92"
     },
     {
       "iso": "USA",
@@ -4624,12 +4613,12 @@
       "iso": "USA",
       "country": "United States",
       "force": "United States (all services)",
-      "type": "MH-47D/E/G Chinook",
+      "type": "MH-47G Chinook",
       "origin": "Boeing",
       "role": "Multi-mission",
       "variant": "",
-      "inService": 61,
-      "inServiceRaw": "61"
+      "inService": null,
+      "inServiceRaw": "?"
     },
     {
       "iso": "USA",
@@ -4639,41 +4628,30 @@
       "origin": "Boeing",
       "role": "Transport",
       "variant": "",
-      "inService": 510,
-      "inServiceRaw": "510 (figure includes MH-47G)"
+      "inService": 514,
+      "inServiceRaw": "514 (figure includes MH-47G)"
     },
     {
       "iso": "USA",
       "country": "United States",
       "force": "United States (all services)",
-      "type": "EH-60A Black Hawk",
-      "origin": "Sikorsky",
-      "role": "Electronic-warfare",
-      "variant": "",
-      "inService": 64,
-      "inServiceRaw": "64"
-    },
-    {
-      "iso": "USA",
-      "country": "United States",
-      "force": "United States (all services)",
-      "type": "UH-60A/L/M Black Hawk",
+      "type": "UH-60L/M/V Black Hawk",
       "origin": "Sikorsky",
       "role": "Utility",
       "variant": "",
-      "inService": 1443,
-      "inServiceRaw": "1,443"
+      "inService": 2195,
+      "inServiceRaw": "2,195 (figure includes MH-60M)"
     },
     {
       "iso": "USA",
       "country": "United States",
       "force": "United States (all services)",
-      "type": "MH-60K/L Black Hawk",
+      "type": "MH-60M Black Hawk",
       "origin": "Sikorsky",
       "role": "Multi-mission",
       "variant": "",
-      "inService": 58,
-      "inServiceRaw": "58"
+      "inService": null,
+      "inServiceRaw": "?"
     },
     {
       "iso": "USA",
@@ -4683,8 +4661,8 @@
       "origin": "Boeing",
       "role": "Attack",
       "variant": "",
-      "inService": 824,
-      "inServiceRaw": "824"
+      "inService": 711,
+      "inServiceRaw": "711"
     },
     {
       "iso": "USA",
@@ -4707,28 +4685,6 @@
       "variant": "",
       "inService": 75,
       "inServiceRaw": "75"
-    },
-    {
-      "iso": "USA",
-      "country": "United States",
-      "force": "United States (all services)",
-      "type": "CQ-10 Snowgoose",
-      "origin": "MMIST",
-      "role": "Transport",
-      "variant": "",
-      "inService": 15,
-      "inServiceRaw": "15"
-    },
-    {
-      "iso": "USA",
-      "country": "United States",
-      "force": "United States (all services)",
-      "type": "RQ-11 Raven",
-      "origin": "AeroVironment",
-      "role": "",
-      "variant": "",
-      "inService": null,
-      "inServiceRaw": ""
     },
     {
       "iso": "USA",
@@ -4806,17 +4762,6 @@
       "variant": "",
       "inService": 1,
       "inServiceRaw": "1"
-    },
-    {
-      "iso": "USA",
-      "country": "United States",
-      "force": "United States (all services)",
-      "type": "Prioria Robotics Maveric",
-      "origin": "Prioria Robotics",
-      "role": "",
-      "variant": "",
-      "inService": 36,
-      "inServiceRaw": "36"
     },
     {
       "iso": "USA",
@@ -8852,8 +8797,8 @@
       "origin": "",
       "role": "",
       "variant": "UL",
-      "inService": 15,
-      "inServiceRaw": "15"
+      "inService": 14,
+      "inServiceRaw": "14"
     },
     {
       "iso": "TUR",
@@ -8874,8 +8819,8 @@
       "origin": "",
       "role": "",
       "variant": "T-70",
-      "inService": 5,
-      "inServiceRaw": "5"
+      "inService": 7,
+      "inServiceRaw": "7"
     },
     {
       "iso": "TUR",
@@ -8940,8 +8885,8 @@
       "origin": "",
       "role": "",
       "variant": "2B",
-      "inService": 55,
-      "inServiceRaw": "55 on order"
+      "inService": 4,
+      "inServiceRaw": "4"
     },
     {
       "iso": "TUR",
@@ -9489,7 +9434,7 @@
       "type": "Inter| Chengdu F-7",
       "origin": "China",
       "role": "",
-      "variant": "F/FT-7A/B/BG/BG1",
+      "variant": "F/FT-7BG/BG1",
       "inService": 32,
       "inServiceRaw": "32"
     },
