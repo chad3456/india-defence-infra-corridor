@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-11-29T22:57:01.310Z",
+  "builtAt": "2026-11-30T09:04:10.369Z",
   "source": "Google News and Bing News keyless RSS, queried separately per tier, three seconds apart, merged across runs. Each item carries the outlet the index names as its source.",
   "method": "Queries are asked separately rather than as one broad search, so the rarest tier — a court finding a complaint false — is reached instead of being buried under the commonest. Every item is classified from its own headline, not from the query that returned it, and an item whose headline is not on subject is dropped and counted.",
   "refusal": "An item here is evidence that an outlet published a headline on a date. It is not a verified fact and it is not a sample of coverage. No rate of any kind is computed from these.",
@@ -10,21 +10,21 @@
     "That a headline is accurate. The register records that it was published, by whom, and when. The link is there so a reader goes and reads it."
   ],
   "counts": {
-    "items": 1507,
-    "addedThisRun": 5,
-    "carriedFromEarlierRuns": 1502,
-    "withOutlet": 1388,
+    "items": 1508,
+    "addedThisRun": 1,
+    "carriedFromEarlierRuns": 1507,
+    "withOutlet": 1389,
     "bySubject": {
       "scst": 1025,
-      "pmshri": 482
+      "pmshri": 483
     },
     "queriesAsked": 20,
-    "offSubjectDropped": 172
+    "offSubjectDropped": 221
   },
   "byFacet": [
     {
       "key": "unclassified",
-      "n": 747
+      "n": 748
     },
     {
       "key": "use",
@@ -295,10 +295,10 @@
       "label": "The Act generally",
       "subject": "scst",
       "expect": "use",
-      "google": 100,
+      "google": 35,
       "bing": 0,
-      "kept": 2,
-      "offSubject": 8
+      "kept": 0,
+      "offSubject": 0
     },
     {
       "id": "act-registered",
@@ -307,7 +307,7 @@
       "expect": "use",
       "google": 100,
       "bing": 1,
-      "kept": 2,
+      "kept": 0,
       "offSubject": 13
     },
     {
@@ -315,10 +315,10 @@
       "label": "Convictions",
       "subject": "scst",
       "expect": "use",
-      "google": 26,
+      "google": 92,
       "bing": 0,
       "kept": 0,
-      "offSubject": 7
+      "offSubject": 42
     },
     {
       "id": "act-atrocity",
@@ -345,30 +345,30 @@
       "label": "Pendency and special courts",
       "subject": "scst",
       "expect": "use",
-      "google": 55,
+      "google": 11,
       "bing": 0,
-      "kept": 1,
-      "offSubject": 18
+      "kept": 0,
+      "offSubject": 1
     },
     {
       "id": "act-acquittal",
       "label": "Acquittals",
       "subject": "scst",
       "expect": "acquittal",
-      "google": 29,
+      "google": 93,
       "bing": 1,
       "kept": 0,
-      "offSubject": 5
+      "offSubject": 45
     },
     {
       "id": "act-hostile",
       "label": "Hostile witnesses",
       "subject": "scst",
       "expect": "acquittal",
-      "google": 24,
+      "google": 25,
       "bing": 0,
       "kept": 0,
-      "offSubject": 9
+      "offSubject": 10
     },
     {
       "id": "act-misuse-claim",
@@ -405,30 +405,30 @@
       "label": "Fabricated complaints",
       "subject": "scst",
       "expect": "false-finding",
-      "google": 9,
+      "google": 10,
       "bing": 0,
       "kept": 0,
-      "offSubject": 3
+      "offSubject": 4
     },
     {
       "id": "shri-general",
       "label": "The scheme generally",
       "subject": "pmshri",
       "expect": "use",
-      "google": 34,
-      "bing": 7,
+      "google": 100,
+      "bing": 8,
       "kept": 0,
-      "offSubject": 3
+      "offSubject": 8
     },
     {
       "id": "shri-sanctioned",
       "label": "Schools sanctioned",
       "subject": "pmshri",
       "expect": "use",
-      "google": 10,
+      "google": 42,
       "bing": 1,
-      "kept": 0,
-      "offSubject": 0
+      "kept": 1,
+      "offSubject": 9
     },
     {
       "id": "shri-funds",
@@ -445,10 +445,10 @@
       "label": "Upgrades and facilities",
       "subject": "pmshri",
       "expect": "use",
-      "google": 47,
+      "google": 10,
       "bing": 1,
       "kept": 0,
-      "offSubject": 13
+      "offSubject": 1
     },
     {
       "id": "shri-mou",
@@ -475,10 +475,10 @@
       "label": "The policy behind it",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 49,
-      "bing": 2,
+      "google": 29,
+      "bing": 0,
       "kept": 0,
-      "offSubject": 8
+      "offSubject": 3
     },
     {
       "id": "shri-criticism",
@@ -25157,6 +25157,22 @@
         "google"
       ],
       "firstSeen": "2026-11-29"
+    },
+    {
+      "id": "12 govt schools in dk udupi to be promoted under pm shri project",
+      "headline": "12 govt schools in DK, Udupi to be promoted under PM SHRI project",
+      "subject": "pmshri",
+      "facet": "unclassified",
+      "outlet": "Daijiworld",
+      "published": "2023-06-10",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE80NTRXZXhDSTZTckpHQ3NsUXRobTFqbm9RSEhIUXFqSTI1R2lRVGNyOTgwSU1WUGdjTTRPQ3N2aEtvZjNqNWJPbUUySmQzZWllWTRjcmJYTnY2OXl2cVdxNXRveXowVUpBSW1rUFpQYVppSFBWQTFj?oc=5",
+      "queries": [
+        "shri-sanctioned"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-11-30"
     }
   ]
 }
