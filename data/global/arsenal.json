@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-11-30T17:26:29.435Z",
+ "builtAt": "2026-12-01T07:54:49.554Z",
  "egress": "Direct fetch only. No unblocker is configured, so hosts that refuse a direct fetch are simply absent.",
  "note": "Publicly announced procurement and publicly catalogued inventories. Not an order of battle: nobody publishes how many of each system a country holds, and no count is estimated here.",
  "gap": "SIPRI arms-transfer values (TIV) are not reachable — fourteen candidate slugs were probed across two rounds and all returned 404, and SIPRI's own database sits behind a query form. Deal values come from the news layer with a corroboration grade rather than from SIPRI.",
@@ -206505,14 +206505,14 @@
    "outlet": "Defense News",
    "ok": true,
    "items": 10,
-   "kept": 1,
+   "kept": 0,
    "via": "direct"
   },
   {
    "outlet": "Breaking Defense",
    "ok": true,
    "items": 15,
-   "kept": 0,
+   "kept": 1,
    "via": "direct"
   },
   {
@@ -206526,7 +206526,7 @@
    "outlet": "Naval News",
    "ok": true,
    "items": 10,
-   "kept": 2,
+   "kept": 1,
    "via": "direct"
   },
   {
@@ -206551,6 +206551,38 @@
    "url": "https://www.gov.uk/government/publications/regulatory-article-ra-2375-qualification-approval-and-use-of-aircrew-training-devices",
    "headline": "Regulatory Article (RA) 2375: qualification, approval and use of aircrew training devices",
    "primary": true
+  },
+  {
+   "id": "ev-ohkp62",
+   "kind": "order",
+   "systems": [],
+   "countries": [
+    "United Kingdom"
+   ],
+   "value": {
+    "amount": 2900000000,
+    "currency": "USD",
+    "asWritten": "$2.9B"
+   },
+   "date": "2026-11-30",
+   "outlet": "Breaking Defense",
+   "url": "https://breakingdefense.com/2026/11/uk-pumps-extra-2-9b-into-troubled-ajax-program-clears-leaders-of-hiding-safety-problems/",
+   "headline": "UK pumps extra $2.9B into troubled Ajax program, clears leaders of hiding safety problems",
+   "primary": false
+  },
+  {
+   "id": "ev-1eh3y16",
+   "kind": "order",
+   "systems": [],
+   "countries": [
+    "Poland"
+   ],
+   "value": null,
+   "date": "2026-11-30",
+   "outlet": "Defence Blog",
+   "url": "https://defence-blog.com/polish-firm-wins-10-year-deal-to-maintain-abrams-tank-fleet/",
+   "headline": "Polish firm wins 10-year deal to maintain Abrams tank fleet",
+   "primary": false
   },
   {
    "id": "ev-1kjkg79",
@@ -208632,6 +208664,24 @@
      "primary": true
     },
     {
+     "id": "ev-ohkp62",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "United Kingdom"
+     ],
+     "value": {
+      "amount": 2900000000,
+      "currency": "USD",
+      "asWritten": "$2.9B"
+     },
+     "date": "2026-11-30",
+     "outlet": "Breaking Defense",
+     "url": "https://breakingdefense.com/2026/11/uk-pumps-extra-2-9b-into-troubled-ajax-program-clears-leaders-of-hiding-safety-problems/",
+     "headline": "UK pumps extra $2.9B into troubled Ajax program, clears leaders of hiding safety problems",
+     "primary": false
+    },
+    {
      "id": "ev-1q2vcjc",
      "kind": "order",
      "systems": [],
@@ -208736,15 +208786,55 @@
    ],
    "outlets": [
     "UK Ministry of Defence",
+    "Breaking Defense",
     "Naval News",
     "Defence Blog"
    ],
-   "value": {
-    "amount": 142000000,
-    "currency": "GBP",
-    "asWritten": "£142 Million"
-   },
-   "verdict": "from a primary source"
+   "value": null,
+   "verdict": "outlets disagree on the value"
+  },
+  {
+   "key": "order||poland",
+   "systems": [],
+   "countries": [
+    "Poland"
+   ],
+   "kind": "order",
+   "events": [
+    {
+     "id": "ev-1eh3y16",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "Poland"
+     ],
+     "value": null,
+     "date": "2026-11-30",
+     "outlet": "Defence Blog",
+     "url": "https://defence-blog.com/polish-firm-wins-10-year-deal-to-maintain-abrams-tank-fleet/",
+     "headline": "Polish firm wins 10-year deal to maintain Abrams tank fleet",
+     "primary": false
+    },
+    {
+     "id": "ev-fx7svc",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "Poland"
+     ],
+     "value": null,
+     "date": "2026-09-09",
+     "outlet": "Defence Blog",
+     "url": "https://defence-blog.com/polands-abrams-tank-order-nears-the-finish-line/",
+     "headline": "Poland&#8217;s Abrams tank order nears the finish line",
+     "primary": false
+    }
+   ],
+   "outlets": [
+    "Defence Blog"
+   ],
+   "value": null,
+   "verdict": "a single report, uncorroborated"
   },
   {
    "key": "order||ukraine",
@@ -211504,35 +211594,6 @@
     "currency": "USD",
     "asWritten": "$950M"
    },
-   "verdict": "a single report, uncorroborated"
-  },
-  {
-   "key": "order||poland",
-   "systems": [],
-   "countries": [
-    "Poland"
-   ],
-   "kind": "order",
-   "events": [
-    {
-     "id": "ev-fx7svc",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "Poland"
-     ],
-     "value": null,
-     "date": "2026-09-09",
-     "outlet": "Defence Blog",
-     "url": "https://defence-blog.com/polands-abrams-tank-order-nears-the-finish-line/",
-     "headline": "Poland&#8217;s Abrams tank order nears the finish line",
-     "primary": false
-    }
-   ],
-   "outlets": [
-    "Defence Blog"
-   ],
-   "value": null,
    "verdict": "a single report, uncorroborated"
   },
   {
