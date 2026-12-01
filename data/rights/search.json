@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-01T03:14:58.673Z",
+  "builtAt": "2026-12-01T23:15:02.943Z",
   "source": "Google News and Bing News keyless RSS, queried separately per tier, three seconds apart, merged across runs. Each item carries the outlet the index names as its source.",
   "method": "Queries are asked separately rather than as one broad search, so the rarest tier — a court finding a complaint false — is reached instead of being buried under the commonest. Every item is classified from its own headline, not from the query that returned it, and an item whose headline is not on subject is dropped and counted.",
   "refusal": "An item here is evidence that an outlet published a headline on a date. It is not a verified fact and it is not a sample of coverage. No rate of any kind is computed from these.",
@@ -10,25 +10,25 @@
     "That a headline is accurate. The register records that it was published, by whom, and when. The link is there so a reader goes and reads it."
   ],
   "counts": {
-    "items": 1512,
-    "addedThisRun": 4,
-    "carriedFromEarlierRuns": 1508,
-    "withOutlet": 1393,
+    "items": 1517,
+    "addedThisRun": 5,
+    "carriedFromEarlierRuns": 1512,
+    "withOutlet": 1397,
     "bySubject": {
-      "scst": 1028,
-      "pmshri": 484
+      "scst": 1031,
+      "pmshri": 486
     },
     "queriesAsked": 20,
-    "offSubjectDropped": 198
+    "offSubjectDropped": 166
   },
   "byFacet": [
     {
       "key": "unclassified",
-      "n": 749
+      "n": 751
     },
     {
       "key": "use",
-      "n": 530
+      "n": 533
     },
     {
       "key": "acquittal",
@@ -58,7 +58,7 @@
     },
     {
       "key": "The Indian Express",
-      "n": 63
+      "n": 64
     },
     {
       "key": "The New Indian Express",
@@ -77,11 +77,11 @@
       "n": 36
     },
     {
-      "key": "Hindustan Times",
-      "n": 33
+      "key": "Verdictum",
+      "n": 34
     },
     {
-      "key": "Verdictum",
+      "key": "Hindustan Times",
       "n": 33
     },
     {
@@ -193,6 +193,10 @@
       "n": 9
     },
     {
+      "key": "OpIndia",
+      "n": 9
+    },
+    {
       "key": "Citizens for Justice and Peace | CJP",
       "n": 8
     },
@@ -234,10 +238,6 @@
     },
     {
       "key": "ETV Bharat",
-      "n": 7
-    },
-    {
-      "key": "OpIndia",
       "n": 7
     },
     {
@@ -295,38 +295,38 @@
       "label": "The Act generally",
       "subject": "scst",
       "expect": "use",
-      "google": 100,
+      "google": 35,
       "bing": 0,
       "kept": 1,
-      "offSubject": 8
+      "offSubject": 0
     },
     {
       "id": "act-registered",
       "label": "Cases registered",
       "subject": "scst",
       "expect": "use",
-      "google": 100,
+      "google": 42,
       "bing": 1,
       "kept": 1,
-      "offSubject": 13
+      "offSubject": 4
     },
     {
       "id": "act-convicted",
       "label": "Convictions",
       "subject": "scst",
       "expect": "use",
-      "google": 28,
+      "google": 94,
       "bing": 0,
       "kept": 0,
-      "offSubject": 7
+      "offSubject": 42
     },
     {
       "id": "act-atrocity",
       "label": "Atrocities reported",
       "subject": "scst",
       "expect": "use",
-      "google": 50,
-      "bing": 0,
+      "google": 51,
+      "bing": 3,
       "kept": 0,
       "offSubject": 8
     },
@@ -335,30 +335,30 @@
       "label": "Compensation and relief",
       "subject": "scst",
       "expect": "use",
-      "google": 6,
+      "google": 8,
       "bing": 0,
       "kept": 0,
-      "offSubject": 2
+      "offSubject": 3
     },
     {
       "id": "act-pendency",
       "label": "Pendency and special courts",
       "subject": "scst",
       "expect": "use",
-      "google": 57,
+      "google": 54,
       "bing": 0,
       "kept": 0,
-      "offSubject": 19
+      "offSubject": 18
     },
     {
       "id": "act-acquittal",
       "label": "Acquittals",
       "subject": "scst",
       "expect": "acquittal",
-      "google": 93,
+      "google": 32,
       "bing": 1,
       "kept": 0,
-      "offSubject": 44
+      "offSubject": 5
     },
     {
       "id": "act-hostile",
@@ -368,7 +368,7 @@
       "google": 10,
       "bing": 0,
       "kept": 0,
-      "offSubject": 4
+      "offSubject": 3
     },
     {
       "id": "act-misuse-claim",
@@ -377,8 +377,8 @@
       "expect": "allegation",
       "google": 45,
       "bing": 0,
-      "kept": 1,
-      "offSubject": 11
+      "kept": 0,
+      "offSubject": 9
     },
     {
       "id": "act-dilution",
@@ -395,10 +395,10 @@
       "label": "Complaints found false",
       "subject": "scst",
       "expect": "false-finding",
-      "google": 20,
-      "bing": 1,
+      "google": 19,
+      "bing": 0,
       "kept": 0,
-      "offSubject": 4
+      "offSubject": 3
     },
     {
       "id": "act-fabricated",
@@ -407,17 +407,17 @@
       "expect": "false-finding",
       "google": 31,
       "bing": 0,
-      "kept": 0,
-      "offSubject": 19
+      "kept": 1,
+      "offSubject": 18
     },
     {
       "id": "shri-general",
       "label": "The scheme generally",
       "subject": "pmshri",
       "expect": "use",
-      "google": 35,
+      "google": 33,
       "bing": 8,
-      "kept": 0,
+      "kept": 1,
       "offSubject": 4
     },
     {
@@ -425,17 +425,17 @@
       "label": "Schools sanctioned",
       "subject": "pmshri",
       "expect": "use",
-      "google": 10,
+      "google": 42,
       "bing": 1,
-      "kept": 0,
-      "offSubject": 0
+      "kept": 1,
+      "offSubject": 8
     },
     {
       "id": "shri-funds",
       "label": "Funds released",
       "subject": "pmshri",
       "expect": "use",
-      "google": 61,
+      "google": 60,
       "bing": 0,
       "kept": 0,
       "offSubject": 20
@@ -445,20 +445,20 @@
       "label": "Upgrades and facilities",
       "subject": "pmshri",
       "expect": "use",
-      "google": 49,
-      "bing": 1,
-      "kept": 1,
-      "offSubject": 11
+      "google": 10,
+      "bing": 2,
+      "kept": 0,
+      "offSubject": 0
     },
     {
       "id": "shri-mou",
       "label": "States and the memorandum",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 16,
+      "google": 43,
       "bing": 1,
       "kept": 0,
-      "offSubject": 1
+      "offSubject": 3
     },
     {
       "id": "shri-withheld",
@@ -468,17 +468,17 @@
       "google": 22,
       "bing": 1,
       "kept": 0,
-      "offSubject": 8
+      "offSubject": 7
     },
     {
       "id": "shri-nep",
       "label": "The policy behind it",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 50,
+      "google": 29,
       "bing": 2,
       "kept": 0,
-      "offSubject": 8
+      "offSubject": 4
     },
     {
       "id": "shri-criticism",
@@ -25233,6 +25233,87 @@
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWC1OTHNmcTJEb1kwcnN5eTlBdFZZVXRJZlVuSkpWR1A4ZlozcXptWVpYcGp3dUtVbWh6c3dELWhrcWw5X3ZsSnlhaFBYWWwzVXhsMVVBa3JYM05fQ1pBazBLRHYyazlaNG12Nl8tOUVPOTMxdU4zNm8yc1RqNThwTldNWGJ5VG56RElGTVlOTjIyNGtfbk9IZUZOYWo2aHVUSTVmRFRuZnhFUlFJRHF2Sy0wQjFlZXV20gG-AUFVX3lxTE1NbktWMmpCYk5VTWtCMk9KeEkwR2J4NE0ydjhVT25oUUc0Zks5QnlPYktkb05LcXVJTWdsVkxfNjAzVGtvWTRLRi1fQ1AzaWR5N3ZxdG1YWGpGRi11bmZVUnpqMkliMUlLVHRHb1hDaVJfOEZ3YzRyT2lqUjJLNXFmcU0zWTJjS09vRmZic2FONk5CWVVyemxRSnMyWTdtN3Z6ZkdINWZjVzlDdE1MTExtSl9RbHFLZXhPRVZXNmc?oc=5",
       "queries": [
         "shri-upgrade"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "id": "kushinagar brahmin girl harassed by dalit man victim s family booked under sc st act",
+      "headline": "Kushinagar: Brahmin girl harassed by Dalit man, victim's family booked under SC/ST Act",
+      "subject": "scst",
+      "facet": "use",
+      "outlet": "OpIndia",
+      "published": "2026-12-01",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNakhvVlpLMDdoX2kwcWlPelZQcnlPN3h3eXNncmdWbDRqQnFXdXF5eEpqdmlRQWEtSEFET1JjWTFwQTBPSWZFNENZRnFIWlRZS2RaSWZXMFdXY2xWMG1hdW1qak9BMDBDSzIzU25LT3BCdEJzT3A2bE9oaWtvYUh6LWx3MDF3d09fcERXdm12ak1BeF9TYkN4Rk1VMHNVQU5iWUJ5UHJ6U29BN1NQOUpzUnlpbnI1TDFvR1NqVjV2TF9mcjZ5VmJEUkNKc0NJR2FiX2w4QUhVSlRKZ2I1Y1U1VVBMaTdkaEZidERoVm9zODRzeFFGN2NvLTZR?oc=5",
+      "queries": [
+        "act-general",
+        "act-registered"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "id": "delhi high court rules national commission for scheduled castes cannot order fir registrat",
+      "headline": "Delhi High Court rules National Commission for Scheduled Castes cannot order FIR registration",
+      "subject": "scst",
+      "facet": "use",
+      "outlet": "OpIndia",
+      "published": "2026-12-01",
+      "url": "https://news.google.com/rss/articles/CBMiqAJBVV95cUxQT2NvWUgwV3EtbFJjZE1zRGtjNno4allZTjdYLWxBbTRWLThEUzRmRkZYa1RQUXB4WjNEM0lFZmRSX0tmTVVVekFuenR6RTFucW1fT0RMMHZjYVllMmdCeURXQ0c0blFwNjI1T2puZzhuLTczYWozZVdoOVlHSHFhU19BWDlfcXZ3Y3BLUXZGTGFIOXg5X1lzR0lRbDBmUzZkTXl1UjZNU0RjS3Y2UFcteTI2T0RIS2N2Z29wbmkyX3ZwQjBSU3J4Q0p5S2plNmxpX1ZON25uQWZTeVNvWjZjNUxIZDcybnR1OF9HNE1YclV6Vl9iaW80bThQSXlLY1o2YjBUeEw0S0dnR0xFN1pTazhZcU5jWXh3UmxjNzBMSTQ1cF90eXJtVQ?oc=5",
+      "queries": [
+        "act-registered"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "id": "poa holder had no express authorisation bombay high court dismisses complaint under sc st ",
+      "headline": "POA Holder Had No Express Authorisation: Bombay High Court Dismisses Complaint Under SC-ST Act As It Was...",
+      "subject": "scst",
+      "facet": "unclassified",
+      "outlet": "Verdictum",
+      "published": "2026-05-01",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPN3VJaUJqTGMxU2VuaThmZDFmNFE5V1VtSjc0RmViRHZ1ZnNnMkZEMzVRbXk5TnE1MUJ6TFJ4SlZKVXlzbFJ5UE5mQVZaaklXX043dWpkMm9KNDUwdGl6UUVuRjduZnd1elZrVFJFSXdxUEJJU0c1SGFBNEg4dVpQYXpWY3Z2LXJOYXIzSXMwN0VoR1ZKRkktSXhIZ0lJcDBwOU56SFRWc1pZZS0tcnFEaEJhclBvNU90aXBHWWRlVFdUTnl2T0ROOGlsX1hzckJZUlFwVGlpNFhnNFRZS0s3aGlDSkhEZ9IB6wFBVV95cUxNM0hneUpTZ0lxRnE3RERSV0ZidGlWZTZmVXp6c3l4bEFZc18wWXd5NWlKSXhGckhwYm1OZFRMd3lTbTMwZmJMWG9JUVFhSzFqT2FqLUN5ekxmaWkwQmhVcjRVbS1YaVhBdEtLRWNBYnNzMnd5YzZ6U25JYzVhdThVQmVMdnRoWnlXdFBHWWVkOUI1OFZpVEZwN0JKZ292UlNPQVBJSUJKYTNZVmdYTlRaalh0czNFOE94OERXVHI0bEd5dHBPWkNlV2hNMXU2ZUNpaXl2Ui0ydVJ2SzVSaXA2eTZFN05sbmJBLWJR?oc=5",
+      "queries": [
+        "act-fabricated"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "id": "uttar pradesh government allocates 3 08 crore for childrens exposure visits in 1 235 pm sh",
+      "headline": "Uttar Pradesh Government Allocates ₹3.08 Crore for Childrens Exposure Visits in 1,235 PM Shri Schools",
+      "subject": "pmshri",
+      "facet": "use",
+      "outlet": null,
+      "published": "2026-12-01",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b0f54cc478847a3a9f374be47a7a9e6&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2futtar-pradesh-government-allocates-308-crore-for-childrens-exposure-visits-in-1235-pm-shri-schools%2far-AA2iCZKK&c=14725588812168304968&mkt=en-us",
+      "queries": [
+        "shri-general"
+      ],
+      "indexes": [
+        "bing"
+      ],
+      "firstSeen": "2026-12-01"
+    },
+    {
+      "id": "pm shri schools to focus on values of bharat industry skills centre",
+      "headline": "PM-SHRI schools to focus on values of ‘Bharat’, industry skills: Centre",
+      "subject": "pmshri",
+      "facet": "unclassified",
+      "outlet": "The Indian Express",
+      "published": "2022-09-22",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYWZPdkxMT05DV0ZOaDVaX2pyZmx4RWdxbENMUm91bGdHWHVyWWIzTS1TZEp6MXdMLUF3bzlYN2p1Qkw2VzUwZElERjYwTU5BblZobFNJejVla3JRb2Rvakswckx6Rk1xdnJPOEdmVFdQOE16ODNDd1RJLXBkMmZxcHFiQW5jcV96RWdHTW5qOWVWOTdZMTdPRDBDUkhpY01oMzlzQkNsTV9DNlZIOVBzSUdscUtFV09mVVB4bdIBwwFBVV95cUxNa1daQnNJYVozb19ROHV5N2QtOEk5UFpnc3JYaHFXa3VBNC13X1BPYkRzbmNfa20yRVJRQmV3Y2o2N3FFc2J4MmVNNm9PeHJ5T1JOUUtYUFlzSmJxbldZZkJaRDg0ZTZoUDROM2FRUUR3M1RYaEMwa2ctSHZTT2t3Q3JzNU9RbFF1S1EtYlI1UXB6SHVFbzdGbTkybmx2M3Nxek9tWWtfa2dEVWhQT29VOHNmZjBhZjhIQWdCR09OSlhTVzQ?oc=5",
+      "queries": [
+        "shri-sanctioned"
       ],
       "indexes": [
         "google"
