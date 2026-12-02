@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-01T07:54:49.554Z",
+ "builtAt": "2026-12-02T14:38:08.342Z",
  "egress": "Direct fetch only. No unblocker is configured, so hosts that refuse a direct fetch are simply absent.",
  "note": "Publicly announced procurement and publicly catalogued inventories. Not an order of battle: nobody publishes how many of each system a country holds, and no count is estimated here.",
  "gap": "SIPRI arms-transfer values (TIV) are not reachable — fourteen candidate slugs were probed across two rounds and all returned 404, and SIPRI's own database sits behind a query form. Deal values come from the news layer with a corroboration grade rather than from SIPRI.",
@@ -206512,7 +206512,7 @@
    "outlet": "Breaking Defense",
    "ok": true,
    "items": 15,
-   "kept": 1,
+   "kept": 0,
    "via": "direct"
   },
   {
@@ -206526,18 +206526,83 @@
    "outlet": "Naval News",
    "ok": true,
    "items": 10,
-   "kept": 1,
+   "kept": 2,
    "via": "direct"
   },
   {
    "outlet": "Defence Blog",
    "ok": true,
    "items": 10,
-   "kept": 1,
+   "kept": 2,
    "via": "direct"
   }
  ],
  "events": [
+  {
+   "id": "ev-wrj4k4",
+   "kind": "order",
+   "systems": [],
+   "countries": [
+    "Ukraine"
+   ],
+   "value": null,
+   "date": "2026-12-02",
+   "outlet": "Defence Blog",
+   "url": "https://defence-blog.com/ukraine-clears-triton-amphibious-ugv-for-frontline-use/",
+   "headline": "Ukraine clears Triton amphibious UGV for frontline use",
+   "primary": false
+  },
+  {
+   "id": "ev-1j7y84j",
+   "kind": "order",
+   "systems": [],
+   "countries": [
+    "Lithuania",
+    "Belarus"
+   ],
+   "value": {
+    "amount": 42700000,
+    "currency": "USD",
+    "asWritten": "$42.7M"
+   },
+   "date": "2026-12-02",
+   "outlet": "Defence Blog",
+   "url": "https://defence-blog.com/lithuania-signs-42-7m-deal-for-new-tank-range-near-belarus/",
+   "headline": "Lithuania signs $42.7M deal for new tank range near Belarus",
+   "primary": false
+  },
+  {
+   "id": "ev-nmcze5",
+   "kind": "delivery",
+   "systems": [],
+   "countries": [
+    "United States"
+   ],
+   "value": null,
+   "date": "2026-12-01",
+   "outlet": "Naval News",
+   "url": "https://www.navalnews.com/naval-news/2026/12/u-s-stealthy-anti-ship-missile-program-delivers-500th-lrasm/",
+   "headline": "U.S. Stealthy Anti-Ship Missile Program Delivers 500th LRASM",
+   "primary": false
+  },
+  {
+   "id": "ev-2pe3u1",
+   "kind": "order",
+   "systems": [],
+   "countries": [
+    "United States"
+   ],
+   "value": {
+    "amount": 1800000000,
+    "currency": "USD",
+    "asWritten": "$1.8B"
+   },
+   "date": "2026-12-01",
+   "outlet": "Naval News",
+   "url": "https://www.navalnews.com/naval-news/2026/12/sikorsky-wins-1-8b-contract-for-25-us-coast-guard-mh-60r-cg/",
+   "headline": "Sikorsky Wins $1.8B Contract for 25 US Coast Guard MH-60R/CG",
+   "primary": false
+  },
   {
    "id": "ev-b53eqb",
    "kind": "order",
@@ -208642,201 +208707,6 @@
  ],
  "groups": [
   {
-   "key": "order||united kingdom",
-   "systems": [],
-   "countries": [
-    "United Kingdom"
-   ],
-   "kind": "order",
-   "events": [
-    {
-     "id": "ev-b53eqb",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "United Kingdom"
-     ],
-     "value": null,
-     "date": "2026-11-30",
-     "outlet": "UK Ministry of Defence",
-     "url": "https://www.gov.uk/government/publications/regulatory-article-ra-2375-qualification-approval-and-use-of-aircrew-training-devices",
-     "headline": "Regulatory Article (RA) 2375: qualification, approval and use of aircrew training devices",
-     "primary": true
-    },
-    {
-     "id": "ev-ohkp62",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "United Kingdom"
-     ],
-     "value": {
-      "amount": 2900000000,
-      "currency": "USD",
-      "asWritten": "$2.9B"
-     },
-     "date": "2026-11-30",
-     "outlet": "Breaking Defense",
-     "url": "https://breakingdefense.com/2026/11/uk-pumps-extra-2-9b-into-troubled-ajax-program-clears-leaders-of-hiding-safety-problems/",
-     "headline": "UK pumps extra $2.9B into troubled Ajax program, clears leaders of hiding safety problems",
-     "primary": false
-    },
-    {
-     "id": "ev-1q2vcjc",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "United Kingdom"
-     ],
-     "value": {
-      "amount": 142000000,
-      "currency": "GBP",
-      "asWritten": "£142 Million"
-     },
-     "date": "2026-11-25",
-     "outlet": "Naval News",
-     "url": "https://www.navalnews.com/naval-news/2026/11/uk-awards-hii-142-million-contract-for-royal-navy-remus-620-uuvs/",
-     "headline": "UK Awards HII £142 Million Contract for Royal Navy REMUS 620 UUVs",
-     "primary": false
-    },
-    {
-     "id": "ev-8bar8v",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "United Kingdom"
-     ],
-     "value": null,
-     "date": "2026-11-12",
-     "outlet": "UK Ministry of Defence",
-     "url": "https://www.gov.uk/government/news/uk-growth-and-security-boosted-as-royal-navy-agrees-export-deal-for-new-mine-hunting-motherships",
-     "headline": "UK growth and security boosted as Royal Navy agrees export deal for new mine-hunting motherships",
-     "primary": true
-    },
-    {
-     "id": "ev-1p16550",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "United Kingdom"
-     ],
-     "value": null,
-     "date": "2026-11-04",
-     "outlet": "UK Ministry of Defence",
-     "url": "https://www.gov.uk/government/publications/list-of-maa-approved-organisations",
-     "headline": "List of MAA approved organizations",
-     "primary": true
-    },
-    {
-     "id": "ev-warzqh",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "United Kingdom"
-     ],
-     "value": null,
-     "date": "2026-10-29",
-     "outlet": "Defence Blog",
-     "url": "https://defence-blog.com/uk-keeps-623-boxer-order-and-adds-heavy-wheeled-recovery-vehicle/",
-     "headline": "UK keeps 623 Boxer order and adds heavy wheeled recovery vehicle",
-     "primary": false
-    },
-    {
-     "id": "ev-8yr084",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "United Kingdom"
-     ],
-     "value": null,
-     "date": "2026-10-02",
-     "outlet": "UK Ministry of Defence",
-     "url": "https://www.gov.uk/government/news/30-boost-to-uk-military-transport-aircraft-availability-under-new-deal",
-     "headline": "30% boost to UK military transport aircraft availability under new deal",
-     "primary": true
-    },
-    {
-     "id": "ev-xithjw",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "United Kingdom"
-     ],
-     "value": null,
-     "date": "2026-09-21",
-     "outlet": "UK Ministry of Defence",
-     "url": "https://www.gov.uk/government/publications/design-approved-organization-scheme-daos",
-     "headline": "Design Approved Organization Scheme (DAOS)",
-     "primary": true
-    },
-    {
-     "id": "ev-1tu2uoh",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "United Kingdom"
-     ],
-     "value": null,
-     "date": "2026-09-17",
-     "outlet": "Naval News",
-     "url": "https://www.navalnews.com/naval-news/2026/09/tkms-atlas-uk-awarded-uk-mod-ngcm-torpedo-defence-system-contract/",
-     "headline": "TKMS ATLAS UK Awarded UK MOD NGCM Torpedo Defence System Contract",
-     "primary": false
-    }
-   ],
-   "outlets": [
-    "UK Ministry of Defence",
-    "Breaking Defense",
-    "Naval News",
-    "Defence Blog"
-   ],
-   "value": null,
-   "verdict": "outlets disagree on the value"
-  },
-  {
-   "key": "order||poland",
-   "systems": [],
-   "countries": [
-    "Poland"
-   ],
-   "kind": "order",
-   "events": [
-    {
-     "id": "ev-1eh3y16",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "Poland"
-     ],
-     "value": null,
-     "date": "2026-11-30",
-     "outlet": "Defence Blog",
-     "url": "https://defence-blog.com/polish-firm-wins-10-year-deal-to-maintain-abrams-tank-fleet/",
-     "headline": "Polish firm wins 10-year deal to maintain Abrams tank fleet",
-     "primary": false
-    },
-    {
-     "id": "ev-fx7svc",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "Poland"
-     ],
-     "value": null,
-     "date": "2026-09-09",
-     "outlet": "Defence Blog",
-     "url": "https://defence-blog.com/polands-abrams-tank-order-nears-the-finish-line/",
-     "headline": "Poland&#8217;s Abrams tank order nears the finish line",
-     "primary": false
-    }
-   ],
-   "outlets": [
-    "Defence Blog"
-   ],
-   "value": null,
-   "verdict": "a single report, uncorroborated"
-  },
-  {
    "key": "order||ukraine",
    "systems": [],
    "countries": [
@@ -208844,6 +208714,20 @@
    ],
    "kind": "order",
    "events": [
+    {
+     "id": "ev-wrj4k4",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "Ukraine"
+     ],
+     "value": null,
+     "date": "2026-12-02",
+     "outlet": "Defence Blog",
+     "url": "https://defence-blog.com/ukraine-clears-triton-amphibious-ugv-for-frontline-use/",
+     "headline": "Ukraine clears Triton amphibious UGV for frontline use",
+     "primary": false
+    },
     {
      "id": "ev-1kjkg79",
      "kind": "order",
@@ -208932,198 +208816,87 @@
    "verdict": "corroborated by independent outlets"
   },
   {
-   "key": "order||italy",
+   "key": "order||belarus+lithuania",
    "systems": [],
    "countries": [
-    "Italy"
+    "Lithuania",
+    "Belarus"
    ],
    "kind": "order",
    "events": [
     {
-     "id": "ev-1m8jfil",
+     "id": "ev-1j7y84j",
      "kind": "order",
      "systems": [],
      "countries": [
-      "Italy"
-     ],
-     "value": null,
-     "date": "2026-11-27",
-     "outlet": "Naval News",
-     "url": "https://www.navalnews.com/naval-news/2026/11/fincantieri-signs-contract-to-construct-the-3rd-lss-for-the-italian-navy/",
-     "headline": "Fincantieri signs contract to construct the 3rd LSS for the Italian Navy",
-     "primary": false
-    },
-    {
-     "id": "ev-brlp20",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "Italy"
+      "Lithuania",
+      "Belarus"
      ],
      "value": {
-      "amount": 4200000000,
+      "amount": 42700000,
       "currency": "USD",
-      "asWritten": "$4.2 billion"
+      "asWritten": "$42.7M"
      },
-     "date": "2026-09-24",
-     "outlet": "Defense News",
-     "url": "https://www.defensenews.com/global/europe/2026/09/24/italy-taps-state-owned-firms-to-build-two-naval-destroyers-in-42-billion-deal/",
-     "headline": "Italy taps state-owned firms to build two naval destroyers in $4.2 billion deal",
+     "date": "2026-12-02",
+     "outlet": "Defence Blog",
+     "url": "https://defence-blog.com/lithuania-signs-42-7m-deal-for-new-tank-range-near-belarus/",
+     "headline": "Lithuania signs $42.7M deal for new tank range near Belarus",
+     "primary": false
+    }
+   ],
+   "outlets": [
+    "Defence Blog"
+   ],
+   "value": {
+    "amount": 42700000,
+    "currency": "USD",
+    "asWritten": "$42.7M"
+   },
+   "verdict": "a single report, uncorroborated"
+  },
+  {
+   "key": "delivery||united states",
+   "systems": [],
+   "countries": [
+    "United States"
+   ],
+   "kind": "delivery",
+   "events": [
+    {
+     "id": "ev-nmcze5",
+     "kind": "delivery",
+     "systems": [],
+     "countries": [
+      "United States"
+     ],
+     "value": null,
+     "date": "2026-12-01",
+     "outlet": "Naval News",
+     "url": "https://www.navalnews.com/naval-news/2026/12/u-s-stealthy-anti-ship-missile-program-delivers-500th-lrasm/",
+     "headline": "U.S. Stealthy Anti-Ship Missile Program Delivers 500th LRASM",
      "primary": false
     },
     {
-     "id": "ev-n572do",
-     "kind": "order",
+     "id": "ev-hshsnq",
+     "kind": "delivery",
      "systems": [],
      "countries": [
-      "Italy"
+      "United States"
      ],
      "value": null,
-     "date": "2026-09-24",
-     "outlet": "Naval News",
-     "url": "https://www.navalnews.com/naval-news/2026/09/italy-signs-e3-7b-contract-for-new-ddx-destroyers/",
-     "headline": "Italy Signs €3.7B Contract for New DDX Destroyers",
+     "date": "2026-10-12",
+     "outlet": "Defence Blog",
+     "url": "https://defence-blog.com/u-s-army-takes-delivery-of-first-korean-built-wheeled-howitzer/",
+     "headline": "U.S. Army takes delivery of first Korean-built wheeled howitzer",
      "primary": false
     }
    ],
    "outlets": [
     "Naval News",
-    "Defense News"
+    "Defence Blog"
    ],
-   "value": {
-    "amount": 4200000000,
-    "currency": "USD",
-    "asWritten": "$4.2 billion"
-   },
+   "value": null,
    "verdict": "corroborated by independent outlets"
-  },
-  {
-   "key": "order||lithuania",
-   "systems": [],
-   "countries": [
-    "Lithuania"
-   ],
-   "kind": "order",
-   "events": [
-    {
-     "id": "ev-ev9fy3",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "Lithuania"
-     ],
-     "value": {
-      "amount": 1400000000,
-      "currency": "USD",
-      "asWritten": "$1.4 billion"
-     },
-     "date": "2026-11-27",
-     "outlet": "Defence Blog",
-     "url": "https://defence-blog.com/lithuania-signs-1-4-billion-deal-for-100-cv90-fighting-vehicles/",
-     "headline": "Lithuania signs $1.4 billion deal for 100 CV90 fighting vehicles",
-     "primary": false
-    }
-   ],
-   "outlets": [
-    "Defence Blog"
-   ],
-   "value": {
-    "amount": 1400000000,
-    "currency": "USD",
-    "asWritten": "$1.4 billion"
-   },
-   "verdict": "a single report, uncorroborated"
-  },
-  {
-   "key": "order|submarine|united kingdom",
-   "systems": [
-    "Submarine"
-   ],
-   "countries": [
-    "United Kingdom"
-   ],
-   "kind": "order",
-   "events": [
-    {
-     "id": "ev-188dscg",
-     "kind": "order",
-     "systems": [
-      "Submarine"
-     ],
-     "countries": [
-      "United Kingdom"
-     ],
-     "value": null,
-     "date": "2026-11-26",
-     "outlet": "Naval News",
-     "url": "https://www.navalnews.com/naval-news/2026/11/uk-mod-awards-babcock-record-8-7b-gateway-submarine-support-deal/",
-     "headline": "UK MOD Awards Babcock Record £8.7B ‘Gateway’ Submarine Support Deal",
-     "primary": false
-    }
-   ],
-   "outlets": [
-    "Naval News"
-   ],
-   "value": null,
-   "verdict": "a single report, uncorroborated"
-  },
-  {
-   "key": "delivery||indonesia",
-   "systems": [],
-   "countries": [
-    "Indonesia"
-   ],
-   "kind": "delivery",
-   "events": [
-    {
-     "id": "ev-4n4qov",
-     "kind": "delivery",
-     "systems": [],
-     "countries": [
-      "Indonesia"
-     ],
-     "value": null,
-     "date": "2026-11-26",
-     "outlet": "Naval News",
-     "url": "https://www.navalnews.com/naval-news/2026/11/indonesian-navy-ksr-x33-missile-usv/",
-     "headline": "Indonesian Navy Takes Delivery of 58-Knot Missile-Capable USV",
-     "primary": false
-    }
-   ],
-   "outlets": [
-    "Naval News"
-   ],
-   "value": null,
-   "verdict": "a single report, uncorroborated"
-  },
-  {
-   "key": "delivery||japan",
-   "systems": [],
-   "countries": [
-    "Japan"
-   ],
-   "kind": "delivery",
-   "events": [
-    {
-     "id": "ev-1ulmi5",
-     "kind": "delivery",
-     "systems": [],
-     "countries": [
-      "Japan"
-     ],
-     "value": null,
-     "date": "2026-11-26",
-     "outlet": "Defence Blog",
-     "url": "https://defence-blog.com/japan-takes-delivery-of-ai-guided-interceptor-drones/",
-     "headline": "Japan takes delivery of AI-guided interceptor drones",
-     "primary": false
-    }
-   ],
-   "outlets": [
-    "Defence Blog"
-   ],
-   "value": null,
-   "verdict": "a single report, uncorroborated"
   },
   {
    "key": "order||united states",
@@ -209133,6 +208906,24 @@
    ],
    "kind": "order",
    "events": [
+    {
+     "id": "ev-2pe3u1",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "United States"
+     ],
+     "value": {
+      "amount": 1800000000,
+      "currency": "USD",
+      "asWritten": "$1.8B"
+     },
+     "date": "2026-12-01",
+     "outlet": "Naval News",
+     "url": "https://www.navalnews.com/naval-news/2026/12/sikorsky-wins-1-8b-contract-for-25-us-coast-guard-mh-60r-cg/",
+     "headline": "Sikorsky Wins $1.8B Contract for 25 US Coast Guard MH-60R/CG",
+     "primary": false
+    },
     {
      "id": "ev-1hplpiu",
      "kind": "order",
@@ -209901,14 +209692,403 @@
     }
    ],
    "outlets": [
+    "Naval News",
     "Defense News",
     "Defence Blog",
     "Breaking Defense",
-    "Naval News",
     "Defense One"
    ],
    "value": null,
    "verdict": "outlets disagree on the value"
+  },
+  {
+   "key": "order||united kingdom",
+   "systems": [],
+   "countries": [
+    "United Kingdom"
+   ],
+   "kind": "order",
+   "events": [
+    {
+     "id": "ev-b53eqb",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "United Kingdom"
+     ],
+     "value": null,
+     "date": "2026-11-30",
+     "outlet": "UK Ministry of Defence",
+     "url": "https://www.gov.uk/government/publications/regulatory-article-ra-2375-qualification-approval-and-use-of-aircrew-training-devices",
+     "headline": "Regulatory Article (RA) 2375: qualification, approval and use of aircrew training devices",
+     "primary": true
+    },
+    {
+     "id": "ev-ohkp62",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "United Kingdom"
+     ],
+     "value": {
+      "amount": 2900000000,
+      "currency": "USD",
+      "asWritten": "$2.9B"
+     },
+     "date": "2026-11-30",
+     "outlet": "Breaking Defense",
+     "url": "https://breakingdefense.com/2026/11/uk-pumps-extra-2-9b-into-troubled-ajax-program-clears-leaders-of-hiding-safety-problems/",
+     "headline": "UK pumps extra $2.9B into troubled Ajax program, clears leaders of hiding safety problems",
+     "primary": false
+    },
+    {
+     "id": "ev-1q2vcjc",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "United Kingdom"
+     ],
+     "value": {
+      "amount": 142000000,
+      "currency": "GBP",
+      "asWritten": "£142 Million"
+     },
+     "date": "2026-11-25",
+     "outlet": "Naval News",
+     "url": "https://www.navalnews.com/naval-news/2026/11/uk-awards-hii-142-million-contract-for-royal-navy-remus-620-uuvs/",
+     "headline": "UK Awards HII £142 Million Contract for Royal Navy REMUS 620 UUVs",
+     "primary": false
+    },
+    {
+     "id": "ev-8bar8v",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "United Kingdom"
+     ],
+     "value": null,
+     "date": "2026-11-12",
+     "outlet": "UK Ministry of Defence",
+     "url": "https://www.gov.uk/government/news/uk-growth-and-security-boosted-as-royal-navy-agrees-export-deal-for-new-mine-hunting-motherships",
+     "headline": "UK growth and security boosted as Royal Navy agrees export deal for new mine-hunting motherships",
+     "primary": true
+    },
+    {
+     "id": "ev-1p16550",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "United Kingdom"
+     ],
+     "value": null,
+     "date": "2026-11-04",
+     "outlet": "UK Ministry of Defence",
+     "url": "https://www.gov.uk/government/publications/list-of-maa-approved-organisations",
+     "headline": "List of MAA approved organizations",
+     "primary": true
+    },
+    {
+     "id": "ev-warzqh",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "United Kingdom"
+     ],
+     "value": null,
+     "date": "2026-10-29",
+     "outlet": "Defence Blog",
+     "url": "https://defence-blog.com/uk-keeps-623-boxer-order-and-adds-heavy-wheeled-recovery-vehicle/",
+     "headline": "UK keeps 623 Boxer order and adds heavy wheeled recovery vehicle",
+     "primary": false
+    },
+    {
+     "id": "ev-8yr084",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "United Kingdom"
+     ],
+     "value": null,
+     "date": "2026-10-02",
+     "outlet": "UK Ministry of Defence",
+     "url": "https://www.gov.uk/government/news/30-boost-to-uk-military-transport-aircraft-availability-under-new-deal",
+     "headline": "30% boost to UK military transport aircraft availability under new deal",
+     "primary": true
+    },
+    {
+     "id": "ev-xithjw",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "United Kingdom"
+     ],
+     "value": null,
+     "date": "2026-09-21",
+     "outlet": "UK Ministry of Defence",
+     "url": "https://www.gov.uk/government/publications/design-approved-organization-scheme-daos",
+     "headline": "Design Approved Organization Scheme (DAOS)",
+     "primary": true
+    },
+    {
+     "id": "ev-1tu2uoh",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "United Kingdom"
+     ],
+     "value": null,
+     "date": "2026-09-17",
+     "outlet": "Naval News",
+     "url": "https://www.navalnews.com/naval-news/2026/09/tkms-atlas-uk-awarded-uk-mod-ngcm-torpedo-defence-system-contract/",
+     "headline": "TKMS ATLAS UK Awarded UK MOD NGCM Torpedo Defence System Contract",
+     "primary": false
+    }
+   ],
+   "outlets": [
+    "UK Ministry of Defence",
+    "Breaking Defense",
+    "Naval News",
+    "Defence Blog"
+   ],
+   "value": null,
+   "verdict": "outlets disagree on the value"
+  },
+  {
+   "key": "order||poland",
+   "systems": [],
+   "countries": [
+    "Poland"
+   ],
+   "kind": "order",
+   "events": [
+    {
+     "id": "ev-1eh3y16",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "Poland"
+     ],
+     "value": null,
+     "date": "2026-11-30",
+     "outlet": "Defence Blog",
+     "url": "https://defence-blog.com/polish-firm-wins-10-year-deal-to-maintain-abrams-tank-fleet/",
+     "headline": "Polish firm wins 10-year deal to maintain Abrams tank fleet",
+     "primary": false
+    },
+    {
+     "id": "ev-fx7svc",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "Poland"
+     ],
+     "value": null,
+     "date": "2026-09-09",
+     "outlet": "Defence Blog",
+     "url": "https://defence-blog.com/polands-abrams-tank-order-nears-the-finish-line/",
+     "headline": "Poland&#8217;s Abrams tank order nears the finish line",
+     "primary": false
+    }
+   ],
+   "outlets": [
+    "Defence Blog"
+   ],
+   "value": null,
+   "verdict": "a single report, uncorroborated"
+  },
+  {
+   "key": "order||italy",
+   "systems": [],
+   "countries": [
+    "Italy"
+   ],
+   "kind": "order",
+   "events": [
+    {
+     "id": "ev-1m8jfil",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "Italy"
+     ],
+     "value": null,
+     "date": "2026-11-27",
+     "outlet": "Naval News",
+     "url": "https://www.navalnews.com/naval-news/2026/11/fincantieri-signs-contract-to-construct-the-3rd-lss-for-the-italian-navy/",
+     "headline": "Fincantieri signs contract to construct the 3rd LSS for the Italian Navy",
+     "primary": false
+    },
+    {
+     "id": "ev-brlp20",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "Italy"
+     ],
+     "value": {
+      "amount": 4200000000,
+      "currency": "USD",
+      "asWritten": "$4.2 billion"
+     },
+     "date": "2026-09-24",
+     "outlet": "Defense News",
+     "url": "https://www.defensenews.com/global/europe/2026/09/24/italy-taps-state-owned-firms-to-build-two-naval-destroyers-in-42-billion-deal/",
+     "headline": "Italy taps state-owned firms to build two naval destroyers in $4.2 billion deal",
+     "primary": false
+    },
+    {
+     "id": "ev-n572do",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "Italy"
+     ],
+     "value": null,
+     "date": "2026-09-24",
+     "outlet": "Naval News",
+     "url": "https://www.navalnews.com/naval-news/2026/09/italy-signs-e3-7b-contract-for-new-ddx-destroyers/",
+     "headline": "Italy Signs €3.7B Contract for New DDX Destroyers",
+     "primary": false
+    }
+   ],
+   "outlets": [
+    "Naval News",
+    "Defense News"
+   ],
+   "value": {
+    "amount": 4200000000,
+    "currency": "USD",
+    "asWritten": "$4.2 billion"
+   },
+   "verdict": "corroborated by independent outlets"
+  },
+  {
+   "key": "order||lithuania",
+   "systems": [],
+   "countries": [
+    "Lithuania"
+   ],
+   "kind": "order",
+   "events": [
+    {
+     "id": "ev-ev9fy3",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "Lithuania"
+     ],
+     "value": {
+      "amount": 1400000000,
+      "currency": "USD",
+      "asWritten": "$1.4 billion"
+     },
+     "date": "2026-11-27",
+     "outlet": "Defence Blog",
+     "url": "https://defence-blog.com/lithuania-signs-1-4-billion-deal-for-100-cv90-fighting-vehicles/",
+     "headline": "Lithuania signs $1.4 billion deal for 100 CV90 fighting vehicles",
+     "primary": false
+    }
+   ],
+   "outlets": [
+    "Defence Blog"
+   ],
+   "value": {
+    "amount": 1400000000,
+    "currency": "USD",
+    "asWritten": "$1.4 billion"
+   },
+   "verdict": "a single report, uncorroborated"
+  },
+  {
+   "key": "order|submarine|united kingdom",
+   "systems": [
+    "Submarine"
+   ],
+   "countries": [
+    "United Kingdom"
+   ],
+   "kind": "order",
+   "events": [
+    {
+     "id": "ev-188dscg",
+     "kind": "order",
+     "systems": [
+      "Submarine"
+     ],
+     "countries": [
+      "United Kingdom"
+     ],
+     "value": null,
+     "date": "2026-11-26",
+     "outlet": "Naval News",
+     "url": "https://www.navalnews.com/naval-news/2026/11/uk-mod-awards-babcock-record-8-7b-gateway-submarine-support-deal/",
+     "headline": "UK MOD Awards Babcock Record £8.7B ‘Gateway’ Submarine Support Deal",
+     "primary": false
+    }
+   ],
+   "outlets": [
+    "Naval News"
+   ],
+   "value": null,
+   "verdict": "a single report, uncorroborated"
+  },
+  {
+   "key": "delivery||indonesia",
+   "systems": [],
+   "countries": [
+    "Indonesia"
+   ],
+   "kind": "delivery",
+   "events": [
+    {
+     "id": "ev-4n4qov",
+     "kind": "delivery",
+     "systems": [],
+     "countries": [
+      "Indonesia"
+     ],
+     "value": null,
+     "date": "2026-11-26",
+     "outlet": "Naval News",
+     "url": "https://www.navalnews.com/naval-news/2026/11/indonesian-navy-ksr-x33-missile-usv/",
+     "headline": "Indonesian Navy Takes Delivery of 58-Knot Missile-Capable USV",
+     "primary": false
+    }
+   ],
+   "outlets": [
+    "Naval News"
+   ],
+   "value": null,
+   "verdict": "a single report, uncorroborated"
+  },
+  {
+   "key": "delivery||japan",
+   "systems": [],
+   "countries": [
+    "Japan"
+   ],
+   "kind": "delivery",
+   "events": [
+    {
+     "id": "ev-1ulmi5",
+     "kind": "delivery",
+     "systems": [],
+     "countries": [
+      "Japan"
+     ],
+     "value": null,
+     "date": "2026-11-26",
+     "outlet": "Defence Blog",
+     "url": "https://defence-blog.com/japan-takes-delivery-of-ai-guided-interceptor-drones/",
+     "headline": "Japan takes delivery of AI-guided interceptor drones",
+     "primary": false
+    }
+   ],
+   "outlets": [
+    "Defence Blog"
+   ],
+   "value": null,
+   "verdict": "a single report, uncorroborated"
   },
   {
    "key": "order|camm|poland+united kingdom",
@@ -210924,35 +211104,6 @@
     "asWritten": "$24.3 billion"
    },
    "verdict": "corroborated by independent outlets"
-  },
-  {
-   "key": "delivery||united states",
-   "systems": [],
-   "countries": [
-    "United States"
-   ],
-   "kind": "delivery",
-   "events": [
-    {
-     "id": "ev-hshsnq",
-     "kind": "delivery",
-     "systems": [],
-     "countries": [
-      "United States"
-     ],
-     "value": null,
-     "date": "2026-10-12",
-     "outlet": "Defence Blog",
-     "url": "https://defence-blog.com/u-s-army-takes-delivery-of-first-korean-built-wheeled-howitzer/",
-     "headline": "U.S. Army takes delivery of first Korean-built wheeled howitzer",
-     "primary": false
-    }
-   ],
-   "outlets": [
-    "Defence Blog"
-   ],
-   "value": null,
-   "verdict": "a single report, uncorroborated"
   },
   {
    "key": "order||japan+ukraine",
