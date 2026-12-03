@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-02T14:38:08.342Z",
+ "builtAt": "2026-12-03T19:04:21.576Z",
  "egress": "Direct fetch only. No unblocker is configured, so hosts that refuse a direct fetch are simply absent.",
  "note": "Publicly announced procurement and publicly catalogued inventories. Not an order of battle: nobody publishes how many of each system a country holds, and no count is estimated here.",
  "gap": "SIPRI arms-transfer values (TIV) are not reachable — fourteen candidate slugs were probed across two rounds and all returned 404, and SIPRI's own database sits behind a query form. Deal values come from the news layer with a corroboration grade rather than from SIPRI.",
@@ -206491,7 +206491,7 @@
    "outlet": "UK Ministry of Defence",
    "ok": true,
    "items": 50,
-   "kept": 1,
+   "kept": 0,
    "via": "direct"
   },
   {
@@ -206518,7 +206518,7 @@
   {
    "outlet": "Defense One",
    "ok": true,
-   "items": 24,
+   "items": 23,
    "kept": 0,
    "via": "direct"
   },
@@ -206526,7 +206526,7 @@
    "outlet": "Naval News",
    "ok": true,
    "items": 10,
-   "kept": 2,
+   "kept": 1,
    "via": "direct"
   },
   {
@@ -206538,6 +206538,35 @@
   }
  ],
  "events": [
+  {
+   "id": "ev-1be1e85",
+   "kind": "order",
+   "systems": [],
+   "countries": [
+    "South Korea"
+   ],
+   "value": null,
+   "date": "2026-12-03",
+   "outlet": "Defence Blog",
+   "url": "https://defence-blog.com/south-koreas-hanwha-signs-artillery-test-deal-with-nammo/",
+   "headline": "South Korea&#8217;s Hanwha signs artillery test deal with Nammo",
+   "primary": false
+  },
+  {
+   "id": "ev-1yp1dps",
+   "kind": "order",
+   "systems": [],
+   "countries": [
+    "United States",
+    "Poland"
+   ],
+   "value": null,
+   "date": "2026-12-03",
+   "outlet": "Defence Blog",
+   "url": "https://defence-blog.com/poland-to-assemble-u-s-cruise-missiles-after-anduril-deal/",
+   "headline": "Poland to assemble U.S. cruise missiles after Anduril deal",
+   "primary": false
+  },
   {
    "id": "ev-wrj4k4",
    "kind": "order",
@@ -208706,6 +208735,66 @@
   }
  ],
  "groups": [
+  {
+   "key": "order||south korea",
+   "systems": [],
+   "countries": [
+    "South Korea"
+   ],
+   "kind": "order",
+   "events": [
+    {
+     "id": "ev-1be1e85",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "South Korea"
+     ],
+     "value": null,
+     "date": "2026-12-03",
+     "outlet": "Defence Blog",
+     "url": "https://defence-blog.com/south-koreas-hanwha-signs-artillery-test-deal-with-nammo/",
+     "headline": "South Korea&#8217;s Hanwha signs artillery test deal with Nammo",
+     "primary": false
+    }
+   ],
+   "outlets": [
+    "Defence Blog"
+   ],
+   "value": null,
+   "verdict": "a single report, uncorroborated"
+  },
+  {
+   "key": "order||poland+united states",
+   "systems": [],
+   "countries": [
+    "United States",
+    "Poland"
+   ],
+   "kind": "order",
+   "events": [
+    {
+     "id": "ev-1yp1dps",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "United States",
+      "Poland"
+     ],
+     "value": null,
+     "date": "2026-12-03",
+     "outlet": "Defence Blog",
+     "url": "https://defence-blog.com/poland-to-assemble-u-s-cruise-missiles-after-anduril-deal/",
+     "headline": "Poland to assemble U.S. cruise missiles after Anduril deal",
+     "primary": false
+    }
+   ],
+   "outlets": [
+    "Defence Blog"
+   ],
+   "value": null,
+   "verdict": "a single report, uncorroborated"
+  },
   {
    "key": "order||ukraine",
    "systems": [],
