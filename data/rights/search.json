@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-02T22:07:06.185Z",
+  "builtAt": "2026-12-04T01:32:04.642Z",
   "source": "Google News and Bing News keyless RSS, queried separately per tier, three seconds apart, merged across runs. Each item carries the outlet the index names as its source.",
   "method": "Queries are asked separately rather than as one broad search, so the rarest tier — a court finding a complaint false — is reached instead of being buried under the commonest. Every item is classified from its own headline, not from the query that returned it, and an item whose headline is not on subject is dropped and counted.",
   "refusal": "An item here is evidence that an outlet published a headline on a date. It is not a verified fact and it is not a sample of coverage. No rate of any kind is computed from these.",
@@ -10,25 +10,25 @@
     "That a headline is accurate. The register records that it was published, by whom, and when. The link is there so a reader goes and reads it."
   ],
   "counts": {
-    "items": 1523,
-    "addedThisRun": 6,
-    "carriedFromEarlierRuns": 1517,
-    "withOutlet": 1402,
+    "items": 1530,
+    "addedThisRun": 7,
+    "carriedFromEarlierRuns": 1523,
+    "withOutlet": 1409,
     "bySubject": {
-      "scst": 1036,
-      "pmshri": 487
+      "scst": 1041,
+      "pmshri": 489
     },
     "queriesAsked": 20,
-    "offSubjectDropped": 248
+    "offSubjectDropped": 161
   },
   "byFacet": [
     {
       "key": "unclassified",
-      "n": 757
+      "n": 763
     },
     {
       "key": "use",
-      "n": 533
+      "n": 534
     },
     {
       "key": "acquittal",
@@ -54,7 +54,7 @@
     },
     {
       "key": "Lawtext",
-      "n": 118
+      "n": 119
     },
     {
       "key": "The Indian Express",
@@ -86,7 +86,7 @@
     },
     {
       "key": "LawChakra",
-      "n": 27
+      "n": 28
     },
     {
       "key": "ThePrint",
@@ -133,6 +133,10 @@
       "n": 15
     },
     {
+      "key": "Telegraph India",
+      "n": 13
+    },
+    {
       "key": "Court Book",
       "n": 13
     },
@@ -145,11 +149,11 @@
       "n": 12
     },
     {
-      "key": "Telegraph India",
+      "key": "The News Mill",
       "n": 12
     },
     {
-      "key": "The News Mill",
+      "key": "The News Minute",
       "n": 12
     },
     {
@@ -158,10 +162,6 @@
     },
     {
       "key": "The Economic Times",
-      "n": 11
-    },
-    {
-      "key": "The News Minute",
       "n": 11
     },
     {
@@ -209,6 +209,10 @@
       "n": 8
     },
     {
+      "key": "The Federal",
+      "n": 8
+    },
+    {
       "key": "Daily Pioneer",
       "n": 8
     },
@@ -219,10 +223,6 @@
     {
       "key": "The Mooknayak English",
       "n": 8
-    },
-    {
-      "key": "The Federal",
-      "n": 7
     },
     {
       "key": "Bhaskar English",
@@ -295,10 +295,10 @@
       "label": "The Act generally",
       "subject": "scst",
       "expect": "use",
-      "google": 34,
+      "google": 100,
       "bing": 0,
       "kept": 2,
-      "offSubject": 0
+      "offSubject": 8
     },
     {
       "id": "act-registered",
@@ -306,8 +306,8 @@
       "subject": "scst",
       "expect": "use",
       "google": 100,
-      "bing": 2,
-      "kept": 2,
+      "bing": 0,
+      "kept": 1,
       "offSubject": 15
     },
     {
@@ -315,10 +315,10 @@
       "label": "Convictions",
       "subject": "scst",
       "expect": "use",
-      "google": 97,
+      "google": 26,
       "bing": 0,
       "kept": 0,
-      "offSubject": 41
+      "offSubject": 6
     },
     {
       "id": "act-atrocity",
@@ -326,49 +326,49 @@
       "subject": "scst",
       "expect": "use",
       "google": 10,
-      "bing": 3,
+      "bing": 0,
       "kept": 0,
-      "offSubject": 1
+      "offSubject": 2
     },
     {
       "id": "act-compensation",
       "label": "Compensation and relief",
       "subject": "scst",
       "expect": "use",
-      "google": 46,
+      "google": 8,
       "bing": 0,
       "kept": 0,
-      "offSubject": 13
+      "offSubject": 2
     },
     {
       "id": "act-pendency",
       "label": "Pendency and special courts",
       "subject": "scst",
       "expect": "use",
-      "google": 10,
+      "google": 57,
       "bing": 0,
-      "kept": 0,
-      "offSubject": 1
+      "kept": 1,
+      "offSubject": 20
     },
     {
       "id": "act-acquittal",
       "label": "Acquittals",
       "subject": "scst",
       "expect": "acquittal",
-      "google": 93,
+      "google": 32,
       "bing": 1,
       "kept": 0,
-      "offSubject": 40
+      "offSubject": 5
     },
     {
       "id": "act-hostile",
       "label": "Hostile witnesses",
       "subject": "scst",
       "expect": "acquittal",
-      "google": 9,
+      "google": 24,
       "bing": 0,
-      "kept": 0,
-      "offSubject": 4
+      "kept": 1,
+      "offSubject": 8
     },
     {
       "id": "act-misuse-claim",
@@ -385,7 +385,7 @@
       "label": "Dilution and amendment",
       "subject": "scst",
       "expect": "allegation",
-      "google": 18,
+      "google": 17,
       "bing": 0,
       "kept": 0,
       "offSubject": 0
@@ -395,20 +395,20 @@
       "label": "Complaints found false",
       "subject": "scst",
       "expect": "false-finding",
-      "google": 51,
+      "google": 18,
       "bing": 1,
-      "kept": 1,
-      "offSubject": 17
+      "kept": 0,
+      "offSubject": 3
     },
     {
       "id": "act-fabricated",
       "label": "Fabricated complaints",
       "subject": "scst",
       "expect": "false-finding",
-      "google": 30,
+      "google": 9,
       "bing": 0,
       "kept": 0,
-      "offSubject": 18
+      "offSubject": 3
     },
     {
       "id": "shri-general",
@@ -416,79 +416,79 @@
       "subject": "pmshri",
       "expect": "use",
       "google": 100,
-      "bing": 8,
+      "bing": 9,
       "kept": 1,
-      "offSubject": 7
+      "offSubject": 8
     },
     {
       "id": "shri-sanctioned",
       "label": "Schools sanctioned",
       "subject": "pmshri",
       "expect": "use",
-      "google": 40,
-      "bing": 1,
+      "google": 0,
+      "bing": 0,
       "kept": 0,
-      "offSubject": 6
+      "offSubject": 0
     },
     {
       "id": "shri-funds",
       "label": "Funds released",
       "subject": "pmshri",
       "expect": "use",
-      "google": 60,
-      "bing": 1,
+      "google": 10,
+      "bing": 0,
       "kept": 0,
-      "offSubject": 20
+      "offSubject": 8
     },
     {
       "id": "shri-upgrade",
       "label": "Upgrades and facilities",
       "subject": "pmshri",
       "expect": "use",
-      "google": 51,
+      "google": 52,
       "bing": 2,
       "kept": 0,
-      "offSubject": 15
+      "offSubject": 13
     },
     {
       "id": "shri-mou",
       "label": "States and the memorandum",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 16,
-      "bing": 1,
+      "google": 45,
+      "bing": 0,
       "kept": 0,
-      "offSubject": 1
+      "offSubject": 4
     },
     {
       "id": "shri-withheld",
       "label": "Funds withheld",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 23,
+      "google": 21,
       "bing": 1,
       "kept": 0,
-      "offSubject": 8
+      "offSubject": 9
     },
     {
       "id": "shri-nep",
       "label": "The policy behind it",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 31,
+      "google": 52,
       "bing": 2,
-      "kept": 0,
-      "offSubject": 4
+      "kept": 1,
+      "offSubject": 9
     },
     {
       "id": "shri-criticism",
       "label": "Criticism of the scheme",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 45,
-      "bing": 1,
+      "google": 46,
+      "bing": 0,
       "kept": 0,
-      "offSubject": 35
+      "offSubject": 36
     }
   ],
   "items": [
@@ -1023,7 +1023,8 @@
       "published": "2026-09-05",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOHN0dG4tNWM4SC1HVlhqbUJIRnAyVGhoTTVQUVFIbnpvZGpoTWp4VlFpU2o5ektjQWY5OXh5ZjlZUkNEVkZlaWZ3YTVBY3FLNW8yUDk4NzluLVFvMkRDek1jUnliRXlkNVIxSFBQWnRuZ3Y5ckowM2NrRDdSaS1IZlFUMWIwT2E1S0RsdXVMOFFLV0VzNUthY245ZWhPMGVRMDFtaXdyZkpWUHVQcXA1Z0dJbzBTTmY3c0syY3B0ZnJJRk3SAcgBQVVfeXFMUEwwNFJydldlZTBpWTZtTW5hVXBmNzdvNXZWemlzVVFqZlQ5ZmpKS0l5N3lCdFI0TC1oMlB4YkRWWUIwMTl2MHZiY2t5SW41UEJGblZtR1c1elVCLXdwaDFDQk9pYzN3a0w3eE9uRThLdlNwWElNWHRfU092NGlXWmVOYlVVeVNyUWIxYnVlVWE4MUdjekVuY0dmUFlJOVNqX0R5WHBsNVZWQ3dlc0xQZEltMG8yTXd2V0hhTTQyc0gwRUtNbXpVdlA?oc=5",
       "queries": [
-        "act-general"
+        "act-general",
+        "act-registered"
       ],
       "indexes": [
         "google"
@@ -7881,7 +7882,8 @@
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxONnJ0cktYVEdBck12OEpFUU5IQTBQWjNZWkhjcmgzYmtVMFQxNXIyNjRxTHBPZDBoYnEySHFvZEdCV3pHMmgzNWRYWVZRWmlma3FtVEpkVzVSbHNMbWlnMm4wdGd2WFVxQTMyMzRJdjJkWklyeno2MlZNRTc5Zl9iUEF4NGdTbEdpRy0wOXFrMDRXdVlNODhWNlY2TW5HUmxfNlM0aWNIUWpFSjRqd001ajQ5S2lGOWRtX1pFU1J30gHGAUFVX3lxTE5nSVZGTzlZNGxLQXBpem16MUJ5NVM1NFl5dzFCMFZXOGFxU3I4LW9aT1pGYVJDV3B4OWNNYnR1ZEJwOGtseW0zMDhMRTVxRmJiUjhXTmRjS1VROU5IZG9BNmFEV2V5N1g1clpyeGRLQnBFV01HUVM2TmRVQWhvOC1xc1FXb0J1bDBMNHpqa0lheW5ReXVYZWlha3NSd3BrUkpMOFhuOGxDY1RkVE1zT1B0bEVDai1ud0tNRnFnSDAzMGhSS2VQdw?oc=5",
       "queries": [
         "shri-general",
-        "shri-sanctioned"
+        "shri-sanctioned",
+        "shri-nep"
       ],
       "indexes": [
         "google",
@@ -21493,7 +21495,8 @@
       "published": "2026-10-05",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNaFVvMlhVV1ZqV0xpWi1zdVc0RnRtM3dDT083M092ckh1MmJxSkxFUlNsUGQ4RlEzOXBkbnVxNTRDSWtxWEVlNWQ0b2hQcUpoQmdEVVBtc2FOUjNXUmlUZVF3Zm9CeW0yQXJieTltVHFtTHFOUXItVHRlOHBsWHJhRHlUbzRCUQ?oc=5",
       "queries": [
-        "act-acquittal"
+        "act-acquittal",
+        "act-general"
       ],
       "indexes": [
         "google"
@@ -25417,6 +25420,118 @@
         "google"
       ],
       "firstSeen": "2026-12-02"
+    },
+    {
+      "id": "supreme court mandates dsp level probe in sc st cases clubbed with serious offences",
+      "headline": "Supreme Court mandates DSP-level probe in SC/ST cases clubbed with serious offences",
+      "subject": "scst",
+      "facet": "unclassified",
+      "outlet": "Telegraph India",
+      "published": "2026-12-02",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQbUYwLWl1TEpCYzNORzZQaFRET2VZSGVwam12NGhFYWtKOWd1ZXU4MzV0b19hZGZEUG9nNURTQnFneThmanM4Ty1IRTR6Rk4tOF9NbzdCTnNuVDUwZ0NOb2NFc05majhMVU1wMzlyOTl6SFVMM1N0N3BJQjZ6OTlVQzAxT05QX2JuX203YjdGdG53Ylo5WGc0ejhyaXhOTlBtdkNTMXRRZUhwNmhyV2FMVzF5NE5YSzB3c0hKMk5nZkxlYmdCNUxyQU9RYUhkbXlYX2fSAdcBQVVfeXFMUE9GSXBHVlo2dTlWeVU0cXNtRmNXd1FuckpjRzRZaGowOFNEckEzUW9ZbDBZY2l4dnlROElrQ2VTdmUtNjYxNy1lbDlqXzktRUNpTDNEMjk2bjZGV1RIaHhKbXNOUzJtSVNabEYwR2hCUXZqUDBFbkd5MXpieHc2MGlXZUtUeGZlQURuanQxZW5tLU1FenNFM241cUpjSzJUMk5HR3VoV3hKM3czR3VoNHZUaUJCU2F4b2dUdDRlel9ZaWJFZXBTck5jbm1MbVRVM1hhWW9uWTA?oc=5",
+      "queries": [
+        "act-general"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "id": "expanding the intellectual horizon of property an analysis under ambit of sc st act",
+      "headline": "Expanding The Intellectual Horizon Of Property: An Analysis Under Ambit Of SC/ST Act",
+      "subject": "scst",
+      "facet": "unclassified",
+      "outlet": "Legal 500",
+      "published": "2026-09-23",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOV1hqOG5zUzVxYWwzaTJGV1J4VVlvbnMyRlBhVXF5cnptUXl5WmlQVW92WnNZUDdhcnJlSHlSMWNNZ3c2RmloaXM0Zzlua3RScTFqV3FPWS1qQmt4X1RUcVJMX3Bfd1dLS2Zlc210RldPSktYTFFFS041UTRkMHVUdVNaYnQtWTV3R1BRcVYxbzZNUUJvd19RWWY1YUM0eXJIRWJxLWFwTWpBY0Y3NzFwZWlEVmRfLVI3ak1oM25lRUtiSHhOemlzX1hVVzV0RE1XRjRuYlVrVjJROVo4TC1MTjllYXc2MkVNN1lPblRVTHFWUQ?oc=5",
+      "queries": [
+        "act-general"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "id": "supreme court restores criminal proceedings in ipc and sc st act case due to lack of reaso",
+      "headline": "Supreme Court Restores Criminal Proceedings in IPC and SC/ST Act Case Due to Lack of Reasoning by High Court. High Court's Cryptic Order Quashed as It Failed to Address Serious Allegations.",
+      "subject": "scst",
+      "facet": "unclassified",
+      "outlet": "Lawtext",
+      "published": "2026-12-01",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1lNU1RMVRUMENWcWllOXFCSkVKeXJtOUpfempWcFNaQWJkNFVyWFFPTVd1SmJHaUJvY2J2Z2hOZFU3Q0FpRXdENnZHVHNFbUtTcUJOSW9wNmZzWm5QRGl2R1dhdWRQdw?oc=5",
+      "queries": [
+        "act-registered"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "id": "allahabad high court magistrate s cognizance before transfer to special court does not vit",
+      "headline": "Allahabad High Court: Magistrate’s Cognizance Before Transfer To Special Court Does Not Vitiate SC/ST Act Case",
+      "subject": "scst",
+      "facet": "unclassified",
+      "outlet": "LawChakra",
+      "published": "2026-10-23",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNR3pxcHNZNU91eEN0c2VManRMbXRpVC1SRGRPZUhnSlJWRGxsZVZGX01ZVGR0ekVJQzJnemRGekxBUG5rajBkV0JIU3BzNzlsNGlWTGhSLUYzT29wazlNS2RNamN1Y2lhX1d6NDY0eExsUXRNaWVrOTZWUmItOEh5Yg?oc=5",
+      "queries": [
+        "act-pendency"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "id": "karnataka to get 33 special police stations for sc st atrocities cases",
+      "headline": "Karnataka to get 33 special police stations for SC/ST atrocities cases",
+      "subject": "scst",
+      "facet": "use",
+      "outlet": "The News Minute",
+      "published": "2024-06-21",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNR3U3U2dzejZxanN0LTlVQ1kyMzZZdGdvemFkYlNRMTNXTE5RTzVpU1RpTVM1dnRMTVFzWmJCQW9acDJZcHlQcHMtZ0ppOUpzaHVhMEtRR3lnczJfSVh6cDhTVnIyWDZfV191M2V2N2lTRmZWODFuZkRBbWwwUFQxSGV0LTV5UmVEdjhMblZSMUlVQk13WTc1MVNWaUVQYUZocFBYczRna3hvZGhPQmc?oc=5",
+      "queries": [
+        "act-hostile"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "id": "pinarayi vijayan accuses udf of reversing stand on pm shri scheme",
+      "headline": "Pinarayi Vijayan accuses UDF of reversing stand on PM SHRI scheme",
+      "subject": "pmshri",
+      "facet": "unclassified",
+      "outlet": "The Federal",
+      "published": "2026-08-01",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOU21CNTBlOWxSM0FmVWswX0NlT0NKOUV0TnZqRllsUnFPTkR0S3JsdTd3UVdJaWxTN1lkTWVheXF1RjJiRTVwaFliMDd5MEhTSXVfQ1ljMDhVcWkzeWNnTmpoZnd0ang1elQ4VUhTTUJTV3VQT1QxbjlrRG5FWVQ4YjdKbW1DRHRWWUF1UzFFMThVS3hYR3JrVHV5M2d0UTlzVjlCZlFfTmVaNG5vY0tKWnAySy1waUNVSVBYd2l3ZkQ?oc=5",
+      "queries": [
+        "shri-general"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "id": "kerala to comply with national education policy to get central funds for pm shri scheme",
+      "headline": "Kerala to comply with National Education Policy to get central funds for PM Shri scheme",
+      "subject": "pmshri",
+      "facet": "unclassified",
+      "outlet": "Janam TV English",
+      "published": "2024-04-07",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQaXhab25aVkFJTDdLdmx5SHRmelAwT3Z6cFA2NTZJNlhjU2hSTTBmX2Z0aXVfNktwcTZ0cTBOVDRlZkJmZjZlbENiU01MUWRGdEIyNDc3Q0FmbG40bmQxdDVObFlkYUNsQ3p1TVRobUp3aTltSnpMTTBJc2sxVmNRbkE5WVU1TkRicjZGZ3RQYkJGR2dNTXpaczRaYndhVzUtc1RfcVZHSHlIdll1c1FkMEdXVVFhRWlwNDkzbjR4UzR1MXhDTmx2T3ZMTFktZVhY?oc=5",
+      "queries": [
+        "shri-nep"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-04"
     }
   ]
 }
