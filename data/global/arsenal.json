@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-03T19:04:21.576Z",
+ "builtAt": "2026-12-04T14:05:52.183Z",
  "egress": "Direct fetch only. No unblocker is configured, so hosts that refuse a direct fetch are simply absent.",
  "note": "Publicly announced procurement and publicly catalogued inventories. Not an order of battle: nobody publishes how many of each system a country holds, and no count is estimated here.",
  "gap": "SIPRI arms-transfer values (TIV) are not reachable — fourteen candidate slugs were probed across two rounds and all returned 404, and SIPRI's own database sits behind a query form. Deal values come from the news layer with a corroboration grade rather than from SIPRI.",
@@ -206491,7 +206491,7 @@
    "outlet": "UK Ministry of Defence",
    "ok": true,
    "items": 50,
-   "kept": 0,
+   "kept": 1,
    "via": "direct"
   },
   {
@@ -206505,7 +206505,7 @@
    "outlet": "Defense News",
    "ok": true,
    "items": 10,
-   "kept": 0,
+   "kept": 1,
    "via": "direct"
   },
   {
@@ -206526,18 +206526,79 @@
    "outlet": "Naval News",
    "ok": true,
    "items": 10,
-   "kept": 1,
+   "kept": 0,
    "via": "direct"
   },
   {
    "outlet": "Defence Blog",
    "ok": true,
    "items": 10,
-   "kept": 2,
+   "kept": 3,
    "via": "direct"
   }
  ],
  "events": [
+  {
+   "id": "ev-1p16550",
+   "kind": "order",
+   "systems": [],
+   "countries": [
+    "United Kingdom"
+   ],
+   "value": null,
+   "date": "2026-12-04",
+   "outlet": "UK Ministry of Defence",
+   "url": "https://www.gov.uk/government/publications/list-of-maa-approved-organisations",
+   "headline": "List of MAA approved organizations",
+   "primary": true
+  },
+  {
+   "id": "ev-qe76uc",
+   "kind": "delivery",
+   "systems": [
+    "Submarine"
+   ],
+   "countries": [
+    "Germany"
+   ],
+   "value": null,
+   "date": "2026-12-04",
+   "outlet": "Defense News",
+   "url": "https://www.defensenews.com/global/europe/2026/12/04/fifth-poseidon-submarine-hunter-lands-in-germany-completing-berlins-first-batch/",
+   "headline": "Fifth Poseidon submarine hunter lands in Germany, completing Berlin&#8217;s first batch",
+   "primary": false
+  },
+  {
+   "id": "ev-q0f5st",
+   "kind": "order",
+   "systems": [
+    "Piorun"
+   ],
+   "countries": [
+    "Poland",
+    "Lithuania"
+   ],
+   "value": null,
+   "date": "2026-12-04",
+   "outlet": "Defence Blog",
+   "url": "https://defence-blog.com/lithuania-signs-deal-for-polish-piorun-air-defense-missiles/",
+   "headline": "Lithuania signs deal for Polish Piorun air defense missiles",
+   "primary": false
+  },
+  {
+   "id": "ev-16sfchp",
+   "kind": "delivery",
+   "systems": [],
+   "countries": [
+    "United States"
+   ],
+   "value": null,
+   "date": "2026-12-04",
+   "outlet": "Defence Blog",
+   "url": "https://defence-blog.com/raytheon-delivers-10000th-tomahawk-missile-to-u-s-navy/",
+   "headline": "Raytheon delivers 10,000th Tomahawk missile to U.S. Navy",
+   "primary": false
+  },
   {
    "id": "ev-1be1e85",
    "kind": "order",
@@ -207140,20 +207201,6 @@
    "url": "https://breakingdefense.com/2026/11/ukraine-eyeing-new-spacex-starshield-deal-by-mid-2027-still-no-answers-about-october-problems/",
    "headline": "Ukraine eyeing new SpaceX Starshield deal by mid-2027, still no answers about October problems",
    "primary": false
-  },
-  {
-   "id": "ev-1p16550",
-   "kind": "order",
-   "systems": [],
-   "countries": [
-    "United Kingdom"
-   ],
-   "value": null,
-   "date": "2026-11-04",
-   "outlet": "UK Ministry of Defence",
-   "url": "https://www.gov.uk/government/publications/list-of-maa-approved-organisations",
-   "headline": "List of MAA approved organizations",
-   "primary": true
   },
   {
    "id": "ev-19kjdry",
@@ -208736,6 +208783,284 @@
  ],
  "groups": [
   {
+   "key": "order||united kingdom",
+   "systems": [],
+   "countries": [
+    "United Kingdom"
+   ],
+   "kind": "order",
+   "events": [
+    {
+     "id": "ev-1p16550",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "United Kingdom"
+     ],
+     "value": null,
+     "date": "2026-12-04",
+     "outlet": "UK Ministry of Defence",
+     "url": "https://www.gov.uk/government/publications/list-of-maa-approved-organisations",
+     "headline": "List of MAA approved organizations",
+     "primary": true
+    },
+    {
+     "id": "ev-b53eqb",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "United Kingdom"
+     ],
+     "value": null,
+     "date": "2026-11-30",
+     "outlet": "UK Ministry of Defence",
+     "url": "https://www.gov.uk/government/publications/regulatory-article-ra-2375-qualification-approval-and-use-of-aircrew-training-devices",
+     "headline": "Regulatory Article (RA) 2375: qualification, approval and use of aircrew training devices",
+     "primary": true
+    },
+    {
+     "id": "ev-ohkp62",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "United Kingdom"
+     ],
+     "value": {
+      "amount": 2900000000,
+      "currency": "USD",
+      "asWritten": "$2.9B"
+     },
+     "date": "2026-11-30",
+     "outlet": "Breaking Defense",
+     "url": "https://breakingdefense.com/2026/11/uk-pumps-extra-2-9b-into-troubled-ajax-program-clears-leaders-of-hiding-safety-problems/",
+     "headline": "UK pumps extra $2.9B into troubled Ajax program, clears leaders of hiding safety problems",
+     "primary": false
+    },
+    {
+     "id": "ev-1q2vcjc",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "United Kingdom"
+     ],
+     "value": {
+      "amount": 142000000,
+      "currency": "GBP",
+      "asWritten": "£142 Million"
+     },
+     "date": "2026-11-25",
+     "outlet": "Naval News",
+     "url": "https://www.navalnews.com/naval-news/2026/11/uk-awards-hii-142-million-contract-for-royal-navy-remus-620-uuvs/",
+     "headline": "UK Awards HII £142 Million Contract for Royal Navy REMUS 620 UUVs",
+     "primary": false
+    },
+    {
+     "id": "ev-8bar8v",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "United Kingdom"
+     ],
+     "value": null,
+     "date": "2026-11-12",
+     "outlet": "UK Ministry of Defence",
+     "url": "https://www.gov.uk/government/news/uk-growth-and-security-boosted-as-royal-navy-agrees-export-deal-for-new-mine-hunting-motherships",
+     "headline": "UK growth and security boosted as Royal Navy agrees export deal for new mine-hunting motherships",
+     "primary": true
+    },
+    {
+     "id": "ev-warzqh",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "United Kingdom"
+     ],
+     "value": null,
+     "date": "2026-10-29",
+     "outlet": "Defence Blog",
+     "url": "https://defence-blog.com/uk-keeps-623-boxer-order-and-adds-heavy-wheeled-recovery-vehicle/",
+     "headline": "UK keeps 623 Boxer order and adds heavy wheeled recovery vehicle",
+     "primary": false
+    },
+    {
+     "id": "ev-8yr084",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "United Kingdom"
+     ],
+     "value": null,
+     "date": "2026-10-02",
+     "outlet": "UK Ministry of Defence",
+     "url": "https://www.gov.uk/government/news/30-boost-to-uk-military-transport-aircraft-availability-under-new-deal",
+     "headline": "30% boost to UK military transport aircraft availability under new deal",
+     "primary": true
+    },
+    {
+     "id": "ev-xithjw",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "United Kingdom"
+     ],
+     "value": null,
+     "date": "2026-09-21",
+     "outlet": "UK Ministry of Defence",
+     "url": "https://www.gov.uk/government/publications/design-approved-organization-scheme-daos",
+     "headline": "Design Approved Organization Scheme (DAOS)",
+     "primary": true
+    },
+    {
+     "id": "ev-1tu2uoh",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "United Kingdom"
+     ],
+     "value": null,
+     "date": "2026-09-17",
+     "outlet": "Naval News",
+     "url": "https://www.navalnews.com/naval-news/2026/09/tkms-atlas-uk-awarded-uk-mod-ngcm-torpedo-defence-system-contract/",
+     "headline": "TKMS ATLAS UK Awarded UK MOD NGCM Torpedo Defence System Contract",
+     "primary": false
+    }
+   ],
+   "outlets": [
+    "UK Ministry of Defence",
+    "Breaking Defense",
+    "Naval News",
+    "Defence Blog"
+   ],
+   "value": null,
+   "verdict": "outlets disagree on the value"
+  },
+  {
+   "key": "delivery|submarine|germany",
+   "systems": [
+    "Submarine"
+   ],
+   "countries": [
+    "Germany"
+   ],
+   "kind": "delivery",
+   "events": [
+    {
+     "id": "ev-qe76uc",
+     "kind": "delivery",
+     "systems": [
+      "Submarine"
+     ],
+     "countries": [
+      "Germany"
+     ],
+     "value": null,
+     "date": "2026-12-04",
+     "outlet": "Defense News",
+     "url": "https://www.defensenews.com/global/europe/2026/12/04/fifth-poseidon-submarine-hunter-lands-in-germany-completing-berlins-first-batch/",
+     "headline": "Fifth Poseidon submarine hunter lands in Germany, completing Berlin&#8217;s first batch",
+     "primary": false
+    }
+   ],
+   "outlets": [
+    "Defense News"
+   ],
+   "value": null,
+   "verdict": "a single report, uncorroborated"
+  },
+  {
+   "key": "order|piorun|lithuania+poland",
+   "systems": [
+    "Piorun"
+   ],
+   "countries": [
+    "Poland",
+    "Lithuania"
+   ],
+   "kind": "order",
+   "events": [
+    {
+     "id": "ev-q0f5st",
+     "kind": "order",
+     "systems": [
+      "Piorun"
+     ],
+     "countries": [
+      "Poland",
+      "Lithuania"
+     ],
+     "value": null,
+     "date": "2026-12-04",
+     "outlet": "Defence Blog",
+     "url": "https://defence-blog.com/lithuania-signs-deal-for-polish-piorun-air-defense-missiles/",
+     "headline": "Lithuania signs deal for Polish Piorun air defense missiles",
+     "primary": false
+    }
+   ],
+   "outlets": [
+    "Defence Blog"
+   ],
+   "value": null,
+   "verdict": "a single report, uncorroborated"
+  },
+  {
+   "key": "delivery||united states",
+   "systems": [],
+   "countries": [
+    "United States"
+   ],
+   "kind": "delivery",
+   "events": [
+    {
+     "id": "ev-16sfchp",
+     "kind": "delivery",
+     "systems": [],
+     "countries": [
+      "United States"
+     ],
+     "value": null,
+     "date": "2026-12-04",
+     "outlet": "Defence Blog",
+     "url": "https://defence-blog.com/raytheon-delivers-10000th-tomahawk-missile-to-u-s-navy/",
+     "headline": "Raytheon delivers 10,000th Tomahawk missile to U.S. Navy",
+     "primary": false
+    },
+    {
+     "id": "ev-nmcze5",
+     "kind": "delivery",
+     "systems": [],
+     "countries": [
+      "United States"
+     ],
+     "value": null,
+     "date": "2026-12-01",
+     "outlet": "Naval News",
+     "url": "https://www.navalnews.com/naval-news/2026/12/u-s-stealthy-anti-ship-missile-program-delivers-500th-lrasm/",
+     "headline": "U.S. Stealthy Anti-Ship Missile Program Delivers 500th LRASM",
+     "primary": false
+    },
+    {
+     "id": "ev-hshsnq",
+     "kind": "delivery",
+     "systems": [],
+     "countries": [
+      "United States"
+     ],
+     "value": null,
+     "date": "2026-10-12",
+     "outlet": "Defence Blog",
+     "url": "https://defence-blog.com/u-s-army-takes-delivery-of-first-korean-built-wheeled-howitzer/",
+     "headline": "U.S. Army takes delivery of first Korean-built wheeled howitzer",
+     "primary": false
+    }
+   ],
+   "outlets": [
+    "Defence Blog",
+    "Naval News"
+   ],
+   "value": null,
+   "verdict": "corroborated by independent outlets"
+  },
+  {
    "key": "order||south korea",
    "systems": [],
    "countries": [
@@ -208942,50 +209267,6 @@
     "asWritten": "$42.7M"
    },
    "verdict": "a single report, uncorroborated"
-  },
-  {
-   "key": "delivery||united states",
-   "systems": [],
-   "countries": [
-    "United States"
-   ],
-   "kind": "delivery",
-   "events": [
-    {
-     "id": "ev-nmcze5",
-     "kind": "delivery",
-     "systems": [],
-     "countries": [
-      "United States"
-     ],
-     "value": null,
-     "date": "2026-12-01",
-     "outlet": "Naval News",
-     "url": "https://www.navalnews.com/naval-news/2026/12/u-s-stealthy-anti-ship-missile-program-delivers-500th-lrasm/",
-     "headline": "U.S. Stealthy Anti-Ship Missile Program Delivers 500th LRASM",
-     "primary": false
-    },
-    {
-     "id": "ev-hshsnq",
-     "kind": "delivery",
-     "systems": [],
-     "countries": [
-      "United States"
-     ],
-     "value": null,
-     "date": "2026-10-12",
-     "outlet": "Defence Blog",
-     "url": "https://defence-blog.com/u-s-army-takes-delivery-of-first-korean-built-wheeled-howitzer/",
-     "headline": "U.S. Army takes delivery of first Korean-built wheeled howitzer",
-     "primary": false
-    }
-   ],
-   "outlets": [
-    "Naval News",
-    "Defence Blog"
-   ],
-   "value": null,
-   "verdict": "corroborated by independent outlets"
   },
   {
    "key": "order||united states",
@@ -209786,158 +210067,6 @@
     "Defence Blog",
     "Breaking Defense",
     "Defense One"
-   ],
-   "value": null,
-   "verdict": "outlets disagree on the value"
-  },
-  {
-   "key": "order||united kingdom",
-   "systems": [],
-   "countries": [
-    "United Kingdom"
-   ],
-   "kind": "order",
-   "events": [
-    {
-     "id": "ev-b53eqb",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "United Kingdom"
-     ],
-     "value": null,
-     "date": "2026-11-30",
-     "outlet": "UK Ministry of Defence",
-     "url": "https://www.gov.uk/government/publications/regulatory-article-ra-2375-qualification-approval-and-use-of-aircrew-training-devices",
-     "headline": "Regulatory Article (RA) 2375: qualification, approval and use of aircrew training devices",
-     "primary": true
-    },
-    {
-     "id": "ev-ohkp62",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "United Kingdom"
-     ],
-     "value": {
-      "amount": 2900000000,
-      "currency": "USD",
-      "asWritten": "$2.9B"
-     },
-     "date": "2026-11-30",
-     "outlet": "Breaking Defense",
-     "url": "https://breakingdefense.com/2026/11/uk-pumps-extra-2-9b-into-troubled-ajax-program-clears-leaders-of-hiding-safety-problems/",
-     "headline": "UK pumps extra $2.9B into troubled Ajax program, clears leaders of hiding safety problems",
-     "primary": false
-    },
-    {
-     "id": "ev-1q2vcjc",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "United Kingdom"
-     ],
-     "value": {
-      "amount": 142000000,
-      "currency": "GBP",
-      "asWritten": "£142 Million"
-     },
-     "date": "2026-11-25",
-     "outlet": "Naval News",
-     "url": "https://www.navalnews.com/naval-news/2026/11/uk-awards-hii-142-million-contract-for-royal-navy-remus-620-uuvs/",
-     "headline": "UK Awards HII £142 Million Contract for Royal Navy REMUS 620 UUVs",
-     "primary": false
-    },
-    {
-     "id": "ev-8bar8v",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "United Kingdom"
-     ],
-     "value": null,
-     "date": "2026-11-12",
-     "outlet": "UK Ministry of Defence",
-     "url": "https://www.gov.uk/government/news/uk-growth-and-security-boosted-as-royal-navy-agrees-export-deal-for-new-mine-hunting-motherships",
-     "headline": "UK growth and security boosted as Royal Navy agrees export deal for new mine-hunting motherships",
-     "primary": true
-    },
-    {
-     "id": "ev-1p16550",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "United Kingdom"
-     ],
-     "value": null,
-     "date": "2026-11-04",
-     "outlet": "UK Ministry of Defence",
-     "url": "https://www.gov.uk/government/publications/list-of-maa-approved-organisations",
-     "headline": "List of MAA approved organizations",
-     "primary": true
-    },
-    {
-     "id": "ev-warzqh",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "United Kingdom"
-     ],
-     "value": null,
-     "date": "2026-10-29",
-     "outlet": "Defence Blog",
-     "url": "https://defence-blog.com/uk-keeps-623-boxer-order-and-adds-heavy-wheeled-recovery-vehicle/",
-     "headline": "UK keeps 623 Boxer order and adds heavy wheeled recovery vehicle",
-     "primary": false
-    },
-    {
-     "id": "ev-8yr084",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "United Kingdom"
-     ],
-     "value": null,
-     "date": "2026-10-02",
-     "outlet": "UK Ministry of Defence",
-     "url": "https://www.gov.uk/government/news/30-boost-to-uk-military-transport-aircraft-availability-under-new-deal",
-     "headline": "30% boost to UK military transport aircraft availability under new deal",
-     "primary": true
-    },
-    {
-     "id": "ev-xithjw",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "United Kingdom"
-     ],
-     "value": null,
-     "date": "2026-09-21",
-     "outlet": "UK Ministry of Defence",
-     "url": "https://www.gov.uk/government/publications/design-approved-organization-scheme-daos",
-     "headline": "Design Approved Organization Scheme (DAOS)",
-     "primary": true
-    },
-    {
-     "id": "ev-1tu2uoh",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "United Kingdom"
-     ],
-     "value": null,
-     "date": "2026-09-17",
-     "outlet": "Naval News",
-     "url": "https://www.navalnews.com/naval-news/2026/09/tkms-atlas-uk-awarded-uk-mod-ngcm-torpedo-defence-system-contract/",
-     "headline": "TKMS ATLAS UK Awarded UK MOD NGCM Torpedo Defence System Contract",
-     "primary": false
-    }
-   ],
-   "outlets": [
-    "UK Ministry of Defence",
-    "Breaking Defense",
-    "Naval News",
-    "Defence Blog"
    ],
    "value": null,
    "verdict": "outlets disagree on the value"
