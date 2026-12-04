@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-04T01:32:04.642Z",
+  "builtAt": "2026-12-04T13:59:54.402Z",
   "source": "Google News and Bing News keyless RSS, queried separately per tier, three seconds apart, merged across runs. Each item carries the outlet the index names as its source.",
   "method": "Queries are asked separately rather than as one broad search, so the rarest tier — a court finding a complaint false — is reached instead of being buried under the commonest. Every item is classified from its own headline, not from the query that returned it, and an item whose headline is not on subject is dropped and counted.",
   "refusal": "An item here is evidence that an outlet published a headline on a date. It is not a verified fact and it is not a sample of coverage. No rate of any kind is computed from these.",
@@ -10,29 +10,29 @@
     "That a headline is accurate. The register records that it was published, by whom, and when. The link is there so a reader goes and reads it."
   ],
   "counts": {
-    "items": 1530,
-    "addedThisRun": 7,
-    "carriedFromEarlierRuns": 1523,
-    "withOutlet": 1409,
+    "items": 1535,
+    "addedThisRun": 5,
+    "carriedFromEarlierRuns": 1530,
+    "withOutlet": 1412,
     "bySubject": {
-      "scst": 1041,
+      "scst": 1046,
       "pmshri": 489
     },
     "queriesAsked": 20,
-    "offSubjectDropped": 161
+    "offSubjectDropped": 174
   },
   "byFacet": [
     {
       "key": "unclassified",
-      "n": 763
+      "n": 764
     },
     {
       "key": "use",
-      "n": 534
+      "n": 536
     },
     {
       "key": "acquittal",
-      "n": 80
+      "n": 81
     },
     {
       "key": "dispute",
@@ -44,7 +44,7 @@
     },
     {
       "key": "false-finding",
-      "n": 13
+      "n": 14
     }
   ],
   "byOutlet": [
@@ -86,7 +86,7 @@
     },
     {
       "key": "LawChakra",
-      "n": 28
+      "n": 29
     },
     {
       "key": "ThePrint",
@@ -297,55 +297,55 @@
       "expect": "use",
       "google": 100,
       "bing": 0,
-      "kept": 2,
-      "offSubject": 8
+      "kept": 1,
+      "offSubject": 9
     },
     {
       "id": "act-registered",
       "label": "Cases registered",
       "subject": "scst",
       "expect": "use",
-      "google": 100,
-      "bing": 0,
+      "google": 40,
+      "bing": 2,
       "kept": 1,
-      "offSubject": 15
+      "offSubject": 3
     },
     {
       "id": "act-convicted",
       "label": "Convictions",
       "subject": "scst",
       "expect": "use",
-      "google": 26,
+      "google": 25,
       "bing": 0,
       "kept": 0,
-      "offSubject": 6
+      "offSubject": 5
     },
     {
       "id": "act-atrocity",
       "label": "Atrocities reported",
       "subject": "scst",
       "expect": "use",
-      "google": 10,
-      "bing": 0,
-      "kept": 0,
-      "offSubject": 2
+      "google": 52,
+      "bing": 4,
+      "kept": 1,
+      "offSubject": 9
     },
     {
       "id": "act-compensation",
       "label": "Compensation and relief",
       "subject": "scst",
       "expect": "use",
-      "google": 8,
+      "google": 46,
       "bing": 0,
       "kept": 0,
-      "offSubject": 2
+      "offSubject": 12
     },
     {
       "id": "act-pendency",
       "label": "Pendency and special courts",
       "subject": "scst",
       "expect": "use",
-      "google": 57,
+      "google": 60,
       "bing": 0,
       "kept": 1,
       "offSubject": 20
@@ -355,8 +355,8 @@
       "label": "Acquittals",
       "subject": "scst",
       "expect": "acquittal",
-      "google": 32,
-      "bing": 1,
+      "google": 31,
+      "bing": 3,
       "kept": 0,
       "offSubject": 5
     },
@@ -365,10 +365,10 @@
       "label": "Hostile witnesses",
       "subject": "scst",
       "expect": "acquittal",
-      "google": 24,
+      "google": 9,
       "bing": 0,
-      "kept": 1,
-      "offSubject": 8
+      "kept": 0,
+      "offSubject": 3
     },
     {
       "id": "act-misuse-claim",
@@ -385,30 +385,30 @@
       "label": "Dilution and amendment",
       "subject": "scst",
       "expect": "allegation",
-      "google": 17,
+      "google": 25,
       "bing": 0,
       "kept": 0,
-      "offSubject": 0
+      "offSubject": 2
     },
     {
       "id": "act-false",
       "label": "Complaints found false",
       "subject": "scst",
       "expect": "false-finding",
-      "google": 18,
-      "bing": 1,
-      "kept": 0,
-      "offSubject": 3
+      "google": 51,
+      "bing": 2,
+      "kept": 1,
+      "offSubject": 19
     },
     {
       "id": "act-fabricated",
       "label": "Fabricated complaints",
       "subject": "scst",
       "expect": "false-finding",
-      "google": 9,
+      "google": 10,
       "bing": 0,
       "kept": 0,
-      "offSubject": 3
+      "offSubject": 5
     },
     {
       "id": "shri-general",
@@ -417,7 +417,7 @@
       "expect": "use",
       "google": 100,
       "bing": 9,
-      "kept": 1,
+      "kept": 0,
       "offSubject": 8
     },
     {
@@ -425,8 +425,8 @@
       "label": "Schools sanctioned",
       "subject": "pmshri",
       "expect": "use",
-      "google": 0,
-      "bing": 0,
+      "google": 9,
+      "bing": 1,
       "kept": 0,
       "offSubject": 0
     },
@@ -435,20 +435,20 @@
       "label": "Funds released",
       "subject": "pmshri",
       "expect": "use",
-      "google": 10,
-      "bing": 0,
+      "google": 59,
+      "bing": 1,
       "kept": 0,
-      "offSubject": 8
+      "offSubject": 19
     },
     {
       "id": "shri-upgrade",
       "label": "Upgrades and facilities",
       "subject": "pmshri",
       "expect": "use",
-      "google": 52,
+      "google": 9,
       "bing": 2,
       "kept": 0,
-      "offSubject": 13
+      "offSubject": 1
     },
     {
       "id": "shri-mou",
@@ -456,7 +456,7 @@
       "subject": "pmshri",
       "expect": "dispute",
       "google": 45,
-      "bing": 0,
+      "bing": 1,
       "kept": 0,
       "offSubject": 4
     },
@@ -465,20 +465,20 @@
       "label": "Funds withheld",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 21,
+      "google": 22,
       "bing": 1,
       "kept": 0,
-      "offSubject": 9
+      "offSubject": 10
     },
     {
       "id": "shri-nep",
       "label": "The policy behind it",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 52,
+      "google": 32,
       "bing": 2,
-      "kept": 1,
-      "offSubject": 9
+      "kept": 0,
+      "offSubject": 4
     },
     {
       "id": "shri-criticism",
@@ -488,7 +488,7 @@
       "google": 46,
       "bing": 0,
       "kept": 0,
-      "offSubject": 36
+      "offSubject": 34
     }
   ],
   "items": [
@@ -25530,6 +25530,87 @@
       ],
       "indexes": [
         "google"
+      ],
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "id": "rahul gandhi calls for review withdrawal of cases linked to 2018 sc st act protests",
+      "headline": "Rahul Gandhi calls for review, withdrawal of cases linked to 2018 SC/ST Act protests",
+      "subject": "scst",
+      "facet": "unclassified",
+      "outlet": "Muslim Mirror",
+      "published": "2026-04-04",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWWx1TmhabE9JUjFZMXdkNlgwNkdza3NIRWU1dVJPcFRzRXUxWGJoR1NjZ1A0WUNOU3pYRUR6MzQ4emd1U2xuVDVEbi0zUWs4RG1RTk1RV3F4TmgyZ01CemR6RXk4OXVlN0Ryb24yTGVyaFk0UjhNeVZjT3lubm1zMWw3OUZZYVBPa29idFFfTndQYmF3a2hKa3hWRVpmRXF1Qm02UVlCdmQwbmZyY0E?oc=5",
+      "queries": [
+        "act-general"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "id": "courts acquits four in dowry sc st act case",
+      "headline": "Courts acquits four in dowry, SC/ST Act case",
+      "subject": "scst",
+      "facet": "acquittal",
+      "outlet": null,
+      "published": "2025-12-03",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b12c6db9a5048359f0f0c7e1ec35f0d&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2fcourts-acquits-four-in-dowry-sc-st-act-case%2far-AA1REtEb&c=7844087459783691273&mkt=en-us",
+      "queries": [
+        "act-registered",
+        "act-acquittal"
+      ],
+      "indexes": [
+        "bing"
+      ],
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "id": "surat police case four booked in dalit teen assault",
+      "headline": "Surat Police Case: Four Booked in Dalit Teen Assault",
+      "subject": "scst",
+      "facet": "use",
+      "outlet": "urbanacres.in",
+      "published": "2026-11-04",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPamtva2g5Q0JKa3E5dUktT0I2MHdpMF9ob3hDMkFfaEUxaTlqODVmNG8ta1hJd25NSGszb1B0M0EybzRZbXNmaS1DdjlxMnM3djFBaWVpb25TaHMzSzRPTzdPTGplVlhlY1kxUlp0X3owaE5lRm4wR0ZJSWNtdlkteVBIZEFpd2RnTXdMQnQxQQ?oc=5",
+      "queries": [
+        "act-atrocity"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "id": "sc st act conviction allahabad hc refuses stay to ex chairman says political career loss n",
+      "headline": "SC/ST Act Conviction: Allahabad HC Refuses Stay To Ex-Chairman, Says Political Career Loss Not Enough",
+      "subject": "scst",
+      "facet": "use",
+      "outlet": "LawChakra",
+      "published": "2026-12-04",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVE4tVmx3a05CSlBvWEMyTVNRSEJGMWRibjNKaThJbko0bE12bVRLZWZfQVU4YjlnSDhZSVRreERGS2hJdXpCLXlPRjlVNkUtM1BuWk9Lem9kWmZ5VThKb2V2NkxUWEstaFU3VzY3Vmx2Y2wtUjZQTERzaUdkY21Pei1tTlk3QQ?oc=5",
+      "queries": [
+        "act-pendency"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-04"
+    },
+    {
+      "id": "false sc st case against husband in laws ground for divorce hp high court",
+      "headline": "False SC/ST case against husband, in-laws ground for divorce: HP High Court",
+      "subject": "scst",
+      "facet": "false-finding",
+      "outlet": null,
+      "published": "2026-12-04",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b12c711919b4929a8fb548e63d2c852&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2ffalse-scst-case-against-husband-in-laws-ground-for-divorce-hp-high-court%2far-AA2iQYbN&c=10830481964675245105&mkt=en-us",
+      "queries": [
+        "act-false"
+      ],
+      "indexes": [
+        "bing"
       ],
       "firstSeen": "2026-12-04"
     }
