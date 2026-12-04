@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-11-03T10:45:00.480Z",
+  "builtAt": "2026-12-04T04:08:23.560Z",
   "source": "Citation templates in the reference lists of English Wikipedia articles on caste atrocities, the SC/ST (Prevention of Atrocities) Act, and central school policy. Only citation metadata is read — outlet, headline, date, URL. No Wikipedia prose is used.",
   "method": "Each article's wikitext is fetched once and its cite-news, cite-web, cite-report, cite-magazine, cite-journal and cite-press-release templates are walked brace by brace, so a nested template inside a title does not truncate it. A citation is kept when its headline, or its headline read together with the article citing it, is on subject.",
   "refusal": "A citation here is evidence that an outlet published a headline on a date. It is not evidence that the headline was true, it is not a verified fact, and it is not a sample of coverage.",
@@ -11,25 +11,25 @@
     "That a case absent from this register did not happen. Most cases were never written up in an encyclopaedia, and the famous ones are famous partly because they were exceptional."
   ],
   "counts": {
-    "citations": 508,
-    "withUrl": 491,
-    "withOutlet": 484,
-    "withDate": 408,
+    "citations": 509,
+    "withUrl": 492,
+    "withOutlet": 485,
+    "withDate": 409,
     "articlesRead": 37,
     "articlesMissing": 15,
     "byMatch": {
-      "headline": 222,
+      "headline": 223,
       "bibliography": 286
     },
     "bySubject": {
-      "scst": 505,
+      "scst": 506,
       "pmshri": 3
     }
   },
   "byFacet": [
     {
       "key": "unclassified",
-      "n": 308
+      "n": 309
     },
     {
       "key": "use",
@@ -59,7 +59,7 @@
     },
     {
       "key": "The Indian Express",
-      "n": 37
+      "n": 38
     },
     {
       "key": "Hindustan Times",
@@ -297,7 +297,7 @@
     },
     {
       "key": "cite web",
-      "n": 182
+      "n": 183
     },
     {
       "key": "cite journal",
@@ -373,7 +373,7 @@
       "title": "Honor killing in India",
       "note": "Caste violence reported under another name",
       "ok": true,
-      "citations": 247,
+      "citations": 248,
       "kept": 1
     },
     {
@@ -611,8 +611,8 @@
       "title": "Adivasi",
       "note": "The Scheduled Tribes half of the statute, usually left out of the argument",
       "ok": true,
-      "citations": 67,
-      "kept": 9
+      "citations": 69,
+      "kept": 10
     },
     {
       "title": "Bonded labour in India",
@@ -625,7 +625,7 @@
       "title": "National Education Policy 2020",
       "note": "The policy PM SHRI demonstrates",
       "ok": true,
-      "citations": 94,
+      "citations": 101,
       "kept": 2
     },
     {
@@ -7691,6 +7691,20 @@
         "Adivasi"
       ],
       "template": "cite news",
+      "matchedOn": "headline"
+    },
+    {
+      "id": "https://indianexpress.com/article/explained/explained-politics/adivasi-vanvasi-why-bjp-uses-latter-term-for-tribes-8283536/lite/",
+      "headline": "Adivasi and Vanvasi: Why BJP uses the latter term for tribes, and the row around it",
+      "outlet": "The Indian Express",
+      "published": "2022-11-22",
+      "url": "https://indianexpress.com/article/explained/explained-politics/adivasi-vanvasi-why-bjp-uses-latter-term-for-tribes-8283536/lite/",
+      "subject": "scst",
+      "facet": "unclassified",
+      "articles": [
+        "Adivasi"
+      ],
+      "template": "cite web",
       "matchedOn": "headline"
     },
     {
