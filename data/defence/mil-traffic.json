@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-03T21:46:56.816Z",
+  "builtAt": "2026-12-04T11:14:14.445Z",
   "source": "adsb.lol and adsb.fi, two independent community ADS-B aggregators, each reading its /v2/mil endpoint. Both decide for themselves which ICAO addresses are military, from community-maintained lists that do not agree with each other.",
   "method": "Both feeds are read at each snapshot and combined by ICAO hex. How far they agree is recorded rather than averaged away. Positions are rounded to a tenth of a degree — about eleven kilometres — which is the resolution the claim 'there is military air activity over this region' can carry. Registrations are not kept, and no aircraft is counted against a named installation.",
   "refusal": "Absence from these feeds is not absence from the sky, and nothing here may be read as a count of what is flying. Military aircraft are not obliged to broadcast ADS-B and routinely do not.",
@@ -9,7 +9,7 @@
     "Anything about a specific airfield. At this sample size a count near any one place is small enough to be noise and precise enough to be believed, which is the worst combination a statistic can have.",
     "What an aircraft is. The type code comes from the feed and is only as good as the community database behind it; a blank or wrong type is common and is left blank rather than guessed."
   ],
-  "keptSnapshots": 325,
+  "keptSnapshots": 326,
   "keepLimit": 336,
   "snapshots": [
     {
@@ -297071,6 +297071,815 @@
         [
           150.8,
           -33.6
+        ]
+      ]
+    },
+    {
+      "at": "2026-12-04T11:14:14.416Z",
+      "perFeed": [
+        {
+          "id": "adsb.lol",
+          "ok": true,
+          "aircraft": 174,
+          "withPosition": 97
+        },
+        {
+          "id": "adsb.fi",
+          "ok": true,
+          "aircraft": 194,
+          "withPosition": 113
+        }
+      ],
+      "agreement": {
+        "both": 153,
+        "onlyFirst": 21,
+        "onlySecond": 41
+      },
+      "aircraft": 215,
+      "byRegion": [
+        {
+          "region": "Europe",
+          "n": 85
+        },
+        {
+          "region": "North America",
+          "n": 11
+        },
+        {
+          "region": "Africa",
+          "n": 5
+        },
+        {
+          "region": "South Asia",
+          "n": 4
+        },
+        {
+          "region": "South America",
+          "n": 3
+        },
+        {
+          "region": "East Asia",
+          "n": 3
+        },
+        {
+          "region": "West Asia and the Gulf",
+          "n": 2
+        },
+        {
+          "region": "Southeast Asia and Australasia",
+          "n": 1
+        }
+      ],
+      "byType": [
+        {
+          "type": "PC21",
+          "n": 11
+        },
+        {
+          "type": "C17",
+          "n": 10
+        },
+        {
+          "type": "C130",
+          "n": 8
+        },
+        {
+          "type": "A139",
+          "n": 8
+        },
+        {
+          "type": "C30J",
+          "n": 7
+        },
+        {
+          "type": "A400",
+          "n": 7
+        },
+        {
+          "type": "EC35",
+          "n": 7
+        },
+        {
+          "type": "C27J",
+          "n": 7
+        },
+        {
+          "type": "TWR",
+          "n": 7
+        },
+        {
+          "type": "C295",
+          "n": 6
+        },
+        {
+          "type": "M346",
+          "n": 6
+        },
+        {
+          "type": "A332",
+          "n": 5
+        },
+        {
+          "type": "BE20",
+          "n": 4
+        },
+        {
+          "type": "GLF5",
+          "n": 3
+        },
+        {
+          "type": "GLEX",
+          "n": 3
+        },
+        {
+          "type": "PC12",
+          "n": 3
+        },
+        {
+          "type": "B762",
+          "n": 3
+        },
+        {
+          "type": "P3",
+          "n": 3
+        },
+        {
+          "type": "M339",
+          "n": 3
+        },
+        {
+          "type": "EC45",
+          "n": 2
+        },
+        {
+          "type": "H60",
+          "n": 2
+        },
+        {
+          "type": "E390",
+          "n": 2
+        },
+        {
+          "type": "CL60",
+          "n": 2
+        },
+        {
+          "type": "EH10",
+          "n": 2
+        },
+        {
+          "type": "GLF6",
+          "n": 2
+        },
+        {
+          "type": "MF17",
+          "n": 2
+        },
+        {
+          "type": "A169",
+          "n": 2
+        },
+        {
+          "type": "A320",
+          "n": 2
+        },
+        {
+          "type": "A321",
+          "n": 2
+        },
+        {
+          "type": "K35R",
+          "n": 2
+        },
+        {
+          "type": "PC7",
+          "n": 2
+        },
+        {
+          "type": "P180",
+          "n": 2
+        },
+        {
+          "type": "C208",
+          "n": 2
+        },
+        {
+          "type": "D228",
+          "n": 2
+        },
+        {
+          "type": "B212",
+          "n": 1
+        },
+        {
+          "type": "C5M",
+          "n": 1
+        },
+        {
+          "type": "A119",
+          "n": 1
+        },
+        {
+          "type": "DHC6",
+          "n": 1
+        },
+        {
+          "type": "LJ35",
+          "n": 1
+        },
+        {
+          "type": "TEX2",
+          "n": 1
+        },
+        {
+          "type": "C560",
+          "n": 1
+        },
+        {
+          "type": "F900",
+          "n": 1
+        },
+        {
+          "type": "TBM9",
+          "n": 1
+        },
+        {
+          "type": "LJ45",
+          "n": 1
+        },
+        {
+          "type": "GL5T",
+          "n": 1
+        },
+        {
+          "type": "SB39",
+          "n": 1
+        },
+        {
+          "type": "ATLA",
+          "n": 1
+        },
+        {
+          "type": "FA6X",
+          "n": 1
+        },
+        {
+          "type": "GLF4",
+          "n": 1
+        },
+        {
+          "type": "EN48",
+          "n": 1
+        },
+        {
+          "type": "CN35",
+          "n": 1
+        },
+        {
+          "type": "B764",
+          "n": 1
+        },
+        {
+          "type": "H53S",
+          "n": 1
+        },
+        {
+          "type": "B190",
+          "n": 1
+        },
+        {
+          "type": "H47",
+          "n": 1
+        },
+        {
+          "type": "AT44",
+          "n": 1
+        },
+        {
+          "type": "AT45",
+          "n": 1
+        },
+        {
+          "type": "E737",
+          "n": 1
+        },
+        {
+          "type": "P8",
+          "n": 1
+        },
+        {
+          "type": "T154",
+          "n": 1
+        },
+        {
+          "type": "AT76",
+          "n": 1
+        },
+        {
+          "type": "NH90",
+          "n": 1
+        },
+        {
+          "type": "DH8C",
+          "n": 1
+        },
+        {
+          "type": "DH8A",
+          "n": 1
+        },
+        {
+          "type": "M345",
+          "n": 1
+        },
+        {
+          "type": "C212",
+          "n": 1
+        },
+        {
+          "type": "G120",
+          "n": 1
+        },
+        {
+          "type": "TUCA",
+          "n": 1
+        },
+        {
+          "type": "PC24",
+          "n": 1
+        },
+        {
+          "type": "BTB2",
+          "n": 1
+        },
+        {
+          "type": "UH1",
+          "n": 1
+        },
+        {
+          "type": "AN2",
+          "n": 1
+        },
+        {
+          "type": "AS55",
+          "n": 1
+        }
+      ],
+      "points": [
+        [
+          -157.9,
+          21.3
+        ],
+        [
+          -110.9,
+          32.1
+        ],
+        [
+          -98,
+          38.9
+        ],
+        [
+          -88.7,
+          36.6
+        ],
+        [
+          -80.5,
+          26.4
+        ],
+        [
+          -79,
+          35.6
+        ],
+        [
+          -75.4,
+          39.7
+        ],
+        [
+          -69.1,
+          41.8
+        ],
+        [
+          -67.5,
+          45.5
+        ],
+        [
+          -45.5,
+          -23
+        ],
+        [
+          -17.4,
+          14.5
+        ],
+        [
+          -16.1,
+          27.6
+        ],
+        [
+          -13,
+          29.8
+        ],
+        [
+          -10.9,
+          31.3
+        ],
+        [
+          -9,
+          38.7
+        ],
+        [
+          -8.6,
+          40.9
+        ],
+        [
+          -7.9,
+          38.1
+        ],
+        [
+          -7.7,
+          37.9
+        ],
+        [
+          -7.6,
+          40.3
+        ],
+        [
+          -7.1,
+          53.2
+        ],
+        [
+          -6.8,
+          53.3
+        ],
+        [
+          -6.4,
+          53.4
+        ],
+        [
+          -5.8,
+          55.5
+        ],
+        [
+          -4.9,
+          55.5
+        ],
+        [
+          -4.3,
+          53.1
+        ],
+        [
+          -3.8,
+          51.7
+        ],
+        [
+          -3.7,
+          39.9
+        ],
+        [
+          -3.7,
+          40.3
+        ],
+        [
+          -3.5,
+          40.5
+        ],
+        [
+          -3.3,
+          40
+        ],
+        [
+          -2.6,
+          53.6
+        ],
+        [
+          -2.5,
+          55.8
+        ],
+        [
+          -2.2,
+          60.4
+        ],
+        [
+          -2.1,
+          35.9
+        ],
+        [
+          -2,
+          58.1
+        ],
+        [
+          -1.7,
+          42.1
+        ],
+        [
+          -0.7,
+          46
+        ],
+        [
+          -0.7,
+          42.5
+        ],
+        [
+          -0.7,
+          46.3
+        ],
+        [
+          -0.7,
+          46.3
+        ],
+        [
+          -0.6,
+          42.8
+        ],
+        [
+          -0.5,
+          43.1
+        ],
+        [
+          -0.4,
+          43.4
+        ],
+        [
+          -0.3,
+          43.7
+        ],
+        [
+          -0.2,
+          58
+        ],
+        [
+          0,
+          39.9
+        ],
+        [
+          0.3,
+          45.4
+        ],
+        [
+          0.3,
+          45.4
+        ],
+        [
+          0.7,
+          45.9
+        ],
+        [
+          2,
+          47.4
+        ],
+        [
+          4.3,
+          45.7
+        ],
+        [
+          4.5,
+          50.9
+        ],
+        [
+          5.2,
+          59.1
+        ],
+        [
+          5.4,
+          51.4
+        ],
+        [
+          6.3,
+          50.9
+        ],
+        [
+          7.3,
+          49.4
+        ],
+        [
+          7.9,
+          40.4
+        ],
+        [
+          7.9,
+          49.5
+        ],
+        [
+          7.9,
+          49.5
+        ],
+        [
+          8.2,
+          43.2
+        ],
+        [
+          8.8,
+          50.1
+        ],
+        [
+          9.2,
+          56.2
+        ],
+        [
+          9.4,
+          51.5
+        ],
+        [
+          9.6,
+          49
+        ],
+        [
+          9.8,
+          45.4
+        ],
+        [
+          10.2,
+          57.1
+        ],
+        [
+          10.4,
+          42.9
+        ],
+        [
+          11.2,
+          45
+        ],
+        [
+          11.7,
+          43.6
+        ],
+        [
+          12.4,
+          41.9
+        ],
+        [
+          12.6,
+          43
+        ],
+        [
+          13.4,
+          49.6
+        ],
+        [
+          13.7,
+          47.4
+        ],
+        [
+          13.8,
+          44.2
+        ],
+        [
+          14.4,
+          41
+        ],
+        [
+          16.3,
+          58.7
+        ],
+        [
+          16.5,
+          45.5
+        ],
+        [
+          17.5,
+          49.3
+        ],
+        [
+          17.7,
+          41
+        ],
+        [
+          17.9,
+          40.7
+        ],
+        [
+          19.2,
+          53.8
+        ],
+        [
+          19.4,
+          59.6
+        ],
+        [
+          19.7,
+          51.4
+        ],
+        [
+          20.4,
+          51.2
+        ],
+        [
+          23.9,
+          38.8
+        ],
+        [
+          25.3,
+          45.2
+        ],
+        [
+          26,
+          63.3
+        ],
+        [
+          33.2,
+          35.3
+        ],
+        [
+          36.6,
+          -1.5
+        ],
+        [
+          50.5,
+          25.9
+        ],
+        [
+          57.7,
+          26.5
+        ],
+        [
+          76.8,
+          8.6
+        ],
+        [
+          78.1,
+          16.2
+        ],
+        [
+          107.7,
+          -7.5
+        ],
+        [
+          126.8,
+          37
+        ],
+        [
+          128,
+          26.4
+        ],
+        [
+          138,
+          35.7
+        ],
+        [
+          -76.7,
+          38.9
+        ],
+        [
+          -70.9,
+          19.2
+        ],
+        [
+          -64.4,
+          -31.8
+        ],
+        [
+          -64.2,
+          -31.7
+        ],
+        [
+          -8.2,
+          35.5
+        ],
+        [
+          -1.7,
+          51.1
+        ],
+        [
+          6.6,
+          50.5
+        ],
+        [
+          8.5,
+          43.7
+        ],
+        [
+          10.5,
+          42.7
+        ],
+        [
+          11.3,
+          43.8
+        ],
+        [
+          12.7,
+          41.5
+        ],
+        [
+          14.5,
+          50.1
+        ],
+        [
+          20.1,
+          50.9
+        ],
+        [
+          27.4,
+          63.7
+        ],
+        [
+          27.7,
+          37.9
+        ],
+        [
+          79.9,
+          27.6
+        ],
+        [
+          80,
+          13.2
         ]
       ]
     }
