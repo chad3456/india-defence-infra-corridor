@@ -1,13 +1,14 @@
 {
-  "id": "run-1796372053399",
-  "startedAt": "2026-12-04T07:58:51.955Z",
-  "finishedAt": "2026-12-04T08:14:13.399Z",
+  "id": "run-1796418146806",
+  "startedAt": "2026-12-04T20:55:39.535Z",
+  "finishedAt": "2026-12-04T21:02:26.806Z",
   "status": "partial",
   "connectorsRun": 9,
   "connectorsFailed": 0,
-  "seriesUpdated": 206,
+  "seriesUpdated": 726,
   "messages": [
-    "worldbank: stopped after 168 of 690 indicators — run budget spent; the rest keep their stored values",
+    "worldbank: SL.EMP.OWAC.FE.ZS: no Indian observations",
+    "worldbank: SL.EMP.OWAC.MA.ZS: no Indian observations",
     "satp: terror: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-jammukashmir -> HTTP 403",
     "satp: terror: no candidate URL yielded a full table; keeping previous data",
     "ingest: Business Standard (Economy): HTTP 403",
@@ -28,7 +29,7 @@
     "ingest: FORCE Magazine: HTTP 404",
     "ingest: Defence Aviation Post: HTTP 502",
     "ingest: Daily Excelsior: HTTP 403",
-    "ingest funnel: 1748 items -> 582 candidates -> 62 events (lost: 264 no sector, 159 not an action, 97 no place)",
+    "ingest funnel: 1773 items -> 587 candidates -> 64 events (lost: 265 no sector, 173 not an action, 85 no place)",
     "x: X_BEARER_TOKEN not set — reading X is paid per post since February 2026, so this connector is inactive. Official announcements still arrive via the PIB, PMO and ministry feeds at no cost."
   ]
 }
