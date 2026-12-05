@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-04T23:34:29.419Z",
+  "builtAt": "2026-12-05T08:31:02.163Z",
   "source": "Google News and Bing News keyless RSS, queried separately per tier, three seconds apart, merged across runs. Each item carries the outlet the index names as its source.",
   "method": "Queries are asked separately rather than as one broad search, so the rarest tier — a court finding a complaint false — is reached instead of being buried under the commonest. Every item is classified from its own headline, not from the query that returned it, and an item whose headline is not on subject is dropped and counted.",
   "refusal": "An item here is evidence that an outlet published a headline on a date. It is not a verified fact and it is not a sample of coverage. No rate of any kind is computed from these.",
@@ -10,29 +10,29 @@
     "That a headline is accurate. The register records that it was published, by whom, and when. The link is there so a reader goes and reads it."
   ],
   "counts": {
-    "items": 1542,
-    "addedThisRun": 7,
-    "carriedFromEarlierRuns": 1535,
-    "withOutlet": 1419,
+    "items": 1552,
+    "addedThisRun": 10,
+    "carriedFromEarlierRuns": 1542,
+    "withOutlet": 1429,
     "bySubject": {
-      "scst": 1052,
-      "pmshri": 490
+      "scst": 1060,
+      "pmshri": 492
     },
     "queriesAsked": 20,
-    "offSubjectDropped": 302
+    "offSubjectDropped": 300
   },
   "byFacet": [
     {
       "key": "unclassified",
-      "n": 764
+      "n": 766
     },
     {
       "key": "use",
-      "n": 539
+      "n": 542
     },
     {
       "key": "acquittal",
-      "n": 84
+      "n": 88
     },
     {
       "key": "dispute",
@@ -44,13 +44,13 @@
     },
     {
       "key": "false-finding",
-      "n": 14
+      "n": 15
     }
   ],
   "byOutlet": [
     {
       "key": "Lawtext",
-      "n": 123
+      "n": 130
     },
     {
       "key": "The Times of India",
@@ -307,15 +307,15 @@
       "expect": "use",
       "google": 100,
       "bing": 2,
-      "kept": 1,
-      "offSubject": 15
+      "kept": 3,
+      "offSubject": 14
     },
     {
       "id": "act-convicted",
       "label": "Convictions",
       "subject": "scst",
       "expect": "use",
-      "google": 98,
+      "google": 100,
       "bing": 0,
       "kept": 2,
       "offSubject": 41
@@ -345,7 +345,7 @@
       "label": "Pendency and special courts",
       "subject": "scst",
       "expect": "use",
-      "google": 60,
+      "google": 59,
       "bing": 0,
       "kept": 0,
       "offSubject": 20
@@ -355,10 +355,10 @@
       "label": "Acquittals",
       "subject": "scst",
       "expect": "acquittal",
-      "google": 94,
+      "google": 100,
       "bing": 3,
       "kept": 3,
-      "offSubject": 40
+      "offSubject": 42
     },
     {
       "id": "act-hostile",
@@ -378,7 +378,7 @@
       "google": 50,
       "bing": 0,
       "kept": 0,
-      "offSubject": 11
+      "offSubject": 10
     },
     {
       "id": "act-dilution",
@@ -405,10 +405,10 @@
       "label": "Fabricated complaints",
       "subject": "scst",
       "expect": "false-finding",
-      "google": 30,
+      "google": 25,
       "bing": 0,
       "kept": 0,
-      "offSubject": 19
+      "offSubject": 18
     },
     {
       "id": "shri-general",
@@ -416,29 +416,29 @@
       "subject": "pmshri",
       "expect": "use",
       "google": 100,
-      "bing": 9,
-      "kept": 0,
-      "offSubject": 8
+      "bing": 7,
+      "kept": 2,
+      "offSubject": 6
     },
     {
       "id": "shri-sanctioned",
       "label": "Schools sanctioned",
       "subject": "pmshri",
       "expect": "use",
-      "google": 39,
+      "google": 40,
       "bing": 1,
       "kept": 0,
-      "offSubject": 7
+      "offSubject": 6
     },
     {
       "id": "shri-funds",
       "label": "Funds released",
       "subject": "pmshri",
       "expect": "use",
-      "google": 59,
-      "bing": 0,
+      "google": 60,
+      "bing": 1,
       "kept": 0,
-      "offSubject": 19
+      "offSubject": 20
     },
     {
       "id": "shri-upgrade",
@@ -465,10 +465,10 @@
       "label": "Funds withheld",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 21,
-      "bing": 1,
+      "google": 22,
+      "bing": 2,
       "kept": 0,
-      "offSubject": 9
+      "offSubject": 11
     },
     {
       "id": "shri-nep",
@@ -477,7 +477,7 @@
       "expect": "dispute",
       "google": 53,
       "bing": 2,
-      "kept": 1,
+      "kept": 0,
       "offSubject": 8
     },
     {
@@ -488,7 +488,7 @@
       "google": 46,
       "bing": 0,
       "kept": 0,
-      "offSubject": 32
+      "offSubject": 31
     }
   ],
   "items": [
@@ -25730,6 +25730,172 @@
         "google"
       ],
       "firstSeen": "2026-12-04"
+    },
+    {
+      "id": "bombay high court quashes fir against accused in sc st act case due to lack of public view",
+      "headline": "Bombay High Court Quashes FIR Against Accused in SC/ST Act Case Due to Lack of Public View Element. Caste-Based Insult Allegation Fails as Incident Occurred Inside Police Station, Not in Public View Under Section 3(1)(x) of SC & ST (Prevention of Atroci",
+      "subject": "scst",
+      "facet": "use",
+      "outlet": "Lawtext",
+      "published": "2026-12-04",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8tYWp3YkxSZ1FGMnFiTGlYWkhtNzZ0RVFwVGdrMjR5MTBES19ZOERDd2xWUlFhcTBXRHpBbERvSGVEYzVSZjJ4LVcxenlwd0pHUzdQa0g5dGcwY0NIQ2JDdld3ZDBNNWJN?oc=5",
+      "queries": [
+        "act-registered"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "high court of judicature at bombay grants anticipatory bail to accused in sc st act case d",
+      "headline": "High Court of Judicature at Bombay Grants Anticipatory Bail to Accused in SC/ST Act Case Due to Prima Facie False and Motivated Allegations. Bar Under Section 18 of Scheduled Castes and Scheduled Tribes (Prevention of Atrocities) Act, 1989, Does Not Pr",
+      "subject": "scst",
+      "facet": "false-finding",
+      "outlet": "Lawtext",
+      "published": "2026-12-04",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1IN084VTRyaVg1Nkdaakd3WGl3UklPdnZheWF4S3FjWGZQc3JFbTkwalNUYW9nWnRqRm5ScDlVUExYcXZfN1F0X3lkZ2RuXzc1LVFGUWwyOHdqTno3SEJoVC0tT1ZiZw?oc=5",
+      "queries": [
+        "act-registered"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "bombay high court allows pre arrest bail to appellant in sc st act case prima facie case n",
+      "headline": "Bombay High Court Allows Pre-Arrest Bail to Appellant in SC/ST Act Case — Prima Facie Case Not Made Out. Allegations of Casteist Abuses and Cheating Found Vague and Civil in Nature Under Sections 3(1)(f)(r)(s) of SC/ST Act and Sections 406, 420, 506 I",
+      "subject": "scst",
+      "facet": "use",
+      "outlet": "Lawtext",
+      "published": "2026-12-04",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5GUkVlRG5OVnpjZi1lVU9aRG93cjlUN0JNMlFHZENXd0FZdDFBTWMzNjlBTVRfUWgwZHRIalh6a1V0VmFpb1F0TXZVemo4RDNQOWVKTVVlTU1FT2hqSE1BbVE2ckxVUQ?oc=5",
+      "queries": [
+        "act-registered"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "high court of karnataka acquits accused in murder and sc st atrocity case due to lack of c",
+      "headline": "High Court of Karnataka Acquits Accused in Murder and SC/ST Atrocity Case Due to Lack of Credible Evidence. Conviction under Section 302 IPC and Sections 3(1)(x) and 3(2)(v) of SC/ST (Prevention of Atrocities) Act, 1989 set aside as prosecution failed to p",
+      "subject": "scst",
+      "facet": "acquittal",
+      "outlet": "Lawtext",
+      "published": "2026-12-02",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ZSS12aUpJbzU0d3VRNnlsRzhCam9tZWo1NjhzUDV5LVdlaElHak5Ma2EzVTVKNEpvSmJUcUJReC1TUjZwZlFoem9kUkx5dW5oYXpjaHpzYW5qX1JobmNqMjlQQjZQQQ?oc=5",
+      "queries": [
+        "act-convicted",
+        "act-acquittal",
+        "act-hostile"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "can caste based remarks be charged under sc st act no says delhi high court",
+      "headline": "Can Caste-Based Remarks Be Charged Under SC/ST Act? No, Says Delhi High Court",
+      "subject": "scst",
+      "facet": "unclassified",
+      "outlet": "The Law Observer",
+      "published": "2026-07-21",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPOVdJbEhyS0lmQ01BYmltM0RoaVNxcW5mU1JKNkdYbE9rREpUUGc3MWk1T3VFNE1teWc1WGVrTEtYMkFDc0I1cFBwbEs5VDFZNko1X05TbVppZXhpdmx0RlpUTVZ2UUttUTUzQ2FEb1djbDNUYUViQzFwa0pjUEt3SmkxOEVFRWpjQ1FoajZmbENKeURlaHpjM0tNSjNaWnpqWThrOHpkNU9YemNiVnJ6ajlBdFBPVHE2MFNLa21QWQ?oc=5",
+      "queries": [
+        "act-convicted",
+        "act-acquittal"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "bombay high court dismisses revision against acquittal in sc st atrocity case alleged cast",
+      "headline": "Bombay High Court Dismisses Revision Against Acquittal in SC/ST Atrocity Case — Alleged Caste-Based Insult Not Proven Beyond Reasonable Doubt. Court upholds acquittal as evidence failed to establish that the accused insulted the complainant with inten",
+      "subject": "scst",
+      "facet": "acquittal",
+      "outlet": "Lawtext",
+      "published": "2026-12-04",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBRZjRKTC16Z1EtZGFvcmFYSWF2OUZaeUZiREZsa3ppMXAzOTVnMU9JaDlDZXVfNzNaLXFwNmdPUTY4WjE2RkVVWmUwck5TcEtmME5ZZVZnd1V2Z2RoYmYxeVNqYVdxVFV3?oc=5",
+      "queries": [
+        "act-acquittal"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "high court of gujarat dismisses state appeal against acquittal in atrocity case due to lac",
+      "headline": "High Court of Gujarat Dismisses State Appeal Against Acquittal in Atrocity Case Due to Lack of Public View. Caste-Based Insult Allegation Fails as Incident Occurred in Agricultural Field, Not in Public View Under Section 3(1)(x) of SC & ST (Prevention of Atrocit",
+      "subject": "scst",
+      "facet": "acquittal",
+      "outlet": "Lawtext",
+      "published": "2026-12-01",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFByeU5ERjVuYVF3WldaYmtEd0dTZGJLTTRNYUYtYk1BVjhiSG1kTWJpYnVNVW93VkYyME1hVFF0LWdBUmVUN2d2X2lHWFpONm01b0k3Szc5d2FEZHl0UHMyd0hBRTQ0UQ?oc=5",
+      "queries": [
+        "act-acquittal"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "bombay high court dismisses state appeal against acquittal in rape and atrocities case inc",
+      "headline": "Bombay High Court Dismisses State Appeal Against Acquittal in Rape and Atrocities Case — Inconsistent Testimony and Lack of Corroboration Lead to Upholding of Acquittal. The court found that the prosecution failed to prove the charges under Sections 376",
+      "subject": "scst",
+      "facet": "acquittal",
+      "outlet": "Lawtext",
+      "published": "2026-12-01",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE53S3MyZ1BYcWprMHZtZUdiak1VclVsQjNDQlRZMGJQbjFkUXE1RnAzbDNxc3NfZjRDLXJtcDVpU1U3MlJ6b0VOcmtiRWdlZFN6N3hBcTRTYlFIa0xyc09WaDgzdGFTUQ?oc=5",
+      "queries": [
+        "act-acquittal"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "kerala may lose over rs 2 000 crore if it exits pm shri scheme minister samsudheen",
+      "headline": "Kerala may lose over Rs 2,000 crore if it exits PM SHRI scheme: Minister Samsudheen",
+      "subject": "pmshri",
+      "facet": "use",
+      "outlet": "Metro Vaartha",
+      "published": "2026-06-29",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQOG5QU2NCbjNjakJnZHQ2cGlDYjBrRmp2NjFQclNlMTdUOTlrT1NmaDdoY2Y4MUpPZGM1Yjhhbk5qeFRsUXV6UjZHUk9RcEdfdVVQMzhzM08xaVBGbmV4Y3RsYUEtU0thSTRrenNDZUppdHVReHE3XzVKYzhsZ3pQaTkxaV95NjlkaUU5M1hfa3NwU3Yyd0dMcDctQTdydTF3OTFJWGtBTjQ0ZkNzNWtLbElOTkNfUjY4UkxQcUppWTZBZ0Vq0gHSAUFVX3lxTE5xUHhMR2ZVLXRvMDNNM1lhdEZOS0N2ZlVqc2I2c1Rxb3pleWx1Q0RkRHdfMHVEanpJeXpLUXJudXdJLXpFaFprOEhUMWR4cVU0Vm9NS1RrTkF0clFoQzJQQ1FfVk5qYUo4Rm9MREw1ZklvSVQwMVlaVXBEOW9xVmhuYmNuRHFsSDNndjl4LXRDYU9JaWdpUmloZW04Qmh3T1B1eVFnMWVHVFc0T1g3TGFyZkEwVzJFZno3bDhxMnZHYXNIejhQZFI2Yl9mcnNsbl9NUQ?oc=5",
+      "queries": [
+        "shri-general"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "kerala pm shri scheme why the new government decided to continue and what it means for sch",
+      "headline": "Kerala PM SHRI Scheme: Why the New Government Decided to Continue, and What It Means for Schools in 2026",
+      "subject": "pmshri",
+      "facet": "unclassified",
+      "outlet": "Modern Adhyapak",
+      "published": "2026-07-31",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE11bkxxZFZ2MHd0YUFfd3YyaURwS0t5Tmd2TUhMSFhHYk5wTkdib3U0eWtNS0MzVTFSYXVoVTQwWHN4VnVxYktJUHh1cWQwY0hnay11X2R0TjlEMUNaelE?oc=5",
+      "queries": [
+        "shri-general",
+        "shri-sanctioned",
+        "shri-upgrade",
+        "shri-criticism"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-05"
     }
   ]
 }
