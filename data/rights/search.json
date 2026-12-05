@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-05T08:31:02.163Z",
+  "builtAt": "2026-12-05T17:33:10.648Z",
   "source": "Google News and Bing News keyless RSS, queried separately per tier, three seconds apart, merged across runs. Each item carries the outlet the index names as its source.",
   "method": "Queries are asked separately rather than as one broad search, so the rarest tier — a court finding a complaint false — is reached instead of being buried under the commonest. Every item is classified from its own headline, not from the query that returned it, and an item whose headline is not on subject is dropped and counted.",
   "refusal": "An item here is evidence that an outlet published a headline on a date. It is not a verified fact and it is not a sample of coverage. No rate of any kind is computed from these.",
@@ -10,33 +10,33 @@
     "That a headline is accurate. The register records that it was published, by whom, and when. The link is there so a reader goes and reads it."
   ],
   "counts": {
-    "items": 1552,
+    "items": 1562,
     "addedThisRun": 10,
-    "carriedFromEarlierRuns": 1542,
-    "withOutlet": 1429,
+    "carriedFromEarlierRuns": 1552,
+    "withOutlet": 1439,
     "bySubject": {
-      "scst": 1060,
-      "pmshri": 492
+      "scst": 1066,
+      "pmshri": 496
     },
     "queriesAsked": 20,
-    "offSubjectDropped": 300
+    "offSubjectDropped": 307
   },
   "byFacet": [
     {
       "key": "unclassified",
-      "n": 766
+      "n": 768
     },
     {
       "key": "use",
-      "n": 542
+      "n": 546
     },
     {
       "key": "acquittal",
-      "n": 88
+      "n": 91
     },
     {
       "key": "dispute",
-      "n": 74
+      "n": 75
     },
     {
       "key": "allegation",
@@ -50,7 +50,7 @@
   "byOutlet": [
     {
       "key": "Lawtext",
-      "n": 130
+      "n": 135
     },
     {
       "key": "The Times of India",
@@ -157,6 +157,10 @@
       "n": 12
     },
     {
+      "key": "Mathrubhumi English",
+      "n": 12
+    },
+    {
       "key": "Wansom AI",
       "n": 11
     },
@@ -185,11 +189,11 @@
       "n": 9
     },
     {
-      "key": "EdexLive",
+      "key": "The Statesman",
       "n": 9
     },
     {
-      "key": "Mathrubhumi English",
+      "key": "EdexLive",
       "n": 9
     },
     {
@@ -198,10 +202,6 @@
     },
     {
       "key": "Citizens for Justice and Peace | CJP",
-      "n": 8
-    },
-    {
-      "key": "The Statesman",
       "n": 8
     },
     {
@@ -307,7 +307,7 @@
       "expect": "use",
       "google": 100,
       "bing": 2,
-      "kept": 3,
+      "kept": 2,
       "offSubject": 14
     },
     {
@@ -317,7 +317,7 @@
       "expect": "use",
       "google": 100,
       "bing": 0,
-      "kept": 2,
+      "kept": 0,
       "offSubject": 41
     },
     {
@@ -325,10 +325,10 @@
       "label": "Atrocities reported",
       "subject": "scst",
       "expect": "use",
-      "google": 52,
+      "google": 53,
       "bing": 4,
       "kept": 0,
-      "offSubject": 8
+      "offSubject": 9
     },
     {
       "id": "act-compensation",
@@ -337,7 +337,7 @@
       "expect": "use",
       "google": 46,
       "bing": 0,
-      "kept": 0,
+      "kept": 1,
       "offSubject": 13
     },
     {
@@ -345,10 +345,10 @@
       "label": "Pendency and special courts",
       "subject": "scst",
       "expect": "use",
-      "google": 59,
+      "google": 57,
       "bing": 0,
       "kept": 0,
-      "offSubject": 20
+      "offSubject": 19
     },
     {
       "id": "act-acquittal",
@@ -356,9 +356,9 @@
       "subject": "scst",
       "expect": "acquittal",
       "google": 100,
-      "bing": 3,
+      "bing": 4,
       "kept": 3,
-      "offSubject": 42
+      "offSubject": 44
     },
     {
       "id": "act-hostile",
@@ -368,7 +368,7 @@
       "google": 24,
       "bing": 0,
       "kept": 0,
-      "offSubject": 8
+      "offSubject": 9
     },
     {
       "id": "act-misuse-claim",
@@ -378,7 +378,7 @@
       "google": 50,
       "bing": 0,
       "kept": 0,
-      "offSubject": 10
+      "offSubject": 11
     },
     {
       "id": "act-dilution",
@@ -408,7 +408,7 @@
       "google": 25,
       "bing": 0,
       "kept": 0,
-      "offSubject": 18
+      "offSubject": 17
     },
     {
       "id": "shri-general",
@@ -417,7 +417,7 @@
       "expect": "use",
       "google": 100,
       "bing": 7,
-      "kept": 2,
+      "kept": 4,
       "offSubject": 6
     },
     {
@@ -428,7 +428,7 @@
       "google": 40,
       "bing": 1,
       "kept": 0,
-      "offSubject": 6
+      "offSubject": 7
     },
     {
       "id": "shri-funds",
@@ -445,17 +445,17 @@
       "label": "Upgrades and facilities",
       "subject": "pmshri",
       "expect": "use",
-      "google": 51,
+      "google": 54,
       "bing": 2,
       "kept": 0,
-      "offSubject": 12
+      "offSubject": 14
     },
     {
       "id": "shri-mou",
       "label": "States and the memorandum",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 44,
+      "google": 46,
       "bing": 1,
       "kept": 0,
       "offSubject": 4
@@ -466,29 +466,29 @@
       "subject": "pmshri",
       "expect": "dispute",
       "google": 22,
-      "bing": 2,
+      "bing": 1,
       "kept": 0,
-      "offSubject": 11
+      "offSubject": 10
     },
     {
       "id": "shri-nep",
       "label": "The policy behind it",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 53,
+      "google": 55,
       "bing": 2,
       "kept": 0,
-      "offSubject": 8
+      "offSubject": 9
     },
     {
       "id": "shri-criticism",
       "label": "Criticism of the scheme",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 46,
-      "bing": 0,
+      "google": 47,
+      "bing": 1,
       "kept": 0,
-      "offSubject": 31
+      "offSubject": 32
     }
   ],
   "items": [
@@ -22663,7 +22663,8 @@
       "published": "2026-07-31",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORUFsb05DLUNsOGZvaXFON1FXakEzaHRRS3NHaDZOd3R6RWtRaUVMdi1kaDdRSkJKcTJDNHZiRVp2ME9HOWFXSjdlbnJiRXp5NEZNS1dMQmZNbWVLVzN2MmRyeVVncjl1d1NqaVRNaGcybWxCajhLb0I5bi1oTVFCZ3JRLXdXTU91TXM2enpoTVNaX1lj0gGaAUFVX3lxTE0xNUdXN0RtVUZOZFdGcWo3SmZfYmNWZGxUeW9FckZBWm1HbEF6NTdUN2k4bnNyclpiRmFpRGNjOXpsb0xBRFptamJYaWs4ZG52OGVkaWZoZUNqLTZ4RkVmZGtVam9TM0g1MDZXakFUMHU4OF9KMVlicE5hR2NocEdiUkNtUFQwdlVYNC1aOTVuUzRPQm1GX19KZWc?oc=5",
       "queries": [
-        "shri-nep"
+        "shri-nep",
+        "shri-general"
       ],
       "indexes": [
         "google"
@@ -24592,7 +24593,8 @@
       "published": "2026-07-31",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOcE0xUUc4djMtdmZ0VXVxaW11eEgtd29mMmtmV0kza2JxR3ZpaVVPb28zM09tUzU4ZDFOTnJaYWpFOXhXMUgtdHBQS01KNkZ4U1VCYUVrVmk1VFpLZnN1Snctc0lYMFJScFpnVml2VWxZM1ZNZnB5T1JEbEhQRjZTZVJWTVVSLU42aWNTc29CMkI0cHRsVFlsVENOdUVibWRKdk5DQkNzeEtUcDNQVWl2WmF4c1ZLS0QtXzZmM2xkSFlzbVZnc3ltV2NHV3UyR25N0gHWAUFVX3lxTE1LT0hlUGdUNEhNZGV5UzhxblZ0dk5IeWxQMkRMWEIxQjhvM25iQ3RCYzB4WkVDYVJGQU8xWU1WeDIydVFOcUhFZHAtOUNwdzRzRTJFNGRPM0F0TGhBbFRZTVNDdFlITGZjdWU3dW5RSEczZ205YlRGck5pckRWTnJZNXJkcWtYbGhuVDBuRS1XcmJqeWs0ZzhTR08xM0VqMzIzZnpObTV2Z3BiWm9RZGgxcy1ob3d2SjhGRm5pZTRULXpMX1luczRGX01VQXV2eXdKYlV5S2c?oc=5",
       "queries": [
-        "shri-sanctioned"
+        "shri-sanctioned",
+        "shri-general"
       ],
       "indexes": [
         "google"
@@ -25891,6 +25893,166 @@
         "shri-sanctioned",
         "shri-upgrade",
         "shri-criticism"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "bombay high court grants anticipatory bail to accused in sc st act case no prima facie cas",
+      "headline": "Bombay High Court Grants Anticipatory Bail to Accused in SC/ST Act Case - No Prima Facie Case of Abetment to Suicide. Court Held That Mere Registration of FIR Under Atrocities Act Does Not Attract Bar Under Section 18 if Essential Ingredients Are Missing.",
+      "subject": "scst",
+      "facet": "use",
+      "outlet": "Lawtext",
+      "published": "2026-12-04",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE4zc1lGd28wYzdBbWk0RGYxTTVET0dic3lkR01leTNWWFVXNThHYTZWQ0JYQ0ZNLW13UC1sNGc1RFJwdmhjc2FBSUEyTmtnZXFHQUJnN0lCVDNpemJZZFV3STk2ZldQaDJx?oc=5",
+      "queries": [
+        "act-registered"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "bombay high court quashes criminal proceedings against accused in sc st act case due to la",
+      "headline": "Bombay High Court Quashes Criminal Proceedings Against Accused in SC/ST Act Case Due to Lack of Intent and Absence of Public View. Alleged Caste-Based Insults in Private Field Not Attracting Section 3(1)(x) of SC & ST (Prevention of Atrocities) Act, 198",
+      "subject": "scst",
+      "facet": "use",
+      "outlet": "Lawtext",
+      "published": "2026-12-02",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBJVnQ0NDFQRDM3S1lKY3NyUU1RbzdrNG9fSWRGZTFDMXdaek85Z0hQREFybl82bHJHcHNZcWRBMzBra2VCd0ZWdmFMVUNSVjhtUERoTk15OEZiWmpiWGtnS0V5UHpiQQ?oc=5",
+      "queries": [
+        "act-registered"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "sc st prevention of atrocities act 1989 recent reform proposals for strengthening protecti",
+      "headline": "SC/ST (Prevention of Atrocities) Act, 1989: Recent Reform Proposals for Strengthening Protection, Relief and Rehabilitation",
+      "subject": "scst",
+      "facet": "use",
+      "outlet": "Sanskriti IAS",
+      "published": "2026-08-13",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOQVJXcDNPUGk3d3d2eXo4eDA5TGhOUjlfUVItU3JaMFdfbjNCanZjZi11bXdQd1ExNWdFclg2LVpJZlRLbFNpeUFaTEFPcW1FUEsxcmI5RkNWX1N1bDJ0M3lpbTl6WmhOMzFiNXg3bkJvY2tIdlBza2hpeGdzSTVCM0FucWpPdHQ5RGllMzNkcUtITzZEWV9QRTBjWmV1VDdOdjZVeW4ybVduTnhmN09SRDQyczZvYWtJQl9FaWRsTDEzNS13OFJ5ZXFQSGxlQUd3ZFRmYVdLTDRsUFNlWFE?oc=5",
+      "queries": [
+        "act-compensation"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "supreme court acquits accused in ipc and sc st act case due to lack of evidence the prosec",
+      "headline": "Supreme Court Acquits Accused in IPC and SC/ST Act Case Due to Lack of Evidence. The prosecution failed to establish the identity and involvement of the appellant in the alleged crime under Sections 376(2)(g), 452, and 323 of the Indian Penal Code, 1860.",
+      "subject": "scst",
+      "facet": "acquittal",
+      "outlet": "Lawtext",
+      "published": "2026-12-01",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE42eVEtSFdfQUxya1QyOUxwdEFhVWF2Z2ZyeTFyeGFjTW9FdTZ2eVRIMW96Y3RGd3NpRXRlMzRUenplVnByTkZCWGhmazFlei1WbkJ6emJCdU02NUpXLV8yaVBoNl9BNVhf?oc=5",
+      "queries": [
+        "act-acquittal"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "gujarat high court dismisses state appeal against acquittal in atrocity case alleged caste",
+      "headline": "Gujarat High Court Dismisses State Appeal Against Acquittal in Atrocity Case — Alleged Caste-Based Insult Not Proven Beyond Reasonable Doubt. Incident of throwing firecrackers on terrace during Diwali did not constitute an offence under Section 3(1)(x) of",
+      "subject": "scst",
+      "facet": "acquittal",
+      "outlet": "Lawtext",
+      "published": "2026-12-04",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1fWW9TaDN1MjhiZDMyaWlDbmViNFZNblA5WHBkczlINk9NY0xUSDk4YnVIanNySEZyNjJ5S0NvNWM3WnU0ZDV6ZWVqOUphSHdQMHVESVBHUndvNlgtOTF3ZzR3WmVJdw?oc=5",
+      "queries": [
+        "act-acquittal"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "gujarat high court dismisses state appeal against acquittal in atrocity case caste based i",
+      "headline": "Gujarat High Court Dismisses State Appeal Against Acquittal in Atrocity Case — Caste-Based Insult Not Proven Beyond Reasonable Doubt. Alleged Offence Under Section 3(1)(10) of SC/ST Act Fails as Utterances Were Not Shown to Be on Account of Caste.",
+      "subject": "scst",
+      "facet": "acquittal",
+      "outlet": "Lawtext",
+      "published": "2026-12-01",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBaLVEwUlE5WGhDYW5tdGpGQXFpZmI5VmhZRVJkYTZ4Ym1jd1BlWEtrd0RyUXpCWTdSZTBycDlDY0pKT0VydTdOdmtFc0g4MlJyUWUzeWkwSGFSb2JhVFluaHpuUnExdw?oc=5",
+      "queries": [
+        "act-acquittal"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "kerala seeks school selection freedom in pm shri talks with centre",
+      "headline": "Kerala seeks school selection freedom in PM-SHRI talks with Centre",
+      "subject": "pmshri",
+      "facet": "use",
+      "outlet": "Mathrubhumi English",
+      "published": "2026-09-07",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPczZqbEh0RjJsMUE4SFRyYzVSUDMzNmRNTmpIMG1SSzdGWC05TVpkMmVONC0xTHRoRlVUNWFjMFI5QjNHdmhqdW5fOHBObDRNWlc4YUNGTHRiMkwzSDYyQjY3bXhwRktRNVlqWEVtWmJCaTh4anBoVWROR2Z2bkUxYWJ0NUszR3JMTlNXbW0yUlVZRTd0bmRrM3NfSkZucXPSAaQBQVVfeXFMTmdzZHdZd1VjTW56Z3B6c25jT0lVOWRpN0xIYmozVVJ3S2U4YUFiVzd4cUlLaWZKeXlHdkdpUTJlUWpWRDVJM2hmWEFmNEV0UElUckhoRWhySnFVbFozdGVaeGcyV2VQSV9NTmJnaWZ6VmNVa3VNVHpETExtWlhueW1zWEM0a2NnOFNxU3JXMHlKaFVHdzhHZkpTU1o3ZTZsYlBZS2I?oc=5",
+      "queries": [
+        "shri-general"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "pm shri scheme centre seeks early decision from kerala udf government has reservations",
+      "headline": "PM SHRI scheme: Centre seeks early decision from Kerala; UDF government has reservations",
+      "subject": "pmshri",
+      "facet": "unclassified",
+      "outlet": "Mathrubhumi English",
+      "published": "2026-09-11",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTDZ1cTAzelN6SjZzbHQzQUdNdFAtdWRTdFRyWFZDbXV4UVZXajlpN3BjZ0ZKUWhFNVRKWjUzeE52WkUxbzd6ZVV1U2ZBYmIyUnJrYm51Y2todVpqaHp5b0x0QzdpX2E1Szk1RXJINjNqN29Qc2dzeWJhTWFnSVB3cEZ2Rk5pNE1XQ2pjRlExUi1FY1pfX0laLWYtNGFyZDBrXzNqZtIBqgFBVV95cUxNQUdCNTQ3ZU1WMUNzYmExS0lScEdweUpiLUpubWp0M2ZFN2VIVlJQRVdSYlNtd0pBd1Q3S0VxUWZ2T0pJUG1WQ3pqWEh4ajNld2tUVU1rSnRWbk9tVW1vMVU2VzNJMFowVUtxOUVvWXNpM0xZZHk5d0ZJcmFURWxpeEh1ZGZhVlFRMGRsNDhkSzl3bVpydDhRbm10VWhSN01iQTZ0cFlqYTVGUQ?oc=5",
+      "queries": [
+        "shri-general"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "pm shri row vijayan accuses udf govt of u turn questions change in stand",
+      "headline": "PM SHRI row: Vijayan accuses UDF govt of 'U-turn', questions change in stand",
+      "subject": "pmshri",
+      "facet": "dispute",
+      "outlet": "Mathrubhumi English",
+      "published": "2026-08-01",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQb2hpbDZVWHlpem05aHZqYzNMUFdvN2lXUlFvem5KWlRvSlJlRlhvdl9GamNkV1ZMYjBTUWttNkdVaDRiVnRaSlh2ZERNTUd5TXFhOV9KSndBNUdQbVhuSzJWVEpJeHRNbVV6X2JScnVnNllUaWQxb0ozbjQ3QWNnbk01ZVNaQ2lnVG85b2FPcXhCbGZHMzdjTTR4cGtaamJwaFktWkx1T0MxR1VWZ2UwbNIBtgFBVV95cUxONTM4d0ZKU2FaYkIyYmt2NmJTSUZxa3pBR2NsTUwzQUszRUdkM2lFZnB0YnpYWDdiN1JlWEtITFBsS2FybFhHNm4xUmdnY245X2tweVd1dXpFbE9LeWt0Y1MyUE1GU3RTTTdyc3I3SzIzMWNTQzNjZDFBVG8tT25xLXVuYTV4X0xMb29wRmFpMzV3MERwOE5ac0xZQzBQckJoMDNSVkRxSnFaMzJqaUQ5a2Y2WHBxQQ?oc=5",
+      "queries": [
+        "shri-general"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-05"
+    },
+    {
+      "id": "udf convener takes u turn on pm shri implementation",
+      "headline": "UDF convener takes U-turn on PM SHRI implementation",
+      "subject": "pmshri",
+      "facet": "unclassified",
+      "outlet": "The Statesman",
+      "published": "2026-07-31",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPcW5QeUU4T2VjeVhDR0lpS3FjTV9oUlVYYXAtWGd2X0tkR2ExemE2VFN5QmdDYzFaNnNCQnRMbTdHRkt1SWg4Z19KWXkzallfM0xCX2hITnBYRld2cnZNdFNFMWlHTnVESWJyck4xQnlkNkhWV0ZrbGMtYWxaX1BCa18yaG5nSFZGcmNMQl8zbm13X2hKYXpjVDAzV1RSTEpuX3BpY9IBqgFBVV95cUxOcXhvRXdUZXgwdWlqV0lsUVlraEM0MGwyWkE3bVBKUG8zSGFNQzVyeXIxZk5JMEtQNUF1M3EzQ3BWUGFIdWZPbFV2N0tkbDdNMS1LY1dTdE4wUTlvWl9qVUEtRVBzbEZZRU02ZmhyV1A5eUYwT2Fnd1BvdlBvcjBmTmJMXzNXYlFyaWFRWmVsbExTT3NMQlJLYUdhMTZnNXlTSWY4RC1SOWx3QQ?oc=5",
+      "queries": [
+        "shri-general"
       ],
       "indexes": [
         "google"
