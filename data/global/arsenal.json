@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-05T23:28:03.442Z",
+ "builtAt": "2026-12-06T14:41:56.361Z",
  "egress": "Direct fetch only. No unblocker is configured, so hosts that refuse a direct fetch are simply absent.",
  "note": "Publicly announced procurement and publicly catalogued inventories. Not an order of battle: nobody publishes how many of each system a country holds, and no count is estimated here.",
  "gap": "SIPRI arms-transfer values (TIV) are not reachable — fourteen candidate slugs were probed across two rounds and all returned 404, and SIPRI's own database sits behind a query form. Deal values come from the news layer with a corroboration grade rather than from SIPRI.",
@@ -206533,11 +206533,26 @@
    "outlet": "Defence Blog",
    "ok": true,
    "items": 10,
-   "kept": 0,
+   "kept": 1,
    "via": "direct"
   }
  ],
  "events": [
+  {
+   "id": "ev-kpn3rq",
+   "kind": "order",
+   "systems": [],
+   "countries": [
+    "United States",
+    "Qatar"
+   ],
+   "value": null,
+   "date": "2026-12-06",
+   "outlet": "Defence Blog",
+   "url": "https://defence-blog.com/u-s-approves-aim-9x-sidewinder-sale-to-qatar/",
+   "headline": "U.S. approves AIM-9X Sidewinder sale to Qatar",
+   "primary": false
+  },
   {
    "id": "ev-1p16550",
    "kind": "order",
@@ -208782,6 +208797,37 @@
   }
  ],
  "groups": [
+  {
+   "key": "order||qatar+united states",
+   "systems": [],
+   "countries": [
+    "United States",
+    "Qatar"
+   ],
+   "kind": "order",
+   "events": [
+    {
+     "id": "ev-kpn3rq",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "United States",
+      "Qatar"
+     ],
+     "value": null,
+     "date": "2026-12-06",
+     "outlet": "Defence Blog",
+     "url": "https://defence-blog.com/u-s-approves-aim-9x-sidewinder-sale-to-qatar/",
+     "headline": "U.S. approves AIM-9X Sidewinder sale to Qatar",
+     "primary": false
+    }
+   ],
+   "outlets": [
+    "Defence Blog"
+   ],
+   "value": null,
+   "verdict": "a single report, uncorroborated"
+  },
   {
    "key": "order||united kingdom",
    "systems": [],
