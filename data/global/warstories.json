@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-06T13:29:33.004Z",
-  "previousBuild": "2026-12-06T01:41:17.707Z",
+  "builtAt": "2026-12-06T22:47:14.761Z",
+  "previousBuild": "2026-12-06T13:29:33.004Z",
   "source": "14 defence and security publishers, read as RSS. Each was probed before being added; outlets whose feeds did not answer are absent rather than listed and broken.",
   "method": "Every item is tested twice — once against a military vocabulary and once against five theme vocabularies — and kept only when both match, because 'AI' and 'drone' appear constantly in civil reporting. Items whose headlines are near-duplicates are folded into one story and the outlets behind it are counted, so a story's grade is the number of independent newsrooms carrying it. The register accumulates across scheduled runs and drops stories not seen for two years.",
   "refusal": "Nothing here is written by this project. A story is a headline someone else published, the outlets that published it, and what a keyword classifier made of it. No prose is generated, no claim is verified, and a high corroboration count means many newsrooms carried something — not that it is true.",
@@ -13,14 +13,14 @@
   ],
   "counts": {
     "stories": 431,
-    "createdThisRun": 2,
-    "corroboratedThisRun": 0,
+    "createdThisRun": 0,
+    "corroboratedThisRun": 1,
     "feedsAnswered": 14,
     "feedsTried": 14,
     "itemsSeen": 223,
     "corroboration": {
-      "one": 376,
-      "two": 26,
+      "one": 375,
+      "two": 27,
       "threePlus": 29
     }
   },
@@ -184,7 +184,7 @@
       "outlet": "Defence Industry Europe",
       "ok": true,
       "items": 10,
-      "kept": 0
+      "kept": 1
     },
     {
       "outlet": "Defense News",
@@ -1183,6 +1183,33 @@
       ]
     },
     {
+      "id": "https://www.navalnews.com/naval-news/2026/12/french-navy-slam-f-naval-drone-flotilla-thales-brest/",
+      "headline": "French Navy Stands Up SLAM-F Naval Drone Flotilla in Brest",
+      "firstSeen": "2026-12-04",
+      "lastSeen": "2026-12-06",
+      "themes": [
+        "drone"
+      ],
+      "countries": [
+        {
+          "iso": "FRA",
+          "name": "France"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "Naval News",
+          "url": "https://www.navalnews.com/naval-news/2026/12/french-navy-slam-f-naval-drone-flotilla-thales-brest/",
+          "published": "2026-12-04"
+        },
+        {
+          "outlet": "Defence Industry Europe",
+          "url": "https://defence-industry.eu/french-navy-creates-its-first-naval-drone-flotilla-to-strengthen-mine-countermeasures-capabilities/",
+          "published": "2026-12-06"
+        }
+      ]
+    },
+    {
       "id": "https://www.militarytimes.com/video/2026/12/03/troops-commanders-need-to-relearn-basic-navigation-to-prepare-for-drone-threats-2cr-top-says/",
       "headline": "Troops, commanders need to relearn basic navigation to prepare for drone threats, 2CR top says",
       "firstSeen": "2026-12-03",
@@ -1946,28 +1973,6 @@
         {
           "outlet": "Defense News",
           "url": "https://www.defensenews.com/global/europe/2026/12/04/nato-to-launch-counter-drone-eastern-flank-deterrence-initiative-next-year/",
-          "published": "2026-12-04"
-        }
-      ]
-    },
-    {
-      "id": "https://www.navalnews.com/naval-news/2026/12/french-navy-slam-f-naval-drone-flotilla-thales-brest/",
-      "headline": "French Navy Stands Up SLAM-F Naval Drone Flotilla in Brest",
-      "firstSeen": "2026-12-04",
-      "lastSeen": "2026-12-04",
-      "themes": [
-        "drone"
-      ],
-      "countries": [
-        {
-          "iso": "FRA",
-          "name": "France"
-        }
-      ],
-      "sources": [
-        {
-          "outlet": "Naval News",
-          "url": "https://www.navalnews.com/naval-news/2026/12/french-navy-slam-f-naval-drone-flotilla-thales-brest/",
           "published": "2026-12-04"
         }
       ]
