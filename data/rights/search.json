@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-06T01:56:53.876Z",
+  "builtAt": "2026-12-06T14:00:13.140Z",
   "source": "Google News and Bing News keyless RSS, queried separately per tier, three seconds apart, merged across runs. Each item carries the outlet the index names as its source.",
   "method": "Queries are asked separately rather than as one broad search, so the rarest tier — a court finding a complaint false — is reached instead of being buried under the commonest. Every item is classified from its own headline, not from the query that returned it, and an item whose headline is not on subject is dropped and counted.",
   "refusal": "An item here is evidence that an outlet published a headline on a date. It is not a verified fact and it is not a sample of coverage. No rate of any kind is computed from these.",
@@ -10,29 +10,29 @@
     "That a headline is accurate. The register records that it was published, by whom, and when. The link is there so a reader goes and reads it."
   ],
   "counts": {
-    "items": 1563,
-    "addedThisRun": 1,
-    "carriedFromEarlierRuns": 1562,
-    "withOutlet": 1440,
+    "items": 1569,
+    "addedThisRun": 6,
+    "carriedFromEarlierRuns": 1563,
+    "withOutlet": 1446,
     "bySubject": {
-      "scst": 1067,
+      "scst": 1073,
       "pmshri": 496
     },
     "queriesAsked": 20,
-    "offSubjectDropped": 299
+    "offSubjectDropped": 287
   },
   "byFacet": [
     {
       "key": "unclassified",
-      "n": 768
+      "n": 770
     },
     {
       "key": "use",
-      "n": 547
+      "n": 550
     },
     {
       "key": "acquittal",
-      "n": 91
+      "n": 92
     },
     {
       "key": "dispute",
@@ -50,7 +50,7 @@
   "byOutlet": [
     {
       "key": "Lawtext",
-      "n": 136
+      "n": 141
     },
     {
       "key": "The Times of India",
@@ -245,6 +245,10 @@
       "n": 6
     },
     {
+      "key": "Bar and Bench",
+      "n": 6
+    },
+    {
       "key": "Law Trend",
       "n": 6
     },
@@ -271,10 +275,6 @@
     {
       "key": "Moneycontrol.com",
       "n": 6
-    },
-    {
-      "key": "Bar and Bench",
-      "n": 5
     },
     {
       "key": "Rediff",
@@ -307,8 +307,8 @@
       "expect": "use",
       "google": 100,
       "bing": 2,
-      "kept": 1,
-      "offSubject": 13
+      "kept": 2,
+      "offSubject": 11
     },
     {
       "id": "act-convicted",
@@ -317,8 +317,8 @@
       "expect": "use",
       "google": 100,
       "bing": 1,
-      "kept": 0,
-      "offSubject": 42
+      "kept": 3,
+      "offSubject": 43
     },
     {
       "id": "act-atrocity",
@@ -335,20 +335,20 @@
       "label": "Compensation and relief",
       "subject": "scst",
       "expect": "use",
-      "google": 46,
+      "google": 45,
       "bing": 0,
       "kept": 0,
-      "offSubject": 13
+      "offSubject": 12
     },
     {
       "id": "act-pendency",
       "label": "Pendency and special courts",
       "subject": "scst",
       "expect": "use",
-      "google": 55,
+      "google": 54,
       "bing": 0,
       "kept": 0,
-      "offSubject": 17
+      "offSubject": 15
     },
     {
       "id": "act-acquittal",
@@ -358,7 +358,7 @@
       "google": 100,
       "bing": 3,
       "kept": 0,
-      "offSubject": 41
+      "offSubject": 40
     },
     {
       "id": "act-hostile",
@@ -368,7 +368,7 @@
       "google": 23,
       "bing": 0,
       "kept": 0,
-      "offSubject": 9
+      "offSubject": 8
     },
     {
       "id": "act-misuse-claim",
@@ -378,7 +378,7 @@
       "google": 50,
       "bing": 0,
       "kept": 0,
-      "offSubject": 10
+      "offSubject": 11
     },
     {
       "id": "act-dilution",
@@ -395,10 +395,10 @@
       "label": "Complaints found false",
       "subject": "scst",
       "expect": "false-finding",
-      "google": 50,
+      "google": 51,
       "bing": 2,
-      "kept": 0,
-      "offSubject": 18
+      "kept": 1,
+      "offSubject": 16
     },
     {
       "id": "act-fabricated",
@@ -445,17 +445,17 @@
       "label": "Upgrades and facilities",
       "subject": "pmshri",
       "expect": "use",
-      "google": 54,
+      "google": 53,
       "bing": 2,
       "kept": 0,
-      "offSubject": 14
+      "offSubject": 12
     },
     {
       "id": "shri-mou",
       "label": "States and the memorandum",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 45,
+      "google": 46,
       "bing": 1,
       "kept": 0,
       "offSubject": 4
@@ -468,27 +468,27 @@
       "google": 22,
       "bing": 2,
       "kept": 0,
-      "offSubject": 11
+      "offSubject": 10
     },
     {
       "id": "shri-nep",
       "label": "The policy behind it",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 55,
+      "google": 53,
       "bing": 2,
       "kept": 0,
-      "offSubject": 8
+      "offSubject": 7
     },
     {
       "id": "shri-criticism",
       "label": "Criticism of the scheme",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 46,
+      "google": 45,
       "bing": 0,
       "kept": 0,
-      "offSubject": 30
+      "offSubject": 29
     }
   ],
   "items": [
@@ -14310,7 +14310,8 @@
       "published": "2026-05-13",
       "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONDdwUjJBWlpwaGNUbjU3bjcxQjIweVlhemlUS0FibnJ1V2FwT0hZSnJFNnpIWG8zV1lRdFJVMVA5anJQdDZyd001S3JyeFRPM2ZNUHI1d2xHUDRVSDhaRk1qbGQ2WEo3ejFsY2gzcjlwendHN0hUeUNjSWpzZ2s0UDBmaEtfaFAwY0dvdUU4ek5GbXRFVHdJQ3NLZ0o0dWlMZ21kTkxMLS1pdFE2NDdjalRudEdBZVF0eDMtZW1CTQ?oc=5",
       "queries": [
-        "act-general"
+        "act-general",
+        "act-false"
       ],
       "indexes": [
         "google"
@@ -18730,7 +18731,8 @@
       "published": "2026-01-20",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNOGI0LXlLaU8wZGxZdkFLYlN1YnJlSFBQdTNtbDhVdGlyRGFRa1llRURJUDZwek82OHVVVndYcHlhdHpsdXcwNUo4cE5ZOXRYWkRQYmZKWFBsWHF5NzcxcmoxZV9NUWt6NVJMNUwyZXR5dE8yQk5RcmFGeHRocmN3aURkemVXZ0Qzdy1DUy1DdW5RMU03c2xVWHJUQnpCMDRGNGFVOGExTWwtWERBaWFBMmhPX3RJLUhRdXl2Mi1QTi1WYXdvTlZF?oc=5",
       "queries": [
-        "act-general"
+        "act-general",
+        "act-pendency"
       ],
       "indexes": [
         "google"
@@ -25595,7 +25597,8 @@
       "published": "2026-12-04",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPVE4tVmx3a05CSlBvWEMyTVNRSEJGMWRibjNKaThJbko0bE12bVRLZWZfQVU4YjlnSDhZSVRreERGS2hJdXpCLXlPRjlVNkUtM1BuWk9Lem9kWmZ5VThKb2V2NkxUWEstaFU3VzY3Vmx2Y2wtUjZQTERzaUdkY21Pei1tTlk3QQ?oc=5",
       "queries": [
-        "act-pendency"
+        "act-pendency",
+        "act-convicted"
       ],
       "indexes": [
         "google"
@@ -26070,6 +26073,105 @@
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9MUEZTaWh0YW1yYzBUZHVvN1RuMjc3UnNNNVFSX0NoNzFrUmRGdHJMRHV2OUFzX3RjWkcyczNCTWxxY1NXZk1tSjhhVkk3WThiWlY4TzVyQ09sQnpUSUdoNDJ6TkdCdw?oc=5",
       "queries": [
         "act-registered"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "id": "bombay high court grants pre arrest bail to accused in sc st act case for kidnapping alleg",
+      "headline": "Bombay High Court Grants Pre-Arrest Bail to Accused in SC/ST Act Case for Kidnapping Allegedly Related to Recovery of Loan Amount. The court held that the bar under Section 18 of the SC/ST Act does not apply when the victim is not a member of SC/ST an",
+      "subject": "scst",
+      "facet": "use",
+      "outlet": "Lawtext",
+      "published": "2026-12-05",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5SallMZTBtb0JmVHVBRGZWYnhSeFAyQlU4cWdEbVN0aXhTbHBjOVIwNm42TlQzMDJLSjJYeUhrMTNpQVJOc29KYmpvVUptZlRuWC1ZU0ZkZzlad1hDY29jYnIzWUJnZw?oc=5",
+      "queries": [
+        "act-registered"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "id": "ajeet bharti moves delhi court for anticipatory bail says no case made out under sc st act",
+      "headline": "Ajeet Bharti moves Delhi court for anticipatory bail, says no case made out under SC/ST Act",
+      "subject": "scst",
+      "facet": "unclassified",
+      "outlet": "Bar and Bench",
+      "published": "2026-08-25",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRGZsQUZueUNudGhGR2ttal9RLUFXa3cwT2NLSUdUbUNfdjktVWJkcF9IaGpmOWZvakJRRzZTT2JnLXJ2REl1bTZacHFhNFE0am1hbnAzMnJVazZXUjFxclhzWHpfVlh4THcxdHlZNEgwZ2VKb3haVllXV0wxTXdVekpGR09Ia2tvSGY3cndMM1lZWG1DeHFITE12X21iNFQ5cjFsOGViXzBpS1FXTHBUNUV2OFlfTS1EeWZxWWtmcw?oc=5",
+      "queries": [
+        "act-registered"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "id": "supreme court sets aside high court judgment on jurisdictional grounds in ipc and sc st ac",
+      "headline": "Supreme Court Sets Aside High Court Judgment on Jurisdictional Grounds in IPC and SC/ST Act Case. The High Court's ruling was based on a technicality regarding the jurisdiction of the Special Court, which the Supreme Court found to be erroneous.",
+      "subject": "scst",
+      "facet": "unclassified",
+      "outlet": "Lawtext",
+      "published": "2026-12-03",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB6Zzg4c2dqUEtaRzhaRXl6R0hZektnaEZ6Vy11YXo4M2ZKb3E2dWdNdGpSazY4UDR0SXRYc3k4TENKbHdhUlJIWlZ6RFhOTHYyWWVLUg?oc=5",
+      "queries": [
+        "act-convicted"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "id": "supreme court dismisses appeals in ipc and sc st act case due to insufficient evidence aga",
+      "headline": "Supreme Court Dismisses Appeals in IPC and SC/ST Act Case Due to Insufficient Evidence Against Accused. The court upheld the High Court's acquittal of A2 to A5, finding no credible evidence linking them to the crime.",
+      "subject": "scst",
+      "facet": "acquittal",
+      "outlet": "Lawtext",
+      "published": "2026-12-02",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE95LWdiWk1UYzR6V0FILU1lNzFXMlZ3TXBBdm91czlXbDVkVDZsOU9kU01ITENSRUo5MHBuQjFma3VOc1JiOThIR2RkcE5jQXdNWTJZTA?oc=5",
+      "queries": [
+        "act-convicted",
+        "act-acquittal"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "id": "supreme court dismisses appeal in atrocities case against scheduled tribe victim upholds c",
+      "headline": "Supreme Court Dismisses Appeal in Atrocities Case Against Scheduled Tribe Victim — Upholds Conviction of Accused Under IPC.",
+      "subject": "scst",
+      "facet": "use",
+      "outlet": "Lawtext",
+      "published": "2026-12-04",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Pb2NUUHdVdDU3WlNlRFRabXVzVTVkdUZKX1RJTlJJTEhpRE5fYTZCdGljS0FMSjRzU01rd0FfdUtVVmZGY2NKRHNYbDRaS0NReHFORg?oc=5",
+      "queries": [
+        "act-convicted",
+        "act-acquittal",
+        "act-hostile"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-06"
+    },
+    {
+      "id": "bombay high court quashes fir against government engineers in sc st act case for lack of i",
+      "headline": "Bombay High Court Quashes FIR Against Government Engineers in SC/ST Act Case for Lack of Intent to Humiliate. Caste-Based Insult Allegation Fails as Incident Occurred in Private Meeting, Not in Public View Under Section 3(1)(x) of SC & ST (Prevention of",
+      "subject": "scst",
+      "facet": "use",
+      "outlet": "Lawtext",
+      "published": "2026-12-04",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9uRk1DTjhvYzR1ODgtcEg0RUwtams3TmVOd3ZCaUVXYUtOeThaaFh6dFQ3QWRBVnZOQk1uZkFlNzhVYkRlZy1yN0NxajViLTJEMzhhVjlaYWFCeENoMkFGbHoxZG9Ddw?oc=5",
+      "queries": [
+        "act-false"
       ],
       "indexes": [
         "google"
