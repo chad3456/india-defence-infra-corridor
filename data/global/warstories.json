@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-07T08:08:05.896Z",
-  "previousBuild": "2026-12-06T22:47:14.761Z",
+  "builtAt": "2026-12-07T21:52:58.853Z",
+  "previousBuild": "2026-12-07T08:08:05.896Z",
   "source": "14 defence and security publishers, read as RSS. Each was probed before being added; outlets whose feeds did not answer are absent rather than listed and broken.",
   "method": "Every item is tested twice — once against a military vocabulary and once against five theme vocabularies — and kept only when both match, because 'AI' and 'drone' appear constantly in civil reporting. Items whose headlines are near-duplicates are folded into one story and the outlets behind it are counted, so a story's grade is the number of independent newsrooms carrying it. The register accumulates across scheduled runs and drops stories not seen for two years.",
   "refusal": "Nothing here is written by this project. A story is a headline someone else published, the outlets that published it, and what a keyword classifier made of it. No prose is generated, no claim is verified, and a high corroboration count means many newsrooms carried something — not that it is true.",
@@ -12,28 +12,28 @@
     "Which stories matter. Ordering is by corroboration and recency, both mechanical. Neither is a judgement about significance."
   ],
   "counts": {
-    "stories": 431,
-    "createdThisRun": 0,
-    "corroboratedThisRun": 0,
+    "stories": 435,
+    "createdThisRun": 4,
+    "corroboratedThisRun": 3,
     "feedsAnswered": 14,
     "feedsTried": 14,
-    "itemsSeen": 223,
+    "itemsSeen": 226,
     "corroboration": {
-      "one": 375,
+      "one": 378,
       "two": 27,
-      "threePlus": 29
+      "threePlus": 30
     }
   },
   "byTheme": [
     {
       "id": "drone",
       "label": "Drones and loitering munitions",
-      "n": 232
+      "n": 235
     },
     {
       "id": "autonomy",
       "label": "Autonomous and unmanned systems",
-      "n": 125
+      "n": 127
     },
     {
       "id": "cyber-ew",
@@ -70,7 +70,7 @@
     {
       "iso": "GBR",
       "name": "United Kingdom",
-      "n": 15
+      "n": 17
     },
     {
       "iso": "DEU",
@@ -147,26 +147,26 @@
     {
       "outlet": "The War Zone",
       "ok": true,
-      "items": 35,
+      "items": 38,
       "kept": 0
     },
     {
       "outlet": "Indian Defence Research Wing",
       "ok": true,
       "items": 30,
-      "kept": 1
+      "kept": 0
     },
     {
       "outlet": "Military Times",
       "ok": true,
       "items": 10,
-      "kept": 0
+      "kept": 1
     },
     {
       "outlet": "Army Times",
       "ok": true,
       "items": 10,
-      "kept": 0
+      "kept": 1
     },
     {
       "outlet": "C4ISRNET",
@@ -184,13 +184,13 @@
       "outlet": "Defence Industry Europe",
       "ok": true,
       "items": 10,
-      "kept": 1
+      "kept": 0
     },
     {
       "outlet": "Defense News",
       "ok": true,
       "items": 10,
-      "kept": 0
+      "kept": 2
     },
     {
       "outlet": "Breaking Defense",
@@ -230,6 +230,39 @@
     }
   ],
   "stories": [
+    {
+      "id": "https://www.militarytimes.com/video/2026/12/07/refining-layered-drone-defense-commanders-discuss-how-to-stop-the-swarm/",
+      "headline": "Refining layered drone defense: commanders discuss how to ‘stop the swarm’",
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "themes": [
+        "autonomy",
+        "drone"
+      ],
+      "countries": [],
+      "sources": [
+        {
+          "outlet": "Military Times",
+          "url": "https://www.militarytimes.com/video/2026/12/07/refining-layered-drone-defense-commanders-discuss-how-to-stop-the-swarm/",
+          "published": "2026-12-07"
+        },
+        {
+          "outlet": "Army Times",
+          "url": "https://www.armytimes.com/video/2026/12/07/refining-layered-drone-defense-commanders-discuss-how-to-stop-the-swarm/",
+          "published": "2026-12-07"
+        },
+        {
+          "outlet": "C4ISRNET",
+          "url": "https://www.c4isrnet.com/videos/2026/12/07/refining-layered-drone-defense-commanders-discuss-how-to-stop-the-swarm/",
+          "published": "2026-12-07"
+        },
+        {
+          "outlet": "Defense News",
+          "url": "https://www.defensenews.com/news/2026/12/07/refining-layered-drone-defense-commanders-discuss-how-to-stop-the-swarm/",
+          "published": "2026-12-07"
+        }
+      ]
+    },
     {
       "id": "https://cyberscoop.com/sean-cairncross-out-national-cyber-director/",
       "headline": "Trump taps Pentagon CIO Davies to be national cyber director",
@@ -1847,6 +1880,67 @@
           "outlet": "Defense News",
           "url": "https://www.defensenews.com/news/your-military/2026/09/16/us-military-must-adapt-as-formations-will-be-hunted-by-autonomous-systems-caine-says/",
           "published": "2026-09-16"
+        }
+      ]
+    },
+    {
+      "id": "https://www.defensenews.com/global/europe/2026/12/07/british-navy-to-launch-northrops-talon-combat-drone-from-aircraft-carrier/",
+      "headline": "British Navy to launch Northrop’s ‘Talon’ combat drone from aircraft carrier",
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "themes": [
+        "drone"
+      ],
+      "countries": [
+        {
+          "iso": "GBR",
+          "name": "United Kingdom"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "Defense News",
+          "url": "https://www.defensenews.com/global/europe/2026/12/07/british-navy-to-launch-northrops-talon-combat-drone-from-aircraft-carrier/",
+          "published": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "https://www.navalnews.com/naval-news/2026/12/royal-navy-northrop-grumman-talon-cca-carrier-trials-2027/",
+      "headline": "Royal Navy to Trial Northrop Grumman’s Talon CCA from Carrier in 2027",
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "themes": [
+        "autonomy"
+      ],
+      "countries": [
+        {
+          "iso": "GBR",
+          "name": "United Kingdom"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "Naval News",
+          "url": "https://www.navalnews.com/naval-news/2026/12/royal-navy-northrop-grumman-talon-cca-carrier-trials-2027/",
+          "published": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "https://defence-blog.com/u-s-air-force-taps-7-firms-to-design-reaper-successor-drone/",
+      "headline": "U.S. Air Force taps 7 firms to design Reaper successor drone",
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-07",
+      "themes": [
+        "drone"
+      ],
+      "countries": [],
+      "sources": [
+        {
+          "outlet": "Defence Blog",
+          "url": "https://defence-blog.com/u-s-air-force-taps-7-firms-to-design-reaper-successor-drone/",
+          "published": "2026-12-07"
         }
       ]
     },
