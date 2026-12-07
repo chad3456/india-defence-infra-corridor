@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-11-30T15:32:25.064Z",
+  "builtAt": "2026-12-07T15:28:58.835Z",
   "source": "English Wikipedia's per-force 'List of active … aircraft' articles, read header-first. Those articles compile mostly from IISS's Military Balance and FlightGlobal's World Air Forces, and carry those publications' lag and their disagreements.",
   "method": "Tables are matched on their headers, never on column position. A table without both an aircraft column and a quantity column is skipped and counted rather than read by guessing. A quantity cell yields a number only when it carries one unambiguously; a range, a dash or prose yields null, which is counted separately and never treated as zero. A force whose quantity cells parsed less than sixty per cent of the time has its fleet total withheld while its list of types is kept.",
   "refusal": "No fleet total is reconciled against another catalogue, and no aircraft is resolved to a base. Every number here says 'a public catalogue lists this many', which is a weaker claim than 'this country has this many' and is the only one the source supports.",
@@ -39,7 +39,7 @@
             "In service",
             "Notes"
           ],
-          "rows": 65,
+          "rows": 64,
           "typeAt": 0,
           "serviceAt": 4,
           "used": true,
@@ -69,11 +69,11 @@
             "In service",
             "Notes"
           ],
-          "rows": 23,
+          "rows": 24,
           "typeAt": 0,
           "serviceAt": 4,
           "used": true,
-          "filled": 18
+          "filled": 19
         },
         {
           "headers": [
@@ -91,8 +91,8 @@
           "filled": 4
         }
       ],
-      "types": 98,
-      "counted": 84,
+      "types": 99,
+      "counted": 85,
       "unreadable": 14,
       "total": 2782,
       "tablesRead": 4,
@@ -118,17 +118,17 @@
             "Total (acquired)",
             "Notes"
           ],
-          "rows": 78,
+          "rows": 79,
           "typeAt": 0,
           "serviceAt": 8,
           "used": true,
-          "filled": 53
+          "filled": 54
         }
       ],
-      "types": 71,
-      "counted": 48,
+      "types": 72,
+      "counted": 49,
       "unreadable": 23,
-      "total": 1943,
+      "total": 1944,
       "tablesRead": 1,
       "tablesSkipped": 0
     },
@@ -157,7 +157,7 @@
       "types": 61,
       "counted": 58,
       "unreadable": 3,
-      "total": 3482,
+      "total": 3582,
       "tablesRead": 1,
       "tablesSkipped": 0
     },
@@ -602,16 +602,6 @@
       "tablesSeen": [
         {
           "headers": [
-            "Order of Battle"
-          ],
-          "rows": 1,
-          "typeAt": -1,
-          "serviceAt": -1,
-          "used": false,
-          "filled": 0
-        },
-        {
-          "headers": [
             "Aircraft",
             "Origin",
             "Type",
@@ -647,7 +637,7 @@
       "unreadable": 8,
       "total": 597,
       "tablesRead": 1,
-      "tablesSkipped": 3
+      "tablesSkipped": 2
     },
     {
       "iso": "JPN",
@@ -680,11 +670,11 @@
             "In service",
             "Notes"
           ],
-          "rows": 35,
+          "rows": 32,
           "typeAt": 0,
           "serviceAt": 4,
           "used": true,
-          "filled": 27
+          "filled": 25
         },
         {
           "headers": [],
@@ -695,10 +685,10 @@
           "filled": 0
         }
       ],
-      "types": 27,
-      "counted": 24,
+      "types": 25,
+      "counted": 22,
       "unreadable": 3,
-      "total": 593,
+      "total": 589,
       "tablesRead": 1,
       "tablesSkipped": 3
     },
@@ -879,7 +869,7 @@
             "Air Force Base",
             "Aircraft"
           ],
-          "rows": 18,
+          "rows": 19,
           "typeAt": 4,
           "serviceAt": -1,
           "used": false,
@@ -1866,9 +1856,20 @@
       "type": "HAL Dhruv",
       "origin": "India",
       "role": "",
-      "variant": "Dhruv Mk I/III",
-      "inService": 24,
-      "inServiceRaw": "24"
+      "variant": "Dhruv Mk I",
+      "inService": 8,
+      "inServiceRaw": "8"
+    },
+    {
+      "iso": "IND",
+      "country": "India",
+      "force": "India (all services)",
+      "type": "HAL Dhruv",
+      "origin": "India",
+      "role": "",
+      "variant": "Dhruv Mk.III MR",
+      "inService": 16,
+      "inServiceRaw": "16"
     },
     {
       "iso": "IND",
@@ -2479,6 +2480,17 @@
       "iso": "PAK",
       "country": "Pakistan",
       "force": "Pakistan Air Force",
+      "type": "Global 5000",
+      "origin": "Bombardier Aviation",
+      "role": "Jet",
+      "variant": "Global 5000",
+      "inService": 1,
+      "inServiceRaw": "1"
+    },
+    {
+      "iso": "PAK",
+      "country": "Pakistan",
+      "force": "Pakistan Air Force",
       "type": "Gulfstream IV",
       "origin": "Gulfstream Aerospace",
       "role": "Jet",
@@ -2556,10 +2568,10 @@
       "iso": "PAK",
       "country": "Pakistan",
       "force": "Pakistan Air Force",
-      "type": "Hava SOJ",
+      "type": "Bombardier Global 6000",
       "origin": "Turkish Aerospace Industries / Aselsan",
       "role": "Jet",
-      "variant": "",
+      "variant": "Hava SOJ",
       "inService": 1,
       "inServiceRaw": "1"
     },
@@ -2901,8 +2913,8 @@
       "origin": "China",
       "role": "",
       "variant": "J-16/D",
-      "inService": 330,
-      "inServiceRaw": "330-450"
+      "inService": 430,
+      "inServiceRaw": "430-450"
     },
     {
       "iso": "CHN",
@@ -8029,28 +8041,6 @@
       "variant": "RC-2",
       "inService": null,
       "inServiceRaw": "last=Hoyle |first=Craig |year=2024 |title=World Air Forces 2025 |url=https://www.flightglobal.com/download?ac=106507 |access-date=7 December 2024 |publisher=Flight Global |doi=}}"
-    },
-    {
-      "iso": "JPN",
-      "country": "Japan",
-      "force": "Japan ASDF",
-      "type": "Kawasaki C-1",
-      "origin": "Japan",
-      "role": "",
-      "variant": "EC-1",
-      "inService": 1,
-      "inServiceRaw": "1"
-    },
-    {
-      "iso": "JPN",
-      "country": "Japan",
-      "force": "Japan ASDF",
-      "type": "NAMC YS-11",
-      "origin": "Japan",
-      "role": "",
-      "variant": "",
-      "inService": 3,
-      "inServiceRaw": "3"
     },
     {
       "iso": "JPN",
