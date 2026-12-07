@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-06T23:38:40.674Z",
+ "builtAt": "2026-12-07T17:33:08.496Z",
  "egress": "Direct fetch only. No unblocker is configured, so hosts that refuse a direct fetch are simply absent.",
  "note": "Publicly announced procurement and publicly catalogued inventories. Not an order of battle: nobody publishes how many of each system a country holds, and no count is estimated here.",
  "gap": "SIPRI arms-transfer values (TIV) are not reachable — fourteen candidate slugs were probed across two rounds and all returned 404, and SIPRI's own database sits behind a query form. Deal values come from the news layer with a corroboration grade rather than from SIPRI.",
@@ -206491,7 +206491,7 @@
    "outlet": "UK Ministry of Defence",
    "ok": true,
    "items": 50,
-   "kept": 1,
+   "kept": 2,
    "via": "direct"
   },
   {
@@ -206505,7 +206505,7 @@
    "outlet": "Defense News",
    "ok": true,
    "items": 10,
-   "kept": 1,
+   "kept": 0,
    "via": "direct"
   },
   {
@@ -206526,18 +206526,46 @@
    "outlet": "Naval News",
    "ok": true,
    "items": 10,
-   "kept": 0,
+   "kept": 1,
    "via": "direct"
   },
   {
    "outlet": "Defence Blog",
    "ok": true,
    "items": 10,
-   "kept": 1,
+   "kept": 0,
    "via": "direct"
   }
  ],
  "events": [
+  {
+   "id": "ev-v83von",
+   "kind": "order",
+   "systems": [],
+   "countries": [
+    "United Kingdom"
+   ],
+   "value": null,
+   "date": "2026-12-07",
+   "outlet": "UK Ministry of Defence",
+   "url": "https://www.gov.uk/government/news/thales-uk-contract-secures-rafs-high-g-training-centrifuge",
+   "headline": "Thales UK contract secures RAF's High-G training centrifuge",
+   "primary": true
+  },
+  {
+   "id": "ev-1ah5gtr",
+   "kind": "order",
+   "systems": [],
+   "countries": [
+    "Australia"
+   ],
+   "value": null,
+   "date": "2026-12-07",
+   "outlet": "Naval News",
+   "url": "https://www.navalnews.com/naval-news/2026/12/kongsberg-australian-nsm-phase-1-fat-order/",
+   "headline": "Kongsberg Achieves Australian NSM Phase 1 Factory Acceptance Test Alongside AUD 175M Order",
+   "primary": false
+  },
   {
    "id": "ev-kpn3rq",
    "kind": "order",
@@ -208798,37 +208826,6 @@
  ],
  "groups": [
   {
-   "key": "order||qatar+united states",
-   "systems": [],
-   "countries": [
-    "United States",
-    "Qatar"
-   ],
-   "kind": "order",
-   "events": [
-    {
-     "id": "ev-kpn3rq",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "United States",
-      "Qatar"
-     ],
-     "value": null,
-     "date": "2026-12-06",
-     "outlet": "Defence Blog",
-     "url": "https://defence-blog.com/u-s-approves-aim-9x-sidewinder-sale-to-qatar/",
-     "headline": "U.S. approves AIM-9X Sidewinder sale to Qatar",
-     "primary": false
-    }
-   ],
-   "outlets": [
-    "Defence Blog"
-   ],
-   "value": null,
-   "verdict": "a single report, uncorroborated"
-  },
-  {
    "key": "order||united kingdom",
    "systems": [],
    "countries": [
@@ -208836,6 +208833,20 @@
    ],
    "kind": "order",
    "events": [
+    {
+     "id": "ev-v83von",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "United Kingdom"
+     ],
+     "value": null,
+     "date": "2026-12-07",
+     "outlet": "UK Ministry of Defence",
+     "url": "https://www.gov.uk/government/news/thales-uk-contract-secures-rafs-high-g-training-centrifuge",
+     "headline": "Thales UK contract secures RAF's High-G training centrifuge",
+     "primary": true
+    },
     {
      "id": "ev-1p16550",
      "kind": "order",
@@ -208979,6 +208990,89 @@
    ],
    "value": null,
    "verdict": "outlets disagree on the value"
+  },
+  {
+   "key": "order||australia",
+   "systems": [],
+   "countries": [
+    "Australia"
+   ],
+   "kind": "order",
+   "events": [
+    {
+     "id": "ev-1ah5gtr",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "Australia"
+     ],
+     "value": null,
+     "date": "2026-12-07",
+     "outlet": "Naval News",
+     "url": "https://www.navalnews.com/naval-news/2026/12/kongsberg-australian-nsm-phase-1-fat-order/",
+     "headline": "Kongsberg Achieves Australian NSM Phase 1 Factory Acceptance Test Alongside AUD 175M Order",
+     "primary": false
+    },
+    {
+     "id": "ev-ospi65",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "Australia"
+     ],
+     "value": {
+      "amount": 950000000,
+      "currency": "USD",
+      "asWritten": "$950M"
+     },
+     "date": "2026-09-09",
+     "outlet": "Breaking Defense",
+     "url": "https://breakingdefense.com/2026/09/lockheed-martin-secures-950m-australian-air-battle-management-contract/",
+     "headline": "Lockheed Martin secures $950M Australian air battle management contract",
+     "primary": false
+    }
+   ],
+   "outlets": [
+    "Naval News",
+    "Breaking Defense"
+   ],
+   "value": {
+    "amount": 950000000,
+    "currency": "USD",
+    "asWritten": "$950M"
+   },
+   "verdict": "corroborated by independent outlets"
+  },
+  {
+   "key": "order||qatar+united states",
+   "systems": [],
+   "countries": [
+    "United States",
+    "Qatar"
+   ],
+   "kind": "order",
+   "events": [
+    {
+     "id": "ev-kpn3rq",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "United States",
+      "Qatar"
+     ],
+     "value": null,
+     "date": "2026-12-06",
+     "outlet": "Defence Blog",
+     "url": "https://defence-blog.com/u-s-approves-aim-9x-sidewinder-sale-to-qatar/",
+     "headline": "U.S. approves AIM-9X Sidewinder sale to Qatar",
+     "primary": false
+    }
+   ],
+   "outlets": [
+    "Defence Blog"
+   ],
+   "value": null,
+   "verdict": "a single report, uncorroborated"
   },
   {
    "key": "delivery|submarine|germany",
@@ -211972,43 +212066,6 @@
     "Breaking Defense"
    ],
    "value": null,
-   "verdict": "a single report, uncorroborated"
-  },
-  {
-   "key": "order||australia",
-   "systems": [],
-   "countries": [
-    "Australia"
-   ],
-   "kind": "order",
-   "events": [
-    {
-     "id": "ev-ospi65",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "Australia"
-     ],
-     "value": {
-      "amount": 950000000,
-      "currency": "USD",
-      "asWritten": "$950M"
-     },
-     "date": "2026-09-09",
-     "outlet": "Breaking Defense",
-     "url": "https://breakingdefense.com/2026/09/lockheed-martin-secures-950m-australian-air-battle-management-contract/",
-     "headline": "Lockheed Martin secures $950M Australian air battle management contract",
-     "primary": false
-    }
-   ],
-   "outlets": [
-    "Breaking Defense"
-   ],
-   "value": {
-    "amount": 950000000,
-    "currency": "USD",
-    "asWritten": "$950M"
-   },
    "verdict": "a single report, uncorroborated"
   },
   {
