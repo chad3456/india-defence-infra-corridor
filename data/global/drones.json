@@ -1,12 +1,12 @@
 {
-  "builtAt": "2026-11-30T17:03:01.420Z",
+  "builtAt": "2026-12-07T17:10:24.639Z",
   "source": "English Wikipedia, the Operators section of each type's article.",
   "note": "Which countries are publicly recorded as operating each type. Not an inventory — no airframe counts, and no statement of whether a given operator arms them. Not a record of combat use, which is a separate and harder claim.",
   "gap": "Incomplete by construction. Classified and small-batch transfers do not reach an encyclopaedia, and an article's Operators section is edited unevenly, so an absent country means nobody wrote it down rather than that nobody flies it.",
   "originNote": "Each type's country of origin is stated in this file rather than parsed. It is the one fact about these aircraft that is neither disputed nor dependent on an article's section layout; everything else on a row is read from the page.",
   "readCount": 16,
   "faults": [],
-  "provisionalRows": 6,
+  "provisionalRows": 7,
   "viaNote": "An operator row carries `via` when it was read from a named subsection. Rows under a Former or Potential heading are counted in provisionalRows and are not a claim that the state operates the type today.",
   "typeCount": 18,
   "countryCount": 72,
@@ -391,6 +391,11 @@
         {
           "country": "Italy",
           "asWritten": ";{{ITA}}",
+          "via": "Former operators"
+        },
+        {
+          "country": "Turkey",
+          "asWritten": "; {{TUR}}",
           "via": "Former operators"
         }
       ],
@@ -1022,6 +1027,22 @@
       ]
     },
     {
+      "country": "Turkey",
+      "types": [
+        "Bayraktar TB2",
+        "Bayraktar Akıncı",
+        "TAI Anka",
+        "MQ-1 Predator",
+        "IAI Heron",
+        "Bayraktar Mini"
+      ],
+      "origins": [
+        "Türkiye",
+        "United States",
+        "Israel"
+      ]
+    },
+    {
       "country": "Azerbaijan",
       "types": [
         "Bayraktar TB2",
@@ -1065,20 +1086,6 @@
         "Türkiye",
         "United States",
         "China"
-      ]
-    },
-    {
-      "country": "Turkey",
-      "types": [
-        "Bayraktar TB2",
-        "Bayraktar Akıncı",
-        "TAI Anka",
-        "IAI Heron",
-        "Bayraktar Mini"
-      ],
-      "origins": [
-        "Türkiye",
-        "Israel"
       ]
     },
     {
@@ -1900,7 +1907,7 @@
     {
       "origin": "United States",
       "originCountry": "United States of America",
-      "operators": 19,
+      "operators": 20,
       "countries": [
         "Australia",
         "Belgium",
@@ -1918,6 +1925,7 @@
         "Poland",
         "Spain",
         "Taiwan",
+        "Turkey",
         "United Arab Emirates",
         "United Kingdom",
         "United States of America"
