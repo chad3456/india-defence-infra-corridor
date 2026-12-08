@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-07T09:00:56.788Z",
+  "builtAt": "2026-12-08T02:38:36.975Z",
   "source": "Google News and Bing News keyless RSS, queried separately per tier, three seconds apart, merged across runs. Each item carries the outlet the index names as its source.",
   "method": "Queries are asked separately rather than as one broad search, so the rarest tier — a court finding a complaint false — is reached instead of being buried under the commonest. Every item is classified from its own headline, not from the query that returned it, and an item whose headline is not on subject is dropped and counted.",
   "refusal": "An item here is evidence that an outlet published a headline on a date. It is not a verified fact and it is not a sample of coverage. No rate of any kind is computed from these.",
@@ -10,37 +10,37 @@
     "That a headline is accurate. The register records that it was published, by whom, and when. The link is there so a reader goes and reads it."
   ],
   "counts": {
-    "items": 1572,
-    "addedThisRun": 2,
-    "carriedFromEarlierRuns": 1570,
-    "withOutlet": 1448,
+    "items": 1580,
+    "addedThisRun": 8,
+    "carriedFromEarlierRuns": 1572,
+    "withOutlet": 1455,
     "bySubject": {
-      "scst": 1076,
-      "pmshri": 496
+      "scst": 1081,
+      "pmshri": 499
     },
     "queriesAsked": 20,
-    "offSubjectDropped": 287
+    "offSubjectDropped": 275
   },
   "byFacet": [
     {
       "key": "unclassified",
-      "n": 771
+      "n": 774
     },
     {
       "key": "use",
-      "n": 552
+      "n": 553
     },
     {
       "key": "acquittal",
-      "n": 92
+      "n": 93
     },
     {
       "key": "dispute",
-      "n": 75
+      "n": 77
     },
     {
       "key": "allegation",
-      "n": 67
+      "n": 68
     },
     {
       "key": "false-finding",
@@ -78,7 +78,7 @@
     },
     {
       "key": "Verdictum",
-      "n": 34
+      "n": 35
     },
     {
       "key": "Hindustan Times",
@@ -86,7 +86,7 @@
     },
     {
       "key": "LawChakra",
-      "n": 30
+      "n": 31
     },
     {
       "key": "ThePrint",
@@ -145,6 +145,10 @@
       "n": 13
     },
     {
+      "key": "Mathrubhumi English",
+      "n": 13
+    },
+    {
       "key": "Outlook India",
       "n": 12
     },
@@ -154,10 +158,6 @@
     },
     {
       "key": "The News Minute",
-      "n": 12
-    },
-    {
-      "key": "Mathrubhumi English",
       "n": 12
     },
     {
@@ -221,6 +221,10 @@
       "n": 8
     },
     {
+      "key": "NewsClick",
+      "n": 8
+    },
+    {
       "key": "The Mooknayak English",
       "n": 8
     },
@@ -229,7 +233,7 @@
       "n": 7
     },
     {
-      "key": "NewsClick",
+      "key": "Law Trend",
       "n": 7
     },
     {
@@ -246,10 +250,6 @@
     },
     {
       "key": "Bar and Bench",
-      "n": 6
-    },
-    {
-      "key": "Law Trend",
       "n": 6
     },
     {
@@ -285,7 +285,7 @@
       "n": 5
     },
     {
-      "key": "Kashmir Life",
+      "key": "The Legal Affair",
       "n": 5
     }
   ],
@@ -297,7 +297,7 @@
       "expect": "use",
       "google": 100,
       "bing": 0,
-      "kept": 1,
+      "kept": 2,
       "offSubject": 8
     },
     {
@@ -307,8 +307,8 @@
       "expect": "use",
       "google": 100,
       "bing": 2,
-      "kept": 0,
-      "offSubject": 11
+      "kept": 2,
+      "offSubject": 12
     },
     {
       "id": "act-convicted",
@@ -318,7 +318,7 @@
       "google": 100,
       "bing": 1,
       "kept": 0,
-      "offSubject": 42
+      "offSubject": 43
     },
     {
       "id": "act-atrocity",
@@ -326,7 +326,7 @@
       "subject": "scst",
       "expect": "use",
       "google": 53,
-      "bing": 3,
+      "bing": 4,
       "kept": 1,
       "offSubject": 8
     },
@@ -335,7 +335,7 @@
       "label": "Compensation and relief",
       "subject": "scst",
       "expect": "use",
-      "google": 45,
+      "google": 46,
       "bing": 0,
       "kept": 0,
       "offSubject": 11
@@ -345,10 +345,10 @@
       "label": "Pendency and special courts",
       "subject": "scst",
       "expect": "use",
-      "google": 55,
+      "google": 0,
       "bing": 0,
       "kept": 0,
-      "offSubject": 16
+      "offSubject": 0
     },
     {
       "id": "act-acquittal",
@@ -375,10 +375,10 @@
       "label": "Misuse alleged",
       "subject": "scst",
       "expect": "allegation",
-      "google": 49,
+      "google": 50,
       "bing": 0,
       "kept": 0,
-      "offSubject": 10
+      "offSubject": 9
     },
     {
       "id": "act-dilution",
@@ -395,10 +395,10 @@
       "label": "Complaints found false",
       "subject": "scst",
       "expect": "false-finding",
-      "google": 49,
+      "google": 51,
       "bing": 2,
       "kept": 0,
-      "offSubject": 12
+      "offSubject": 14
     },
     {
       "id": "act-fabricated",
@@ -416,39 +416,39 @@
       "subject": "pmshri",
       "expect": "use",
       "google": 100,
-      "bing": 7,
-      "kept": 0,
-      "offSubject": 6
+      "bing": 6,
+      "kept": 2,
+      "offSubject": 5
     },
     {
       "id": "shri-sanctioned",
       "label": "Schools sanctioned",
       "subject": "pmshri",
       "expect": "use",
-      "google": 40,
+      "google": 41,
       "bing": 1,
       "kept": 0,
-      "offSubject": 7
+      "offSubject": 6
     },
     {
       "id": "shri-funds",
       "label": "Funds released",
       "subject": "pmshri",
       "expect": "use",
-      "google": 62,
-      "bing": 0,
-      "kept": 0,
-      "offSubject": 21
+      "google": 61,
+      "bing": 2,
+      "kept": 1,
+      "offSubject": 19
     },
     {
       "id": "shri-upgrade",
       "label": "Upgrades and facilities",
       "subject": "pmshri",
       "expect": "use",
-      "google": 53,
+      "google": 56,
       "bing": 2,
       "kept": 0,
-      "offSubject": 14
+      "offSubject": 15
     },
     {
       "id": "shri-mou",
@@ -475,20 +475,20 @@
       "label": "The policy behind it",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 53,
-      "bing": 2,
+      "google": 55,
+      "bing": 4,
       "kept": 0,
-      "offSubject": 8
+      "offSubject": 10
     },
     {
       "id": "shri-criticism",
       "label": "Criticism of the scheme",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 46,
-      "bing": 1,
+      "google": 47,
+      "bing": 0,
       "kept": 0,
-      "offSubject": 31
+      "offSubject": 33
     }
   ],
   "items": [
@@ -26230,6 +26230,136 @@
         "bing"
       ],
       "firstSeen": "2026-12-07"
+    },
+    {
+      "id": "national commission for scheduled castes cannot threaten sc st act prosecution to secure c",
+      "headline": "National Commission For Scheduled Castes Cannot Threaten SC/ST Act Prosecution To Secure Compliance With...",
+      "subject": "scst",
+      "facet": "unclassified",
+      "outlet": "Verdictum",
+      "published": "2026-12-07",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOYlRmaVM3UU5Xa3d6TVBGRkRFQWtHanNYNllZZW5Ua19QY1NvNm94bjgxN1JDVW9iMk1oU3dwdjdXa054WUN0QzVIc3hIMUlQS2FOQ0p3LWNnMGR3UXlWQXpZTXNjWmxUb2xkRlA5QVhmclRFRktHVHlDVHRRX0lNNll6b1R3dWtOSWE0ZW5EaWtEWlZKcG5ZNGpzcUl4X1hnQVpCa0lqdHV5TDhHdmRSNXI0RnlDUDNMcmU5M09oa2pKTlJVZ1ktTUlB0gHPAUFVX3lxTE92dzdKZlFVWnRLcUZ6V2xuVXNRUUdXR0hBVm1wY1JvakZzR05MR2hDbUR0d2NiQ3FOLWpnVDN0RkNqMWlqU201cDhRRGZuUmM1b3hBU05XOEFWLVpZb000MWQwU05yOXctMjhsVmFDZTJiWUFnQ1JpeGprM0ZlRElGRVhZTzhzeF9JS201OGNCY2F0NWxmTjFSQWpIQXhaeUVTTExJVFNhWWdQbElPaFF5VVVheGRxVWJhaThkajZiOXJfQjgzczRLWnR0VGtOZw?oc=5",
+      "queries": [
+        "act-general"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "id": "national commission for scheduled castes cannot threaten prosecution under sc st act to en",
+      "headline": "National Commission for Scheduled Castes Cannot Threaten Prosecution Under SC/ST Act to Enforce Its Directions: Delhi High Court",
+      "subject": "scst",
+      "facet": "unclassified",
+      "outlet": "Law Trend",
+      "published": "2026-12-07",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaG5fd094cGZtWVc4anFjaTZMTUlBRlU5VUdOMDNyOVJwQkhBUDNULS1JNVZhSG1hZFJpY3JJbFpCRmRMZFduQ0VFV0FhQWRRUEQtZkRpbHJPOVdlaHZjWEs4WlZTMXJpcENuS19QdDlnZjI3Rl95alJlYlA0NklrNWVmM2NMckNVazR4enQ1MlRralZ2UVFXWHYwTEE?oc=5",
+      "queries": [
+        "act-general"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "id": "sc st act fir over zee kannada skit quashed by karnataka high court",
+      "headline": "SC/ST Act FIR Over Zee Kannada Skit Quashed By Karnataka High Court",
+      "subject": "scst",
+      "facet": "use",
+      "outlet": "LawChakra",
+      "published": "2026-12-07",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9BejRQWURueUViaG51ckVPQ3pNWTd5bFBtV3ptaUlGcENjTHhYZzBBR0FtZGt6X3laT3BSbHVSVkVzWU5OdGRfS1NHcHp6R2xYMHpjd2wyNmhjZHFzLWNfbGZtVmEwV0pSa3Z5cW1HRUo0M0lUVkF2MEhlUDQ?oc=5",
+      "queries": [
+        "act-registered"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "id": "knowledge of victim s tribal identity sufficient to attract sc st act telangana high court",
+      "headline": "Knowledge of Victim’s Tribal Identity Sufficient to Attract SC/ST Act: Telangana High Court Rejects Discharge Plea in Double Murder Case – The Legal Affair",
+      "subject": "scst",
+      "facet": "acquittal",
+      "outlet": "The Legal Affair",
+      "published": "2026-12-07",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNam5DZjlzaTdGTmhxb05XRGN1X3JZNHRiMmhmd2dxVmZISDlic0l0S0haZllXck55MmZyMFlKVVk2UjNEYlg5WXlTUkRCWmR6M2RhenRsNnpoOWxMTXVPemFXbWxfcVVEeEtVR1pZZWpXQXduWml6MmlKNGtMT1R5T2w2Nm1SVnFHbGJXRXNCYnJnV2VaM3JHekVIQnBfX3NtV1JiSTFMamx5a2pEeEQ3dU1fSlk0ZVg4TXMybm1GLXVDQ3NNbksxUTZJRllzNE1yOGx5WHZZVER4WlV1RE92QTRyUmVORi0yZVA0VF9vMXNkRVNweEFnSHpXaw?oc=5",
+      "queries": [
+        "act-registered"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "id": "mp dalit rti activist assaulted forced to drink urine another booked for blackmailing",
+      "headline": "MP: Dalit RTI Activist Assaulted, Forced to Drink Urine, Another Booked for Blackmailing",
+      "subject": "scst",
+      "facet": "allegation",
+      "outlet": "NewsClick",
+      "published": "2022-02-28",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUGNrZ2ZXX1JTc1FqdnNPSUh3V0ExdlZEMDdlQ29TVF81UnRZNFpqX2h1SjU5RVhabEc4X2JQemhxVk9oZXdvN3J4RF9JMVFrY3JxUm9od0hFNVdvOHhBU3RlLWFlc1BpQUtlQlh5VmRMLXFIcDJnZ3Z2UEJpeS1GMDJvVXNIWUtGMC1fQzZ1dnVGbENPTjFSU3plTdIBoAFBVV95cUxOcVVhMlFiZFJUc19uRU81c2NQNThTZTdFeXMta1pHbF9zS0RvTVBJU1VLQXlaNTdQd2dLWUtSRkZXRTZmemxHdVRPN0pFYl9RQ2czSk1XUVZHS2g4anJReGRRTHlxRmpwNzFEeW1jQUlvcXhlTHZIU3FpS24tUFd2dW1saHVNb2t3M2FnQXJKWGlEeVVMaHlJMEJuZnNOWHg3?oc=5",
+      "queries": [
+        "act-atrocity"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "id": "pm shri schools hold state level choir competition and art exhibition",
+      "headline": "PM SHRI SCHOOLS HOLD STATE-LEVEL CHOIR COMPETITION AND ART EXHIBITION",
+      "subject": "pmshri",
+      "facet": "unclassified",
+      "outlet": "DIPR Nagaland",
+      "published": "2026-10-30",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQa0g0aFhyU1VvTG05UmxPUGV2ajlRM0Y3aVpRdF9JSm9FMHJpRGZMYnlTTmlIbkUxcDRkbmlRajhJVjdFR2VmdklhVExpN1BJS0ZlZ3dXUGN6Z3JlZjAtcDYtc0NRMHp4dTJHM3RfOUJuZndyZ2V6bUFWS1JSeWdrZE5ya3RGTXE5V0lYaHcwckNXWFFVSXZiU3JURzJGdXBRVTdNVUtYc0EyUHc?oc=5",
+      "queries": [
+        "shri-general"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "id": "pm shri row kerala gets long pending 106 58 crore but education funding deadlock continues",
+      "headline": "PM SHRI row: Kerala gets long-pending ₹106.58 crore, but education funding deadlock continues",
+      "subject": "pmshri",
+      "facet": "dispute",
+      "outlet": null,
+      "published": "2026-12-07",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b176d82b32042a2902e288092f92497&url=https%3a%2f%2fenglish.mathrubhumi.com%2fnews%2fkerala%2fpm-shri-row-kerala-gets-long-pending-10658-crore-but-education-funding-deadlock-continues-tgdhq80l&c=4623809201949403780&mkt=en-us",
+      "queries": [
+        "shri-general",
+        "shri-funds",
+        "shri-nep"
+      ],
+      "indexes": [
+        "bing"
+      ],
+      "firstSeen": "2026-12-08"
+    },
+    {
+      "id": "pm shri row kerala gets 106 58 crore 1 700 cr pending",
+      "headline": "PM SHRI Row: Kerala Gets ₹106.58 Crore, ₹1,700 Cr Pending",
+      "subject": "pmshri",
+      "facet": "dispute",
+      "outlet": "Mathrubhumi English",
+      "published": "2026-12-08",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcWt1ZXk3bG5KSjRKWHhZZmxzYnRVOGFnNjZYMG5vdjVJd0Y3NXBaOFpkTWl1eDVWQkx6b1l5cHY3bl93dXhjM1E4MTJGOGxraWZ4WndLRTNHOENVUGh3MUNNR3dYWV9pd3BVcG5ENllGTE9nY0hxLUwxXzJNeDNFcUhDLUVVczhnWTJNbGdkdEFFS2dsSC1vWXl6TkVwdkcyY2l1ZkV5a2kxbzM4Y3ZpNHlpbTlBSURiSThjaXVXREdLOUlWdzZBaDdXWmtielM5UDBrcEpuNlJwd9IB3wFBVV95cUxObUdRMFAtUnVyY241TVpSWEtwUG1VSmlyVFI5aTZVWGtDTlZtcjhMSkNFamFBcDVBeExWUkZ2NFRab2pnaUNPM1IyTHhBbjV1WFdEZERwU2NULUxZVnNkWWtlVjhxQ2szV1hTbDBMN1ZNaEVSSTYwUHV2c0c0cS1oeDN3MlpDY1p2SVBJRjAtYUxudUkyLXpRTnI0RlZYLV8wQlVLQ1BSYnBsMFd6czFDMEw4bElRdHhNZE40U1V1S3RIUGZXdi10dUZxZzBZN2VRYUNqekptTnlmdjVVOXJj?oc=5",
+      "queries": [
+        "shri-funds"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-08"
     }
   ]
 }
