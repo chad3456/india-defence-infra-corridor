@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-08T10:55:35.243Z",
-  "previousBuild": "2026-12-07T21:52:58.853Z",
+  "builtAt": "2026-12-08T23:32:30.601Z",
+  "previousBuild": "2026-12-08T10:55:35.243Z",
   "source": "14 defence and security publishers, read as RSS. Each was probed before being added; outlets whose feeds did not answer are absent rather than listed and broken.",
   "method": "Every item is tested twice — once against a military vocabulary and once against five theme vocabularies — and kept only when both match, because 'AI' and 'drone' appear constantly in civil reporting. Items whose headlines are near-duplicates are folded into one story and the outlets behind it are counted, so a story's grade is the number of independent newsrooms carrying it. The register accumulates across scheduled runs and drops stories not seen for two years.",
   "refusal": "Nothing here is written by this project. A story is a headline someone else published, the outlets that published it, and what a keyword classifier made of it. No prose is generated, no claim is verified, and a high corroboration count means many newsrooms carried something — not that it is true.",
@@ -12,15 +12,15 @@
     "Which stories matter. Ordering is by corroboration and recency, both mechanical. Neither is a judgement about significance."
   ],
   "counts": {
-    "stories": 437,
-    "createdThisRun": 2,
-    "corroboratedThisRun": 0,
+    "stories": 443,
+    "createdThisRun": 6,
+    "corroboratedThisRun": 1,
     "feedsAnswered": 14,
     "feedsTried": 14,
-    "itemsSeen": 225,
+    "itemsSeen": 228,
     "corroboration": {
-      "one": 380,
-      "two": 27,
+      "one": 385,
+      "two": 28,
       "threePlus": 30
     }
   },
@@ -28,22 +28,22 @@
     {
       "id": "drone",
       "label": "Drones and loitering munitions",
-      "n": 236
+      "n": 238
     },
     {
       "id": "autonomy",
       "label": "Autonomous and unmanned systems",
-      "n": 128
+      "n": 129
     },
     {
       "id": "cyber-ew",
       "label": "Cyber and electronic warfare",
-      "n": 54
+      "n": 56
     },
     {
       "id": "targeting",
       "label": "Targeting, ISR and decision systems",
-      "n": 36
+      "n": 37
     },
     {
       "id": "military-ai",
@@ -55,17 +55,17 @@
     {
       "iso": "IND",
       "name": "India",
-      "n": 53
+      "n": 54
     },
     {
       "iso": "USA",
       "name": "United States",
-      "n": 52
+      "n": 53
     },
     {
       "iso": "UKR",
       "name": "Ukraine",
-      "n": 19
+      "n": 20
     },
     {
       "iso": "GBR",
@@ -85,7 +85,7 @@
     {
       "iso": "RUS",
       "name": "Russia",
-      "n": 10
+      "n": 11
     },
     {
       "iso": "KOR",
@@ -147,14 +147,14 @@
     {
       "outlet": "The War Zone",
       "ok": true,
-      "items": 37,
-      "kept": 0
+      "items": 40,
+      "kept": 1
     },
     {
       "outlet": "Indian Defence Research Wing",
       "ok": true,
       "items": 30,
-      "kept": 0
+      "kept": 2
     },
     {
       "outlet": "Military Times",
@@ -178,13 +178,13 @@
       "outlet": "DefenseScoop",
       "ok": true,
       "items": 10,
-      "kept": 2
+      "kept": 1
     },
     {
       "outlet": "Defence Industry Europe",
       "ok": true,
       "items": 10,
-      "kept": 0
+      "kept": 1
     },
     {
       "outlet": "Defense News",
@@ -196,7 +196,7 @@
       "outlet": "Breaking Defense",
       "ok": true,
       "items": 15,
-      "kept": 0
+      "kept": 2
     },
     {
       "outlet": "Defense One",
@@ -1216,6 +1216,33 @@
       ]
     },
     {
+      "id": "https://www.defensenews.com/global/europe/2026/12/07/british-navy-to-launch-northrops-talon-combat-drone-from-aircraft-carrier/",
+      "headline": "British Navy to launch Northrop’s ‘Talon’ combat drone from aircraft carrier",
+      "firstSeen": "2026-12-07",
+      "lastSeen": "2026-12-08",
+      "themes": [
+        "drone"
+      ],
+      "countries": [
+        {
+          "iso": "GBR",
+          "name": "United Kingdom"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "Defense News",
+          "url": "https://www.defensenews.com/global/europe/2026/12/07/british-navy-to-launch-northrops-talon-combat-drone-from-aircraft-carrier/",
+          "published": "2026-12-07"
+        },
+        {
+          "outlet": "Indian Defence Research Wing",
+          "url": "https://idrw.org/royal-navy-talon-autonomous-drone-carrier-trials-2027/",
+          "published": "2026-12-08"
+        }
+      ]
+    },
+    {
       "id": "https://www.navalnews.com/naval-news/2026/12/french-navy-slam-f-naval-drone-flotilla-thales-brest/",
       "headline": "French Navy Stands Up SLAM-F Naval Drone Flotilla in Brest",
       "firstSeen": "2026-12-04",
@@ -1928,24 +1955,123 @@
       ]
     },
     {
-      "id": "https://www.defensenews.com/global/europe/2026/12/07/british-navy-to-launch-northrops-talon-combat-drone-from-aircraft-carrier/",
-      "headline": "British Navy to launch Northrop’s ‘Talon’ combat drone from aircraft carrier",
-      "firstSeen": "2026-12-07",
-      "lastSeen": "2026-12-07",
+      "id": "https://www.twz.com/sea/navys-top-admiral-says-getting-drone-boats-to-the-fight-is-the-hard-part",
+      "headline": "Navy’s Top Admiral Says Getting Drone Boats To The Fight Is The Hard Part",
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "themes": [
+        "drone"
+      ],
+      "countries": [],
+      "sources": [
+        {
+          "outlet": "The War Zone",
+          "url": "https://www.twz.com/sea/navys-top-admiral-says-getting-drone-boats-to-the-fight-is-the-hard-part",
+          "published": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "https://idrw.org/little-known-uk-firm-offers-amca-electronic-warfare-suite-to-drdo/",
+      "headline": "Little Known UK Firm Offers AMCA Electronic Warfare Suite to DRDO",
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "themes": [
+        "cyber-ew"
+      ],
+      "countries": [
+        {
+          "iso": "IND",
+          "name": "India"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "Indian Defence Research Wing",
+          "url": "https://idrw.org/little-known-uk-firm-offers-amca-electronic-warfare-suite-to-drdo/",
+          "published": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "https://defence-industry.eu/l3harris-says-it-won-544-million-contract-for-f-16-viper-shield-electronic-warfare-systems/",
+      "headline": "L3Harris says it won $544 million contract for F-16 Viper Shield electronic warfare systems",
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "themes": [
+        "cyber-ew"
+      ],
+      "countries": [],
+      "sources": [
+        {
+          "outlet": "Defence Industry Europe",
+          "url": "https://defence-industry.eu/l3harris-says-it-won-544-million-contract-for-f-16-viper-shield-electronic-warfare-systems/",
+          "published": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "https://breakingdefense.com/2026/12/without-fy27-funding-for-ai-infrastructure-and-autonomy-pentagon-cto-says-he-will-be-bummed/",
+      "headline": "Without FY27 funding for AI infrastructure and autonomy, Pentagon CTO says he will ‘be bummed’",
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "themes": [
+        "autonomy"
+      ],
+      "countries": [
+        {
+          "iso": "USA",
+          "name": "United States"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/without-fy27-funding-for-ai-infrastructure-and-autonomy-pentagon-cto-says-he-will-be-bummed/",
+          "published": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "https://breakingdefense.com/2026/12/army-tests-ai-targeting-system-to-down-drones-in-centcom/",
+      "headline": "Army tests AI targeting system to down drones in CENTCOM",
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
+      "themes": [
+        "targeting"
+      ],
+      "countries": [],
+      "sources": [
+        {
+          "outlet": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/army-tests-ai-targeting-system-to-down-drones-in-centcom/",
+          "published": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "https://defence-blog.com/russia-claims-first-shootdown-of-a-ukrainian-bars-missile-drone/",
+      "headline": "Russia claims first shootdown of a Ukrainian Bars missile-drone",
+      "firstSeen": "2026-12-08",
+      "lastSeen": "2026-12-08",
       "themes": [
         "drone"
       ],
       "countries": [
         {
-          "iso": "GBR",
-          "name": "United Kingdom"
+          "iso": "RUS",
+          "name": "Russia"
+        },
+        {
+          "iso": "UKR",
+          "name": "Ukraine"
         }
       ],
       "sources": [
         {
-          "outlet": "Defense News",
-          "url": "https://www.defensenews.com/global/europe/2026/12/07/british-navy-to-launch-northrops-talon-combat-drone-from-aircraft-carrier/",
-          "published": "2026-12-07"
+          "outlet": "Defence Blog",
+          "url": "https://defence-blog.com/russia-claims-first-shootdown-of-a-ukrainian-bars-missile-drone/",
+          "published": "2026-12-08"
         }
       ]
     },
