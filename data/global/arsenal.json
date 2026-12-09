@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-09T02:54:50.692Z",
+ "builtAt": "2026-12-09T19:26:42.763Z",
  "egress": "Direct fetch only. No unblocker is configured, so hosts that refuse a direct fetch are simply absent.",
  "note": "Publicly announced procurement and publicly catalogued inventories. Not an order of battle: nobody publishes how many of each system a country holds, and no count is estimated here.",
  "gap": "SIPRI arms-transfer values (TIV) are not reachable — fourteen candidate slugs were probed across two rounds and all returned 404, and SIPRI's own database sits behind a query form. Deal values come from the news layer with a corroboration grade rather than from SIPRI.",
@@ -206539,6 +206539,37 @@
  ],
  "events": [
   {
+   "id": "ev-8lazda",
+   "kind": "order",
+   "systems": [
+    "Submarine"
+   ],
+   "countries": [
+    "South Korea"
+   ],
+   "value": null,
+   "date": "2026-12-09",
+   "outlet": "Naval News",
+   "url": "https://www.navalnews.com/naval-news/2026/12/south-korea-approves-jangbogo-n-nuclear-submarine-strategy/",
+   "headline": "South Korea Approves Basic Acquisition Strategy for Jangbogo-N Nuclear-Powered Submarine",
+   "primary": false
+  },
+  {
+   "id": "ev-o578zb",
+   "kind": "order",
+   "systems": [],
+   "countries": [
+    "United States",
+    "Japan"
+   ],
+   "value": null,
+   "date": "2026-12-09",
+   "outlet": "Defence Blog",
+   "url": "https://defence-blog.com/u-s-navy-and-japan-order-new-towed-sonar-arrays-from-lockheed-martin/",
+   "headline": "U.S. Navy and Japan order new towed sonar arrays from Lockheed Martin",
+   "primary": false
+  },
+  {
    "id": "ev-14vc6o5",
    "kind": "order",
    "systems": [],
@@ -208857,6 +208888,70 @@
   }
  ],
  "groups": [
+  {
+   "key": "order|submarine|south korea",
+   "systems": [
+    "Submarine"
+   ],
+   "countries": [
+    "South Korea"
+   ],
+   "kind": "order",
+   "events": [
+    {
+     "id": "ev-8lazda",
+     "kind": "order",
+     "systems": [
+      "Submarine"
+     ],
+     "countries": [
+      "South Korea"
+     ],
+     "value": null,
+     "date": "2026-12-09",
+     "outlet": "Naval News",
+     "url": "https://www.navalnews.com/naval-news/2026/12/south-korea-approves-jangbogo-n-nuclear-submarine-strategy/",
+     "headline": "South Korea Approves Basic Acquisition Strategy for Jangbogo-N Nuclear-Powered Submarine",
+     "primary": false
+    }
+   ],
+   "outlets": [
+    "Naval News"
+   ],
+   "value": null,
+   "verdict": "a single report, uncorroborated"
+  },
+  {
+   "key": "order||japan+united states",
+   "systems": [],
+   "countries": [
+    "United States",
+    "Japan"
+   ],
+   "kind": "order",
+   "events": [
+    {
+     "id": "ev-o578zb",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "United States",
+      "Japan"
+     ],
+     "value": null,
+     "date": "2026-12-09",
+     "outlet": "Defence Blog",
+     "url": "https://defence-blog.com/u-s-navy-and-japan-order-new-towed-sonar-arrays-from-lockheed-martin/",
+     "headline": "U.S. Navy and Japan order new towed sonar arrays from Lockheed Martin",
+     "primary": false
+    }
+   ],
+   "outlets": [
+    "Defence Blog"
+   ],
+   "value": null,
+   "verdict": "a single report, uncorroborated"
+  },
   {
    "key": "order||united kingdom",
    "systems": [],
