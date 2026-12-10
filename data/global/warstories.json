@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-10T03:00:09.963Z",
-  "previousBuild": "2026-12-09T11:20:36.197Z",
+  "builtAt": "2026-12-10T19:41:18.280Z",
+  "previousBuild": "2026-12-10T03:00:09.963Z",
   "source": "14 defence and security publishers, read as RSS. Each was probed before being added; outlets whose feeds did not answer are absent rather than listed and broken.",
   "method": "Every item is tested twice — once against a military vocabulary and once against five theme vocabularies — and kept only when both match, because 'AI' and 'drone' appear constantly in civil reporting. Items whose headlines are near-duplicates are folded into one story and the outlets behind it are counted, so a story's grade is the number of independent newsrooms carrying it. The register accumulates across scheduled runs and drops stories not seen for two years.",
   "refusal": "Nothing here is written by this project. A story is a headline someone else published, the outlets that published it, and what a keyword classifier made of it. No prose is generated, no claim is verified, and a high corroboration count means many newsrooms carried something — not that it is true.",
@@ -12,14 +12,14 @@
     "Which stories matter. Ordering is by corroboration and recency, both mechanical. Neither is a judgement about significance."
   ],
   "counts": {
-    "stories": 449,
-    "createdThisRun": 6,
-    "corroboratedThisRun": 4,
+    "stories": 457,
+    "createdThisRun": 8,
+    "corroboratedThisRun": 0,
     "feedsAnswered": 14,
     "feedsTried": 14,
-    "itemsSeen": 234,
+    "itemsSeen": 236,
     "corroboration": {
-      "one": 388,
+      "one": 396,
       "two": 30,
       "threePlus": 31
     }
@@ -28,17 +28,17 @@
     {
       "id": "drone",
       "label": "Drones and loitering munitions",
-      "n": 242
+      "n": 247
     },
     {
       "id": "autonomy",
       "label": "Autonomous and unmanned systems",
-      "n": 129
+      "n": 130
     },
     {
       "id": "cyber-ew",
       "label": "Cyber and electronic warfare",
-      "n": 57
+      "n": 60
     },
     {
       "id": "targeting",
@@ -55,7 +55,7 @@
     {
       "iso": "USA",
       "name": "United States",
-      "n": 57
+      "n": 58
     },
     {
       "iso": "IND",
@@ -75,7 +75,7 @@
     {
       "iso": "DEU",
       "name": "Germany",
-      "n": 14
+      "n": 15
     },
     {
       "iso": "FRA",
@@ -86,6 +86,11 @@
       "iso": "RUS",
       "name": "Russia",
       "n": 11
+    },
+    {
+      "iso": "CHN",
+      "name": "China",
+      "n": 4
     },
     {
       "iso": "KOR",
@@ -101,11 +106,6 @@
       "iso": "IRN",
       "name": "Iran",
       "n": 3
-    },
-    {
-      "iso": "CHN",
-      "name": "China",
-      "n": 2
     },
     {
       "iso": "ISR",
@@ -147,20 +147,20 @@
     {
       "outlet": "The War Zone",
       "ok": true,
-      "items": 46,
+      "items": 48,
       "kept": 2
     },
     {
       "outlet": "Indian Defence Research Wing",
       "ok": true,
       "items": 30,
-      "kept": 1
+      "kept": 0
     },
     {
       "outlet": "Military Times",
       "ok": true,
       "items": 10,
-      "kept": 3
+      "kept": 2
     },
     {
       "outlet": "Army Times",
@@ -184,7 +184,7 @@
       "outlet": "Defence Industry Europe",
       "ok": true,
       "items": 10,
-      "kept": 1
+      "kept": 2
     },
     {
       "outlet": "Defense News",
@@ -196,31 +196,31 @@
       "outlet": "Breaking Defense",
       "ok": true,
       "items": 15,
-      "kept": 0
+      "kept": 2
     },
     {
       "outlet": "Defense One",
       "ok": true,
       "items": 23,
-      "kept": 0
+      "kept": 2
     },
     {
       "outlet": "Naval News",
       "ok": true,
       "items": 10,
-      "kept": 1
+      "kept": 0
     },
     {
       "outlet": "Defence Blog",
       "ok": true,
       "items": 10,
-      "kept": 0
+      "kept": 1
     },
     {
       "outlet": "UK Ministry of Defence",
       "ok": true,
       "items": 20,
-      "kept": 0
+      "kept": 2
     },
     {
       "outlet": "Press Information Bureau (India)",
@@ -2013,6 +2013,163 @@
         {
           "outlet": "Defence Industry Europe",
           "url": "https://defence-industry.eu/u-s-air-force-orders-locust-x3-counter-drone-laser-for-testing-as-demand-for-drone-defense-grows/",
+          "published": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "https://defence-industry.eu/rheinmetall-unveils-bundeswehrs-future-boxer-missile-vehicle-with-iris-t-sls-and-anti-drone-weapon-station/",
+      "headline": "Rheinmetall unveils Bundeswehr’s future Boxer missile vehicle with IRIS-T SLS and anti-drone weapon station",
+      "firstSeen": "2026-12-10",
+      "lastSeen": "2026-12-10",
+      "themes": [
+        "drone"
+      ],
+      "countries": [
+        {
+          "iso": "DEU",
+          "name": "Germany"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "Defence Industry Europe",
+          "url": "https://defence-industry.eu/rheinmetall-unveils-bundeswehrs-future-boxer-missile-vehicle-with-iris-t-sls-and-anti-drone-weapon-station/",
+          "published": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "https://breakingdefense.com/2026/12/dia-director-says-china-making-deliberate-effort-to-expand-electronic-warfare-into-joint-ops/",
+      "headline": "DIA director says China making ‘deliberate effort’ to expand electronic warfare into joint ops",
+      "firstSeen": "2026-12-10",
+      "lastSeen": "2026-12-10",
+      "themes": [
+        "cyber-ew"
+      ],
+      "countries": [
+        {
+          "iso": "CHN",
+          "name": "China"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/dia-director-says-china-making-deliberate-effort-to-expand-electronic-warfare-into-joint-ops/",
+          "published": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "https://breakingdefense.com/2026/12/air-force-aims-to-slash-ew-update-time-in-half-with-new-ai-anubis/",
+      "headline": "Air Force aims to slash EW update time in half with new AI, ‘Anubis’",
+      "firstSeen": "2026-12-10",
+      "lastSeen": "2026-12-10",
+      "themes": [
+        "cyber-ew"
+      ],
+      "countries": [],
+      "sources": [
+        {
+          "outlet": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/air-force-aims-to-slash-ew-update-time-in-half-with-new-ai-anubis/",
+          "published": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "https://www.defenseone.com/business/2026/12/defense-business-brief-rndf-vibes-coast-guard-drone-boats-and-little-more/417695/",
+      "headline": "Defense Business Brief: RNDF vibes; Coast Guard drone boats; and a little more",
+      "firstSeen": "2026-12-10",
+      "lastSeen": "2026-12-10",
+      "themes": [
+        "drone"
+      ],
+      "countries": [],
+      "sources": [
+        {
+          "outlet": "Defense One",
+          "url": "https://www.defenseone.com/business/2026/12/defense-business-brief-rndf-vibes-coast-guard-drone-boats-and-little-more/417695/",
+          "published": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "https://www.defenseone.com/technology/2026/12/drone-warfare-belies-nvidia-ceos-claims-chinas-military-cant-use-older-chips/417694/",
+      "headline": "Drone warfare belies Nvidia CEO’s claims that China’s military can’t use older chips",
+      "firstSeen": "2026-12-10",
+      "lastSeen": "2026-12-10",
+      "themes": [
+        "drone"
+      ],
+      "countries": [
+        {
+          "iso": "CHN",
+          "name": "China"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "Defense One",
+          "url": "https://www.defenseone.com/technology/2026/12/drone-warfare-belies-nvidia-ceos-claims-chinas-military-cant-use-older-chips/417694/",
+          "published": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "https://defence-blog.com/ohio-firms-passive-drone-detector-joins-pentagons-marketplace/",
+      "headline": "Ohio firm’s passive drone detector joins Pentagon’s marketplace",
+      "firstSeen": "2026-12-10",
+      "lastSeen": "2026-12-10",
+      "themes": [
+        "drone"
+      ],
+      "countries": [
+        {
+          "iso": "USA",
+          "name": "United States"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "Defence Blog",
+          "url": "https://defence-blog.com/ohio-firms-passive-drone-detector-joins-pentagons-marketplace/",
+          "published": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "https://www.gov.uk/government/news/apache-drone-loyal-wingmen-to-be-delivered-by-anduril-uk-as-defence-signs-latest-uncrewed-contract",
+      "headline": "Apache drone 'loyal wingmen' to be delivered by Anduril UK as Defence signs latest uncrewed contract",
+      "firstSeen": "2026-12-10",
+      "lastSeen": "2026-12-10",
+      "themes": [
+        "autonomy",
+        "drone"
+      ],
+      "countries": [],
+      "sources": [
+        {
+          "outlet": "UK Ministry of Defence",
+          "url": "https://www.gov.uk/government/news/apache-drone-loyal-wingmen-to-be-delivered-by-anduril-uk-as-defence-signs-latest-uncrewed-contract",
+          "published": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "https://www.gov.uk/guidance/cyber-security-model",
+      "headline": "Cyber Security Model and Defence Cyber Certification",
+      "firstSeen": "2026-12-10",
+      "lastSeen": "2026-12-10",
+      "themes": [
+        "cyber-ew"
+      ],
+      "countries": [],
+      "sources": [
+        {
+          "outlet": "UK Ministry of Defence",
+          "url": "https://www.gov.uk/guidance/cyber-security-model",
           "published": "2026-12-10"
         }
       ]
