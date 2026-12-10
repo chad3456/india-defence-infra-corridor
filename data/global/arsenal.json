@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-09T19:26:42.763Z",
+ "builtAt": "2026-12-10T21:21:17.568Z",
  "egress": "Direct fetch only. No unblocker is configured, so hosts that refuse a direct fetch are simply absent.",
  "note": "Publicly announced procurement and publicly catalogued inventories. Not an order of battle: nobody publishes how many of each system a country holds, and no count is estimated here.",
  "gap": "SIPRI arms-transfer values (TIV) are not reachable — fourteen candidate slugs were probed across two rounds and all returned 404, and SIPRI's own database sits behind a query form. Deal values come from the news layer with a corroboration grade rather than from SIPRI.",
@@ -206491,7 +206491,7 @@
    "outlet": "UK Ministry of Defence",
    "ok": true,
    "items": 50,
-   "kept": 3,
+   "kept": 4,
    "via": "direct"
   },
   {
@@ -206505,7 +206505,7 @@
    "outlet": "Defense News",
    "ok": true,
    "items": 10,
-   "kept": 0,
+   "kept": 1,
    "via": "direct"
   },
   {
@@ -206526,18 +206526,85 @@
    "outlet": "Naval News",
    "ok": true,
    "items": 10,
-   "kept": 1,
+   "kept": 0,
    "via": "direct"
   },
   {
    "outlet": "Defence Blog",
    "ok": true,
    "items": 10,
-   "kept": 1,
+   "kept": 2,
    "via": "direct"
   }
  ],
  "events": [
+  {
+   "id": "ev-nj93d8",
+   "kind": "order",
+   "systems": [
+    "Apache"
+   ],
+   "countries": [
+    "United Kingdom"
+   ],
+   "value": null,
+   "date": "2026-12-10",
+   "outlet": "UK Ministry of Defence",
+   "url": "https://www.gov.uk/government/news/apache-drone-loyal-wingmen-to-be-delivered-by-anduril-uk-as-defence-signs-latest-uncrewed-contract",
+   "headline": "Apache drone 'loyal wingmen' to be delivered by Anduril UK as Defence signs latest uncrewed contract",
+   "primary": true
+  },
+  {
+   "id": "ev-ldisgq",
+   "kind": "delivery",
+   "systems": [],
+   "countries": [
+    "United States",
+    "China"
+   ],
+   "value": null,
+   "date": "2026-12-10",
+   "outlet": "Defense News",
+   "url": "https://www.defensenews.com/cyber/2026/12/10/us-air-force-restricts-software-delivery-platform-after-discovering-chinese-code-sources-say/",
+   "headline": "US Air Force restricts software delivery platform after discovering Chinese code, sources say",
+   "primary": false
+  },
+  {
+   "id": "ev-1eamk97",
+   "kind": "order",
+   "systems": [],
+   "countries": [
+    "United States"
+   ],
+   "value": {
+    "amount": 16100000000.000002,
+    "currency": "USD",
+    "asWritten": "$16.1 billion"
+   },
+   "date": "2026-12-10",
+   "outlet": "Defence Blog",
+   "url": "https://defence-blog.com/u-s-air-force-finalizes-16-1-billion-engine-contract-with-58-companies/",
+   "headline": "U.S. Air Force finalizes $16.1 billion engine contract with 58 companies",
+   "primary": false
+  },
+  {
+   "id": "ev-1fg0sgq",
+   "kind": "order",
+   "systems": [],
+   "countries": [
+    "United States"
+   ],
+   "value": {
+    "amount": 5350000000,
+    "currency": "USD",
+    "asWritten": "$5.35 billion"
+   },
+   "date": "2026-12-10",
+   "outlet": "Defence Blog",
+   "url": "https://defence-blog.com/u-s-army-secures-a-decade-of-abrams-production-in-5-35-billion-deal/",
+   "headline": "U.S. Army secures a decade of Abrams production in $5.35 billion deal",
+   "primary": false
+  },
   {
    "id": "ev-8lazda",
    "kind": "order",
@@ -208889,248 +208956,68 @@
  ],
  "groups": [
   {
-   "key": "order|submarine|south korea",
+   "key": "order|apache|united kingdom",
    "systems": [
-    "Submarine"
+    "Apache"
    ],
-   "countries": [
-    "South Korea"
-   ],
-   "kind": "order",
-   "events": [
-    {
-     "id": "ev-8lazda",
-     "kind": "order",
-     "systems": [
-      "Submarine"
-     ],
-     "countries": [
-      "South Korea"
-     ],
-     "value": null,
-     "date": "2026-12-09",
-     "outlet": "Naval News",
-     "url": "https://www.navalnews.com/naval-news/2026/12/south-korea-approves-jangbogo-n-nuclear-submarine-strategy/",
-     "headline": "South Korea Approves Basic Acquisition Strategy for Jangbogo-N Nuclear-Powered Submarine",
-     "primary": false
-    }
-   ],
-   "outlets": [
-    "Naval News"
-   ],
-   "value": null,
-   "verdict": "a single report, uncorroborated"
-  },
-  {
-   "key": "order||japan+united states",
-   "systems": [],
-   "countries": [
-    "United States",
-    "Japan"
-   ],
-   "kind": "order",
-   "events": [
-    {
-     "id": "ev-o578zb",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "United States",
-      "Japan"
-     ],
-     "value": null,
-     "date": "2026-12-09",
-     "outlet": "Defence Blog",
-     "url": "https://defence-blog.com/u-s-navy-and-japan-order-new-towed-sonar-arrays-from-lockheed-martin/",
-     "headline": "U.S. Navy and Japan order new towed sonar arrays from Lockheed Martin",
-     "primary": false
-    }
-   ],
-   "outlets": [
-    "Defence Blog"
-   ],
-   "value": null,
-   "verdict": "a single report, uncorroborated"
-  },
-  {
-   "key": "order||united kingdom",
-   "systems": [],
    "countries": [
     "United Kingdom"
    ],
    "kind": "order",
    "events": [
     {
-     "id": "ev-14vc6o5",
+     "id": "ev-nj93d8",
      "kind": "order",
-     "systems": [],
+     "systems": [
+      "Apache"
+     ],
      "countries": [
       "United Kingdom"
      ],
      "value": null,
-     "date": "2026-12-08",
+     "date": "2026-12-10",
      "outlet": "UK Ministry of Defence",
-     "url": "https://www.gov.uk/government/publications/regulatory-article-ra-5850-military-design-approved-organisation-mrp-part-21-subpart-j",
-     "headline": "Regulatory Article (RA) 5850: military design approved organisation (MRP Part 21 Subpart J)",
+     "url": "https://www.gov.uk/government/news/apache-drone-loyal-wingmen-to-be-delivered-by-anduril-uk-as-defence-signs-latest-uncrewed-contract",
+     "headline": "Apache drone 'loyal wingmen' to be delivered by Anduril UK as Defence signs latest uncrewed contract",
      "primary": true
-    },
+    }
+   ],
+   "outlets": [
+    "UK Ministry of Defence"
+   ],
+   "value": null,
+   "verdict": "from a primary source"
+  },
+  {
+   "key": "delivery||china+united states",
+   "systems": [],
+   "countries": [
+    "United States",
+    "China"
+   ],
+   "kind": "delivery",
+   "events": [
     {
-     "id": "ev-v83von",
-     "kind": "order",
+     "id": "ev-ldisgq",
+     "kind": "delivery",
      "systems": [],
      "countries": [
-      "United Kingdom"
+      "United States",
+      "China"
      ],
      "value": null,
-     "date": "2026-12-07",
-     "outlet": "UK Ministry of Defence",
-     "url": "https://www.gov.uk/government/news/thales-uk-contract-secures-rafs-high-g-training-centrifuge",
-     "headline": "Thales UK contract secures RAF's High-G training centrifuge",
-     "primary": true
-    },
-    {
-     "id": "ev-1p16550",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "United Kingdom"
-     ],
-     "value": null,
-     "date": "2026-12-04",
-     "outlet": "UK Ministry of Defence",
-     "url": "https://www.gov.uk/government/publications/list-of-maa-approved-organisations",
-     "headline": "List of MAA approved organizations",
-     "primary": true
-    },
-    {
-     "id": "ev-b53eqb",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "United Kingdom"
-     ],
-     "value": null,
-     "date": "2026-11-30",
-     "outlet": "UK Ministry of Defence",
-     "url": "https://www.gov.uk/government/publications/regulatory-article-ra-2375-qualification-approval-and-use-of-aircrew-training-devices",
-     "headline": "Regulatory Article (RA) 2375: qualification, approval and use of aircrew training devices",
-     "primary": true
-    },
-    {
-     "id": "ev-ohkp62",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "United Kingdom"
-     ],
-     "value": {
-      "amount": 2900000000,
-      "currency": "USD",
-      "asWritten": "$2.9B"
-     },
-     "date": "2026-11-30",
-     "outlet": "Breaking Defense",
-     "url": "https://breakingdefense.com/2026/11/uk-pumps-extra-2-9b-into-troubled-ajax-program-clears-leaders-of-hiding-safety-problems/",
-     "headline": "UK pumps extra $2.9B into troubled Ajax program, clears leaders of hiding safety problems",
-     "primary": false
-    },
-    {
-     "id": "ev-1q2vcjc",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "United Kingdom"
-     ],
-     "value": {
-      "amount": 142000000,
-      "currency": "GBP",
-      "asWritten": "£142 Million"
-     },
-     "date": "2026-11-25",
-     "outlet": "Naval News",
-     "url": "https://www.navalnews.com/naval-news/2026/11/uk-awards-hii-142-million-contract-for-royal-navy-remus-620-uuvs/",
-     "headline": "UK Awards HII £142 Million Contract for Royal Navy REMUS 620 UUVs",
-     "primary": false
-    },
-    {
-     "id": "ev-8bar8v",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "United Kingdom"
-     ],
-     "value": null,
-     "date": "2026-11-12",
-     "outlet": "UK Ministry of Defence",
-     "url": "https://www.gov.uk/government/news/uk-growth-and-security-boosted-as-royal-navy-agrees-export-deal-for-new-mine-hunting-motherships",
-     "headline": "UK growth and security boosted as Royal Navy agrees export deal for new mine-hunting motherships",
-     "primary": true
-    },
-    {
-     "id": "ev-warzqh",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "United Kingdom"
-     ],
-     "value": null,
-     "date": "2026-10-29",
-     "outlet": "Defence Blog",
-     "url": "https://defence-blog.com/uk-keeps-623-boxer-order-and-adds-heavy-wheeled-recovery-vehicle/",
-     "headline": "UK keeps 623 Boxer order and adds heavy wheeled recovery vehicle",
-     "primary": false
-    },
-    {
-     "id": "ev-8yr084",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "United Kingdom"
-     ],
-     "value": null,
-     "date": "2026-10-02",
-     "outlet": "UK Ministry of Defence",
-     "url": "https://www.gov.uk/government/news/30-boost-to-uk-military-transport-aircraft-availability-under-new-deal",
-     "headline": "30% boost to UK military transport aircraft availability under new deal",
-     "primary": true
-    },
-    {
-     "id": "ev-xithjw",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "United Kingdom"
-     ],
-     "value": null,
-     "date": "2026-09-21",
-     "outlet": "UK Ministry of Defence",
-     "url": "https://www.gov.uk/government/publications/design-approved-organization-scheme-daos",
-     "headline": "Design Approved Organization Scheme (DAOS)",
-     "primary": true
-    },
-    {
-     "id": "ev-1tu2uoh",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "United Kingdom"
-     ],
-     "value": null,
-     "date": "2026-09-17",
-     "outlet": "Naval News",
-     "url": "https://www.navalnews.com/naval-news/2026/09/tkms-atlas-uk-awarded-uk-mod-ngcm-torpedo-defence-system-contract/",
-     "headline": "TKMS ATLAS UK Awarded UK MOD NGCM Torpedo Defence System Contract",
+     "date": "2026-12-10",
+     "outlet": "Defense News",
+     "url": "https://www.defensenews.com/cyber/2026/12/10/us-air-force-restricts-software-delivery-platform-after-discovering-chinese-code-sources-say/",
+     "headline": "US Air Force restricts software delivery platform after discovering Chinese code, sources say",
      "primary": false
     }
    ],
    "outlets": [
-    "UK Ministry of Defence",
-    "Breaking Defense",
-    "Naval News",
-    "Defence Blog"
+    "Defense News"
    ],
    "value": null,
-   "verdict": "outlets disagree on the value"
+   "verdict": "a single report, uncorroborated"
   },
   {
    "key": "order||united states",
@@ -209140,6 +209027,42 @@
    ],
    "kind": "order",
    "events": [
+    {
+     "id": "ev-1eamk97",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "United States"
+     ],
+     "value": {
+      "amount": 16100000000.000002,
+      "currency": "USD",
+      "asWritten": "$16.1 billion"
+     },
+     "date": "2026-12-10",
+     "outlet": "Defence Blog",
+     "url": "https://defence-blog.com/u-s-air-force-finalizes-16-1-billion-engine-contract-with-58-companies/",
+     "headline": "U.S. Air Force finalizes $16.1 billion engine contract with 58 companies",
+     "primary": false
+    },
+    {
+     "id": "ev-1fg0sgq",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "United States"
+     ],
+     "value": {
+      "amount": 5350000000,
+      "currency": "USD",
+      "asWritten": "$5.35 billion"
+     },
+     "date": "2026-12-10",
+     "outlet": "Defence Blog",
+     "url": "https://defence-blog.com/u-s-army-secures-a-decade-of-abrams-production-in-5-35-billion-deal/",
+     "headline": "U.S. Army secures a decade of Abrams production in $5.35 billion deal",
+     "primary": false
+    },
     {
      "id": "ev-fx6csd",
      "kind": "order",
@@ -209949,6 +209872,250 @@
     "Defense News",
     "Breaking Defense",
     "Defense One"
+   ],
+   "value": null,
+   "verdict": "outlets disagree on the value"
+  },
+  {
+   "key": "order|submarine|south korea",
+   "systems": [
+    "Submarine"
+   ],
+   "countries": [
+    "South Korea"
+   ],
+   "kind": "order",
+   "events": [
+    {
+     "id": "ev-8lazda",
+     "kind": "order",
+     "systems": [
+      "Submarine"
+     ],
+     "countries": [
+      "South Korea"
+     ],
+     "value": null,
+     "date": "2026-12-09",
+     "outlet": "Naval News",
+     "url": "https://www.navalnews.com/naval-news/2026/12/south-korea-approves-jangbogo-n-nuclear-submarine-strategy/",
+     "headline": "South Korea Approves Basic Acquisition Strategy for Jangbogo-N Nuclear-Powered Submarine",
+     "primary": false
+    }
+   ],
+   "outlets": [
+    "Naval News"
+   ],
+   "value": null,
+   "verdict": "a single report, uncorroborated"
+  },
+  {
+   "key": "order||japan+united states",
+   "systems": [],
+   "countries": [
+    "United States",
+    "Japan"
+   ],
+   "kind": "order",
+   "events": [
+    {
+     "id": "ev-o578zb",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "United States",
+      "Japan"
+     ],
+     "value": null,
+     "date": "2026-12-09",
+     "outlet": "Defence Blog",
+     "url": "https://defence-blog.com/u-s-navy-and-japan-order-new-towed-sonar-arrays-from-lockheed-martin/",
+     "headline": "U.S. Navy and Japan order new towed sonar arrays from Lockheed Martin",
+     "primary": false
+    }
+   ],
+   "outlets": [
+    "Defence Blog"
+   ],
+   "value": null,
+   "verdict": "a single report, uncorroborated"
+  },
+  {
+   "key": "order||united kingdom",
+   "systems": [],
+   "countries": [
+    "United Kingdom"
+   ],
+   "kind": "order",
+   "events": [
+    {
+     "id": "ev-14vc6o5",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "United Kingdom"
+     ],
+     "value": null,
+     "date": "2026-12-08",
+     "outlet": "UK Ministry of Defence",
+     "url": "https://www.gov.uk/government/publications/regulatory-article-ra-5850-military-design-approved-organisation-mrp-part-21-subpart-j",
+     "headline": "Regulatory Article (RA) 5850: military design approved organisation (MRP Part 21 Subpart J)",
+     "primary": true
+    },
+    {
+     "id": "ev-v83von",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "United Kingdom"
+     ],
+     "value": null,
+     "date": "2026-12-07",
+     "outlet": "UK Ministry of Defence",
+     "url": "https://www.gov.uk/government/news/thales-uk-contract-secures-rafs-high-g-training-centrifuge",
+     "headline": "Thales UK contract secures RAF's High-G training centrifuge",
+     "primary": true
+    },
+    {
+     "id": "ev-1p16550",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "United Kingdom"
+     ],
+     "value": null,
+     "date": "2026-12-04",
+     "outlet": "UK Ministry of Defence",
+     "url": "https://www.gov.uk/government/publications/list-of-maa-approved-organisations",
+     "headline": "List of MAA approved organizations",
+     "primary": true
+    },
+    {
+     "id": "ev-b53eqb",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "United Kingdom"
+     ],
+     "value": null,
+     "date": "2026-11-30",
+     "outlet": "UK Ministry of Defence",
+     "url": "https://www.gov.uk/government/publications/regulatory-article-ra-2375-qualification-approval-and-use-of-aircrew-training-devices",
+     "headline": "Regulatory Article (RA) 2375: qualification, approval and use of aircrew training devices",
+     "primary": true
+    },
+    {
+     "id": "ev-ohkp62",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "United Kingdom"
+     ],
+     "value": {
+      "amount": 2900000000,
+      "currency": "USD",
+      "asWritten": "$2.9B"
+     },
+     "date": "2026-11-30",
+     "outlet": "Breaking Defense",
+     "url": "https://breakingdefense.com/2026/11/uk-pumps-extra-2-9b-into-troubled-ajax-program-clears-leaders-of-hiding-safety-problems/",
+     "headline": "UK pumps extra $2.9B into troubled Ajax program, clears leaders of hiding safety problems",
+     "primary": false
+    },
+    {
+     "id": "ev-1q2vcjc",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "United Kingdom"
+     ],
+     "value": {
+      "amount": 142000000,
+      "currency": "GBP",
+      "asWritten": "£142 Million"
+     },
+     "date": "2026-11-25",
+     "outlet": "Naval News",
+     "url": "https://www.navalnews.com/naval-news/2026/11/uk-awards-hii-142-million-contract-for-royal-navy-remus-620-uuvs/",
+     "headline": "UK Awards HII £142 Million Contract for Royal Navy REMUS 620 UUVs",
+     "primary": false
+    },
+    {
+     "id": "ev-8bar8v",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "United Kingdom"
+     ],
+     "value": null,
+     "date": "2026-11-12",
+     "outlet": "UK Ministry of Defence",
+     "url": "https://www.gov.uk/government/news/uk-growth-and-security-boosted-as-royal-navy-agrees-export-deal-for-new-mine-hunting-motherships",
+     "headline": "UK growth and security boosted as Royal Navy agrees export deal for new mine-hunting motherships",
+     "primary": true
+    },
+    {
+     "id": "ev-warzqh",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "United Kingdom"
+     ],
+     "value": null,
+     "date": "2026-10-29",
+     "outlet": "Defence Blog",
+     "url": "https://defence-blog.com/uk-keeps-623-boxer-order-and-adds-heavy-wheeled-recovery-vehicle/",
+     "headline": "UK keeps 623 Boxer order and adds heavy wheeled recovery vehicle",
+     "primary": false
+    },
+    {
+     "id": "ev-8yr084",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "United Kingdom"
+     ],
+     "value": null,
+     "date": "2026-10-02",
+     "outlet": "UK Ministry of Defence",
+     "url": "https://www.gov.uk/government/news/30-boost-to-uk-military-transport-aircraft-availability-under-new-deal",
+     "headline": "30% boost to UK military transport aircraft availability under new deal",
+     "primary": true
+    },
+    {
+     "id": "ev-xithjw",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "United Kingdom"
+     ],
+     "value": null,
+     "date": "2026-09-21",
+     "outlet": "UK Ministry of Defence",
+     "url": "https://www.gov.uk/government/publications/design-approved-organization-scheme-daos",
+     "headline": "Design Approved Organization Scheme (DAOS)",
+     "primary": true
+    },
+    {
+     "id": "ev-1tu2uoh",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "United Kingdom"
+     ],
+     "value": null,
+     "date": "2026-09-17",
+     "outlet": "Naval News",
+     "url": "https://www.navalnews.com/naval-news/2026/09/tkms-atlas-uk-awarded-uk-mod-ngcm-torpedo-defence-system-contract/",
+     "headline": "TKMS ATLAS UK Awarded UK MOD NGCM Torpedo Defence System Contract",
+     "primary": false
+    }
+   ],
+   "outlets": [
+    "UK Ministry of Defence",
+    "Breaking Defense",
+    "Naval News",
+    "Defence Blog"
    ],
    "value": null,
    "verdict": "outlets disagree on the value"
