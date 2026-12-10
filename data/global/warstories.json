@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-09T11:20:36.197Z",
-  "previousBuild": "2026-12-08T23:32:30.601Z",
+  "builtAt": "2026-12-10T03:00:09.963Z",
+  "previousBuild": "2026-12-09T11:20:36.197Z",
   "source": "14 defence and security publishers, read as RSS. Each was probed before being added; outlets whose feeds did not answer are absent rather than listed and broken.",
   "method": "Every item is tested twice — once against a military vocabulary and once against five theme vocabularies — and kept only when both match, because 'AI' and 'drone' appear constantly in civil reporting. Items whose headlines are near-duplicates are folded into one story and the outlets behind it are counted, so a story's grade is the number of independent newsrooms carrying it. The register accumulates across scheduled runs and drops stories not seen for two years.",
   "refusal": "Nothing here is written by this project. A story is a headline someone else published, the outlets that published it, and what a keyword classifier made of it. No prose is generated, no claim is verified, and a high corroboration count means many newsrooms carried something — not that it is true.",
@@ -12,23 +12,23 @@
     "Which stories matter. Ordering is by corroboration and recency, both mechanical. Neither is a judgement about significance."
   ],
   "counts": {
-    "stories": 443,
-    "createdThisRun": 0,
-    "corroboratedThisRun": 0,
+    "stories": 449,
+    "createdThisRun": 6,
+    "corroboratedThisRun": 4,
     "feedsAnswered": 14,
     "feedsTried": 14,
-    "itemsSeen": 229,
+    "itemsSeen": 234,
     "corroboration": {
-      "one": 385,
-      "two": 28,
-      "threePlus": 30
+      "one": 388,
+      "two": 30,
+      "threePlus": 31
     }
   },
   "byTheme": [
     {
       "id": "drone",
       "label": "Drones and loitering munitions",
-      "n": 238
+      "n": 242
     },
     {
       "id": "autonomy",
@@ -38,12 +38,12 @@
     {
       "id": "cyber-ew",
       "label": "Cyber and electronic warfare",
-      "n": 56
+      "n": 57
     },
     {
       "id": "targeting",
       "label": "Targeting, ISR and decision systems",
-      "n": 37
+      "n": 39
     },
     {
       "id": "military-ai",
@@ -53,19 +53,19 @@
   ],
   "byCountry": [
     {
+      "iso": "USA",
+      "name": "United States",
+      "n": 57
+    },
+    {
       "iso": "IND",
       "name": "India",
       "n": 54
     },
     {
-      "iso": "USA",
-      "name": "United States",
-      "n": 53
-    },
-    {
       "iso": "UKR",
       "name": "Ukraine",
-      "n": 20
+      "n": 21
     },
     {
       "iso": "GBR",
@@ -75,7 +75,7 @@
     {
       "iso": "DEU",
       "name": "Germany",
-      "n": 13
+      "n": 14
     },
     {
       "iso": "FRA",
@@ -147,26 +147,26 @@
     {
       "outlet": "The War Zone",
       "ok": true,
-      "items": 41,
-      "kept": 1
+      "items": 46,
+      "kept": 2
     },
     {
       "outlet": "Indian Defence Research Wing",
       "ok": true,
       "items": 30,
-      "kept": 2
+      "kept": 1
     },
     {
       "outlet": "Military Times",
       "ok": true,
       "items": 10,
-      "kept": 0
+      "kept": 3
     },
     {
       "outlet": "Army Times",
       "ok": true,
       "items": 10,
-      "kept": 0
+      "kept": 1
     },
     {
       "outlet": "C4ISRNET",
@@ -190,13 +190,13 @@
       "outlet": "Defense News",
       "ok": true,
       "items": 10,
-      "kept": 2
+      "kept": 3
     },
     {
       "outlet": "Breaking Defense",
       "ok": true,
       "items": 15,
-      "kept": 1
+      "kept": 0
     },
     {
       "outlet": "Defense One",
@@ -208,7 +208,7 @@
       "outlet": "Naval News",
       "ok": true,
       "items": 10,
-      "kept": 2
+      "kept": 1
     },
     {
       "outlet": "Defence Blog",
@@ -728,6 +728,38 @@
       ]
     },
     {
+      "id": "https://www.militarytimes.com/opinion/commentary/2026/12/09/pentagon-adopts-incorrect-targeting-retires-friendly-fire-after-f-16-shot-down/",
+      "headline": "Pentagon adopts ‘incorrect targeting,’ retires ‘friendly fire’ after F-16 shot down",
+      "firstSeen": "2026-12-09",
+      "lastSeen": "2026-12-09",
+      "themes": [
+        "targeting"
+      ],
+      "countries": [
+        {
+          "iso": "USA",
+          "name": "United States"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "Military Times",
+          "url": "https://www.militarytimes.com/opinion/commentary/2026/12/09/pentagon-adopts-incorrect-targeting-retires-friendly-fire-after-f-16-shot-down/",
+          "published": "2026-12-09"
+        },
+        {
+          "outlet": "Army Times",
+          "url": "https://www.armytimes.com/opinion/commentary/2026/12/09/pentagon-adopts-incorrect-targeting-retires-friendly-fire-after-f-16-shot-down/",
+          "published": "2026-12-09"
+        },
+        {
+          "outlet": "Defense News",
+          "url": "https://www.defensenews.com/commentary/2026/12/09/pentagon-adopts-incorrect-targeting-retires-friendly-fire-after-f-16-shot-down/",
+          "published": "2026-12-09"
+        }
+      ]
+    },
+    {
       "id": "https://www.armytimes.com/video/2026/12/01/boeings-ghost-bat-combat-drone-executes-its-first-air-to-ground-strike/",
       "headline": "Boeing’s Ghost Bat combat drone executes its first air-to-ground strike",
       "firstSeen": "2026-12-01",
@@ -1212,6 +1244,64 @@
           "outlet": "C4ISRNET",
           "url": "https://www.c4isrnet.com/news/your-military/2026/08/21/us-army-to-end-experimental-drone-battalion-in-europe/",
           "published": "2026-08-21"
+        }
+      ]
+    },
+    {
+      "id": "https://www.militarytimes.com/industry/techwatch/2026/12/09/us-air-force-needs-multiple-large-combat-drone-designs-for-different-missions-general-says/",
+      "headline": "US Air Force needs multiple large combat drone designs for different missions, general says",
+      "firstSeen": "2026-12-09",
+      "lastSeen": "2026-12-09",
+      "themes": [
+        "drone"
+      ],
+      "countries": [
+        {
+          "iso": "USA",
+          "name": "United States"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "Military Times",
+          "url": "https://www.militarytimes.com/industry/techwatch/2026/12/09/us-air-force-needs-multiple-large-combat-drone-designs-for-different-missions-general-says/",
+          "published": "2026-12-09"
+        },
+        {
+          "outlet": "Defense News",
+          "url": "https://www.defensenews.com/industry/techwatch/2026/12/09/us-air-force-needs-multiple-large-combat-drone-designs-for-different-missions-general-says/",
+          "published": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "https://www.militarytimes.com/news/your-military/2026/12/09/us-army-absolutely-failed-to-learn-ukraines-counter-drone-lessons-experts-tell-congress/",
+      "headline": "US Army ‘absolutely failed’ to learn Ukraine’s counter-drone lessons, experts tell Congress",
+      "firstSeen": "2026-12-09",
+      "lastSeen": "2026-12-09",
+      "themes": [
+        "drone"
+      ],
+      "countries": [
+        {
+          "iso": "USA",
+          "name": "United States"
+        },
+        {
+          "iso": "UKR",
+          "name": "Ukraine"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "Military Times",
+          "url": "https://www.militarytimes.com/news/your-military/2026/12/09/us-army-absolutely-failed-to-learn-ukraines-counter-drone-lessons-experts-tell-congress/",
+          "published": "2026-12-09"
+        },
+        {
+          "outlet": "Defense News",
+          "url": "https://www.defensenews.com/global/europe/2026/12/09/us-army-absolutely-failed-to-learn-ukraines-counter-drone-lessons-experts-tell-congress/",
+          "published": "2026-12-09"
         }
       ]
     },
@@ -1907,6 +1997,68 @@
           "outlet": "Defense News",
           "url": "https://www.defensenews.com/news/your-military/2026/09/16/us-military-must-adapt-as-formations-will-be-hunted-by-autonomous-systems-caine-says/",
           "published": "2026-09-16"
+        }
+      ]
+    },
+    {
+      "id": "https://defence-industry.eu/u-s-air-force-orders-locust-x3-counter-drone-laser-for-testing-as-demand-for-drone-defense-grows/",
+      "headline": "U.S. Air Force orders LOCUST X3 counter-drone laser for testing as demand for drone defense grows",
+      "firstSeen": "2026-12-10",
+      "lastSeen": "2026-12-10",
+      "themes": [
+        "drone"
+      ],
+      "countries": [],
+      "sources": [
+        {
+          "outlet": "Defence Industry Europe",
+          "url": "https://defence-industry.eu/u-s-air-force-orders-locust-x3-counter-drone-laser-for-testing-as-demand-for-drone-defense-grows/",
+          "published": "2026-12-10"
+        }
+      ]
+    },
+    {
+      "id": "https://www.twz.com/land/germany-revives-army-air-defense-force-to-counter-drone-threat",
+      "headline": "Germany Revives Army Air Defense Force To Counter Drone Threat",
+      "firstSeen": "2026-12-09",
+      "lastSeen": "2026-12-09",
+      "themes": [
+        "drone"
+      ],
+      "countries": [
+        {
+          "iso": "DEU",
+          "name": "Germany"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The War Zone",
+          "url": "https://www.twz.com/land/germany-revives-army-air-defense-force-to-counter-drone-threat",
+          "published": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "https://defensescoop.com/2026/12/09/electronic-warfare-modernization-emso-capabilities/",
+      "headline": "Pentagon ExCom to oversee ‘kill chain’ analysis to identify capability gaps for electronic warfare",
+      "firstSeen": "2026-12-09",
+      "lastSeen": "2026-12-09",
+      "themes": [
+        "targeting",
+        "cyber-ew"
+      ],
+      "countries": [
+        {
+          "iso": "USA",
+          "name": "United States"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "DefenseScoop",
+          "url": "https://defensescoop.com/2026/12/09/electronic-warfare-modernization-emso-capabilities/",
+          "published": "2026-12-09"
         }
       ]
     },
