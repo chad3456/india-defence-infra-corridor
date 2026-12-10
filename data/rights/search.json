@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-09T18:30:34.565Z",
+  "builtAt": "2026-12-10T09:04:26.101Z",
   "source": "Google News and Bing News keyless RSS, queried separately per tier, three seconds apart, merged across runs. Each item carries the outlet the index names as its source.",
   "method": "Queries are asked separately rather than as one broad search, so the rarest tier — a court finding a complaint false — is reached instead of being buried under the commonest. Every item is classified from its own headline, not from the query that returned it, and an item whose headline is not on subject is dropped and counted.",
   "refusal": "An item here is evidence that an outlet published a headline on a date. It is not a verified fact and it is not a sample of coverage. No rate of any kind is computed from these.",
@@ -10,25 +10,25 @@
     "That a headline is accurate. The register records that it was published, by whom, and when. The link is there so a reader goes and reads it."
   ],
   "counts": {
-    "items": 1594,
-    "addedThisRun": 3,
-    "carriedFromEarlierRuns": 1591,
-    "withOutlet": 1468,
+    "items": 1599,
+    "addedThisRun": 5,
+    "carriedFromEarlierRuns": 1594,
+    "withOutlet": 1473,
     "bySubject": {
-      "scst": 1093,
+      "scst": 1098,
       "pmshri": 501
     },
     "queriesAsked": 20,
-    "offSubjectDropped": 293
+    "offSubjectDropped": 298
   },
   "byFacet": [
     {
       "key": "unclassified",
-      "n": 779
+      "n": 781
     },
     {
       "key": "use",
-      "n": 560
+      "n": 563
     },
     {
       "key": "acquittal",
@@ -50,11 +50,11 @@
   "byOutlet": [
     {
       "key": "Lawtext",
-      "n": 146
+      "n": 148
     },
     {
       "key": "The Times of India",
-      "n": 124
+      "n": 125
     },
     {
       "key": "The Indian Express",
@@ -281,11 +281,11 @@
       "n": 6
     },
     {
-      "key": "Rediff",
+      "key": "HinduPost",
       "n": 5
     },
     {
-      "key": "The Siasat Daily",
+      "key": "Rediff",
       "n": 5
     }
   ],
@@ -297,7 +297,7 @@
       "expect": "use",
       "google": 100,
       "bing": 0,
-      "kept": 0,
+      "kept": 1,
       "offSubject": 8
     },
     {
@@ -308,7 +308,7 @@
       "google": 100,
       "bing": 2,
       "kept": 1,
-      "offSubject": 10
+      "offSubject": 11
     },
     {
       "id": "act-convicted",
@@ -317,17 +317,17 @@
       "expect": "use",
       "google": 100,
       "bing": 1,
-      "kept": 0,
-      "offSubject": 40
+      "kept": 3,
+      "offSubject": 44
     },
     {
       "id": "act-atrocity",
       "label": "Atrocities reported",
       "subject": "scst",
       "expect": "use",
-      "google": 58,
+      "google": 57,
       "bing": 4,
-      "kept": 1,
+      "kept": 0,
       "offSubject": 8
     },
     {
@@ -338,17 +338,17 @@
       "google": 46,
       "bing": 0,
       "kept": 0,
-      "offSubject": 12
+      "offSubject": 13
     },
     {
       "id": "act-pendency",
       "label": "Pendency and special courts",
       "subject": "scst",
       "expect": "use",
-      "google": 59,
+      "google": 56,
       "bing": 0,
       "kept": 0,
-      "offSubject": 19
+      "offSubject": 18
     },
     {
       "id": "act-acquittal",
@@ -365,17 +365,17 @@
       "label": "Hostile witnesses",
       "subject": "scst",
       "expect": "acquittal",
-      "google": 25,
+      "google": 23,
       "bing": 0,
       "kept": 0,
-      "offSubject": 10
+      "offSubject": 9
     },
     {
       "id": "act-misuse-claim",
       "label": "Misuse alleged",
       "subject": "scst",
       "expect": "allegation",
-      "google": 47,
+      "google": 48,
       "bing": 0,
       "kept": 0,
       "offSubject": 9
@@ -395,20 +395,20 @@
       "label": "Complaints found false",
       "subject": "scst",
       "expect": "false-finding",
-      "google": 50,
+      "google": 49,
       "bing": 2,
       "kept": 0,
-      "offSubject": 14
+      "offSubject": 15
     },
     {
       "id": "act-fabricated",
       "label": "Fabricated complaints",
       "subject": "scst",
       "expect": "false-finding",
-      "google": 29,
+      "google": 28,
       "bing": 0,
       "kept": 0,
-      "offSubject": 21
+      "offSubject": 20
     },
     {
       "id": "shri-general",
@@ -417,7 +417,7 @@
       "expect": "use",
       "google": 100,
       "bing": 7,
-      "kept": 1,
+      "kept": 0,
       "offSubject": 6
     },
     {
@@ -438,7 +438,7 @@
       "google": 61,
       "bing": 2,
       "kept": 0,
-      "offSubject": 18
+      "offSubject": 19
     },
     {
       "id": "shri-upgrade",
@@ -458,7 +458,7 @@
       "google": 44,
       "bing": 1,
       "kept": 0,
-      "offSubject": 2
+      "offSubject": 3
     },
     {
       "id": "shri-withheld",
@@ -485,10 +485,10 @@
       "label": "Criticism of the scheme",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 48,
+      "google": 47,
       "bing": 0,
       "kept": 0,
-      "offSubject": 34
+      "offSubject": 33
     }
   ],
   "items": [
@@ -14295,7 +14295,8 @@
       "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQUWw0eGpfaHFDUnpJemcteEtFcUh5eE9iTC12TjBTVlAzd09yN2p2OTVyR3MxRjdicHltRkpaZno3TTdUOW80M3ZnMHdUMVBaUXE3QVQxTDNWcFJ3MUpGZ2NON0FIZVBfdlp2cnd3eVZqeTFDbkp2UmVRVzVuY0pKS0hIRzVKeTVXVGtFVlkyMVR5R1lnU0lQRVVBOXAzZXg5c0Q4dVp6dl9mQXJVZmhhMV8zVDcyQ2NveUVFVnBoekpFSGNfMnc0UU91UjJZQmRma05wbUd0dl9UdzVN?oc=5",
       "queries": [
         "shri-mou",
-        "shri-withheld"
+        "shri-withheld",
+        "shri-nep"
       ],
       "indexes": [
         "google"
@@ -26592,6 +26593,86 @@
         "google"
       ],
       "firstSeen": "2026-12-09"
+    },
+    {
+      "id": "pocso probe against granite giant veeramani widens sc st act charge added",
+      "headline": "POCSO probe against granite giant Veeramani widens; SC/ST Act charge added",
+      "subject": "scst",
+      "facet": "unclassified",
+      "outlet": "The Pioneer",
+      "published": "2026-09-18",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPWEhuMGxHTWlMS21CazBJbll5dVF6Z2RONWkzc1lWMGdhalZ4dktmeUxtZG5taDN3QldFQXhoa0xoSGdwbEVVY3oyc1lGa2JrX0RUUWVhcXctaDVjcWhrLUExakp6R3dqc05MUDMxYWhlM0pfR1E4M09PRUVXZ05GNmRCWGcxUmpEZl83YkV5ONIBnAFBVV95cUxOU0ozelYtTW9tdVFPd3RvS09SYmltOVNDZjBPemp6VVlDZzYtZTVvNlBUQkxDZjd3aVJDbHFralZQc0FIYVNMbG1PN1p5UjNPanZpdzZETHRZeVBnTU91V2cxb0k4WXRnQURvMEFWOUc1Z2l6OXJXUko3SUJYaFhRZGRhWndXREh4QkF4Y29RSnNRVDNmQ1h6Q3RMZ2o?oc=5",
+      "queries": [
+        "act-general"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-10"
+    },
+    {
+      "id": "karnataka high court quashes sc st act fir against comedian and zee kannada officials says",
+      "headline": "Karnataka High Court Quashes SC/ST Act FIR Against Comedian and Zee Kannada Officials, Says 'Slip of Tongue' Without Intent Is No Offence",
+      "subject": "scst",
+      "facet": "use",
+      "outlet": "HinduPost",
+      "published": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOT1JjVUtQSFgtOXI5WTFJQ0NXNHlMU0ZYMXJYZ0M4eXdxdkRxVUgwdjQ1emRoakowTEFiSGt6aFAwc2dqNEdUQ21ZTVBDd19HcFNPT3JLTHJRZW41SUkzSlg0RkFTTnlnRUxBWFZUMEdjSEwzdWx1UDRkZm5vU05YbVVRcHJzOW5PMmdqbHJkSU9xakFYUnl0ei16bTZ5SGJyRVRJdm40Z3JJWWFrMDNFOWkzQUhJbGtQQ1JESDJ6ckhLNmhHY0Vvei00RDY3U0p1bzFqVGpvLVlyWWRGeTY1WjBPMl91U1hmeXlMdUZvZ1JjSmk3LU5BZUFmWQ?oc=5",
+      "queries": [
+        "act-registered"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-10"
+    },
+    {
+      "id": "supreme court partly allows appeal in sc st act case reducing sentence to one year rigorou",
+      "headline": "Supreme Court Partly Allows Appeal in SC/ST Act Case, Reducing Sentence to One Year Rigorous Imprisonment. The Court modified the sentence based on mitigating factors including the dispute's origin over a shop, appellant's age, lack of serious injury, no",
+      "subject": "scst",
+      "facet": "use",
+      "outlet": "Lawtext",
+      "published": "2026-12-09",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE53RFBPd0t0TjVaLVdpLWJrWlJBcmpRMVJ3c2h0Y1NfaTVxSTEtbXBNOGxCRnh6ZDFsN1hGSEtqeWVUNmxCVTlLQndFNm9kWVoyTGVYRHVUZTdNYThyUnBabkJ3NG5neDg?oc=5",
+      "queries": [
+        "act-convicted"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-10"
+    },
+    {
+      "id": "high court of bombay at aurangabad bench heard appeal against conviction under sections 37",
+      "headline": "High Court of Bombay at Aurangabad Bench Heard Appeal Against Conviction Under Sections 376 of Indian Penal Code and 3(1)(x) of SC/ST Act. Appeal Arose from Trial Court Conviction Where Accused Alleged Forcible Rape and Caste-Based Insult, but A",
+      "subject": "scst",
+      "facet": "use",
+      "outlet": "Lawtext",
+      "published": "2026-08-17",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9vR3VwZExpcUt4RUYxWWJWV1o4akFjeWh5UzlNbTNHQjJGbUtIeDlhWUoyQ3pvWGtPZUZ1RDlSQ1NvSi1vNHExVl9EazA1cDlmRkhFU005OVU3Y3J6X3B1ajdjNHVsZw?oc=5",
+      "queries": [
+        "act-convicted"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-10"
+    },
+    {
+      "id": "up 11 years after 2 dalit sisters were burnt alive 7 get life imprisonment under sc st act",
+      "headline": "UP: 11 years after 2 Dalit sisters were burnt alive, 7 get life imprisonment under SC/ST Act",
+      "subject": "scst",
+      "facet": "unclassified",
+      "outlet": "The Times of India",
+      "published": "2021-09-22",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxORWRtd0JvQkcwZmhmVXFnT1p2MzNic2ZiWE1BRkYtZFlCbEFPT09Rc2RMdHNCNEtBYVl2MElWSTE0Q3QwRE55SVRGMnRsUWZFak4yY3VYTTR5eGJDUmM0Wk44X1YwY1EwTHZRWVlQX3o1VXpQc0lWVXJKWjYwZkctbGh0WktHdEE5ZlB1cEJrZDRsUjFUbHFweWV6dWxnWlJEa1hfaGFJT0trZnl0bWp2YW1zekRNbW5lRm16aDdwT0VHOHZESTY2WEF3dlFvZURmSHhGNllVYTRDQnN2MDJTN3hJd1dkMEx2MFZkc0tjN2pHZ9IB9wFBVV95cUxPVm1tN3NwQllyLTFNcEN5MWRGRHFQckx4TUZBRFhWeUNpOEJZaGJXT2VjTWwzeVZiUXZJalFFb2w1cDJCNVI3WThlTlpJbC1JOXBnSjF4Vk1FbHJ3NjhFcjFpNlV0UGh2N2FjS1FFNGR1SWxsYzY4aGwwMUR6S1dmNXByUG9uZ2RRYUFCSmd6clJxcEpveGFoOGpvWlIybmVRbmVwQkxLMWNwUXYwZTMzZjFqV05TS0F6V2E1dnA0RXFTeVlmVGFnSFNRUmVsTlBOZUdMcVAzZDJjMU5ZVUpfalI4b1FiZzNmMi1DQktoclYzOHJiX1dv?oc=5",
+      "queries": [
+        "act-convicted"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-10"
     }
   ]
 }
