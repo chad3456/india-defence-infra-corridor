@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-10T09:04:26.101Z",
+  "builtAt": "2026-12-11T06:13:23.351Z",
   "source": "Google News and Bing News keyless RSS, queried separately per tier, three seconds apart, merged across runs. Each item carries the outlet the index names as its source.",
   "method": "Queries are asked separately rather than as one broad search, so the rarest tier — a court finding a complaint false — is reached instead of being buried under the commonest. Every item is classified from its own headline, not from the query that returned it, and an item whose headline is not on subject is dropped and counted.",
   "refusal": "An item here is evidence that an outlet published a headline on a date. It is not a verified fact and it is not a sample of coverage. No rate of any kind is computed from these.",
@@ -10,16 +10,16 @@
     "That a headline is accurate. The register records that it was published, by whom, and when. The link is there so a reader goes and reads it."
   ],
   "counts": {
-    "items": 1599,
-    "addedThisRun": 5,
-    "carriedFromEarlierRuns": 1594,
-    "withOutlet": 1473,
+    "items": 1605,
+    "addedThisRun": 6,
+    "carriedFromEarlierRuns": 1599,
+    "withOutlet": 1477,
     "bySubject": {
-      "scst": 1098,
-      "pmshri": 501
+      "scst": 1103,
+      "pmshri": 502
     },
     "queriesAsked": 20,
-    "offSubjectDropped": 298
+    "offSubjectDropped": 286
   },
   "byFacet": [
     {
@@ -28,11 +28,11 @@
     },
     {
       "key": "use",
-      "n": 563
+      "n": 568
     },
     {
       "key": "acquittal",
-      "n": 94
+      "n": 95
     },
     {
       "key": "dispute",
@@ -62,7 +62,7 @@
     },
     {
       "key": "The New Indian Express",
-      "n": 59
+      "n": 60
     },
     {
       "key": "The Hindu",
@@ -237,6 +237,10 @@
       "n": 7
     },
     {
+      "key": "Jagran Josh",
+      "n": 7
+    },
+    {
       "key": "TheWire.in",
       "n": 7
     },
@@ -253,15 +257,15 @@
       "n": 6
     },
     {
+      "key": "HinduPost",
+      "n": 6
+    },
+    {
       "key": "Free Press Journal",
       "n": 6
     },
     {
       "key": "The Legal Affair",
-      "n": 6
-    },
-    {
-      "key": "Jagran Josh",
       "n": 6
     },
     {
@@ -281,10 +285,6 @@
       "n": 6
     },
     {
-      "key": "HinduPost",
-      "n": 5
-    },
-    {
       "key": "Rediff",
       "n": 5
     }
@@ -297,7 +297,7 @@
       "expect": "use",
       "google": 100,
       "bing": 0,
-      "kept": 1,
+      "kept": 0,
       "offSubject": 8
     },
     {
@@ -307,8 +307,8 @@
       "expect": "use",
       "google": 100,
       "bing": 2,
-      "kept": 1,
-      "offSubject": 11
+      "kept": 0,
+      "offSubject": 12
     },
     {
       "id": "act-convicted",
@@ -317,8 +317,8 @@
       "expect": "use",
       "google": 100,
       "bing": 1,
-      "kept": 3,
-      "offSubject": 44
+      "kept": 0,
+      "offSubject": 40
     },
     {
       "id": "act-atrocity",
@@ -326,8 +326,8 @@
       "subject": "scst",
       "expect": "use",
       "google": 57,
-      "bing": 4,
-      "kept": 0,
+      "bing": 6,
+      "kept": 3,
       "offSubject": 8
     },
     {
@@ -337,18 +337,18 @@
       "expect": "use",
       "google": 46,
       "bing": 0,
-      "kept": 0,
-      "offSubject": 13
+      "kept": 1,
+      "offSubject": 12
     },
     {
       "id": "act-pendency",
       "label": "Pendency and special courts",
       "subject": "scst",
       "expect": "use",
-      "google": 56,
+      "google": 53,
       "bing": 0,
       "kept": 0,
-      "offSubject": 18
+      "offSubject": 16
     },
     {
       "id": "act-acquittal",
@@ -356,16 +356,16 @@
       "subject": "scst",
       "expect": "acquittal",
       "google": 100,
-      "bing": 5,
-      "kept": 0,
-      "offSubject": 44
+      "bing": 4,
+      "kept": 1,
+      "offSubject": 43
     },
     {
       "id": "act-hostile",
       "label": "Hostile witnesses",
       "subject": "scst",
       "expect": "acquittal",
-      "google": 23,
+      "google": 24,
       "bing": 0,
       "kept": 0,
       "offSubject": 9
@@ -378,7 +378,7 @@
       "google": 48,
       "bing": 0,
       "kept": 0,
-      "offSubject": 9
+      "offSubject": 10
     },
     {
       "id": "act-dilution",
@@ -395,10 +395,10 @@
       "label": "Complaints found false",
       "subject": "scst",
       "expect": "false-finding",
-      "google": 49,
+      "google": 48,
       "bing": 2,
       "kept": 0,
-      "offSubject": 15
+      "offSubject": 14
     },
     {
       "id": "act-fabricated",
@@ -417,7 +417,7 @@
       "expect": "use",
       "google": 100,
       "bing": 7,
-      "kept": 0,
+      "kept": 1,
       "offSubject": 6
     },
     {
@@ -425,7 +425,7 @@
       "label": "Schools sanctioned",
       "subject": "pmshri",
       "expect": "use",
-      "google": 40,
+      "google": 39,
       "bing": 2,
       "kept": 0,
       "offSubject": 6
@@ -445,17 +445,17 @@
       "label": "Upgrades and facilities",
       "subject": "pmshri",
       "expect": "use",
-      "google": 54,
-      "bing": 2,
+      "google": 53,
+      "bing": 1,
       "kept": 0,
-      "offSubject": 14
+      "offSubject": 13
     },
     {
       "id": "shri-mou",
       "label": "States and the memorandum",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 44,
+      "google": 45,
       "bing": 1,
       "kept": 0,
       "offSubject": 3
@@ -468,14 +468,14 @@
       "google": 23,
       "bing": 2,
       "kept": 0,
-      "offSubject": 9
+      "offSubject": 8
     },
     {
       "id": "shri-nep",
       "label": "The policy behind it",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 52,
+      "google": 51,
       "bing": 3,
       "kept": 0,
       "offSubject": 7
@@ -485,10 +485,10 @@
       "label": "Criticism of the scheme",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 47,
+      "google": 45,
       "bing": 0,
       "kept": 0,
-      "offSubject": 33
+      "offSubject": 30
     }
   ],
   "items": [
@@ -25625,7 +25625,8 @@
         "act-false"
       ],
       "indexes": [
-        "bing"
+        "bing",
+        "google"
       ],
       "firstSeen": "2026-12-04"
     },
@@ -26673,6 +26674,102 @@
         "google"
       ],
       "firstSeen": "2026-12-10"
+    },
+    {
+      "id": "tdp coalition targeting dalits through atrocities and illegal cases ysrcp",
+      "headline": "TDP coalition targeting Dalits through atrocities and illegal cases: YSRCP",
+      "subject": "scst",
+      "facet": "use",
+      "outlet": "India's News.Net",
+      "published": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNRG5Sc0psNi00NG5aT3I5WkR1UDlORnFRWC1YLVRnYndydjF2X29mQW9odWJfc290OEUyQjBfZVVXNkFQVjlEVUFBS1RJenpnMkZDRGNWLS1xTHhTQl8weFQzeDF0bGZqeWtsSEV3RVJMRkhCazQyZ2trTHdZWG9CM0tQYUhHQ0Qxd3JuSFlCOTVGSURscm1OM01xZWJpNnpON1JLdXV6eDVLcHpBQ3FtZGVwYW1VUQ?oc=5",
+      "queries": [
+        "act-atrocity"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "ysrcp slams naidu government over rising atrocities against dalits",
+      "headline": "YSRCP slams Naidu government over rising atrocities against Dalits",
+      "subject": "scst",
+      "facet": "use",
+      "outlet": null,
+      "published": "2026-12-10",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b942357394371bd82c5dd19c6cdd2&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2fysrcp-slams-naidu-government-over-rising-atrocities-against-dalits%2far-AA2jh2tV&c=13366344693630889851&mkt=en-us",
+      "queries": [
+        "act-atrocity"
+      ],
+      "indexes": [
+        "bing"
+      ],
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "karnataka four arrested after dalit man killed in bidar",
+      "headline": "Karnataka: Four arrested after Dalit man killed in Bidar",
+      "subject": "scst",
+      "facet": "use",
+      "outlet": null,
+      "published": "2026-08-14",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b1b942357394371bd82c5dd19c6cdd2&url=https%3a%2f%2fwww.hindustantimes.com%2findia-news%2fkarnataka-four-arrested-after-dalit-man-killed-in-bidar-101786734171964.html&c=1181704043054056204&mkt=en-us",
+      "queries": [
+        "act-atrocity"
+      ],
+      "indexes": [
+        "bing"
+      ],
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "191 caste atrocity victims await relief as cops revenue department don t touch base",
+      "headline": "191 caste atrocity victims await relief as cops, revenue department don’t touch base",
+      "subject": "scst",
+      "facet": "use",
+      "outlet": "The New Indian Express",
+      "published": "2019-08-17",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOWGJVZnlCaE9EakdvWGNTWkxkZFN4cDZzcC1aNTRKNzhKcWNBT3hiN3NXdmlmcW9nNTlUWVBGV1l1bC0tR2xKTldSSnNZcndxbk9NQ2VUWVIyZTdReC1iRXl1NWxxWlZhTWZ4UWFDRjFaMmxrSGI1RTg5bG8yclZBMGx5RXNMRUNPd2FsVDQtNHVXQ182R2VQRWEzMm9vdlVrU3VQamxSYWVyUTVmSGpXTnBxV1kxMGJpVmpFcUttRjRQY1NGTFZXOFl0WTFCNVhkWExWSmpLeDVjbUFWWWVOQTluR0xHZ9IB8wFBVV95cUxOU2MtYWpFeEcwbm56bEZ5blJDMGhaT1JPcnlyb3c3RkZfVnNMcUVKemEzTFlkaG54S2NERGplbWpSUkREeGVLOVNMU05mRXY2UUJlaHZ1ZlhVdXdSanBPMmZ6eXpESXBXV09aRktHUTA2VDhoMGNTUUp0d3htRWR5NTliY3pzVnNkenRmU09MUkVUa3d1QlhhWm9ZMXpfV0NCblJna0VVcXAwT0prWWs2QXp5V0xuTEFXUVZWeGlsSTgxYkdsWHlpSWRZa19TY2VzelBOM2I2WVpQSWg2U2NEdnl6a1JjNUIyeTdCOTJXTXlSVTQ?oc=5",
+      "queries": [
+        "act-compensation"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "gujarat high court upholds acquittal in sc st act case says vague allegations of caste abu",
+      "headline": "Gujarat High Court Upholds Acquittal in SC/ST Act Case, Says Vague Allegations of Caste Abuse Cannot Sustain Conviction",
+      "subject": "scst",
+      "facet": "acquittal",
+      "outlet": "HinduPost",
+      "published": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPazZ2TUNtd0xzYnIxMmR1Tk1KbU9HV2k5YmxjSUlmNWtjazd0aWY5ZkxLMkxxNXZkaDZaRzA1d0VBeXMyMmE0c3pPUUYwZ0pQeHlvcGdQMXc0Q3liaDhoeEJwLVBPZTduSXUtLTVMSV9yaHBxZnUycTVZTm92SGRjb3hmUF8zcHN6VW1zcUJTUEgtOGVYUWpsdnVXZHJHMVVKS3ZvLVJSc1VzUFlRUTEwc0JPQTctVndKdlVGeEFzWFlxaHlwV2xxUW1lZnhscGU3OUhoNzJZWjQwdzkyYURMbzYwaXlUUQ?oc=5",
+      "queries": [
+        "act-acquittal"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-11"
+    },
+    {
+      "id": "haryana to launch 10 day bagless learning programme in 250 pm shri schools",
+      "headline": "Haryana To Launch 10-Day Bagless Learning Programme In 250 PM SHRI Schools",
+      "subject": "pmshri",
+      "facet": "use",
+      "outlet": "Jagran Josh",
+      "published": "2026-09-09",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOdFpvNG1yd2hSSjNpeHM4WXhtOHZrWG1hcFVMZy0xSGd0U0R1MnItTURjejFRZ3ZiMFNYU1FiZGgxcFV6T214S2pXMWwzWFZoUV93VGI3M2VfRXp3WFQtQ19fS2dFakd6eXlja3FHU01xZlJoVmZmSjhNYWtGd19seWFoMVdTcEd5X3NGUElDNnN6M2Fwb0prUjRYRmM5cEJWbWhhTHloWFJxQlNsUVR2bjV0d9IBugFBVV95cUxNTi1pZ3ZBU2ptb1ctZTBQSnFMbEl1T3FUbGd4VGdJTWJMdENzbkN2M2VVU0VxNEgxeElqVm9hS2xVWUN3Z0hWOVBoWGVNOTZqYlg0VHBjLWN5U09nWXctZjdlVzI5d2s5V25lcGNNWEc3dW13M2kxVEhBUS15U3d6TC1vQi1SRG94b3BXckw3RmVYVFhVNF9LRHNWV0kxck96akFxbXI2S3Vyek96QUx1ejBzLURjUDdBQ1E?oc=5",
+      "queries": [
+        "shri-general"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-11"
     }
   ]
 }
