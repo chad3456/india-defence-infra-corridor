@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-11T10:14:58.211Z",
-  "previousBuild": "2026-12-10T19:41:18.280Z",
+  "builtAt": "2026-12-12T05:52:38.615Z",
+  "previousBuild": "2026-12-11T10:14:58.211Z",
   "source": "14 defence and security publishers, read as RSS. Each was probed before being added; outlets whose feeds did not answer are absent rather than listed and broken.",
   "method": "Every item is tested twice — once against a military vocabulary and once against five theme vocabularies — and kept only when both match, because 'AI' and 'drone' appear constantly in civil reporting. Items whose headlines are near-duplicates are folded into one story and the outlets behind it are counted, so a story's grade is the number of independent newsrooms carrying it. The register accumulates across scheduled runs and drops stories not seen for two years.",
   "refusal": "Nothing here is written by this project. A story is a headline someone else published, the outlets that published it, and what a keyword classifier made of it. No prose is generated, no claim is verified, and a high corroboration count means many newsrooms carried something — not that it is true.",
@@ -12,14 +12,14 @@
     "Which stories matter. Ordering is by corroboration and recency, both mechanical. Neither is a judgement about significance."
   ],
   "counts": {
-    "stories": 460,
-    "createdThisRun": 3,
+    "stories": 466,
+    "createdThisRun": 6,
     "corroboratedThisRun": 0,
     "feedsAnswered": 14,
     "feedsTried": 14,
     "itemsSeen": 233,
     "corroboration": {
-      "one": 399,
+      "one": 405,
       "two": 30,
       "threePlus": 31
     }
@@ -28,17 +28,17 @@
     {
       "id": "drone",
       "label": "Drones and loitering munitions",
-      "n": 248
+      "n": 249
     },
     {
       "id": "autonomy",
       "label": "Autonomous and unmanned systems",
-      "n": 132
+      "n": 134
     },
     {
       "id": "cyber-ew",
       "label": "Cyber and electronic warfare",
-      "n": 60
+      "n": 63
     },
     {
       "id": "targeting",
@@ -55,7 +55,7 @@
     {
       "iso": "USA",
       "name": "United States",
-      "n": 58
+      "n": 59
     },
     {
       "iso": "IND",
@@ -80,7 +80,7 @@
     {
       "iso": "FRA",
       "name": "France",
-      "n": 11
+      "n": 12
     },
     {
       "iso": "RUS",
@@ -160,13 +160,13 @@
       "outlet": "Military Times",
       "ok": true,
       "items": 10,
-      "kept": 1
+      "kept": 0
     },
     {
       "outlet": "Army Times",
       "ok": true,
       "items": 10,
-      "kept": 1
+      "kept": 0
     },
     {
       "outlet": "C4ISRNET",
@@ -178,31 +178,31 @@
       "outlet": "DefenseScoop",
       "ok": true,
       "items": 10,
-      "kept": 1
+      "kept": 2
     },
     {
       "outlet": "Defence Industry Europe",
       "ok": true,
       "items": 10,
-      "kept": 1
+      "kept": 0
     },
     {
       "outlet": "Defense News",
       "ok": true,
       "items": 10,
-      "kept": 2
+      "kept": 0
     },
     {
       "outlet": "Breaking Defense",
       "ok": true,
       "items": 15,
-      "kept": 2
+      "kept": 3
     },
     {
       "outlet": "Defense One",
       "ok": true,
       "items": 23,
-      "kept": 2
+      "kept": 3
     },
     {
       "outlet": "Naval News",
@@ -2030,6 +2030,118 @@
         {
           "outlet": "Defence Blog",
           "url": "https://defence-blog.com/carnegie-robotics-wins-605-7m-deal-for-u-s-army-autonomous-convoy-trucks/",
+          "published": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "https://defensescoop.com/2026/12/11/national-academies-report-cyber-force-models/",
+      "headline": "National Academies report comes out against establishing a new cyber-focused military service",
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "themes": [
+        "cyber-ew"
+      ],
+      "countries": [],
+      "sources": [
+        {
+          "outlet": "DefenseScoop",
+          "url": "https://defensescoop.com/2026/12/11/national-academies-report-cyber-force-models/",
+          "published": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "https://breakingdefense.com/2026/12/army-awards-carnegie-robotics-606m-to-develop-autonomous-logistics-vehicles/",
+      "headline": "Army awards Carnegie Robotics $606M to develop autonomous logistics vehicles",
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "themes": [
+        "autonomy"
+      ],
+      "countries": [],
+      "sources": [
+        {
+          "outlet": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/army-awards-carnegie-robotics-606m-to-develop-autonomous-logistics-vehicles/",
+          "published": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "https://breakingdefense.com/2026/12/over-20-companies-demoed-ew-manpacks-for-army-in-start-of-rolling-evaluations-official/",
+      "headline": "Over 20 companies demoed EW manpacks for Army in start of rolling evaluations: Official",
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "themes": [
+        "cyber-ew"
+      ],
+      "countries": [],
+      "sources": [
+        {
+          "outlet": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/over-20-companies-demoed-ew-manpacks-for-army-in-start-of-rolling-evaluations-official/",
+          "published": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "https://breakingdefense.com/2026/12/army-taps-oshkosh-defense-to-build-autonomous-vehicle-platform-for-caml-medium-launcher/",
+      "headline": "Army taps Oshkosh Defense to build autonomous vehicle platform for CAML-medium launcher",
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "themes": [
+        "autonomy"
+      ],
+      "countries": [],
+      "sources": [
+        {
+          "outlet": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/army-taps-oshkosh-defense-to-build-autonomous-vehicle-platform-for-caml-medium-launcher/",
+          "published": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "https://www.defenseone.com/policy/2026/12/pentagon-cyber-strategy/417752/",
+      "headline": "Pentagon has approved classified version of long-awaited cyber strategy, sources say",
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "themes": [
+        "cyber-ew"
+      ],
+      "countries": [
+        {
+          "iso": "USA",
+          "name": "United States"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "Defense One",
+          "url": "https://www.defenseone.com/policy/2026/12/pentagon-cyber-strategy/417752/",
+          "published": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "https://defence-blog.com/france-flies-drone-on-missile-style-thermal-battery/",
+      "headline": "France flies drone on missile-style thermal battery",
+      "firstSeen": "2026-12-11",
+      "lastSeen": "2026-12-11",
+      "themes": [
+        "drone"
+      ],
+      "countries": [
+        {
+          "iso": "FRA",
+          "name": "France"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "Defence Blog",
+          "url": "https://defence-blog.com/france-flies-drone-on-missile-style-thermal-battery/",
           "published": "2026-12-11"
         }
       ]
