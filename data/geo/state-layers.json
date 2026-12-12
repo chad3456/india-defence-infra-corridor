@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-11T15:33:56.831Z",
+  "builtAt": "2026-12-12T09:51:24.477Z",
   "note": "Named things per state, for the map to answer a click with. Each layer records how its rows reached a state and how many did not, because the join is where this kind of file goes wrong invisibly.",
   "refused": [
     {
@@ -26441,8 +26441,8 @@
       "blurb": "Every railway station the mobility dataset holds a coordinate for, placed into the state whose polygon contains it. Presence only — the source carries a name, a station code and a coordinate, and nothing about how many trains stop or how many people pass through, so a count of stations is a count of stations and not of service.",
       "join": "Point-in-polygon against the map's own topology. A station in no polygon is listed unplaced, never assigned to a neighbour.",
       "source": "OpenStreetMap, via the mobility connector.",
-      "total": 10336,
-      "placed": 10163,
+      "total": 10337,
+      "placed": 10164,
       "unplacedCount": 121,
       "deduped": 52,
       "unplaced": [
@@ -63644,8 +63644,8 @@
             "name": "Harlatanr",
             "why": "Station code HRLT.",
             "basis": "OpenStreetMap: name, station code and coordinate only",
-            "lat": 24.5311,
-            "lon": 86.9201
+            "lat": 24.5312,
+            "lon": 86.9199
           },
           {
             "name": "Harubera",
@@ -63777,7 +63777,7 @@
             "name": "Jamua",
             "why": "Station code JAUA.",
             "basis": "OpenStreetMap: name, station code and coordinate only",
-            "lat": 24.3584,
+            "lat": 24.3581,
             "lon": 86.1542
           },
           {
@@ -63877,6 +63877,13 @@
             "basis": "OpenStreetMap: name, station code and coordinate only",
             "lat": 24.2037,
             "lon": 86.7054
+          },
+          {
+            "name": "Jorashankh Halt",
+            "why": "Station code JASH.",
+            "basis": "OpenStreetMap: name, station code and coordinate only",
+            "lat": 24.288,
+            "lon": 86.1442
           },
           {
             "name": "Kajri",
