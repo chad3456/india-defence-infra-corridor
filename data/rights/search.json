@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-12T20:11:31.550Z",
+  "builtAt": "2026-12-13T08:55:50.539Z",
   "source": "Google News and Bing News keyless RSS, queried separately per tier, three seconds apart, merged across runs. Each item carries the outlet the index names as its source.",
   "method": "Queries are asked separately rather than as one broad search, so the rarest tier — a court finding a complaint false — is reached instead of being buried under the commonest. Every item is classified from its own headline, not from the query that returned it, and an item whose headline is not on subject is dropped and counted.",
   "refusal": "An item here is evidence that an outlet published a headline on a date. It is not a verified fact and it is not a sample of coverage. No rate of any kind is computed from these.",
@@ -10,25 +10,25 @@
     "That a headline is accurate. The register records that it was published, by whom, and when. The link is there so a reader goes and reads it."
   ],
   "counts": {
-    "items": 1616,
-    "addedThisRun": 4,
-    "carriedFromEarlierRuns": 1612,
-    "withOutlet": 1486,
+    "items": 1618,
+    "addedThisRun": 2,
+    "carriedFromEarlierRuns": 1616,
+    "withOutlet": 1488,
     "bySubject": {
-      "scst": 1111,
+      "scst": 1113,
       "pmshri": 505
     },
     "queriesAsked": 20,
-    "offSubjectDropped": 295
+    "offSubjectDropped": 288
   },
   "byFacet": [
     {
       "key": "unclassified",
-      "n": 785
+      "n": 786
     },
     {
       "key": "use",
-      "n": 574
+      "n": 575
     },
     {
       "key": "acquittal",
@@ -298,7 +298,7 @@
       "google": 100,
       "bing": 0,
       "kept": 0,
-      "offSubject": 8
+      "offSubject": 9
     },
     {
       "id": "act-registered",
@@ -307,8 +307,8 @@
       "expect": "use",
       "google": 100,
       "bing": 2,
-      "kept": 0,
-      "offSubject": 11
+      "kept": 2,
+      "offSubject": 9
     },
     {
       "id": "act-convicted",
@@ -325,9 +325,9 @@
       "label": "Atrocities reported",
       "subject": "scst",
       "expect": "use",
-      "google": 62,
-      "bing": 5,
-      "kept": 2,
+      "google": 59,
+      "bing": 6,
+      "kept": 0,
       "offSubject": 8
     },
     {
@@ -358,14 +358,14 @@
       "google": 100,
       "bing": 4,
       "kept": 0,
-      "offSubject": 45
+      "offSubject": 43
     },
     {
       "id": "act-hostile",
       "label": "Hostile witnesses",
       "subject": "scst",
       "expect": "acquittal",
-      "google": 26,
+      "google": 25,
       "bing": 0,
       "kept": 0,
       "offSubject": 9
@@ -395,9 +395,9 @@
       "label": "Complaints found false",
       "subject": "scst",
       "expect": "false-finding",
-      "google": 48,
+      "google": 49,
       "bing": 2,
-      "kept": 1,
+      "kept": 0,
       "offSubject": 16
     },
     {
@@ -408,7 +408,7 @@
       "google": 30,
       "bing": 0,
       "kept": 0,
-      "offSubject": 21
+      "offSubject": 20
     },
     {
       "id": "shri-general",
@@ -416,16 +416,16 @@
       "subject": "pmshri",
       "expect": "use",
       "google": 100,
-      "bing": 7,
-      "kept": 1,
-      "offSubject": 8
+      "bing": 5,
+      "kept": 0,
+      "offSubject": 7
     },
     {
       "id": "shri-sanctioned",
       "label": "Schools sanctioned",
       "subject": "pmshri",
       "expect": "use",
-      "google": 40,
+      "google": 39,
       "bing": 2,
       "kept": 0,
       "offSubject": 7
@@ -435,8 +435,8 @@
       "label": "Funds released",
       "subject": "pmshri",
       "expect": "use",
-      "google": 60,
-      "bing": 1,
+      "google": 61,
+      "bing": 2,
       "kept": 0,
       "offSubject": 20
     },
@@ -445,8 +445,8 @@
       "label": "Upgrades and facilities",
       "subject": "pmshri",
       "expect": "use",
-      "google": 53,
-      "bing": 0,
+      "google": 52,
+      "bing": 1,
       "kept": 0,
       "offSubject": 12
     },
@@ -458,7 +458,7 @@
       "google": 43,
       "bing": 1,
       "kept": 0,
-      "offSubject": 3
+      "offSubject": 2
     },
     {
       "id": "shri-withheld",
@@ -475,7 +475,7 @@
       "label": "The policy behind it",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 52,
+      "google": 50,
       "bing": 3,
       "kept": 0,
       "offSubject": 7
@@ -485,10 +485,10 @@
       "label": "Criticism of the scheme",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 42,
+      "google": 40,
       "bing": 0,
       "kept": 0,
-      "offSubject": 29
+      "offSubject": 28
     }
   ],
   "items": [
@@ -26949,6 +26949,38 @@
         "google"
       ],
       "firstSeen": "2026-12-12"
+    },
+    {
+      "id": "sc st act when can a case be quashed jeevan utsah news",
+      "headline": "SC-ST Act: When Can a Case Be Quashed? | Jeevan Utsah News",
+      "subject": "scst",
+      "facet": "unclassified",
+      "outlet": "jeevanutsahnews.in",
+      "published": "2026-10-17",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5CV29VWkdSUzc4R3ZFZG82WGdWb25Ba21EZ2o5WVFXeHAtMFNqRzZkeHYzeFpKaEwyUzJ6ZGtaWUJZdmhhQnd0SlVKR2MtYU1WV29zNmNBdkNpQUNsZjFpSzdEVC02bGZqcVdwNnBPWk1tYkJDdU5EdGhOaFE2Zw?oc=5",
+      "queries": [
+        "act-registered"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-13"
+    },
+    {
+      "id": "swatantra bhardwaj arrested sc st act added to fir separate pocso case filed",
+      "headline": "Swatantra Bhardwaj arrested, SC/ST Act added to FIR; separate POCSO case filed",
+      "subject": "scst",
+      "facet": "use",
+      "outlet": "nenow.in",
+      "published": "2026-09-05",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNW1vQ0l1NWszRmlsSC1UcmxHS1Z6WUl6RVEyTXpVdTVtamNHUmdsMmpNa05PcDlxa3VqQ0JKcFFNOFQ0X2dpYnpSTU84TnZtZTRDZ2pqQzlRVzktNTQ5ZVJ2eXBRTldVWlBwNlk5VTNieDJTa1FOSXdKNU53aTV6UnJleTVvTG56Q0ZkUWROaW11bWpqSWt0Vm9YUFZjNUxucHpMOWFONXVjXzg?oc=5",
+      "queries": [
+        "act-registered"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-13"
     }
   ]
 }
