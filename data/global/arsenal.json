@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-13T20:22:04.391Z",
+ "builtAt": "2026-12-14T23:26:33.143Z",
  "egress": "Direct fetch only. No unblocker is configured, so hosts that refuse a direct fetch are simply absent.",
  "note": "Publicly announced procurement and publicly catalogued inventories. Not an order of battle: nobody publishes how many of each system a country holds, and no count is estimated here.",
  "gap": "SIPRI arms-transfer values (TIV) are not reachable — fourteen candidate slugs were probed across two rounds and all returned 404, and SIPRI's own database sits behind a query form. Deal values come from the news layer with a corroboration grade rather than from SIPRI.",
@@ -206463,7 +206463,7 @@
    "outlet": "UK Ministry of Defence",
    "ok": true,
    "items": 50,
-   "kept": 4,
+   "kept": 3,
    "via": "direct"
   },
   {
@@ -206477,7 +206477,7 @@
    "outlet": "Defense News",
    "ok": true,
    "items": 10,
-   "kept": 2,
+   "kept": 0,
    "via": "direct"
   },
   {
@@ -206498,7 +206498,7 @@
    "outlet": "Naval News",
    "ok": true,
    "items": 10,
-   "kept": 1,
+   "kept": 2,
    "via": "direct"
   },
   {
@@ -206510,6 +206510,20 @@
   }
  ],
  "events": [
+  {
+   "id": "ev-1fpprkp",
+   "kind": "delivery",
+   "systems": [],
+   "countries": [
+    "Sweden"
+   ],
+   "value": null,
+   "date": "2026-12-14",
+   "outlet": "Naval News",
+   "url": "https://www.navalnews.com/naval-news/2026/12/saab-delivers-first-combat-boat-90-cx-to-sweden/",
+   "headline": "Saab delivers first Combat Boat 90 CX to Sweden",
+   "primary": false
+  },
   {
    "id": "ev-sg5312",
    "kind": "order",
@@ -206527,6 +206541,34 @@
    "url": "https://www.gov.uk/government/news/385-billion-deal-to-back-1200-jobs-and-keep-raf-typhoons-ready-to-fly-fight-and-defend-the-uk",
    "headline": "£3.85 billion deal to back 1,200 jobs and keep RAF Typhoons ready to fly, fight and defend the UK",
    "primary": true
+  },
+  {
+   "id": "ev-1mtiexi",
+   "kind": "order",
+   "systems": [],
+   "countries": [
+    "United States"
+   ],
+   "value": null,
+   "date": "2026-12-11",
+   "outlet": "Defense One",
+   "url": "https://www.defenseone.com/policy/2026/12/pentagon-cyber-strategy/417752/",
+   "headline": "Pentagon has approved classified version of long-awaited cyber strategy, sources say",
+   "primary": false
+  },
+  {
+   "id": "ev-q2wmup",
+   "kind": "delivery",
+   "systems": [],
+   "countries": [
+    "Belgium"
+   ],
+   "value": null,
+   "date": "2026-12-11",
+   "outlet": "Naval News",
+   "url": "https://www.navalnews.com/features/2026/12/naval-group-pitches-fdi-frigate-belgium-2030/",
+   "headline": "Naval Group Pitches 2030 FDI Delivery Slot to Belgium as ASWF Delays Mount",
+   "primary": false
   },
   {
    "id": "ev-1ytut1j",
@@ -206562,34 +206604,6 @@
    "outlet": "Defense News",
    "url": "https://www.defensenews.com/global/europe/2026/12/10/bae-wins-10-year-3-85-billion-contract-to-sustain-uks-typhoon-fleet/",
    "headline": "BAE wins 10-year, £3.85 billion contract to sustain UK’s Typhoon fleet",
-   "primary": false
-  },
-  {
-   "id": "ev-1mtiexi",
-   "kind": "order",
-   "systems": [],
-   "countries": [
-    "United States"
-   ],
-   "value": null,
-   "date": "2026-12-11",
-   "outlet": "Defense One",
-   "url": "https://www.defenseone.com/policy/2026/12/pentagon-cyber-strategy/417752/",
-   "headline": "Pentagon has approved classified version of long-awaited cyber strategy, sources say",
-   "primary": false
-  },
-  {
-   "id": "ev-q2wmup",
-   "kind": "delivery",
-   "systems": [],
-   "countries": [
-    "Belgium"
-   ],
-   "value": null,
-   "date": "2026-12-11",
-   "outlet": "Naval News",
-   "url": "https://www.navalnews.com/features/2026/12/naval-group-pitches-fdi-frigate-belgium-2030/",
-   "headline": "Naval Group Pitches 2030 FDI Delivery Slot to Belgium as ASWF Delays Mount",
    "primary": false
   },
   {
@@ -209060,6 +209074,35 @@
  ],
  "groups": [
   {
+   "key": "delivery||sweden",
+   "systems": [],
+   "countries": [
+    "Sweden"
+   ],
+   "kind": "delivery",
+   "events": [
+    {
+     "id": "ev-1fpprkp",
+     "kind": "delivery",
+     "systems": [],
+     "countries": [
+      "Sweden"
+     ],
+     "value": null,
+     "date": "2026-12-14",
+     "outlet": "Naval News",
+     "url": "https://www.navalnews.com/naval-news/2026/12/saab-delivers-first-combat-boat-90-cx-to-sweden/",
+     "headline": "Saab delivers first Combat Boat 90 CX to Sweden",
+     "primary": false
+    }
+   ],
+   "outlets": [
+    "Naval News"
+   ],
+   "value": null,
+   "verdict": "a single report, uncorroborated"
+  },
+  {
    "key": "order||united kingdom",
    "systems": [],
    "countries": [
@@ -209275,72 +209318,6 @@
    ],
    "value": null,
    "verdict": "outlets disagree on the value"
-  },
-  {
-   "key": "order||germany",
-   "systems": [],
-   "countries": [
-    "Germany"
-   ],
-   "kind": "order",
-   "events": [
-    {
-     "id": "ev-1ytut1j",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "Germany"
-     ],
-     "value": {
-      "amount": 3000000000,
-      "currency": "EUR",
-      "asWritten": "€3 billion"
-     },
-     "date": "2026-12-11",
-     "outlet": "Defense News",
-     "url": "https://www.defensenews.com/global/europe/2026/12/11/german-parliament-approves-e3-billion-in-military-purchases-mostly-patriot-missiles/",
-     "headline": "German parliament approves €3 billion in military purchases, mostly Patriot missiles",
-     "primary": false
-    },
-    {
-     "id": "ev-mn8k8k",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "Germany"
-     ],
-     "value": null,
-     "date": "2026-10-08",
-     "outlet": "Naval News",
-     "url": "https://www.navalnews.com/naval-news/2026/10/german-budget-committee-approves-procurement-of-four-additional-meko-a-200-deu-class-frigates/",
-     "headline": "German Budget Committee approves procurement of four additional MEKO A-200 DEU-class frigates",
-     "primary": false
-    },
-    {
-     "id": "ev-1kngocc",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "Germany"
-     ],
-     "value": null,
-     "date": "2026-09-16",
-     "outlet": "Naval News",
-     "url": "https://www.navalnews.com/naval-news/2026/09/german-ministry-of-defense-to-procure-an-additional-type-424-sigint-vessel/",
-     "headline": "German Ministry of Defense to Procure an Additional Type 424 SIGINT Vessel",
-     "primary": false
-    }
-   ],
-   "outlets": [
-    "Defense News",
-    "Naval News"
-   ],
-   "value": {
-    "amount": 3000000000,
-    "currency": "EUR",
-    "asWritten": "€3 billion"
-   },
-   "verdict": "corroborated by independent outlets"
   },
   {
    "key": "order||united states",
@@ -210291,6 +210268,72 @@
    ],
    "value": null,
    "verdict": "a single report, uncorroborated"
+  },
+  {
+   "key": "order||germany",
+   "systems": [],
+   "countries": [
+    "Germany"
+   ],
+   "kind": "order",
+   "events": [
+    {
+     "id": "ev-1ytut1j",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "Germany"
+     ],
+     "value": {
+      "amount": 3000000000,
+      "currency": "EUR",
+      "asWritten": "€3 billion"
+     },
+     "date": "2026-12-11",
+     "outlet": "Defense News",
+     "url": "https://www.defensenews.com/global/europe/2026/12/11/german-parliament-approves-e3-billion-in-military-purchases-mostly-patriot-missiles/",
+     "headline": "German parliament approves €3 billion in military purchases, mostly Patriot missiles",
+     "primary": false
+    },
+    {
+     "id": "ev-mn8k8k",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "Germany"
+     ],
+     "value": null,
+     "date": "2026-10-08",
+     "outlet": "Naval News",
+     "url": "https://www.navalnews.com/naval-news/2026/10/german-budget-committee-approves-procurement-of-four-additional-meko-a-200-deu-class-frigates/",
+     "headline": "German Budget Committee approves procurement of four additional MEKO A-200 DEU-class frigates",
+     "primary": false
+    },
+    {
+     "id": "ev-1kngocc",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "Germany"
+     ],
+     "value": null,
+     "date": "2026-09-16",
+     "outlet": "Naval News",
+     "url": "https://www.navalnews.com/naval-news/2026/09/german-ministry-of-defense-to-procure-an-additional-type-424-sigint-vessel/",
+     "headline": "German Ministry of Defense to Procure an Additional Type 424 SIGINT Vessel",
+     "primary": false
+    }
+   ],
+   "outlets": [
+    "Defense News",
+    "Naval News"
+   ],
+   "value": {
+    "amount": 3000000000,
+    "currency": "EUR",
+    "asWritten": "€3 billion"
+   },
+   "verdict": "corroborated by independent outlets"
   },
   {
    "key": "order|apache|united kingdom",
