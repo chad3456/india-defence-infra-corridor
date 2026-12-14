@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-07T15:28:58.835Z",
+  "builtAt": "2026-12-14T20:57:52.162Z",
   "source": "English Wikipedia's per-force 'List of active … aircraft' articles, read header-first. Those articles compile mostly from IISS's Military Balance and FlightGlobal's World Air Forces, and carry those publications' lag and their disagreements.",
   "method": "Tables are matched on their headers, never on column position. A table without both an aircraft column and a quantity column is skipped and counted rather than read by guessing. A quantity cell yields a number only when it carries one unambiguously; a range, a dash or prose yields null, which is counted separately and never treated as zero. A force whose quantity cells parsed less than sixty per cent of the time has its fleet total withheld while its list of types is kept.",
   "refusal": "No fleet total is reconciled against another catalogue, and no aircraft is resolved to a base. Every number here says 'a public catalogue lists this many', which is a weaker claim than 'this country has this many' and is the only one the source supports.",
@@ -11,9 +11,9 @@
   ],
   "counts": {
     "forces": 13,
-    "types": 788,
-    "counted": 642,
-    "unreadable": 146,
+    "types": 787,
+    "counted": 640,
+    "unreadable": 147,
     "totalsWithheld": 1,
     "failed": 1
   },
@@ -157,7 +157,7 @@
       "types": 61,
       "counted": 58,
       "unreadable": 3,
-      "total": 3582,
+      "total": 3652,
       "tablesRead": 1,
       "tablesSkipped": 0
     },
@@ -782,17 +782,17 @@
             "In service",
             "Notes"
           ],
-          "rows": 41,
+          "rows": 40,
           "typeAt": 0,
           "serviceAt": 4,
           "used": true,
-          "filled": 34
+          "filled": 33
         }
       ],
-      "types": 34,
-      "counted": 30,
-      "unreadable": 4,
-      "total": 809,
+      "types": 33,
+      "counted": 28,
+      "unreadable": 5,
+      "total": 788,
       "tablesRead": 1,
       "tablesSkipped": 0
     },
@@ -869,7 +869,7 @@
             "Air Force Base",
             "Aircraft"
           ],
-          "rows": 19,
+          "rows": 20,
           "typeAt": 4,
           "serviceAt": -1,
           "used": false,
@@ -2880,8 +2880,8 @@
       "origin": "China",
       "role": "",
       "variant": "J-20A/S",
-      "inService": null,
-      "inServiceRaw": "last=Bronk |first=Justin |date=January 8, 2026 |title=The Evolution of Russian and Chinese Air Power Threats |url=https://www.rusi.org/explore-our-research/publications/insights-papers/evolution-russian-and-chinese-air-power-threats |access-date=September 23, 2026 |website=Royal United Services Institute (RUSI)}}"
+      "inService": 500,
+      "inServiceRaw": "500"
     },
     {
       "iso": "CHN",
@@ -2912,9 +2912,9 @@
       "type": "Shenyang J-16",
       "origin": "China",
       "role": "",
-      "variant": "J-16/D",
-      "inService": 430,
-      "inServiceRaw": "430-450"
+      "variant": "J-16",
+      "inService": null,
+      "inServiceRaw": "last=Bronk |first=Justin |date=January 8, 2026 |title=The Evolution of Russian and Chinese Air Power Threats |url=https://www.rusi.org/explore-our-research/publications/insights-papers/evolution-russian-and-chinese-air-power-threats |access-date=September 23, 2026 |website=Royal United Services Institute (RUSI)}}"
     },
     {
       "iso": "CHN",
@@ -2925,7 +2925,7 @@
       "role": "",
       "variant": "J-35A",
       "inService": 4,
-      "inServiceRaw": "4-54+"
+      "inServiceRaw": "4"
     },
     {
       "iso": "CHN",
@@ -8634,7 +8634,7 @@
       "role": "",
       "variant": "Tranche 3A",
       "inService": 24,
-      "inServiceRaw": "24 on order"
+      "inServiceRaw": "24 planned"
     },
     {
       "iso": "TUR",
@@ -8643,7 +8643,7 @@
       "type": "Eurofighter Typhoon",
       "origin": "",
       "role": "",
-      "variant": "Tranche 5",
+      "variant": "Tranche 4",
       "inService": 20,
       "inServiceRaw": "20 on order"
     },
@@ -8666,8 +8666,8 @@
       "origin": "",
       "role": "",
       "variant": "Block 10",
-      "inService": 20,
-      "inServiceRaw": "20 on order"
+      "inService": null,
+      "inServiceRaw": "date=May 2026 |title=Turkish Air Force contracts its first batch of indigenous KAAN jets |url=https://breakingdefense.com/2026/05/turkish-air-force-contracts-its-first-batch-of-indigenous-kaan-jets/ |access-date=2026-12-12 |website=Breaking Defense}}"
     },
     {
       "iso": "TUR",
@@ -8712,17 +8712,6 @@
       "variant": "KC-135R",
       "inService": 7,
       "inServiceRaw": "7"
-    },
-    {
-      "iso": "TUR",
-      "country": "Türkiye",
-      "force": "Turkish Air Force",
-      "type": "C-17 Globemaster III",
-      "origin": "",
-      "role": "",
-      "variant": "Block 21",
-      "inService": 1,
-      "inServiceRaw": "1"
     },
     {
       "iso": "TUR",
@@ -8821,7 +8810,7 @@
       "role": "",
       "variant": "",
       "inService": null,
-      "inServiceRaw": "url=https://www.mildefin.com/tusas/jandarmanin-dorduncu-gokbeyi-envanterde/ |title=Jandarma’nın Dördüncü GÖKBEYİ Envanterde |access-date=2025-08-20 |language=tr}}"
+      "inServiceRaw": "last=Yaylali |first=Cem Devrim |title=Turkish Air Force places first orders for Hürjet Block 1 jet trainer and Gökbey helicopter |url=https://www.janes.com/defence-intelligence-insights/defence-news/defence/turkish-air-force-places-first-orders-for-hurjet-block-1-jet-trainer-and-gokbey-helicopter |access-date=2026-12-12 |website=Janes |date=22 April 2024 }}"
     },
     {
       "iso": "TUR",
@@ -8876,7 +8865,7 @@
       "role": "",
       "variant": "2B",
       "inService": 4,
-      "inServiceRaw": "4"
+      "inServiceRaw": "4 51 on order"
     },
     {
       "iso": "TUR",
@@ -8907,7 +8896,7 @@
       "type": "TAI Hürjet",
       "origin": "",
       "role": "",
-      "variant": "Block 1",
+      "variant": "Block 0 / Block 1",
       "inService": 16,
       "inServiceRaw": "16 on order"
     },
