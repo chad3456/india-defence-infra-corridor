@@ -1,14 +1,14 @@
 {
-  "builtAt": "2026-12-07T16:08:45.288Z",
+  "builtAt": "2026-12-14T21:30:40.169Z",
   "source": "Wikidata, via the public SPARQL endpoint (CC0).",
   "note": "Sites are those Wikidata holds as Hindu temples in India carrying coordinates. Wikidata's coverage is uneven by state and by tradition, so a thinner region on this map is a thinner region of the database, not of India.",
   "coverage": {
-    "mapped": 3586,
-    "withStatedDedication": 80,
-    "withCanonicalDedication": 16,
+    "mapped": 3625,
+    "withStatedDedication": 92,
+    "withCanonicalDedication": 17,
     "withInception": 91,
-    "withHeritage": 622,
-    "withState": 3467,
+    "withHeritage": 649,
+    "withState": 3506,
     "rejected": 2
   },
   "rejected": [
@@ -548,7 +548,7 @@
       "label": "Shakta Pitha",
       "deity": "Shakti",
       "note": "51 in one reckoning and 108 in another, and the sites assigned differ between them.",
-      "claimed": 60,
+      "claimed": 61,
       "placed": 2,
       "members": [
         {
@@ -790,6 +790,10 @@
         {
           "name": "Jnanakshi Rajarajeshwari Temple, Bengaluru",
           "qid": null
+        },
+        {
+          "name": "Purnagiri Temple, Annapurna peak near Tanakpur",
+          "qid": null
         }
       ]
     },
@@ -799,7 +803,7 @@
       "deity": "Shiva",
       "note": "Five, in coastal Andhra.",
       "claimed": 5,
-      "placed": 4,
+      "placed": 5,
       "members": [
         {
           "name": "Amararamam",
@@ -807,7 +811,7 @@
         },
         {
           "name": "Draksharamam",
-          "qid": null
+          "qid": "Q85757626"
         },
         {
           "name": "Somaramam",
@@ -1050,6 +1054,16 @@
       "lat": 25.60531,
       "lon": 85.20629,
       "state": "Bihar",
+      "dedications": [],
+      "inception": null,
+      "heritage": null
+    },
+    {
+      "qid": "Q104854304",
+      "name": "Aantri Mata",
+      "lat": 24.3141,
+      "lon": 75.23,
+      "state": "Madhya Pradesh",
       "dedications": [],
       "inception": null,
       "heritage": null
@@ -3902,7 +3916,12 @@
       "lat": 30.744695,
       "lon": 79.491175,
       "state": "Uttarakhand",
-      "dedications": [],
+      "dedications": [
+        {
+          "figure": "Vishnu",
+          "basis": "stated"
+        }
+      ],
       "inception": null,
       "heritage": "Monument of National Importance"
     },
@@ -4056,6 +4075,16 @@
       "dedications": [],
       "inception": null,
       "heritage": "PMC Heritage Grade III"
+    },
+    {
+      "qid": "Q142447148",
+      "name": "Balaji Venkateshwara Temple",
+      "lat": 19.282222222,
+      "lon": 79.4375,
+      "state": "Telangana",
+      "dedications": [],
+      "inception": null,
+      "heritage": "State Protected Monument"
     },
     {
       "qid": "Q15724756",
@@ -4343,6 +4372,16 @@
       "lat": 26.93459716,
       "lon": 78.542382235,
       "state": "Uttar Pradesh",
+      "dedications": [],
+      "inception": null,
+      "heritage": "State Protected Monument"
+    },
+    {
+      "qid": "Q142543004",
+      "name": "Beddegeswra or Bhimeswara Vemulawada",
+      "lat": 18.469166666,
+      "lon": 78.866944444,
+      "state": "Telangana",
       "dedications": [],
       "inception": null,
       "heritage": "State Protected Monument"
@@ -5763,6 +5802,16 @@
       "heritage": null
     },
     {
+      "qid": "Q97143046",
+      "name": "Chalukyan temple (Siva temple)",
+      "lat": 18.506388888,
+      "lon": 79.141111111,
+      "state": "Telangana",
+      "dedications": [],
+      "inception": null,
+      "heritage": "State Protected Monument"
+    },
+    {
       "qid": "Q136484927",
       "name": "Chamakkavu",
       "lat": 12.152761,
@@ -6058,7 +6107,12 @@
       "lat": 26.1955962,
       "lon": 91.7584706,
       "state": "Assam",
-      "dedications": [],
+      "dedications": [
+        {
+          "figure": "Vishnu",
+          "basis": "stated"
+        }
+      ],
       "inception": null,
       "heritage": null
     },
@@ -6408,7 +6462,12 @@
       "lat": 13.16286111,
       "lon": 75.86055556,
       "state": "Karnataka",
-      "dedications": [],
+      "dedications": [
+        {
+          "figure": "Vishnu",
+          "basis": "stated"
+        }
+      ],
       "inception": "1117-01-01",
       "heritage": "Monument of National Importance"
     },
@@ -7958,6 +8017,22 @@
       "heritage": null
     },
     {
+      "qid": "Q85757626",
+      "name": "Draksharama",
+      "lat": 16.792,
+      "lon": 82.0633,
+      "state": "Andhra Pradesh",
+      "dedications": [
+        {
+          "figure": "Shiva",
+          "basis": "canonical",
+          "via": "Pancharama Kshetra"
+        }
+      ],
+      "inception": null,
+      "heritage": null
+    },
+    {
       "qid": "Q19805763",
       "name": "Draupati Amman Temples, Kumbakonam",
       "lat": 10.960833333,
@@ -9058,6 +9133,16 @@
       "heritage": "Monument of National Importance"
     },
     {
+      "qid": "Q97143081",
+      "name": "Gauthameswara Temple Manthani",
+      "lat": 18.670277777,
+      "lon": 79.680555555,
+      "state": "Telangana",
+      "dedications": [],
+      "inception": null,
+      "heritage": "State Protected Monument"
+    },
+    {
       "qid": "Q24931353",
       "name": "Gauthameswarar Temple, Kumbakonam",
       "lat": 10.954854,
@@ -9145,7 +9230,7 @@
       "state": "Telangana",
       "dedications": [],
       "inception": null,
-      "heritage": null
+      "heritage": "State Protected Monument"
     },
     {
       "qid": "Q31375977",
@@ -9246,6 +9331,36 @@
       "dedications": [],
       "inception": null,
       "heritage": null
+    },
+    {
+      "qid": "Q31345903",
+      "name": "Gopal Mandir Jhabua",
+      "lat": 22.762946,
+      "lon": 74.596583,
+      "state": "Madhya Pradesh",
+      "dedications": [],
+      "inception": null,
+      "heritage": null
+    },
+    {
+      "qid": "Q97142970",
+      "name": "Gopaliji‘s temple & other temple, Inscriptions on the tank bund",
+      "lat": 19.115,
+      "lon": 77.96,
+      "state": "Telangana",
+      "dedications": [],
+      "inception": null,
+      "heritage": "State Protected Monument"
+    },
+    {
+      "qid": "Q97142964",
+      "name": "Gopalji’s temple & other temple and inscriptions on the tank bund",
+      "lat": 19.115,
+      "lon": 77.96,
+      "state": "Telangana",
+      "dedications": [],
+      "inception": null,
+      "heritage": "State Protected Monument"
     },
     {
       "qid": "Q5584305",
@@ -9627,6 +9742,21 @@
       "dedications": [
         {
           "figure": "Guru Brahmanand",
+          "basis": "stated"
+        }
+      ],
+      "inception": null,
+      "heritage": null
+    },
+    {
+      "qid": "Q142401350",
+      "name": "Guru Gorakhnath Temple, Champawat",
+      "lat": 29.2623,
+      "lon": 80.221,
+      "state": "Uttarakhand",
+      "dedications": [
+        {
+          "figure": "Gorakhnath",
           "basis": "stated"
         }
       ],
@@ -10589,7 +10719,12 @@
       "lat": 24.57972222,
       "lon": 73.68361111,
       "state": "Rajasthan",
-      "dedications": [],
+      "dedications": [
+        {
+          "figure": "Vishnu",
+          "basis": "stated"
+        }
+      ],
       "inception": "1651-01-01",
       "heritage": "State Protected Monument"
     },
@@ -11493,6 +11628,16 @@
       "name": "Kalahastiswamy Temple, Uthamapalayam",
       "lat": 9.802571,
       "lon": 77.335706,
+      "state": "Tamil Nadu",
+      "dedications": [],
+      "inception": null,
+      "heritage": null
+    },
+    {
+      "qid": "Q31374510",
+      "name": "Kalaiyarkovil Sornakaleeswarar Temple",
+      "lat": 9.845664,
+      "lon": 78.636909,
       "state": "Tamil Nadu",
       "dedications": [],
       "inception": null,
@@ -13493,6 +13638,16 @@
       "heritage": null
     },
     {
+      "qid": "Q118944779",
+      "name": "Kavoor Sri Mahalingeshwara Temple",
+      "lat": 12.91829,
+      "lon": 74.85864,
+      "state": "Karnataka",
+      "dedications": [],
+      "inception": null,
+      "heritage": null
+    },
+    {
       "qid": "Q124284941",
       "name": "Kavunkal Devi Temple",
       "lat": 9.588191211,
@@ -13974,7 +14129,12 @@
       "lat": 25.7528,
       "lon": 71.0977,
       "state": "Rajasthan",
-      "dedications": [],
+      "dedications": [
+        {
+          "figure": "Vishnu",
+          "basis": "stated"
+        }
+      ],
       "inception": null,
       "heritage": "State Protected Monument"
     },
@@ -14352,6 +14512,16 @@
       "dedications": [],
       "inception": null,
       "heritage": "Monument of National Importance"
+    },
+    {
+      "qid": "Q28172885",
+      "name": "Kondarangi Hills",
+      "lat": 10.627988,
+      "lon": 77.730901,
+      "state": "Tamil Nadu",
+      "dedications": [],
+      "inception": null,
+      "heritage": null
     },
     {
       "qid": "Q16135067",
@@ -15991,6 +16161,16 @@
       "heritage": null
     },
     {
+      "qid": "Q97142952",
+      "name": "Lakshmi Narayan Temple Jainad",
+      "lat": 19.735277777,
+      "lon": 78.643888888,
+      "state": "Telangana",
+      "dedications": [],
+      "inception": null,
+      "heritage": "State Protected Monument"
+    },
+    {
       "qid": "Q3739592",
       "name": "Lakshmi Narayani Golden Temple",
       "lat": 12.873267,
@@ -16019,6 +16199,16 @@
       "dedications": [],
       "inception": null,
       "heritage": null
+    },
+    {
+      "qid": "Q97143072",
+      "name": "Lakshmi Venkateshwara Temple  Sircilla",
+      "lat": 18.389444444,
+      "lon": 78.812777777,
+      "state": "Telangana",
+      "dedications": [],
+      "inception": null,
+      "heritage": "State Protected Monument"
     },
     {
       "qid": "Q24906618",
@@ -16056,6 +16246,16 @@
       "lat": 13.146861111,
       "lon": 76.539805555,
       "state": "Karnataka",
+      "dedications": [],
+      "inception": null,
+      "heritage": "State Protected Monument"
+    },
+    {
+      "qid": "Q142542501",
+      "name": "Lakshminarayana Temple Manthani",
+      "lat": 18.65,
+      "lon": 79.663611111,
+      "state": "Telangana",
       "dedications": [],
       "inception": null,
       "heritage": "State Protected Monument"
@@ -16194,6 +16394,16 @@
       "dedications": [],
       "inception": null,
       "heritage": null
+    },
+    {
+      "qid": "Q97143087",
+      "name": "Laxmi Narasimhaswamy temple",
+      "lat": 18.950555555,
+      "lon": 79.097222222,
+      "state": "Telangana",
+      "dedications": [],
+      "inception": null,
+      "heritage": "State Protected Monument"
     },
     {
       "qid": "Q6505227",
@@ -16386,7 +16596,12 @@
       "lat": 10.75722222,
       "lon": 79.76333333,
       "state": "Tamil Nadu",
-      "dedications": [],
+      "dedications": [
+        {
+          "figure": "Vishnu",
+          "basis": "stated"
+        }
+      ],
       "inception": null,
       "heritage": null
     },
@@ -16486,6 +16701,16 @@
       "lat": 23.046111111,
       "lon": 85.682777777,
       "state": "Jharkhand",
+      "dedications": [],
+      "inception": null,
+      "heritage": null
+    },
+    {
+      "qid": "Q142398746",
+      "name": "Maa Hingla Devi Temple",
+      "lat": 29.314514,
+      "lon": 80.078486,
+      "state": "Uttarakhand",
       "dedications": [],
       "inception": null,
       "heritage": null
@@ -16971,6 +17196,36 @@
       "heritage": null
     },
     {
+      "qid": "Q97142957",
+      "name": "Mahadev Temple Gudihathinur",
+      "lat": 19.530555555,
+      "lon": 78.515,
+      "state": "Telangana",
+      "dedications": [],
+      "inception": null,
+      "heritage": "State Protected Monument"
+    },
+    {
+      "qid": "Q142444250",
+      "name": "Mahadev Temple Nirmal",
+      "lat": 19.10468,
+      "lon": 78.35548,
+      "state": "Telangana",
+      "dedications": [],
+      "inception": null,
+      "heritage": "State Protected Monument"
+    },
+    {
+      "qid": "Q97142950",
+      "name": "Mahadev Temple Sadarpur",
+      "lat": 19.673333333,
+      "lon": 78.793055555,
+      "state": "Telangana",
+      "dedications": [],
+      "inception": null,
+      "heritage": "State Protected Monument"
+    },
+    {
       "qid": "Q85783181",
       "name": "Mahadev Temple, Deobaloda",
       "lat": 21.218842,
@@ -17175,6 +17430,16 @@
       "dedications": [],
       "inception": null,
       "heritage": null
+    },
+    {
+      "qid": "Q142542477",
+      "name": "Mahalakshmi Temple Manthani",
+      "lat": 18.652222222,
+      "lon": 79.661111111,
+      "state": "Telangana",
+      "dedications": [],
+      "inception": null,
+      "heritage": "State Protected Monument"
     },
     {
       "qid": "Q24942520",
@@ -19793,6 +20058,16 @@
       "heritage": "State Protected Monument"
     },
     {
+      "qid": "Q142543265",
+      "name": "Nageswara Vemulawada",
+      "lat": 18.468055555,
+      "lon": 78.867222222,
+      "state": "Telangana",
+      "dedications": [],
+      "inception": null,
+      "heritage": "State Protected Monument"
+    },
+    {
       "qid": "Q6958787",
       "name": "Nageswaraswamy Temple, Kumbakonam",
       "lat": 10.98333333,
@@ -19901,8 +20176,8 @@
     {
       "qid": "Q13112889",
       "name": "Nalpathaneeswaram Sree Mahadeva Temple",
-      "lat": 9.8326925,
-      "lon": 76.3359927,
+      "lat": 9.815806,
+      "lon": 76.342216,
       "state": "Kerala",
       "dedications": [],
       "inception": null,
@@ -20919,6 +21194,16 @@
       "heritage": null
     },
     {
+      "qid": "Q121296747",
+      "name": "Nilkanth Dham",
+      "lat": 21.971286111,
+      "lon": 73.472225,
+      "state": "Gujarat",
+      "dedications": [],
+      "inception": null,
+      "heritage": null
+    },
+    {
       "qid": "Q115803529",
       "name": "Nilkantheshvara temple, Un",
       "lat": 21.822527777,
@@ -21203,6 +21488,16 @@
       ],
       "inception": null,
       "heritage": null
+    },
+    {
+      "qid": "Q142542492",
+      "name": "Omkareshwara Temple Manthani",
+      "lat": 18.654166666,
+      "lon": 79.664444444,
+      "state": "Telangana",
+      "dedications": [],
+      "inception": null,
+      "heritage": "State Protected Monument"
     },
     {
       "qid": "Q24938394",
@@ -21585,6 +21880,16 @@
       "lat": 18.12,
       "lon": 83.42,
       "state": "Andhra Pradesh",
+      "dedications": [],
+      "inception": null,
+      "heritage": null
+    },
+    {
+      "qid": "Q142244098",
+      "name": "Paingakkode Mahavishnu Temple",
+      "lat": 11.28863,
+      "lon": 76.208226,
+      "state": "Kerala",
       "dedications": [],
       "inception": null,
       "heritage": null
@@ -22108,6 +22413,16 @@
       "dedications": [],
       "inception": null,
       "heritage": null
+    },
+    {
+      "qid": "Q97142955",
+      "name": "Papahareswara Temple Kadili",
+      "lat": 19.133333333,
+      "lon": 78.207222222,
+      "state": "Telangana",
+      "dedications": [],
+      "inception": null,
+      "heritage": "State Protected Monument"
     },
     {
       "qid": "Q16313036",
@@ -23931,7 +24246,7 @@
     },
     {
       "qid": "Q12438445",
-      "name": "Purnagiri",
+      "name": "Purnagiri Temple",
       "lat": 29.4073,
       "lon": 80.0759,
       "state": "Uttarakhand",
@@ -25590,7 +25905,12 @@
       "lat": 24.73611111,
       "lon": 73.72083333,
       "state": "Rajasthan",
-      "dedications": [],
+      "dedications": [
+        {
+          "figure": "Vishnu",
+          "basis": "stated"
+        }
+      ],
       "inception": null,
       "heritage": "Monument of National Importance"
     },
@@ -26095,7 +26415,12 @@
       "lat": 10.2469,
       "lon": 78.752,
       "state": "Tamil Nadu",
-      "dedications": [],
+      "dedications": [
+        {
+          "figure": "Vishnu",
+          "basis": "stated"
+        }
+      ],
       "inception": null,
       "heritage": "Monument of National Importance"
     },
@@ -27120,6 +27445,26 @@
       "heritage": null
     },
     {
+      "qid": "Q142542871",
+      "name": "Shivaalayam Sircilla",
+      "lat": 18.388333333,
+      "lon": 78.803611111,
+      "state": "Telangana",
+      "dedications": [],
+      "inception": null,
+      "heritage": "State Protected Monument"
+    },
+    {
+      "qid": "Q97142977",
+      "name": "Shivakeshavalayam Temple  Wankidi",
+      "lat": 19.485833333,
+      "lon": 79.320833333,
+      "state": "Telangana",
+      "dedications": [],
+      "inception": null,
+      "heritage": "State Protected Monument"
+    },
+    {
       "qid": "Q122258952",
       "name": "Shivaparvathi temple",
       "lat": 9.552974968,
@@ -27495,7 +27840,12 @@
       "lat": 26.3781443,
       "lon": 75.4372723,
       "state": "Rajasthan",
-      "dedications": [],
+      "dedications": [
+        {
+          "figure": "Vishnu",
+          "basis": "stated"
+        }
+      ],
       "inception": null,
       "heritage": null
     },
@@ -27545,6 +27895,16 @@
       "lat": 31.052556,
       "lon": 77.114563,
       "state": "Himachal Pradesh",
+      "dedications": [],
+      "inception": null,
+      "heritage": null
+    },
+    {
+      "qid": "Q19898349",
+      "name": "Shri Manik Prabhu Devasthanam",
+      "lat": 17.781594,
+      "lon": 77.113241,
+      "state": "Karnataka",
       "dedications": [],
       "inception": null,
       "heritage": null
@@ -27615,6 +27975,16 @@
       "lat": 22.504166666,
       "lon": 88.353888888,
       "state": "West Bengal",
+      "dedications": [],
+      "inception": null,
+      "heritage": null
+    },
+    {
+      "qid": "Q38251347",
+      "name": "Shri Shri 1008 Siya Ram Bhakt Mahavir Balaji Temple Karharia",
+      "lat": 25.24,
+      "lon": 86.58,
+      "state": "Bihar",
       "dedications": [],
       "inception": null,
       "heritage": null
@@ -28090,6 +28460,16 @@
       "heritage": null
     },
     {
+      "qid": "Q97143064",
+      "name": "Sileshwaragudi Manthani",
+      "lat": 18.651111111,
+      "lon": 79.662222222,
+      "state": "Telangana",
+      "dedications": [],
+      "inception": null,
+      "heritage": "State Protected Monument"
+    },
+    {
       "qid": "Q7517719",
       "name": "Simhanath Temple",
       "lat": 20.370905,
@@ -28268,6 +28648,26 @@
       "dedications": [],
       "inception": null,
       "heritage": "Monument of National Importance"
+    },
+    {
+      "qid": "Q142542464",
+      "name": "Siva Temple Manthani",
+      "lat": 18.653333333,
+      "lon": 79.665,
+      "state": "Telangana",
+      "dedications": [],
+      "inception": null,
+      "heritage": "State Protected Monument"
+    },
+    {
+      "qid": "Q97143068",
+      "name": "Siva Temple of roughly dressed stone Gudimettapally",
+      "lat": 18.533333333,
+      "lon": 79.326944444,
+      "state": "Telangana",
+      "dedications": [],
+      "inception": null,
+      "heritage": "State Protected Monument"
     },
     {
       "qid": "Q97480569",
@@ -28977,7 +29377,12 @@
       "lat": 10.7851988,
       "lon": 76.0793004,
       "state": "Kerala",
-      "dedications": [],
+      "dedications": [
+        {
+          "figure": "Vishnu",
+          "basis": "stated"
+        }
+      ],
       "inception": null,
       "heritage": null
     },
@@ -29302,6 +29707,16 @@
       "heritage": "Monument of National Importance"
     },
     {
+      "qid": "Q97143092",
+      "name": "Sri Kesavardhana Pancha Mukha Lingeswara Temple",
+      "lat": 18.904722222,
+      "lon": 78.803888888,
+      "state": "Telangana",
+      "dedications": [],
+      "inception": null,
+      "heritage": "State Protected Monument"
+    },
+    {
       "qid": "Q139965171",
       "name": "Sri Ketaki Sangameswara Swamy temple",
       "lat": 17.7638,
@@ -29607,7 +30022,12 @@
       "lat": 10.424238776,
       "lon": 79.301985735,
       "state": "Tamil Nadu",
-      "dedications": [],
+      "dedications": [
+        {
+          "figure": "Vishnu",
+          "basis": "stated"
+        }
+      ],
       "inception": null,
       "heritage": null
     },
@@ -31427,6 +31847,16 @@
       "heritage": null
     },
     {
+      "qid": "Q24949172",
+      "name": "Thawe Mandir",
+      "lat": 26.42916667,
+      "lon": 84.39444444,
+      "state": "Bihar",
+      "dedications": [],
+      "inception": null,
+      "heritage": null
+    },
+    {
       "qid": "Q61374382",
       "name": "Thayamkulangara Subramanya Swamy Temple",
       "lat": 10.4377739,
@@ -32779,6 +33209,10 @@
       "state": "Telangana",
       "dedications": [
         {
+          "figure": "Vishnu",
+          "basis": "stated"
+        },
+        {
           "figure": "Surya",
           "basis": "stated"
         }
@@ -33937,6 +34371,16 @@
       "heritage": null
     },
     {
+      "qid": "Q142542633",
+      "name": "Trikuta Siva Temple of Kakatiyan Period",
+      "lat": 18.472777777,
+      "lon": 78.964722222,
+      "state": "Telangana",
+      "dedications": [],
+      "inception": null,
+      "heritage": "State Protected Monument"
+    },
+    {
       "qid": "Q7841971",
       "name": "Trikuteshwara",
       "lat": 15.4246,
@@ -33955,6 +34399,16 @@
       "dedications": [],
       "inception": null,
       "heritage": null
+    },
+    {
+      "qid": "Q97143066",
+      "name": "Trilinga Raja Rajeshwara Temple",
+      "lat": 18.772222222,
+      "lon": 79.528888888,
+      "state": "Telangana",
+      "dedications": [],
+      "inception": null,
+      "heritage": "State Protected Monument"
     },
     {
       "qid": "Q15724259",
@@ -35586,6 +36040,16 @@
       "dedications": [],
       "inception": null,
       "heritage": null
+    },
+    {
+      "qid": "Q97143070",
+      "name": "Vasavi Andal Ranganatha Swamy Temple",
+      "lat": 18.606944444,
+      "lon": 79.421666666,
+      "state": "Telangana",
+      "dedications": [],
+      "inception": null,
+      "heritage": "State Protected Monument"
     },
     {
       "qid": "Q12984177",
