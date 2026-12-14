@@ -1,14 +1,15 @@
 {
-  "id": "run-1797198549604",
-  "startedAt": "2026-12-13T21:46:17.764Z",
-  "finishedAt": "2026-12-13T21:49:09.604Z",
+  "id": "run-1797258820956",
+  "startedAt": "2026-12-14T14:17:54.286Z",
+  "finishedAt": "2026-12-14T14:33:40.956Z",
   "status": "partial",
   "connectorsRun": 9,
   "connectorsFailed": 0,
-  "seriesUpdated": 726,
+  "seriesUpdated": 628,
   "messages": [
     "worldbank: SL.EMP.OWAC.FE.ZS: no Indian observations",
     "worldbank: SL.EMP.OWAC.MA.ZS: no Indian observations",
+    "worldbank: stopped after 592 of 690 indicators — run budget spent; the rest keep their stored values",
     "satp: terror: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-jammukashmir -> HTTP 403",
     "satp: terror: no candidate URL yielded a full table; keeping previous data",
     "ingest: The Tribune: HTTP 403",
@@ -26,12 +27,11 @@
     "ingest: FORCE Magazine: response was not a feed (blocked or interstitial)",
     "ingest: Defence Aviation Post: HTTP 502",
     "ingest: Daily Excelsior: HTTP 403",
-    "ingest: Search: ports — port India commissioned cargo: feed had no items",
+    "ingest: Search: defence — test-fired India: feed had no items",
+    "ingest: Search: space — space startup India: feed had no items",
     "ingest: Search: pipelines — gas pipeline India commissioned: feed had no items",
-    "ingest: Search: energy — solar plant India commissioned: feed had no items",
-    "ingest: Search: psu-msme — MSME India cluster launched: feed had no items",
-    "ingest: Saur Energy: feed had no items",
-    "ingest funnel: 1738 items -> 554 candidates -> 64 events (lost: 243 no sector, 152 not an action, 95 no place)",
+    "ingest: Search: manufacturing — manufacturing plant India inaugurated: feed had no items",
+    "ingest funnel: 1780 items -> 576 candidates -> 62 events (lost: 234 no sector, 178 not an action, 102 no place)",
     "x: X_BEARER_TOKEN not set — reading X is paid per post since February 2026, so this connector is inactive. Official announcements still arrive via the PIB, PMO and ministry feeds at no cost."
   ]
 }
