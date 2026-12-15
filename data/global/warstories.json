@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-14T06:26:31.213Z",
-  "previousBuild": "2026-12-13T13:27:28.658Z",
+  "builtAt": "2026-12-15T05:05:41.189Z",
+  "previousBuild": "2026-12-14T06:26:31.213Z",
   "source": "14 defence and security publishers, read as RSS. Each was probed before being added; outlets whose feeds did not answer are absent rather than listed and broken.",
   "method": "Every item is tested twice — once against a military vocabulary and once against five theme vocabularies — and kept only when both match, because 'AI' and 'drone' appear constantly in civil reporting. Items whose headlines are near-duplicates are folded into one story and the outlets behind it are counted, so a story's grade is the number of independent newsrooms carrying it. The register accumulates across scheduled runs and drops stories not seen for two years.",
   "refusal": "Nothing here is written by this project. A story is a headline someone else published, the outlets that published it, and what a keyword classifier made of it. No prose is generated, no claim is verified, and a high corroboration count means many newsrooms carried something — not that it is true.",
@@ -12,14 +12,14 @@
     "Which stories matter. Ordering is by corroboration and recency, both mechanical. Neither is a judgement about significance."
   ],
   "counts": {
-    "stories": 475,
-    "createdThisRun": 3,
-    "corroboratedThisRun": 1,
+    "stories": 480,
+    "createdThisRun": 5,
+    "corroboratedThisRun": 0,
     "feedsAnswered": 14,
     "feedsTried": 14,
     "itemsSeen": 221,
     "corroboration": {
-      "one": 413,
+      "one": 418,
       "two": 31,
       "threePlus": 31
     }
@@ -28,12 +28,12 @@
     {
       "id": "drone",
       "label": "Drones and loitering munitions",
-      "n": 252
+      "n": 255
     },
     {
       "id": "autonomy",
       "label": "Autonomous and unmanned systems",
-      "n": 138
+      "n": 140
     },
     {
       "id": "cyber-ew",
@@ -48,7 +48,7 @@
     {
       "id": "military-ai",
       "label": "AI in military use",
-      "n": 14
+      "n": 15
     }
   ],
   "byCountry": [
@@ -90,7 +90,7 @@
     {
       "iso": "CHN",
       "name": "China",
-      "n": 4
+      "n": 5
     },
     {
       "iso": "KOR",
@@ -154,7 +154,7 @@
       "outlet": "Indian Defence Research Wing",
       "ok": true,
       "items": 30,
-      "kept": 4
+      "kept": 2
     },
     {
       "outlet": "Military Times",
@@ -172,19 +172,19 @@
       "outlet": "C4ISRNET",
       "ok": true,
       "items": 10,
-      "kept": 2
+      "kept": 1
     },
     {
       "outlet": "DefenseScoop",
       "ok": true,
       "items": 10,
-      "kept": 2
+      "kept": 3
     },
     {
       "outlet": "Defence Industry Europe",
       "ok": true,
       "items": 10,
-      "kept": 2
+      "kept": 1
     },
     {
       "outlet": "Defense News",
@@ -196,7 +196,7 @@
       "outlet": "Breaking Defense",
       "ok": true,
       "items": 15,
-      "kept": 3
+      "kept": 4
     },
     {
       "outlet": "Defense One",
@@ -2062,6 +2062,97 @@
         {
           "outlet": "Indian Defence Research Wing",
           "url": "https://idrw.org/amca-mk2-control-eight-plus-cca-combat-drones/",
+          "published": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "https://idrw.org/olee-space-51kw-indigenous-directed-energy-laser-weapon/",
+      "headline": "Olee.Space Unveils 51 kW Indigenous Laser Weapon, Demonstrates Drone Kill",
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "themes": [
+        "drone"
+      ],
+      "countries": [],
+      "sources": [
+        {
+          "outlet": "Indian Defence Research Wing",
+          "url": "https://idrw.org/olee-space-51kw-indigenous-directed-energy-laser-weapon/",
+          "published": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "https://defensescoop.com/2026/12/14/f-15-tasks-anduril-cca-drone-missile-live-fire-program-first/",
+      "headline": "F-15 tasks Anduril CCA drone with missile live fire in program first",
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "themes": [
+        "autonomy",
+        "drone"
+      ],
+      "countries": [],
+      "sources": [
+        {
+          "outlet": "DefenseScoop",
+          "url": "https://defensescoop.com/2026/12/14/f-15-tasks-anduril-cca-drone-missile-live-fire-program-first/",
+          "published": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "https://defence-industry.eu/u-s-marine-corps-selects-heavisides-tyr-loitering-munition-for-organic-precision-fires-medium-program/",
+      "headline": "U.S. Marine Corps selects Heaviside’s TYR loitering munition for Organic Precision Fires – Medium program",
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "themes": [
+        "drone"
+      ],
+      "countries": [],
+      "sources": [
+        {
+          "outlet": "Defence Industry Europe",
+          "url": "https://defence-industry.eu/u-s-marine-corps-selects-heavisides-tyr-loitering-munition-for-organic-precision-fires-medium-program/",
+          "published": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "https://breakingdefense.com/2026/12/the-missing-ingredient-in-ai-powered-military-intelligence-is-persistent-satellite-coverage/",
+      "headline": "The missing ingredient in AI-powered military intelligence is persistent satellite coverage",
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "themes": [
+        "military-ai"
+      ],
+      "countries": [],
+      "sources": [
+        {
+          "outlet": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/the-missing-ingredient-in-ai-powered-military-intelligence-is-persistent-satellite-coverage/",
+          "published": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "https://defence-blog.com/china-arms-burkina-faso-with-unmanned-combat-helicopters/",
+      "headline": "China arms Burkina Faso with unmanned combat helicopters",
+      "firstSeen": "2026-12-14",
+      "lastSeen": "2026-12-14",
+      "themes": [
+        "autonomy"
+      ],
+      "countries": [
+        {
+          "iso": "CHN",
+          "name": "China"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "Defence Blog",
+          "url": "https://defence-blog.com/china-arms-burkina-faso-with-unmanned-combat-helicopters/",
           "published": "2026-12-14"
         }
       ]
