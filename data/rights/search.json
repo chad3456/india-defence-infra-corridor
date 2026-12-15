@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-14T21:43:31.561Z",
+  "builtAt": "2026-12-15T19:53:58.678Z",
   "source": "Google News and Bing News keyless RSS, queried separately per tier, three seconds apart, merged across runs. Each item carries the outlet the index names as its source.",
   "method": "Queries are asked separately rather than as one broad search, so the rarest tier — a court finding a complaint false — is reached instead of being buried under the commonest. Every item is classified from its own headline, not from the query that returned it, and an item whose headline is not on subject is dropped and counted.",
   "refusal": "An item here is evidence that an outlet published a headline on a date. It is not a verified fact and it is not a sample of coverage. No rate of any kind is computed from these.",
@@ -10,21 +10,21 @@
     "That a headline is accurate. The register records that it was published, by whom, and when. The link is there so a reader goes and reads it."
   ],
   "counts": {
-    "items": 1629,
-    "addedThisRun": 8,
-    "carriedFromEarlierRuns": 1621,
-    "withOutlet": 1497,
+    "items": 1634,
+    "addedThisRun": 5,
+    "carriedFromEarlierRuns": 1629,
+    "withOutlet": 1501,
     "bySubject": {
-      "scst": 1119,
+      "scst": 1124,
       "pmshri": 510
     },
     "queriesAsked": 20,
-    "offSubjectDropped": 305
+    "offSubjectDropped": 298
   },
   "byFacet": [
     {
       "key": "unclassified",
-      "n": 791
+      "n": 795
     },
     {
       "key": "use",
@@ -32,7 +32,7 @@
     },
     {
       "key": "acquittal",
-      "n": 97
+      "n": 98
     },
     {
       "key": "dispute",
@@ -50,7 +50,7 @@
   "byOutlet": [
     {
       "key": "Lawtext",
-      "n": 151
+      "n": 152
     },
     {
       "key": "The Times of India",
@@ -81,12 +81,12 @@
       "n": 35
     },
     {
-      "key": "Hindustan Times",
-      "n": 33
+      "key": "LawChakra",
+      "n": 34
     },
     {
-      "key": "LawChakra",
-      "n": 32
+      "key": "Hindustan Times",
+      "n": 33
     },
     {
       "key": "ThePrint",
@@ -297,8 +297,8 @@
       "expect": "use",
       "google": 100,
       "bing": 0,
-      "kept": 0,
-      "offSubject": 9
+      "kept": 2,
+      "offSubject": 8
     },
     {
       "id": "act-registered",
@@ -307,8 +307,8 @@
       "expect": "use",
       "google": 100,
       "bing": 2,
-      "kept": 2,
-      "offSubject": 12
+      "kept": 0,
+      "offSubject": 8
     },
     {
       "id": "act-convicted",
@@ -317,18 +317,18 @@
       "expect": "use",
       "google": 100,
       "bing": 1,
-      "kept": 0,
-      "offSubject": 45
+      "kept": 1,
+      "offSubject": 47
     },
     {
       "id": "act-atrocity",
       "label": "Atrocities reported",
       "subject": "scst",
       "expect": "use",
-      "google": 58,
-      "bing": 4,
-      "kept": 1,
-      "offSubject": 8
+      "google": 56,
+      "bing": 6,
+      "kept": 0,
+      "offSubject": 9
     },
     {
       "id": "act-compensation",
@@ -338,14 +338,14 @@
       "google": 47,
       "bing": 0,
       "kept": 0,
-      "offSubject": 12
+      "offSubject": 13
     },
     {
       "id": "act-pendency",
       "label": "Pendency and special courts",
       "subject": "scst",
       "expect": "use",
-      "google": 50,
+      "google": 49,
       "bing": 0,
       "kept": 0,
       "offSubject": 17
@@ -355,10 +355,10 @@
       "label": "Acquittals",
       "subject": "scst",
       "expect": "acquittal",
-      "google": 96,
-      "bing": 4,
+      "google": 94,
+      "bing": 5,
       "kept": 1,
-      "offSubject": 43
+      "offSubject": 42
     },
     {
       "id": "act-hostile",
@@ -375,10 +375,10 @@
       "label": "Misuse alleged",
       "subject": "scst",
       "expect": "allegation",
-      "google": 45,
-      "bing": 2,
+      "google": 46,
+      "bing": 0,
       "kept": 0,
-      "offSubject": 8
+      "offSubject": 9
     },
     {
       "id": "act-dilution",
@@ -397,8 +397,8 @@
       "expect": "false-finding",
       "google": 49,
       "bing": 2,
-      "kept": 0,
-      "offSubject": 16
+      "kept": 1,
+      "offSubject": 15
     },
     {
       "id": "act-fabricated",
@@ -407,7 +407,7 @@
       "expect": "false-finding",
       "google": 31,
       "bing": 0,
-      "kept": 1,
+      "kept": 0,
       "offSubject": 21
     },
     {
@@ -416,26 +416,26 @@
       "subject": "pmshri",
       "expect": "use",
       "google": 100,
-      "bing": 6,
-      "kept": 1,
-      "offSubject": 9
+      "bing": 4,
+      "kept": 0,
+      "offSubject": 5
     },
     {
       "id": "shri-sanctioned",
       "label": "Schools sanctioned",
       "subject": "pmshri",
       "expect": "use",
-      "google": 37,
+      "google": 36,
       "bing": 1,
-      "kept": 1,
-      "offSubject": 7
+      "kept": 0,
+      "offSubject": 6
     },
     {
       "id": "shri-funds",
       "label": "Funds released",
       "subject": "pmshri",
       "expect": "use",
-      "google": 64,
+      "google": 62,
       "bing": 2,
       "kept": 0,
       "offSubject": 22
@@ -445,50 +445,50 @@
       "label": "Upgrades and facilities",
       "subject": "pmshri",
       "expect": "use",
-      "google": 54,
-      "bing": 0,
+      "google": 53,
+      "bing": 1,
       "kept": 0,
-      "offSubject": 16
+      "offSubject": 15
     },
     {
       "id": "shri-mou",
       "label": "States and the memorandum",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 44,
+      "google": 46,
       "bing": 1,
       "kept": 0,
-      "offSubject": 3
+      "offSubject": 4
     },
     {
       "id": "shri-withheld",
       "label": "Funds withheld",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 21,
+      "google": 22,
       "bing": 2,
       "kept": 0,
-      "offSubject": 8
+      "offSubject": 9
     },
     {
       "id": "shri-nep",
       "label": "The policy behind it",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 51,
-      "bing": 3,
-      "kept": 1,
-      "offSubject": 8
+      "google": 52,
+      "bing": 4,
+      "kept": 0,
+      "offSubject": 9
     },
     {
       "id": "shri-criticism",
       "label": "Criticism of the scheme",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 40,
+      "google": 39,
       "bing": 0,
       "kept": 0,
-      "offSubject": 30
+      "offSubject": 28
     }
   ],
   "items": [
@@ -10245,7 +10245,8 @@
       "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQUGF0ell5amJabUJMT25QZkV6a1hpbEFYNE9tWUlWZE91WmlVSFFobElCZTNwRXdPWVBQdFpYRW9CeFlHcFZXa0hvbS00R0tqQzRUT1AzNTZHOWFJZkpBbjg4SlprTHR2emMwZTBFcEwyb2tmWHVXVXpkTlE1NUZrZllKX1JwbUt6UG0zNDZYc2VTYkVGWTFZV0FqYzFobDdlZFdHMFJucERTbC1ZcUdfM2hnVlFxdHJYTTNCWFdPU2JSTGVPVTh1S1ZuMF92eENuWV96Z194amRBT251ZmhsZjdpMWVHVHBBTnBSQ0FMMVY5NXFxeUVUc1lXYzB2Um1PR1pGQtIBigJBVV95cUxPTkRTQWVVTVF0NnRUS011U05KSTJsQWR4OVY5REtfemI1dHI5MmJFeTgwQ0x3SVZJc29iR05aNmxUelQ2emhCUXNlNXc5alVqa1pfTGNYM3JOcWdNUTJKU1J1MU5HOTBPNF9zS00wYXJVX3pNWFdMTmFqVVA3S2N5RDcxNUFpLTRrbFJ1ODd4OU44eklYUXhJNlZKRUxZM1ZXSEZvZk54bmhxUkdqVHR4cmplcmpod1AzY2oyWVRpQ3ZTVTBoYnRTMFdkc1pleVhuLVNKalFNX1k5YVJKYmQ4SG1ET2hQdDIwbnQ4WnpKODBLWGtkcEx1RzZNcHpWVU5QUlZJQzJXRFVzdw?oc=5",
       "queries": [
         "shri-funds",
-        "shri-withheld"
+        "shri-withheld",
+        "shri-mou"
       ],
       "indexes": [
         "google"
@@ -21302,7 +21303,8 @@
       "published": "2022-12-18",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVUl2QXRUN0tieDlOQ3RUcGFkUlFfSElvWTFBVEhQalI5WVQ5Q2lINzVmaWNkdmxxcmVlN0xKZGJEM1JyWFJvMkRVMDRSTmkwVzhnVGwycnZrb1NFMFlSSVpkWEU5ZUJFazdFNkNleHVSRmdlQ2t4TVpZZ0lkN0MxT2JUbElZM2xMdlpZQ2JzdVRCWi01R2lHVQ?oc=5",
       "queries": [
-        "shri-general"
+        "shri-general",
+        "shri-sanctioned"
       ],
       "indexes": [
         "google"
@@ -22289,7 +22291,9 @@
       "published": "2026-10-30",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOak1CX0lLTXNwVmxZZ2VGTEk4RGVNUlhWNE9IM240eENtX0hXTUtEWTFPcDRTamNBRTFqZXcyXzZ6OUgyQk4tSkt0TkltVVJMd05SaFkySjY5MXV4UURWWnR6SXVFREpLNTJOR0RjaWFacDE2cXNHN2U2b2RfVUU5ZVNOa3p2TUltZlFNbjFxWW5GN1JuejMzM18zTTNzc0h3c0l4VHFCajUwVjdCRDlRLW9YRmZxQnU3NXl5ZXBHMjVkcmtHeGfSAcsBQVVfeXFMTWVKUjg4RHd1eThvRWpQdTNnNlpVdXBkX2NJRFpibkExWnZHcnpfLWN2UFJpVGpqcF83NlRtbWROUU1iLUpKbTVWNTNOUUd4N04zaEVscWhYWEE3NC03eHh4OVNRdmhrR1RHdUdfVFh3bTVGb3FJQjNqUWdWQkc5UEFCa2pITHc3dmVyYlNwaFdmcldoTF8wUzdmemxjd2tEZDNYWmZNU0VGbjh4X3VCMTdmZjVjZzNxRDZTdlBZVnYtR3lyV3d0ZnV3a0U?oc=5",
       "queries": [
-        "act-registered"
+        "act-registered",
+        "act-general",
+        "act-false"
       ],
       "indexes": [
         "google"
@@ -27161,6 +27165,87 @@
         "google"
       ],
       "firstSeen": "2026-12-14"
+    },
+    {
+      "id": "sc st act prosecution threat not open to sc commission says delhi high court",
+      "headline": "SC/ST Act Prosecution Threat Not Open To SC Commission, Says Delhi High Court",
+      "subject": "scst",
+      "facet": "unclassified",
+      "outlet": "LawChakra",
+      "published": "2026-12-07",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPOHFsRHRBY3h4R0ZEUWFqNmEzNG9qVGxySHA0bHVtaWhrVF9HZ0cwWnpyeVkxUzh6bG9UNUU3TUlrRFdvSzlzOEFZRm1TbGNhYV9hYTdzZGx2ZUFhMzdpTC1xVDRPbFZrcWd3U010Ynh2ZXNydTBIV25YYm5mZW1vVTBR?oc=5",
+      "queries": [
+        "act-general",
+        "act-registered"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "mere use of caste name doesn t attract provisions of sc st act hc",
+      "headline": "Mere use of caste name doesn't attract provisions of SC/ST Act: HC",
+      "subject": "scst",
+      "facet": "unclassified",
+      "outlet": "Rediff.com",
+      "published": "2026-08-20",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQRWVSNmhyLXlreG8wTlM0X3kzWU1aYVFhS0wybWQwU0JXSGNDRHlmQS1YTldqb1RZVkg1NFpOX1QyNU9DdTI4b3NJaERuY3FaX0xvTFRLNlAtSXpWVVlmbDlaWHpIWndFTmJhckhWd09lVXB6OGZKelJVZ1AtT1dsNnRJMk1wZUV2SWQwQkRfTWVWelluRTkwZFVRSGM1NEk4RXVfRFo5Zk5OanRfMkRTR3JBZjJSNjBsdExBekdCLTlEQ0NMSlBla01IN2RVa3ZmeFRLUHVVb2tBdmlWQ28zUg?oc=5",
+      "queries": [
+        "act-general"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "sc st act victim has right to be heard not right to favourable outcome of every objection ",
+      "headline": "SC-ST Act | Victim Has Right To Be Heard, Not Right To Favourable Outcome Of Every Objection: Supreme Court On Section 15A",
+      "subject": "scst",
+      "facet": "unclassified",
+      "outlet": "LawChakra",
+      "published": "2025-12-22",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5YMU1NNDlCN2d0M3FTdm5CdV9iZE5rZ284V3QzU2h2NXVaVlJDbUFrTTZkaDJqSHdKZWM1R3NHelVtZm5BaENBVXR3UjF3UlVGanVUR1J0NUFXbGplZkc3aFJXWnM2YVFMZjRhRVJRcDhBdmltTVFCdERB?oc=5",
+      "queries": [
+        "act-convicted"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "chhattisgarh high court acquits two under sc st act as complainant s temporary caste certi",
+      "headline": "Chhattisgarh High Court Acquits Two Under SC/ST Act As Complainant's Temporary Caste Certificate Had Expired Before Incident",
+      "subject": "scst",
+      "facet": "acquittal",
+      "outlet": null,
+      "published": "2026-12-15",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b219a885ffa43278cb7167e9242d250&url=https%3a%2f%2fwww.livelaw.in%2fhigh-court%2fchhattisgarh-high-court%2fchhattisgarh-high-court-expired-temporary-caste-certificate-insufficient-sustain-conviction-under-scst-act-absence-other-cogent-evidence-562566&c=3348528723240738161&mkt=en-us",
+      "queries": [
+        "act-acquittal"
+      ],
+      "indexes": [
+        "bing"
+      ],
+      "firstSeen": "2026-12-15"
+    },
+    {
+      "id": "supreme court quashes criminal complaint under sc st act due to abuse of process the compl",
+      "headline": "Supreme Court Quashes Criminal Complaint Under SC/ST Act Due to Abuse of Process. The complaint was found to be based on previously adjudicated issues, constituting an abuse of process.",
+      "subject": "scst",
+      "facet": "unclassified",
+      "outlet": "Lawtext",
+      "published": "2026-12-10",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1rVEZ0SjZ3bkRvNEhvOHMwZUNlelNTNDd4eV9HblQ1ZVJCMTNPMUNoM0x0MWpDVHFvalEwSk5CaUFVMEhIcEFWN1VGenNPeWwzZW1mRk1jclNYVjFFNmtFZGVJaXAwQQ?oc=5",
+      "queries": [
+        "act-false"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-15"
     }
   ]
 }
