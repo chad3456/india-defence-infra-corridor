@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-14T23:26:33.143Z",
+ "builtAt": "2026-12-16T01:33:14.065Z",
  "egress": "Direct fetch only. No unblocker is configured, so hosts that refuse a direct fetch are simply absent.",
  "note": "Publicly announced procurement and publicly catalogued inventories. Not an order of battle: nobody publishes how many of each system a country holds, and no count is estimated here.",
  "gap": "SIPRI arms-transfer values (TIV) are not reachable — fourteen candidate slugs were probed across two rounds and all returned 404, and SIPRI's own database sits behind a query form. Deal values come from the news layer with a corroboration grade rather than from SIPRI.",
@@ -206339,6 +206339,69 @@
    "source": "List_of_anti-ship_missiles"
   },
   {
+   "name": "Submarine-launched missile",
+   "key": "submarine launched missile",
+   "kind": "SLBM",
+   "country": null,
+   "source": "Submarine-launched_ballistic_missile"
+  },
+  {
+   "name": "Ballistic missile submarine",
+   "key": "ballistic missile submarine",
+   "kind": "SLBM",
+   "country": null,
+   "source": "Submarine-launched_ballistic_missile"
+  },
+  {
+   "name": "ICBM",
+   "key": "icbm",
+   "kind": "SLBM",
+   "country": null,
+   "source": "Submarine-launched_ballistic_missile"
+  },
+  {
+   "name": "List of ICBMs",
+   "key": "list of icbms",
+   "kind": "SLBM",
+   "country": null,
+   "source": "Submarine-launched_ballistic_missile"
+  },
+  {
+   "name": "Heavy ICBM",
+   "key": "heavy icbm",
+   "kind": "SLBM",
+   "country": null,
+   "source": "Submarine-launched_ballistic_missile"
+  },
+  {
+   "name": "Nuclear warfare",
+   "key": "nuclear warfare",
+   "kind": "SLBM",
+   "country": null,
+   "source": "Submarine-launched_ballistic_missile"
+  },
+  {
+   "name": "Vertical launching system",
+   "key": "vertical launching system",
+   "kind": "SLBM",
+   "country": null,
+   "source": "Submarine-launched_ballistic_missile"
+  },
+  {
+   "name": "Submarine-launched cruise missile",
+   "key": "submarine launched cruise missile",
+   "kind": "SLBM",
+   "country": null,
+   "source": "Submarine-launched_ballistic_missile"
+  },
+  {
+   "name": "Mutually assured destruction",
+   "key": "mutually assured destruction",
+   "kind": "SLBM",
+   "country": null,
+   "source": "Submarine-launched_ballistic_missile"
+  },
+  {
    "name": "United States Naval Institute",
    "key": "united states naval institute",
    "kind": "SLBM",
@@ -206346,8 +206409,29 @@
    "source": "Submarine-launched_ballistic_missile"
   },
   {
-   "name": "Annapolis, Maryland",
-   "key": "annapolis maryland",
+   "name": "Naval Institute Press",
+   "key": "naval institute press",
+   "kind": "SLBM",
+   "country": null,
+   "source": "Submarine-launched_ballistic_missile"
+  },
+  {
+   "name": "[http",
+   "key": "http",
+   "kind": "SLBM",
+   "country": null,
+   "source": "Submarine-launched_ballistic_missile"
+  },
+  {
+   "name": "{{Deprecated archive |url=https",
+   "key": "deprecated archive url https",
+   "kind": "SLBM",
+   "country": null,
+   "source": "Submarine-launched_ballistic_missile"
+  },
+  {
+   "name": "[https",
+   "key": "https",
    "kind": "SLBM",
    "country": null,
    "source": "Submarine-launched_ballistic_missile"
@@ -206463,7 +206547,7 @@
    "outlet": "UK Ministry of Defence",
    "ok": true,
    "items": 50,
-   "kept": 3,
+   "kept": 4,
    "via": "direct"
   },
   {
@@ -206477,7 +206561,7 @@
    "outlet": "Defense News",
    "ok": true,
    "items": 10,
-   "kept": 0,
+   "kept": 1,
    "via": "direct"
   },
   {
@@ -206498,18 +206582,93 @@
    "outlet": "Naval News",
    "ok": true,
    "items": 10,
-   "kept": 2,
+   "kept": 3,
    "via": "direct"
   },
   {
    "outlet": "Defence Blog",
    "ok": true,
    "items": 10,
-   "kept": 0,
+   "kept": 1,
    "via": "direct"
   }
  ],
  "events": [
+  {
+   "id": "ev-3djmyx",
+   "kind": "order",
+   "systems": [],
+   "countries": [
+    "United Kingdom"
+   ],
+   "value": null,
+   "date": "2026-12-15",
+   "outlet": "UK Ministry of Defence",
+   "url": "https://www.gov.uk/government/publications/sign-the-armed-forces-covenant-and-make-your-pledge",
+   "headline": "Sign the Armed Forces Covenant and make your pledge",
+   "primary": true
+  },
+  {
+   "id": "ev-1srga3t",
+   "kind": "order",
+   "systems": [],
+   "countries": [
+    "Russia",
+    "Turkey"
+   ],
+   "value": null,
+   "date": "2026-12-15",
+   "outlet": "Defense News",
+   "url": "https://www.defensenews.com/air/2026/12/15/trump-says-turkey-made-a-deal-to-get-rid-of-russian-s-400-missile-defenses/",
+   "headline": "Trump says Turkey made a deal to get rid of Russian S-400 missile defenses",
+   "primary": false
+  },
+  {
+   "id": "ev-hctu39",
+   "kind": "order",
+   "systems": [],
+   "countries": [
+    "South Korea"
+   ],
+   "value": null,
+   "date": "2026-12-15",
+   "outlet": "Naval News",
+   "url": "https://www.navalnews.com/naval-news/2026/12/south-korea-approves-additional-haeryong-land-attack-missiles-for-ffx-frigates/",
+   "headline": "South Korea Approves Additional Haeryong Land Attack Missiles for FFX Frigates",
+   "primary": false
+  },
+  {
+   "id": "ev-1jsphju",
+   "kind": "order",
+   "systems": [],
+   "countries": [
+    "United States"
+   ],
+   "value": null,
+   "date": "2026-12-15",
+   "outlet": "Naval News",
+   "url": "https://www.navalnews.com/naval-news/2026/12/us-diu-autonomous-vehicle-orchestrator-winners/",
+   "headline": "Anduril, Palantir, and SpaceX Win U.S. Contract to Orchestrate Mixed Unmanned Fleets",
+   "primary": false
+  },
+  {
+   "id": "ev-o0scb3",
+   "kind": "order",
+   "systems": [],
+   "countries": [
+    "Poland"
+   ],
+   "value": {
+    "amount": 9000000,
+    "currency": "USD",
+    "asWritten": "$9 million"
+   },
+   "date": "2026-12-15",
+   "outlet": "Defence Blog",
+   "url": "https://defence-blog.com/poland-buys-its-first-combat-ground-drones-in-9-million-deal/",
+   "headline": "Poland buys its first combat ground drones in $9 million deal",
+   "primary": false
+  },
   {
    "id": "ev-1fpprkp",
    "kind": "delivery",
@@ -209074,35 +209233,6 @@
  ],
  "groups": [
   {
-   "key": "delivery||sweden",
-   "systems": [],
-   "countries": [
-    "Sweden"
-   ],
-   "kind": "delivery",
-   "events": [
-    {
-     "id": "ev-1fpprkp",
-     "kind": "delivery",
-     "systems": [],
-     "countries": [
-      "Sweden"
-     ],
-     "value": null,
-     "date": "2026-12-14",
-     "outlet": "Naval News",
-     "url": "https://www.navalnews.com/naval-news/2026/12/saab-delivers-first-combat-boat-90-cx-to-sweden/",
-     "headline": "Saab delivers first Combat Boat 90 CX to Sweden",
-     "primary": false
-    }
-   ],
-   "outlets": [
-    "Naval News"
-   ],
-   "value": null,
-   "verdict": "a single report, uncorroborated"
-  },
-  {
    "key": "order||united kingdom",
    "systems": [],
    "countries": [
@@ -209110,6 +209240,20 @@
    ],
    "kind": "order",
    "events": [
+    {
+     "id": "ev-3djmyx",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "United Kingdom"
+     ],
+     "value": null,
+     "date": "2026-12-15",
+     "outlet": "UK Ministry of Defence",
+     "url": "https://www.gov.uk/government/publications/sign-the-armed-forces-covenant-and-make-your-pledge",
+     "headline": "Sign the Armed Forces Covenant and make your pledge",
+     "primary": true
+    },
     {
      "id": "ev-sg5312",
      "kind": "order",
@@ -209320,6 +209464,81 @@
    "verdict": "outlets disagree on the value"
   },
   {
+   "key": "order||russia+turkey",
+   "systems": [],
+   "countries": [
+    "Russia",
+    "Turkey"
+   ],
+   "kind": "order",
+   "events": [
+    {
+     "id": "ev-1srga3t",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "Russia",
+      "Turkey"
+     ],
+     "value": null,
+     "date": "2026-12-15",
+     "outlet": "Defense News",
+     "url": "https://www.defensenews.com/air/2026/12/15/trump-says-turkey-made-a-deal-to-get-rid-of-russian-s-400-missile-defenses/",
+     "headline": "Trump says Turkey made a deal to get rid of Russian S-400 missile defenses",
+     "primary": false
+    }
+   ],
+   "outlets": [
+    "Defense News"
+   ],
+   "value": null,
+   "verdict": "a single report, uncorroborated"
+  },
+  {
+   "key": "order||south korea",
+   "systems": [],
+   "countries": [
+    "South Korea"
+   ],
+   "kind": "order",
+   "events": [
+    {
+     "id": "ev-hctu39",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "South Korea"
+     ],
+     "value": null,
+     "date": "2026-12-15",
+     "outlet": "Naval News",
+     "url": "https://www.navalnews.com/naval-news/2026/12/south-korea-approves-additional-haeryong-land-attack-missiles-for-ffx-frigates/",
+     "headline": "South Korea Approves Additional Haeryong Land Attack Missiles for FFX Frigates",
+     "primary": false
+    },
+    {
+     "id": "ev-1be1e85",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "South Korea"
+     ],
+     "value": null,
+     "date": "2026-12-03",
+     "outlet": "Defence Blog",
+     "url": "https://defence-blog.com/south-koreas-hanwha-signs-artillery-test-deal-with-nammo/",
+     "headline": "South Korea&#8217;s Hanwha signs artillery test deal with Nammo",
+     "primary": false
+    }
+   ],
+   "outlets": [
+    "Naval News",
+    "Defence Blog"
+   ],
+   "value": null,
+   "verdict": "corroborated by independent outlets"
+  },
+  {
    "key": "order||united states",
    "systems": [],
    "countries": [
@@ -209327,6 +209546,20 @@
    ],
    "kind": "order",
    "events": [
+    {
+     "id": "ev-1jsphju",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "United States"
+     ],
+     "value": null,
+     "date": "2026-12-15",
+     "outlet": "Naval News",
+     "url": "https://www.navalnews.com/naval-news/2026/12/us-diu-autonomous-vehicle-orchestrator-winners/",
+     "headline": "Anduril, Palantir, and SpaceX Win U.S. Contract to Orchestrate Mixed Unmanned Fleets",
+     "primary": false
+    },
     {
      "id": "ev-1mtiexi",
      "kind": "order",
@@ -210231,14 +210464,108 @@
     }
    ],
    "outlets": [
+    "Naval News",
     "Defense One",
     "Defence Blog",
-    "Naval News",
     "Defense News",
     "Breaking Defense"
    ],
    "value": null,
    "verdict": "outlets disagree on the value"
+  },
+  {
+   "key": "order||poland",
+   "systems": [],
+   "countries": [
+    "Poland"
+   ],
+   "kind": "order",
+   "events": [
+    {
+     "id": "ev-o0scb3",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "Poland"
+     ],
+     "value": {
+      "amount": 9000000,
+      "currency": "USD",
+      "asWritten": "$9 million"
+     },
+     "date": "2026-12-15",
+     "outlet": "Defence Blog",
+     "url": "https://defence-blog.com/poland-buys-its-first-combat-ground-drones-in-9-million-deal/",
+     "headline": "Poland buys its first combat ground drones in $9 million deal",
+     "primary": false
+    },
+    {
+     "id": "ev-1eh3y16",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "Poland"
+     ],
+     "value": null,
+     "date": "2026-11-30",
+     "outlet": "Defence Blog",
+     "url": "https://defence-blog.com/polish-firm-wins-10-year-deal-to-maintain-abrams-tank-fleet/",
+     "headline": "Polish firm wins 10-year deal to maintain Abrams tank fleet",
+     "primary": false
+    },
+    {
+     "id": "ev-fx7svc",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "Poland"
+     ],
+     "value": null,
+     "date": "2026-09-09",
+     "outlet": "Defence Blog",
+     "url": "https://defence-blog.com/polands-abrams-tank-order-nears-the-finish-line/",
+     "headline": "Poland&#8217;s Abrams tank order nears the finish line",
+     "primary": false
+    }
+   ],
+   "outlets": [
+    "Defence Blog"
+   ],
+   "value": {
+    "amount": 9000000,
+    "currency": "USD",
+    "asWritten": "$9 million"
+   },
+   "verdict": "a single report, uncorroborated"
+  },
+  {
+   "key": "delivery||sweden",
+   "systems": [],
+   "countries": [
+    "Sweden"
+   ],
+   "kind": "delivery",
+   "events": [
+    {
+     "id": "ev-1fpprkp",
+     "kind": "delivery",
+     "systems": [],
+     "countries": [
+      "Sweden"
+     ],
+     "value": null,
+     "date": "2026-12-14",
+     "outlet": "Naval News",
+     "url": "https://www.navalnews.com/naval-news/2026/12/saab-delivers-first-combat-boat-90-cx-to-sweden/",
+     "headline": "Saab delivers first Combat Boat 90 CX to Sweden",
+     "primary": false
+    }
+   ],
+   "outlets": [
+    "Naval News"
+   ],
+   "value": null,
+   "verdict": "a single report, uncorroborated"
   },
   {
    "key": "delivery||belgium",
@@ -210673,35 +211000,6 @@
    "verdict": "corroborated by independent outlets"
   },
   {
-   "key": "order||south korea",
-   "systems": [],
-   "countries": [
-    "South Korea"
-   ],
-   "kind": "order",
-   "events": [
-    {
-     "id": "ev-1be1e85",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "South Korea"
-     ],
-     "value": null,
-     "date": "2026-12-03",
-     "outlet": "Defence Blog",
-     "url": "https://defence-blog.com/south-koreas-hanwha-signs-artillery-test-deal-with-nammo/",
-     "headline": "South Korea&#8217;s Hanwha signs artillery test deal with Nammo",
-     "primary": false
-    }
-   ],
-   "outlets": [
-    "Defence Blog"
-   ],
-   "value": null,
-   "verdict": "a single report, uncorroborated"
-  },
-  {
    "key": "order||poland+united states",
    "systems": [],
    "countries": [
@@ -210878,49 +211176,6 @@
     "currency": "USD",
     "asWritten": "$42.7M"
    },
-   "verdict": "a single report, uncorroborated"
-  },
-  {
-   "key": "order||poland",
-   "systems": [],
-   "countries": [
-    "Poland"
-   ],
-   "kind": "order",
-   "events": [
-    {
-     "id": "ev-1eh3y16",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "Poland"
-     ],
-     "value": null,
-     "date": "2026-11-30",
-     "outlet": "Defence Blog",
-     "url": "https://defence-blog.com/polish-firm-wins-10-year-deal-to-maintain-abrams-tank-fleet/",
-     "headline": "Polish firm wins 10-year deal to maintain Abrams tank fleet",
-     "primary": false
-    },
-    {
-     "id": "ev-fx7svc",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "Poland"
-     ],
-     "value": null,
-     "date": "2026-09-09",
-     "outlet": "Defence Blog",
-     "url": "https://defence-blog.com/polands-abrams-tank-order-nears-the-finish-line/",
-     "headline": "Poland&#8217;s Abrams tank order nears the finish line",
-     "primary": false
-    }
-   ],
-   "outlets": [
-    "Defence Blog"
-   ],
-   "value": null,
    "verdict": "a single report, uncorroborated"
   },
   {
