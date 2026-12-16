@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-16T01:33:14.065Z",
+ "builtAt": "2026-12-16T16:19:08.057Z",
  "egress": "Direct fetch only. No unblocker is configured, so hosts that refuse a direct fetch are simply absent.",
  "note": "Publicly announced procurement and publicly catalogued inventories. Not an order of battle: nobody publishes how many of each system a country holds, and no count is estimated here.",
  "gap": "SIPRI arms-transfer values (TIV) are not reachable — fourteen candidate slugs were probed across two rounds and all returned 404, and SIPRI's own database sits behind a query form. Deal values come from the news layer with a corroboration grade rather than from SIPRI.",
@@ -206547,7 +206547,7 @@
    "outlet": "UK Ministry of Defence",
    "ok": true,
    "items": 50,
-   "kept": 4,
+   "kept": 1,
    "via": "direct"
   },
   {
@@ -206574,7 +206574,7 @@
   {
    "outlet": "Defense One",
    "ok": true,
-   "items": 23,
+   "items": 24,
    "kept": 1,
    "via": "direct"
   },
@@ -206589,11 +206589,25 @@
    "outlet": "Defence Blog",
    "ok": true,
    "items": 10,
-   "kept": 1,
+   "kept": 0,
    "via": "direct"
   }
  ],
  "events": [
+  {
+   "id": "ev-xyow6",
+   "kind": "order",
+   "systems": [],
+   "countries": [
+    "Norway"
+   ],
+   "value": null,
+   "date": "2026-12-16",
+   "outlet": "Naval News",
+   "url": "https://www.navalnews.com/naval-news/2026/12/norway-navy-training-vessels-contract/",
+   "headline": "Norway Awards Contract for Two New Naval Training Vessels",
+   "primary": false
+  },
   {
    "id": "ev-3djmyx",
    "kind": "order",
@@ -206684,6 +206698,20 @@
    "primary": false
   },
   {
+   "id": "ev-1mtiexi",
+   "kind": "order",
+   "systems": [],
+   "countries": [
+    "United States"
+   ],
+   "value": null,
+   "date": "2026-12-11",
+   "outlet": "Defense One",
+   "url": "https://www.defenseone.com/policy/2026/12/pentagon-cyber-strategy/417752/",
+   "headline": "Pentagon has approved classified version of long-awaited cyber strategy, sources say",
+   "primary": false
+  },
+  {
    "id": "ev-sg5312",
    "kind": "order",
    "systems": [],
@@ -206700,20 +206728,6 @@
    "url": "https://www.gov.uk/government/news/385-billion-deal-to-back-1200-jobs-and-keep-raf-typhoons-ready-to-fly-fight-and-defend-the-uk",
    "headline": "£3.85 billion deal to back 1,200 jobs and keep RAF Typhoons ready to fly, fight and defend the UK",
    "primary": true
-  },
-  {
-   "id": "ev-1mtiexi",
-   "kind": "order",
-   "systems": [],
-   "countries": [
-    "United States"
-   ],
-   "value": null,
-   "date": "2026-12-11",
-   "outlet": "Defense One",
-   "url": "https://www.defenseone.com/policy/2026/12/pentagon-cyber-strategy/417752/",
-   "headline": "Pentagon has approved classified version of long-awaited cyber strategy, sources say",
-   "primary": false
   },
   {
    "id": "ev-q2wmup",
@@ -209232,6 +209246,35 @@
   }
  ],
  "groups": [
+  {
+   "key": "order||norway",
+   "systems": [],
+   "countries": [
+    "Norway"
+   ],
+   "kind": "order",
+   "events": [
+    {
+     "id": "ev-xyow6",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "Norway"
+     ],
+     "value": null,
+     "date": "2026-12-16",
+     "outlet": "Naval News",
+     "url": "https://www.navalnews.com/naval-news/2026/12/norway-navy-training-vessels-contract/",
+     "headline": "Norway Awards Contract for Two New Naval Training Vessels",
+     "primary": false
+    }
+   ],
+   "outlets": [
+    "Naval News"
+   ],
+   "value": null,
+   "verdict": "a single report, uncorroborated"
+  },
   {
    "key": "order||united kingdom",
    "systems": [],
