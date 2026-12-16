@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-15T05:05:41.189Z",
-  "previousBuild": "2026-12-14T06:26:31.213Z",
+  "builtAt": "2026-12-16T03:44:06.629Z",
+  "previousBuild": "2026-12-15T05:05:41.189Z",
   "source": "14 defence and security publishers, read as RSS. Each was probed before being added; outlets whose feeds did not answer are absent rather than listed and broken.",
   "method": "Every item is tested twice — once against a military vocabulary and once against five theme vocabularies — and kept only when both match, because 'AI' and 'drone' appear constantly in civil reporting. Items whose headlines are near-duplicates are folded into one story and the outlets behind it are counted, so a story's grade is the number of independent newsrooms carrying it. The register accumulates across scheduled runs and drops stories not seen for two years.",
   "refusal": "Nothing here is written by this project. A story is a headline someone else published, the outlets that published it, and what a keyword classifier made of it. No prose is generated, no claim is verified, and a high corroboration count means many newsrooms carried something — not that it is true.",
@@ -12,28 +12,28 @@
     "Which stories matter. Ordering is by corroboration and recency, both mechanical. Neither is a judgement about significance."
   ],
   "counts": {
-    "stories": 480,
-    "createdThisRun": 5,
-    "corroboratedThisRun": 0,
+    "stories": 487,
+    "createdThisRun": 7,
+    "corroboratedThisRun": 2,
     "feedsAnswered": 14,
     "feedsTried": 14,
-    "itemsSeen": 221,
+    "itemsSeen": 223,
     "corroboration": {
-      "one": 418,
+      "one": 424,
       "two": 31,
-      "threePlus": 31
+      "threePlus": 32
     }
   },
   "byTheme": [
     {
       "id": "drone",
       "label": "Drones and loitering munitions",
-      "n": 255
+      "n": 259
     },
     {
       "id": "autonomy",
       "label": "Autonomous and unmanned systems",
-      "n": 140
+      "n": 144
     },
     {
       "id": "cyber-ew",
@@ -55,7 +55,7 @@
     {
       "iso": "USA",
       "name": "United States",
-      "n": 59
+      "n": 60
     },
     {
       "iso": "IND",
@@ -93,6 +93,11 @@
       "n": 5
     },
     {
+      "iso": "IRN",
+      "name": "Iran",
+      "n": 4
+    },
+    {
       "iso": "KOR",
       "name": "South Korea",
       "n": 4
@@ -101,11 +106,6 @@
       "iso": "AUS",
       "name": "Australia",
       "n": 4
-    },
-    {
-      "iso": "IRN",
-      "name": "Iran",
-      "n": 3
     },
     {
       "iso": "ISR",
@@ -147,26 +147,26 @@
     {
       "outlet": "The War Zone",
       "ok": true,
-      "items": 33,
-      "kept": 2
+      "items": 35,
+      "kept": 3
     },
     {
       "outlet": "Indian Defence Research Wing",
       "ok": true,
       "items": 30,
-      "kept": 2
+      "kept": 0
     },
     {
       "outlet": "Military Times",
       "ok": true,
       "items": 10,
-      "kept": 0
+      "kept": 1
     },
     {
       "outlet": "Army Times",
       "ok": true,
       "items": 10,
-      "kept": 0
+      "kept": 1
     },
     {
       "outlet": "C4ISRNET",
@@ -178,25 +178,25 @@
       "outlet": "DefenseScoop",
       "ok": true,
       "items": 10,
-      "kept": 3
+      "kept": 4
     },
     {
       "outlet": "Defence Industry Europe",
       "ok": true,
       "items": 10,
-      "kept": 1
+      "kept": 3
     },
     {
       "outlet": "Defense News",
       "ok": true,
       "items": 10,
-      "kept": 0
+      "kept": 1
     },
     {
       "outlet": "Breaking Defense",
       "ok": true,
       "items": 15,
-      "kept": 4
+      "kept": 1
     },
     {
       "outlet": "Defense One",
@@ -214,13 +214,13 @@
       "outlet": "Defence Blog",
       "ok": true,
       "items": 10,
-      "kept": 1
+      "kept": 0
     },
     {
       "outlet": "UK Ministry of Defence",
       "ok": true,
       "items": 20,
-      "kept": 2
+      "kept": 0
     },
     {
       "outlet": "Press Information Bureau (India)",
@@ -724,6 +724,33 @@
           "outlet": "Defense News",
           "url": "https://www.defensenews.com/news/your-military/2026/09/16/ai-military-targeting-may-move-faster-than-humans-can-authenticate-critics-warn/",
           "published": "2026-09-16"
+        }
+      ]
+    },
+    {
+      "id": "https://www.militarytimes.com/news/pentagon-congress/2026/12/15/pilot-program-will-test-firefighting-drone-aircraft-at-military-bases/",
+      "headline": "Pilot program will test firefighting drone aircraft at military bases",
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "themes": [
+        "drone"
+      ],
+      "countries": [],
+      "sources": [
+        {
+          "outlet": "Military Times",
+          "url": "https://www.militarytimes.com/news/pentagon-congress/2026/12/15/pilot-program-will-test-firefighting-drone-aircraft-at-military-bases/",
+          "published": "2026-12-15"
+        },
+        {
+          "outlet": "Army Times",
+          "url": "https://www.armytimes.com/news/pentagon-congress/2026/12/15/pilot-program-will-test-firefighting-drone-aircraft-at-military-bases/",
+          "published": "2026-12-15"
+        },
+        {
+          "outlet": "Defense News",
+          "url": "https://www.defensenews.com/congress/2026/12/15/pilot-program-will-test-firefighting-drone-aircraft-at-military-bases/",
+          "published": "2026-12-15"
         }
       ]
     },
@@ -2019,6 +2046,119 @@
           "outlet": "Defense News",
           "url": "https://www.defensenews.com/news/your-military/2026/09/16/us-military-must-adapt-as-formations-will-be-hunted-by-autonomous-systems-caine-says/",
           "published": "2026-09-16"
+        }
+      ]
+    },
+    {
+      "id": "https://www.twz.com/sea/medium-uncrewed-surface-vessels-could-replace-crewed-ships-for-iran-blockade-acting-navy-secretary-claims",
+      "headline": "Medium Uncrewed Surface Vessels Could Replace Crewed Ships For Iran Blockade, Acting Navy Secretary Claims",
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "themes": [
+        "autonomy"
+      ],
+      "countries": [
+        {
+          "iso": "IRN",
+          "name": "Iran"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "The War Zone",
+          "url": "https://www.twz.com/sea/medium-uncrewed-surface-vessels-could-replace-crewed-ships-for-iran-blockade-acting-navy-secretary-claims",
+          "published": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "https://defensescoop.com/2026/12/15/autonomous-warfare-command-hegseth-industry-day/",
+      "headline": "DOD-led industry day, new Hegseth memo reflect Trump administration’s latest plans for Autonomous Warfare Command",
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "themes": [
+        "autonomy"
+      ],
+      "countries": [],
+      "sources": [
+        {
+          "outlet": "DefenseScoop",
+          "url": "https://defensescoop.com/2026/12/15/autonomous-warfare-command-hegseth-industry-day/",
+          "published": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "https://defensescoop.com/2026/12/15/pentagon-drone-dominance-program-bomber-gauntlet/",
+      "headline": "4 vendors win drone ‘bomber’ competition as Pentagon prepares to buy new robotic attack capabilities",
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "themes": [
+        "autonomy",
+        "drone"
+      ],
+      "countries": [
+        {
+          "iso": "USA",
+          "name": "United States"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "DefenseScoop",
+          "url": "https://defensescoop.com/2026/12/15/pentagon-drone-dominance-program-bomber-gauntlet/",
+          "published": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "https://defence-industry.eu/u-s-army-western-hemisphere-command-launches-first-autonomous-cargo-mission-with-saronics-marauder/",
+      "headline": "U.S. Army Western Hemisphere Command launches first autonomous cargo mission with Saronic’s Marauder",
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "themes": [
+        "autonomy"
+      ],
+      "countries": [],
+      "sources": [
+        {
+          "outlet": "Defence Industry Europe",
+          "url": "https://defence-industry.eu/u-s-army-western-hemisphere-command-launches-first-autonomous-cargo-mission-with-saronics-marauder/",
+          "published": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "https://defence-industry.eu/u-s-military-tests-high-energy-lasers-against-drone-swarms-signals-readiness-to-buy-from-industry/",
+      "headline": "U.S. military tests high-energy lasers against drone swarms, signals readiness to buy from industry",
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "themes": [
+        "drone"
+      ],
+      "countries": [],
+      "sources": [
+        {
+          "outlet": "Defence Industry Europe",
+          "url": "https://defence-industry.eu/u-s-military-tests-high-energy-lasers-against-drone-swarms-signals-readiness-to-buy-from-industry/",
+          "published": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "https://defence-industry.eu/leonardo-unveils-falcon-shield-er-the-counter-drone-layer-of-the-michelangelo-dome-air-defence-architecture/",
+      "headline": "Leonardo unveils Falcon Shield ER, the counter-drone layer of the Michelangelo Dome air defence architecture",
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-15",
+      "themes": [
+        "drone"
+      ],
+      "countries": [],
+      "sources": [
+        {
+          "outlet": "Defence Industry Europe",
+          "url": "https://defence-industry.eu/leonardo-unveils-falcon-shield-er-the-counter-drone-layer-of-the-michelangelo-dome-air-defence-architecture/",
+          "published": "2026-12-15"
         }
       ]
     },
