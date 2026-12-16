@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-15T14:16:37.162Z",
+  "builtAt": "2026-12-16T08:51:23.166Z",
   "note": "Named things per state, for the map to answer a click with. Each layer records how its rows reached a state and how many did not, because the join is where this kind of file goes wrong invisibly.",
   "refused": [
     {
@@ -26714,8 +26714,8 @@
       "blurb": "Every railway station the mobility dataset holds a coordinate for, placed into the state whose polygon contains it. Presence only — the source carries a name, a station code and a coordinate, and nothing about how many trains stop or how many people pass through, so a count of stations is a count of stations and not of service.",
       "join": "Point-in-polygon against the map's own topology. A station in no polygon is listed unplaced, never assigned to a neighbour.",
       "source": "OpenStreetMap, via the mobility connector.",
-      "total": 10339,
-      "placed": 10166,
+      "total": 10344,
+      "placed": 10171,
       "unplacedCount": 121,
       "deduped": 52,
       "unplaced": [
@@ -53382,6 +53382,13 @@
             "lon": 77.175
           },
           {
+            "name": "Chhattarpur Mandir",
+            "why": "No station code in this dataset.",
+            "basis": "OpenStreetMap: name, station code and coordinate only",
+            "lat": 28.502,
+            "lon": 77.1825
+          },
+          {
             "name": "Chirag Delhi",
             "why": "Station code CDLI.",
             "basis": "OpenStreetMap: name, station code and coordinate only",
@@ -53711,6 +53718,13 @@
             "lon": 77.0867
           },
           {
+            "name": "IGNOU",
+            "why": "No station code in this dataset.",
+            "basis": "OpenStreetMap: name, station code and coordinate only",
+            "lat": 28.5029,
+            "lon": 77.1979
+          },
+          {
             "name": "IIT Delhi",
             "why": "Station code IIT.",
             "basis": "OpenStreetMap: name, station code and coordinate only",
@@ -53970,6 +53984,13 @@
             "lon": 77.1613
           },
           {
+            "name": "Mahipalpur",
+            "why": "No station code in this dataset.",
+            "basis": "OpenStreetMap: name, station code and coordinate only",
+            "lat": 28.5379,
+            "lon": 77.1342
+          },
+          {
             "name": "Majlis Park",
             "why": "Station code MKPR.",
             "basis": "OpenStreetMap: name, station code and coordinate only",
@@ -54129,6 +54150,13 @@
             "basis": "OpenStreetMap: name, station code and coordinate only",
             "lat": 28.6203,
             "lon": 77.0451
+          },
+          {
+            "name": "Neb Sarai",
+            "why": "No station code in this dataset.",
+            "basis": "OpenStreetMap: name, station code and coordinate only",
+            "lat": 28.5117,
+            "lon": 77.2028
           },
           {
             "name": "Nehru Enclave",
@@ -54668,6 +54696,13 @@
             "basis": "OpenStreetMap: name, station code and coordinate only",
             "lat": 28.6218,
             "lon": 77.0557
+          },
+          {
+            "name": "Vasant Kunj",
+            "why": "No station code in this dataset.",
+            "basis": "OpenStreetMap: name, station code and coordinate only",
+            "lat": 28.5291,
+            "lon": 77.1481
           },
           {
             "name": "Vasant Vihar",
