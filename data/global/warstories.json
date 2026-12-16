@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-16T15:24:02.559Z",
-  "previousBuild": "2026-12-16T03:44:06.629Z",
+  "builtAt": "2026-12-16T23:03:02.355Z",
+  "previousBuild": "2026-12-16T15:24:02.559Z",
   "source": "14 defence and security publishers, read as RSS. Each was probed before being added; outlets whose feeds did not answer are absent rather than listed and broken.",
   "method": "Every item is tested twice — once against a military vocabulary and once against five theme vocabularies — and kept only when both match, because 'AI' and 'drone' appear constantly in civil reporting. Items whose headlines are near-duplicates are folded into one story and the outlets behind it are counted, so a story's grade is the number of independent newsrooms carrying it. The register accumulates across scheduled runs and drops stories not seen for two years.",
   "refusal": "Nothing here is written by this project. A story is a headline someone else published, the outlets that published it, and what a keyword classifier made of it. No prose is generated, no claim is verified, and a high corroboration count means many newsrooms carried something — not that it is true.",
@@ -12,28 +12,28 @@
     "Which stories matter. Ordering is by corroboration and recency, both mechanical. Neither is a judgement about significance."
   ],
   "counts": {
-    "stories": 496,
-    "createdThisRun": 9,
-    "corroboratedThisRun": 1,
+    "stories": 499,
+    "createdThisRun": 3,
+    "corroboratedThisRun": 4,
     "feedsAnswered": 14,
     "feedsTried": 14,
-    "itemsSeen": 224,
+    "itemsSeen": 206,
     "corroboration": {
-      "one": 432,
-      "two": 32,
-      "threePlus": 32
+      "one": 433,
+      "two": 33,
+      "threePlus": 33
     }
   },
   "byTheme": [
     {
       "id": "drone",
       "label": "Drones and loitering munitions",
-      "n": 265
+      "n": 266
     },
     {
       "id": "autonomy",
       "label": "Autonomous and unmanned systems",
-      "n": 148
+      "n": 149
     },
     {
       "id": "cyber-ew",
@@ -43,7 +43,7 @@
     {
       "id": "targeting",
       "label": "Targeting, ISR and decision systems",
-      "n": 39
+      "n": 40
     },
     {
       "id": "military-ai",
@@ -55,7 +55,7 @@
     {
       "iso": "USA",
       "name": "United States",
-      "n": 60
+      "n": 62
     },
     {
       "iso": "IND",
@@ -147,7 +147,7 @@
     {
       "outlet": "The War Zone",
       "ok": true,
-      "items": 35,
+      "items": 37,
       "kept": 3
     },
     {
@@ -166,7 +166,7 @@
       "outlet": "Army Times",
       "ok": true,
       "items": 10,
-      "kept": 1
+      "kept": 2
     },
     {
       "outlet": "C4ISRNET",
@@ -178,25 +178,25 @@
       "outlet": "DefenseScoop",
       "ok": true,
       "items": 10,
-      "kept": 4
+      "kept": 5
     },
     {
       "outlet": "Defence Industry Europe",
       "ok": true,
       "items": 10,
-      "kept": 3
+      "kept": 2
     },
     {
       "outlet": "Defense News",
       "ok": true,
       "items": 10,
-      "kept": 1
+      "kept": 2
     },
     {
       "outlet": "Breaking Defense",
       "ok": true,
       "items": 15,
-      "kept": 0
+      "kept": 1
     },
     {
       "outlet": "Defense One",
@@ -225,11 +225,48 @@
     {
       "outlet": "Press Information Bureau (India)",
       "ok": true,
-      "items": 20,
+      "items": 0,
       "kept": 0
     }
   ],
   "stories": [
+    {
+      "id": "https://www.militarytimes.com/news/pentagon-congress/2026/12/16/hegseths-elite-8-to-expand-pentagon-drone-dominance-program/",
+      "headline": "Hegseth’s ‘Elite 8’ to expand Pentagon ‘Drone Dominance’ program",
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "themes": [
+        "drone"
+      ],
+      "countries": [
+        {
+          "iso": "USA",
+          "name": "United States"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "Military Times",
+          "url": "https://www.militarytimes.com/news/pentagon-congress/2026/12/16/hegseths-elite-8-to-expand-pentagon-drone-dominance-program/",
+          "published": "2026-12-16"
+        },
+        {
+          "outlet": "Army Times",
+          "url": "https://www.armytimes.com/industry/techwatch/2026/12/16/hegseths-elite-8-to-expand-pentagon-drone-dominance-program/",
+          "published": "2026-12-16"
+        },
+        {
+          "outlet": "C4ISRNET",
+          "url": "https://www.c4isrnet.com/battlefield-tech/2026/12/16/hegseths-elite-8-to-expand-pentagon-drone-dominance-program/",
+          "published": "2026-12-16"
+        },
+        {
+          "outlet": "Defense News",
+          "url": "https://www.defensenews.com/unmanned/2026/12/16/hegseths-elite-8-to-expand-pentagon-drone-dominance-program/",
+          "published": "2026-12-16"
+        }
+      ]
+    },
     {
       "id": "https://www.militarytimes.com/video/2026/12/07/refining-layered-drone-defense-commanders-discuss-how-to-stop-the-swarm/",
       "headline": "Refining layered drone defense: commanders discuss how to ‘stop the swarm’",
@@ -1297,6 +1334,28 @@
       ]
     },
     {
+      "id": "https://defensescoop.com/2026/12/16/army-contract-lockheed-martin-ngc2-deployment-manager/",
+      "headline": "Army taps Lockheed Martin to serve as ‘deployment manager’ for Next Generation Command and Control capabilities",
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "themes": [
+        "targeting"
+      ],
+      "countries": [],
+      "sources": [
+        {
+          "outlet": "DefenseScoop",
+          "url": "https://defensescoop.com/2026/12/16/army-contract-lockheed-martin-ngc2-deployment-manager/",
+          "published": "2026-12-16"
+        },
+        {
+          "outlet": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/army-names-lockheed-deployment-manager-for-next-gen-command-and-control/",
+          "published": "2026-12-16"
+        }
+      ]
+    },
+    {
       "id": "https://breakingdefense.com/2026/12/army-taps-oshkosh-defense-to-build-autonomous-vehicle-platform-for-caml-medium-launcher/",
       "headline": "Army taps Oshkosh Defense to build autonomous vehicle platform for CAML-medium launcher",
       "firstSeen": "2026-12-11",
@@ -2221,6 +2280,28 @@
         {
           "outlet": "Defence Blog",
           "url": "https://defence-blog.com/u-s-army-asks-industry-for-a-common-lasso-drone-controller/",
+          "published": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "https://defence-industry.eu/hegseth-says-pentagon-has-ordered-30000-drones-under-1-billion-bet-plans-autonomous-warfare-command/",
+      "headline": "Hegseth says Pentagon has ordered 30,000 drones under $1 billion bet, plans Autonomous Warfare Command",
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "themes": [
+        "autonomy"
+      ],
+      "countries": [
+        {
+          "iso": "USA",
+          "name": "United States"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "Defence Industry Europe",
+          "url": "https://defence-industry.eu/hegseth-says-pentagon-has-ordered-30000-drones-under-1-billion-bet-plans-autonomous-warfare-command/",
           "published": "2026-12-16"
         }
       ]
