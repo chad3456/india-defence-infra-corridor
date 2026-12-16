@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-16T03:44:06.629Z",
-  "previousBuild": "2026-12-15T05:05:41.189Z",
+  "builtAt": "2026-12-16T15:24:02.559Z",
+  "previousBuild": "2026-12-16T03:44:06.629Z",
   "source": "14 defence and security publishers, read as RSS. Each was probed before being added; outlets whose feeds did not answer are absent rather than listed and broken.",
   "method": "Every item is tested twice — once against a military vocabulary and once against five theme vocabularies — and kept only when both match, because 'AI' and 'drone' appear constantly in civil reporting. Items whose headlines are near-duplicates are folded into one story and the outlets behind it are counted, so a story's grade is the number of independent newsrooms carrying it. The register accumulates across scheduled runs and drops stories not seen for two years.",
   "refusal": "Nothing here is written by this project. A story is a headline someone else published, the outlets that published it, and what a keyword classifier made of it. No prose is generated, no claim is verified, and a high corroboration count means many newsrooms carried something — not that it is true.",
@@ -12,15 +12,15 @@
     "Which stories matter. Ordering is by corroboration and recency, both mechanical. Neither is a judgement about significance."
   ],
   "counts": {
-    "stories": 487,
-    "createdThisRun": 7,
-    "corroboratedThisRun": 2,
+    "stories": 496,
+    "createdThisRun": 9,
+    "corroboratedThisRun": 1,
     "feedsAnswered": 14,
     "feedsTried": 14,
-    "itemsSeen": 223,
+    "itemsSeen": 224,
     "corroboration": {
-      "one": 424,
-      "two": 31,
+      "one": 432,
+      "two": 32,
       "threePlus": 32
     }
   },
@@ -28,12 +28,12 @@
     {
       "id": "drone",
       "label": "Drones and loitering munitions",
-      "n": 259
+      "n": 265
     },
     {
       "id": "autonomy",
       "label": "Autonomous and unmanned systems",
-      "n": 144
+      "n": 148
     },
     {
       "id": "cyber-ew",
@@ -154,7 +154,7 @@
       "outlet": "Indian Defence Research Wing",
       "ok": true,
       "items": 30,
-      "kept": 0
+      "kept": 4
     },
     {
       "outlet": "Military Times",
@@ -196,25 +196,25 @@
       "outlet": "Breaking Defense",
       "ok": true,
       "items": 15,
-      "kept": 1
+      "kept": 0
     },
     {
       "outlet": "Defense One",
       "ok": true,
-      "items": 23,
+      "items": 24,
       "kept": 3
     },
     {
       "outlet": "Naval News",
       "ok": true,
       "items": 10,
-      "kept": 0
+      "kept": 1
     },
     {
       "outlet": "Defence Blog",
       "ok": true,
       "items": 10,
-      "kept": 0
+      "kept": 4
     },
     {
       "outlet": "UK Ministry of Defence",
@@ -1275,6 +1275,28 @@
       ]
     },
     {
+      "id": "https://defence-industry.eu/u-s-army-western-hemisphere-command-launches-first-autonomous-cargo-mission-with-saronics-marauder/",
+      "headline": "U.S. Army Western Hemisphere Command launches first autonomous cargo mission with Saronic’s Marauder",
+      "firstSeen": "2026-12-15",
+      "lastSeen": "2026-12-16",
+      "themes": [
+        "autonomy"
+      ],
+      "countries": [],
+      "sources": [
+        {
+          "outlet": "Defence Industry Europe",
+          "url": "https://defence-industry.eu/u-s-army-western-hemisphere-command-launches-first-autonomous-cargo-mission-with-saronics-marauder/",
+          "published": "2026-12-15"
+        },
+        {
+          "outlet": "Naval News",
+          "url": "https://www.navalnews.com/naval-news/2026/12/saronic-marauder-autonomous-logistics-mission/",
+          "published": "2026-12-16"
+        }
+      ]
+    },
+    {
       "id": "https://breakingdefense.com/2026/12/army-taps-oshkosh-defense-to-build-autonomous-vehicle-platform-for-caml-medium-launcher/",
       "headline": "Army taps Oshkosh Defense to build autonomous vehicle platform for CAML-medium launcher",
       "firstSeen": "2026-12-11",
@@ -2050,6 +2072,160 @@
       ]
     },
     {
+      "id": "https://idrw.org/indian-army-kal-sheshnag-150-drone-display/",
+      "headline": "1000Km Gang : KAL, Sheshnag-150 and Jet-Powered Drone Seen at Army Drone Display Event",
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "themes": [
+        "drone"
+      ],
+      "countries": [],
+      "sources": [
+        {
+          "outlet": "Indian Defence Research Wing",
+          "url": "https://idrw.org/indian-army-kal-sheshnag-150-drone-display/",
+          "published": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "https://idrw.org/milanion-agema-ugv-newspace-tethered-drone-vijay-diwas/",
+      "headline": "Milanion Displays AGEMA UGV With NewSpace Drone at Army’s Vijay Diwas",
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "themes": [
+        "drone"
+      ],
+      "countries": [],
+      "sources": [
+        {
+          "outlet": "Indian Defence Research Wing",
+          "url": "https://idrw.org/milanion-agema-ugv-newspace-tethered-drone-vijay-diwas/",
+          "published": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "https://idrw.org/drogo-aerospace-astra-d800-long-range-military-uav/",
+      "headline": "Astra D800: Hyderabad Firm Targets 800-km Long-Range Military UAV",
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "themes": [
+        "drone"
+      ],
+      "countries": [],
+      "sources": [
+        {
+          "outlet": "Indian Defence Research Wing",
+          "url": "https://idrw.org/drogo-aerospace-astra-d800-long-range-military-uav/",
+          "published": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "https://idrw.org/newspace-rato-jet-powered-cca-500km-combat-radius/",
+      "headline": "NewSpace’s Showcases its RATO-Launched Jet-Powered CCA with impressive Combat-Radius Drone",
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "themes": [
+        "autonomy",
+        "drone"
+      ],
+      "countries": [],
+      "sources": [
+        {
+          "outlet": "Indian Defence Research Wing",
+          "url": "https://idrw.org/newspace-rato-jet-powered-cca-500km-combat-radius/",
+          "published": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "https://defence-industry.eu/diehl-defence-says-raaven-swarm-effector-flew-over-550-km-in-160-km-h-gusts-pilot-production-due-in-2027/",
+      "headline": "Diehl Defence says RAAVEN swarm effector flew over 550 km in 160 km/h gusts, pilot production due in 2027",
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "themes": [
+        "autonomy"
+      ],
+      "countries": [],
+      "sources": [
+        {
+          "outlet": "Defence Industry Europe",
+          "url": "https://defence-industry.eu/diehl-defence-says-raaven-swarm-effector-flew-over-550-km-in-160-km-h-gusts-pilot-production-due-in-2027/",
+          "published": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "https://defence-blog.com/rheinmetall-tests-uncrewed-supply-vehicle-for-u-s-army/",
+      "headline": "Rheinmetall tests uncrewed supply vehicle for U.S. Army",
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "themes": [
+        "autonomy"
+      ],
+      "countries": [],
+      "sources": [
+        {
+          "outlet": "Defence Blog",
+          "url": "https://defence-blog.com/rheinmetall-tests-uncrewed-supply-vehicle-for-u-s-army/",
+          "published": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "https://defence-blog.com/new-zealand-navy-tests-high-speed-drone-boat-for-interception/",
+      "headline": "New Zealand navy tests high-speed drone boat for interception",
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "themes": [
+        "drone"
+      ],
+      "countries": [],
+      "sources": [
+        {
+          "outlet": "Defence Blog",
+          "url": "https://defence-blog.com/new-zealand-navy-tests-high-speed-drone-boat-for-interception/",
+          "published": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "https://defence-blog.com/u-s-army-begins-first-resupply-mission-with-an-autonomous-cargo-ship/",
+      "headline": "U.S. Army begins first resupply mission with an autonomous cargo ship",
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "themes": [
+        "autonomy"
+      ],
+      "countries": [],
+      "sources": [
+        {
+          "outlet": "Defence Blog",
+          "url": "https://defence-blog.com/u-s-army-begins-first-resupply-mission-with-an-autonomous-cargo-ship/",
+          "published": "2026-12-16"
+        }
+      ]
+    },
+    {
+      "id": "https://defence-blog.com/u-s-army-asks-industry-for-a-common-lasso-drone-controller/",
+      "headline": "U.S. Army asks industry for a common LASSO drone controller",
+      "firstSeen": "2026-12-16",
+      "lastSeen": "2026-12-16",
+      "themes": [
+        "drone"
+      ],
+      "countries": [],
+      "sources": [
+        {
+          "outlet": "Defence Blog",
+          "url": "https://defence-blog.com/u-s-army-asks-industry-for-a-common-lasso-drone-controller/",
+          "published": "2026-12-16"
+        }
+      ]
+    },
+    {
       "id": "https://www.twz.com/sea/medium-uncrewed-surface-vessels-could-replace-crewed-ships-for-iran-blockade-acting-navy-secretary-claims",
       "headline": "Medium Uncrewed Surface Vessels Could Replace Crewed Ships For Iran Blockade, Acting Navy Secretary Claims",
       "firstSeen": "2026-12-15",
@@ -2107,23 +2283,6 @@
         {
           "outlet": "DefenseScoop",
           "url": "https://defensescoop.com/2026/12/15/pentagon-drone-dominance-program-bomber-gauntlet/",
-          "published": "2026-12-15"
-        }
-      ]
-    },
-    {
-      "id": "https://defence-industry.eu/u-s-army-western-hemisphere-command-launches-first-autonomous-cargo-mission-with-saronics-marauder/",
-      "headline": "U.S. Army Western Hemisphere Command launches first autonomous cargo mission with Saronic’s Marauder",
-      "firstSeen": "2026-12-15",
-      "lastSeen": "2026-12-15",
-      "themes": [
-        "autonomy"
-      ],
-      "countries": [],
-      "sources": [
-        {
-          "outlet": "Defence Industry Europe",
-          "url": "https://defence-industry.eu/u-s-army-western-hemisphere-command-launches-first-autonomous-cargo-mission-with-saronics-marauder/",
           "published": "2026-12-15"
         }
       ]
