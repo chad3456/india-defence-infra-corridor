@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-16T09:23:09.278Z",
+  "builtAt": "2026-12-16T21:26:49.881Z",
   "source": "Google News and Bing News keyless RSS, queried separately per tier, three seconds apart, merged across runs. Each item carries the outlet the index names as its source.",
   "method": "Queries are asked separately rather than as one broad search, so the rarest tier — a court finding a complaint false — is reached instead of being buried under the commonest. Every item is classified from its own headline, not from the query that returned it, and an item whose headline is not on subject is dropped and counted.",
   "refusal": "An item here is evidence that an outlet published a headline on a date. It is not a verified fact and it is not a sample of coverage. No rate of any kind is computed from these.",
@@ -10,25 +10,25 @@
     "That a headline is accurate. The register records that it was published, by whom, and when. The link is there so a reader goes and reads it."
   ],
   "counts": {
-    "items": 1643,
-    "addedThisRun": 9,
-    "carriedFromEarlierRuns": 1634,
-    "withOutlet": 1508,
+    "items": 1646,
+    "addedThisRun": 3,
+    "carriedFromEarlierRuns": 1643,
+    "withOutlet": 1509,
     "bySubject": {
-      "scst": 1130,
-      "pmshri": 513
+      "scst": 1132,
+      "pmshri": 514
     },
     "queriesAsked": 20,
-    "offSubjectDropped": 301
+    "offSubjectDropped": 295
   },
   "byFacet": [
     {
       "key": "unclassified",
-      "n": 797
+      "n": 798
     },
     {
       "key": "use",
-      "n": 582
+      "n": 584
     },
     {
       "key": "acquittal",
@@ -189,6 +189,10 @@
       "n": 10
     },
     {
+      "key": "Jagran Josh",
+      "n": 10
+    },
+    {
       "key": "NDTV",
       "n": 10
     },
@@ -198,10 +202,6 @@
     },
     {
       "key": "The Federal",
-      "n": 9
-    },
-    {
-      "key": "Jagran Josh",
       "n": 9
     },
     {
@@ -298,7 +298,7 @@
       "google": 100,
       "bing": 0,
       "kept": 0,
-      "offSubject": 7
+      "offSubject": 4
     },
     {
       "id": "act-registered",
@@ -307,8 +307,8 @@
       "expect": "use",
       "google": 100,
       "bing": 2,
-      "kept": 1,
-      "offSubject": 11
+      "kept": 0,
+      "offSubject": 12
     },
     {
       "id": "act-convicted",
@@ -318,16 +318,16 @@
       "google": 100,
       "bing": 1,
       "kept": 0,
-      "offSubject": 45
+      "offSubject": 44
     },
     {
       "id": "act-atrocity",
       "label": "Atrocities reported",
       "subject": "scst",
       "expect": "use",
-      "google": 54,
+      "google": 55,
       "bing": 5,
-      "kept": 3,
+      "kept": 2,
       "offSubject": 9
     },
     {
@@ -355,20 +355,20 @@
       "label": "Acquittals",
       "subject": "scst",
       "expect": "acquittal",
-      "google": 95,
+      "google": 94,
       "bing": 5,
-      "kept": 1,
-      "offSubject": 44
+      "kept": 0,
+      "offSubject": 45
     },
     {
       "id": "act-hostile",
       "label": "Hostile witnesses",
       "subject": "scst",
       "expect": "acquittal",
-      "google": 25,
+      "google": 24,
       "bing": 0,
-      "kept": 1,
-      "offSubject": 9
+      "kept": 0,
+      "offSubject": 8
     },
     {
       "id": "act-misuse-claim",
@@ -395,7 +395,7 @@
       "label": "Complaints found false",
       "subject": "scst",
       "expect": "false-finding",
-      "google": 49,
+      "google": 48,
       "bing": 2,
       "kept": 0,
       "offSubject": 16
@@ -408,7 +408,7 @@
       "google": 29,
       "bing": 0,
       "kept": 0,
-      "offSubject": 19
+      "offSubject": 18
     },
     {
       "id": "shri-general",
@@ -416,8 +416,8 @@
       "subject": "pmshri",
       "expect": "use",
       "google": 100,
-      "bing": 6,
-      "kept": 2,
+      "bing": 5,
+      "kept": 0,
       "offSubject": 10
     },
     {
@@ -425,7 +425,7 @@
       "label": "Schools sanctioned",
       "subject": "pmshri",
       "expect": "use",
-      "google": 35,
+      "google": 34,
       "bing": 1,
       "kept": 0,
       "offSubject": 6
@@ -445,19 +445,19 @@
       "label": "Upgrades and facilities",
       "subject": "pmshri",
       "expect": "use",
-      "google": 56,
+      "google": 57,
       "bing": 0,
-      "kept": 0,
-      "offSubject": 15
+      "kept": 1,
+      "offSubject": 14
     },
     {
       "id": "shri-mou",
       "label": "States and the memorandum",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 47,
+      "google": 46,
       "bing": 1,
-      "kept": 1,
+      "kept": 0,
       "offSubject": 4
     },
     {
@@ -465,30 +465,30 @@
       "label": "Funds withheld",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 22,
+      "google": 23,
       "bing": 2,
       "kept": 0,
-      "offSubject": 9
+      "offSubject": 8
     },
     {
       "id": "shri-nep",
       "label": "The policy behind it",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 54,
-      "bing": 3,
+      "google": 53,
+      "bing": 4,
       "kept": 0,
-      "offSubject": 8
+      "offSubject": 10
     },
     {
       "id": "shri-criticism",
       "label": "Criticism of the scheme",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 38,
+      "google": 37,
       "bing": 0,
       "kept": 0,
-      "offSubject": 28
+      "offSubject": 26
     }
   ],
   "items": [
@@ -5122,7 +5122,8 @@
       "published": "2026-09-10",
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPSTEwbE1XVndfLXF4MFpwWjMxbHpGdk4zSjEtUk00QTZEVnQ3NjZUZTdPU0xMci16M1J3SlN0QTJNMG9BR0Fuc1h4Z2pxMi1pc3BuT1BHV1QtYmRvMmd2NExsUlNxRGZPMUFPZGhhTEFxU1ZZdmhfUVNpWmFPeHdWY2pJdkNid2ZxSmFaOEdXNWMwWGg1Wjk0WVZHTFBzSnI2bUZ4N1JvN3A1RDQ5NWJxY2tmcmdZdWR5M3VCY2NmV3N4N3ZFbkpuX202T0NYU3NSUDJraElNd1dvbU9Eb01oa2xR?oc=5",
       "queries": [
-        "act-compensation"
+        "act-compensation",
+        "act-general"
       ],
       "indexes": [
         "google"
@@ -27048,7 +27049,8 @@
       "published": "2026-12-02",
       "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOMDFjekc4MmtOd3FsWjlmS2FxcG82V2w2dXc3bU9zd2N2WGx5SzVlOFpUSjBYWk9kYnJGdUZmUUU5eFJ3NE54V2xqVmI2a3JFZWFvVi1xNnp0dC1VUFlUNHVOaUZaekZEVmQyaEVyVUFPSU1HcnJLYmJtSHd5ZFVtUzRDdkpnXzJIeXVuSmJOMmlGSi16dUVOZzhaRUltUXI1N0MzeGVpcjFOb2V0SDdtVlI0SXN5bFpsXzdqbU5wajFJV2hsWUpFWFNYSVdaMkUycFBkc2FMQUxzcHc0b0Q1VlVuOWdHUHFVVjFSUFYxeU42aGFvMVVBalB4WnU?oc=5",
       "queries": [
-        "act-registered"
+        "act-registered",
+        "act-general"
       ],
       "indexes": [
         "google"
@@ -27386,6 +27388,54 @@
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPbjFLVGVMeWRvZXpiRWNWbE9USnJuNWUxQ0NJaHRPb3BVazUxQU1QckwxeF9YOGpmM2NKcjhsdDFaTG9NbE9YM1lJa1ZESWh1SFI4ZGctTEpwNXF3b05EdGRSUHZDN0Y1eURQWGFGRWdwWEN0d3QtRFNEV0VCcmpQZTVvdHB6RUZfZGhqNVlzdjREdEVXdjRHOEJ6ZDRaWDlndFVMRU9VWE4wN2pkNWpHVEp6MUF4VzdBWXctY2dERXo1Q3ZiZzZ5Rm1yVEFuQUVSeG9qQzFWSzlhNExtanNTZjNRd3fSAesBQVVfeXFMTVUxRHFZbi1TYTA2dUpVZ0RPMjlYaHM3WGJ6UVVmY1FVclBSLUFjam40Q1BSOWJYNURMdUxJTC1mVnJ4WG9DcFg2LVh1cGFiN3B5MTlFWUhYV1F2MTBiNlNOZlQzT2JYamtQRFRrMm1QNWxsMm1nc2xCZ1M2LU9IelFEQ0NfNlM2RXBSVWFIZXlSb3c4OEpXU05MOUk2V1JMcGdrNU55OEt0U180SlY2LWFWcVRHSkQ0U1lSeWRub0pJWnIzZDZnV3pPT19tNkV5RmxsUHJCVk1CTFlldEszN1NMdWxzbWZZQUZ6dw?oc=5",
       "queries": [
         "shri-mou"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "id": "up dalit couple allegedly assaulted over handpump use woman stripped during attack",
+      "headline": "UP: Dalit couple allegedly assaulted over handpump use, woman stripped during attack",
+      "subject": "scst",
+      "facet": "use",
+      "outlet": null,
+      "published": "2026-12-16",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2301b9dc3b4b19942738109658d153&url=https%3a%2f%2fwww.telegraphindia.com%2findia%2fdalit-couple-assaulted-for-touching-public-handpump-in-uttar-pradeshs-bhadohi%2fcid%2f2194733&c=7194208240677422306&mkt=en-us",
+      "queries": [
+        "act-atrocity"
+      ],
+      "indexes": [
+        "bing"
+      ],
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "id": "up dalit couple assaulted woman stripped for using public handpump",
+      "headline": "UP Dalit Couple Assaulted, Woman Stripped For Using Public Handpump",
+      "subject": "scst",
+      "facet": "use",
+      "outlet": null,
+      "published": "2026-12-16",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2301b9dc3b4b19942738109658d153&url=https%3a%2f%2fwww.rediff.com%2fnews%2freport%2fdalit-couple-assaulted-for-touching-public-handpump-in-up%2f20261216.htm&c=5980933922798003695&mkt=en-us",
+      "queries": [
+        "act-atrocity"
+      ],
+      "indexes": [
+        "bing"
+      ],
+      "firstSeen": "2026-12-16"
+    },
+    {
+      "id": "which schools are pm shri schools in india check admission process benefits statewise list",
+      "headline": "Which Schools are PM SHRI Schools in India? Check Admission Process, Benefits & Statewise List",
+      "subject": "pmshri",
+      "facet": "unclassified",
+      "outlet": "Jagran Josh",
+      "published": "2026-01-23",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1TOFUyY1JaTGdSUktGampkOElXZ1UwbjNEYjA5XzBZRGJmR2FpVHlUaWREa29OLTBURURXQkxGN1JpZzFnMGM4blNvbWpXaXBOdkktTjkyQ2N1bWR1TmFHSm03aVhJT2R1LWFmZkRhcGhwdEZtSVpFLWxMQXpfUQ?oc=5",
+      "queries": [
+        "shri-upgrade"
       ],
       "indexes": [
         "google"
