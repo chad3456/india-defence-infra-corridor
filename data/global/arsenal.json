@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-16T16:19:08.057Z",
+ "builtAt": "2026-12-16T23:34:28.373Z",
  "egress": "Direct fetch only. No unblocker is configured, so hosts that refuse a direct fetch are simply absent.",
  "note": "Publicly announced procurement and publicly catalogued inventories. Not an order of battle: nobody publishes how many of each system a country holds, and no count is estimated here.",
  "gap": "SIPRI arms-transfer values (TIV) are not reachable — fourteen candidate slugs were probed across two rounds and all returned 404, and SIPRI's own database sits behind a query form. Deal values come from the news layer with a corroboration grade rather than from SIPRI.",
@@ -206561,7 +206561,7 @@
    "outlet": "Defense News",
    "ok": true,
    "items": 10,
-   "kept": 1,
+   "kept": 0,
    "via": "direct"
   },
   {
@@ -206623,21 +206623,6 @@
    "primary": true
   },
   {
-   "id": "ev-1srga3t",
-   "kind": "order",
-   "systems": [],
-   "countries": [
-    "Russia",
-    "Turkey"
-   ],
-   "value": null,
-   "date": "2026-12-15",
-   "outlet": "Defense News",
-   "url": "https://www.defensenews.com/air/2026/12/15/trump-says-turkey-made-a-deal-to-get-rid-of-russian-s-400-missile-defenses/",
-   "headline": "Trump says Turkey made a deal to get rid of Russian S-400 missile defenses",
-   "primary": false
-  },
-  {
    "id": "ev-hctu39",
    "kind": "order",
    "systems": [],
@@ -206663,6 +206648,21 @@
    "outlet": "Naval News",
    "url": "https://www.navalnews.com/naval-news/2026/12/us-diu-autonomous-vehicle-orchestrator-winners/",
    "headline": "Anduril, Palantir, and SpaceX Win U.S. Contract to Orchestrate Mixed Unmanned Fleets",
+   "primary": false
+  },
+  {
+   "id": "ev-1srga3t",
+   "kind": "order",
+   "systems": [],
+   "countries": [
+    "Russia",
+    "Turkey"
+   ],
+   "value": null,
+   "date": "2026-12-15",
+   "outlet": "Defense News",
+   "url": "https://www.defensenews.com/air/2026/12/15/trump-says-turkey-made-a-deal-to-get-rid-of-russian-s-400-missile-defenses/",
+   "headline": "Trump says Turkey made a deal to get rid of Russian S-400 missile defenses",
    "primary": false
   },
   {
@@ -209507,37 +209507,6 @@
    "verdict": "outlets disagree on the value"
   },
   {
-   "key": "order||russia+turkey",
-   "systems": [],
-   "countries": [
-    "Russia",
-    "Turkey"
-   ],
-   "kind": "order",
-   "events": [
-    {
-     "id": "ev-1srga3t",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "Russia",
-      "Turkey"
-     ],
-     "value": null,
-     "date": "2026-12-15",
-     "outlet": "Defense News",
-     "url": "https://www.defensenews.com/air/2026/12/15/trump-says-turkey-made-a-deal-to-get-rid-of-russian-s-400-missile-defenses/",
-     "headline": "Trump says Turkey made a deal to get rid of Russian S-400 missile defenses",
-     "primary": false
-    }
-   ],
-   "outlets": [
-    "Defense News"
-   ],
-   "value": null,
-   "verdict": "a single report, uncorroborated"
-  },
-  {
    "key": "order||south korea",
    "systems": [],
    "countries": [
@@ -210515,6 +210484,37 @@
    ],
    "value": null,
    "verdict": "outlets disagree on the value"
+  },
+  {
+   "key": "order||russia+turkey",
+   "systems": [],
+   "countries": [
+    "Russia",
+    "Turkey"
+   ],
+   "kind": "order",
+   "events": [
+    {
+     "id": "ev-1srga3t",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "Russia",
+      "Turkey"
+     ],
+     "value": null,
+     "date": "2026-12-15",
+     "outlet": "Defense News",
+     "url": "https://www.defensenews.com/air/2026/12/15/trump-says-turkey-made-a-deal-to-get-rid-of-russian-s-400-missile-defenses/",
+     "headline": "Trump says Turkey made a deal to get rid of Russian S-400 missile defenses",
+     "primary": false
+    }
+   ],
+   "outlets": [
+    "Defense News"
+   ],
+   "value": null,
+   "verdict": "a single report, uncorroborated"
   },
   {
    "key": "order||poland",
