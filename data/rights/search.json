@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-17T15:25:36.782Z",
+  "builtAt": "2026-12-17T20:50:15.755Z",
   "source": "Google News and Bing News keyless RSS, queried separately per tier, three seconds apart, merged across runs. Each item carries the outlet the index names as its source.",
   "method": "Queries are asked separately rather than as one broad search, so the rarest tier — a court finding a complaint false — is reached instead of being buried under the commonest. Every item is classified from its own headline, not from the query that returned it, and an item whose headline is not on subject is dropped and counted.",
   "refusal": "An item here is evidence that an outlet published a headline on a date. It is not a verified fact and it is not a sample of coverage. No rate of any kind is computed from these.",
@@ -10,25 +10,25 @@
     "That a headline is accurate. The register records that it was published, by whom, and when. The link is there so a reader goes and reads it."
   ],
   "counts": {
-    "items": 1667,
-    "addedThisRun": 16,
-    "carriedFromEarlierRuns": 1651,
-    "withOutlet": 1528,
+    "items": 1669,
+    "addedThisRun": 2,
+    "carriedFromEarlierRuns": 1667,
+    "withOutlet": 1530,
     "bySubject": {
-      "scst": 1150,
+      "scst": 1152,
       "pmshri": 517
     },
     "queriesAsked": 20,
-    "offSubjectDropped": 299
+    "offSubjectDropped": 296
   },
   "byFacet": [
     {
       "key": "unclassified",
-      "n": 808
+      "n": 809
     },
     {
       "key": "use",
-      "n": 595
+      "n": 596
     },
     {
       "key": "acquittal",
@@ -297,7 +297,7 @@
       "expect": "use",
       "google": 100,
       "bing": 0,
-      "kept": 2,
+      "kept": 0,
       "offSubject": 4
     },
     {
@@ -307,8 +307,8 @@
       "expect": "use",
       "google": 100,
       "bing": 3,
-      "kept": 8,
-      "offSubject": 12
+      "kept": 1,
+      "offSubject": 13
     },
     {
       "id": "act-convicted",
@@ -316,9 +316,9 @@
       "subject": "scst",
       "expect": "use",
       "google": 100,
-      "bing": 2,
-      "kept": 1,
-      "offSubject": 45
+      "bing": 1,
+      "kept": 0,
+      "offSubject": 43
     },
     {
       "id": "act-atrocity",
@@ -328,7 +328,7 @@
       "google": 54,
       "bing": 6,
       "kept": 1,
-      "offSubject": 10
+      "offSubject": 9
     },
     {
       "id": "act-compensation",
@@ -338,14 +338,14 @@
       "google": 47,
       "bing": 0,
       "kept": 0,
-      "offSubject": 13
+      "offSubject": 11
     },
     {
       "id": "act-pendency",
       "label": "Pendency and special courts",
       "subject": "scst",
       "expect": "use",
-      "google": 53,
+      "google": 52,
       "bing": 0,
       "kept": 0,
       "offSubject": 18
@@ -355,10 +355,10 @@
       "label": "Acquittals",
       "subject": "scst",
       "expect": "acquittal",
-      "google": 91,
+      "google": 92,
       "bing": 5,
       "kept": 0,
-      "offSubject": 43
+      "offSubject": 44
     },
     {
       "id": "act-hostile",
@@ -378,17 +378,17 @@
       "google": 46,
       "bing": 0,
       "kept": 0,
-      "offSubject": 7
+      "offSubject": 8
     },
     {
       "id": "act-dilution",
       "label": "Dilution and amendment",
       "subject": "scst",
       "expect": "allegation",
-      "google": 31,
+      "google": 25,
       "bing": 0,
-      "kept": 2,
-      "offSubject": 3
+      "kept": 0,
+      "offSubject": 2
     },
     {
       "id": "act-false",
@@ -396,7 +396,7 @@
       "subject": "scst",
       "expect": "false-finding",
       "google": 49,
-      "bing": 2,
+      "bing": 1,
       "kept": 0,
       "offSubject": 14
     },
@@ -428,7 +428,7 @@
       "google": 35,
       "bing": 1,
       "kept": 0,
-      "offSubject": 6
+      "offSubject": 7
     },
     {
       "id": "shri-funds",
@@ -445,7 +445,7 @@
       "label": "Upgrades and facilities",
       "subject": "pmshri",
       "expect": "use",
-      "google": 60,
+      "google": 59,
       "bing": 0,
       "kept": 0,
       "offSubject": 16
@@ -457,7 +457,7 @@
       "expect": "dispute",
       "google": 47,
       "bing": 1,
-      "kept": 1,
+      "kept": 0,
       "offSubject": 4
     },
     {
@@ -468,7 +468,7 @@
       "google": 23,
       "bing": 2,
       "kept": 0,
-      "offSubject": 9
+      "offSubject": 10
     },
     {
       "id": "shri-nep",
@@ -477,18 +477,18 @@
       "expect": "dispute",
       "google": 55,
       "bing": 3,
-      "kept": 1,
-      "offSubject": 9
+      "kept": 0,
+      "offSubject": 8
     },
     {
       "id": "shri-criticism",
       "label": "Criticism of the scheme",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 38,
+      "google": 37,
       "bing": 0,
       "kept": 0,
-      "offSubject": 29
+      "offSubject": 28
     }
   ],
   "items": [
@@ -25363,7 +25363,8 @@
       "published": "2021-10-26",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSnNmZkNIRGNuQ2NDQ0RuVjA3LUd2VXRNVUllWjM5cDY5N3Y3aGprd2d4M05TWWRoLUJyQzJ6MkJzRS0zb202V3l4LXRjS3g1VDJrdWt3ekJzaHJBd2RWb0VISktWd3ZxMkExdXFfMTltTUNJbXI3NnEyMEpJWi0walhLMmh3SW1WU0FuUFBpcXlaS0RVZ0UtQnlKeUstSEozLVBR0gGqAUFVX3lxTE5mendDR2hxdVd5R2pJVlZVVnZIVUpmSWk4QUVHbWh5YzZndmdVNENqV21hTFhoOEp0VlQwMUplQUJpVjJaclNLcks5cjNndjlQZ0pCYkpLZVBHNlhiUG1yOEZtb0x2NWVqU1U0ZnJsTWYzNWxPS1F5cGI2UzZHcDgwM3dSTU4zeW81a3lTUkVLaGk2WHVDTnRicmZ2al9ZYWRMR3BVYUxscWhB?oc=5",
       "queries": [
-        "act-general"
+        "act-general",
+        "act-false"
       ],
       "indexes": [
         "google"
@@ -27683,10 +27684,12 @@
       "published": "2026-12-17",
       "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b23fe84abe74d50be97a7b0d6b77fc4&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2fsc-grants-interim-protection-to-journalists-in-scst-act-case-lodged-by-delhi-police%2far-AA2jLAcP&c=13767112198108520448&mkt=en-us",
       "queries": [
-        "act-registered"
+        "act-registered",
+        "act-general"
       ],
       "indexes": [
-        "bing"
+        "bing",
+        "google"
       ],
       "firstSeen": "2026-12-17"
     },
@@ -27780,6 +27783,38 @@
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQbjRDWDlDa1BqOElBRDJ5VHJJcUpJUHo1enA4a3A4TGN6SmVBZWpvczhWYktZcnl1ai11bGNoS2hmSXEwNlVFaEYwNUJ2UXliU1QwNnlOV2xpbnBoRm9QQXJTcThlRUVva2FVa1ducjFNcHE1VlBvdmJaY0hSbC0zOHF6VlJKYWxOMTU3V1FOVDltVUtZMi1na25QZ210QTZRSkJUOHpzbFQxTkhMUGEtWVJB?oc=5",
       "queries": [
         "shri-nep"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "id": "supreme court grants interim protection to journalists rosy and gajendra singh in sc st ac",
+      "headline": "Supreme Court Grants Interim Protection to Journalists Rosy and Gajendra Singh in SC/ST Act Case",
+      "subject": "scst",
+      "facet": "unclassified",
+      "outlet": "Hindusthan Samachar English",
+      "published": "2026-12-17",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQekgwWkpjY1M4YzBfVEIxYXVFcUdFQ245WWgyR05RemN5WS1PeDcyWjEwX19MbmluQUNCR1dMQzRZdG1fVGhwdk5Rcmdnd1pQbWpZeUptZzExVDg3TFZ6dERjMm44cXViRWF5N0hMcGFPa1hFSi1Va2RSTjczdEVLdkxrcHhMMXFsTnRZdUNMY2MwSGs?oc=5",
+      "queries": [
+        "act-registered"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "id": "dalit couple assaulted over handpump water in up case filed on court order",
+      "headline": "Dalit Couple Assaulted Over Handpump Water in UP, Case Filed On Court Order",
+      "subject": "scst",
+      "facet": "use",
+      "outlet": "illustrated Daily News",
+      "published": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQzR2XzBicHAzSVFXa1BRQlM0WFZRU2RMMVFsM0RwUnRqS2FtVjFDQWZGUnRENzAxUHFxQ01EeG9QZWtLd2Rfa3Azcks5c0pqamx3RUVLMkJNbDIxMzNQZnZGMlJ6dHVPT2RPYmxUNDd4SHh0UnVidW15cTJIeHM1SUFnZ3NGZ0o3MURFMmh3QnJrMFhSX0JLcHNBeDFWRGRtaGd3NGFoekoxdzgySkg1TG1uT0dDM1ZCNW9PdkF6SnhOUdIBxwFBVV95cUxPeXlDWlAwV1ltOHVBUEZKMGFfVDZQQVFxUWVlMGY2S25odW10V0hWRXQ5REdjRW1iODVCdG1TbE1kcnNEMVdxZFVlMG9yQXNmNWxZS2Joc3hBMWJiLXFxMEVoZTVZaWg1OU1uRnA2QkxoQWhiUk1YR3Vtemc5eWJuQ1hyRFYzY2FZMnYtUXF6TU5QY0V0NlFXSjNzRF9WM3pfek84c3R3WGJabHdKVHFEd2dYeGg5VVVMM0pFZE5iZldmZDVNRDFZ?oc=5",
+      "queries": [
+        "act-atrocity"
       ],
       "indexes": [
         "google"
