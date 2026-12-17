@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-17T15:04:57.932Z",
-  "previousBuild": "2026-12-17T05:51:15.668Z",
+  "builtAt": "2026-12-17T20:34:26.697Z",
+  "previousBuild": "2026-12-17T15:04:57.932Z",
   "source": "14 defence and security publishers, read as RSS. Each was probed before being added; outlets whose feeds did not answer are absent rather than listed and broken.",
   "method": "Every item is tested twice — once against a military vocabulary and once against five theme vocabularies — and kept only when both match, because 'AI' and 'drone' appear constantly in civil reporting. Items whose headlines are near-duplicates are folded into one story and the outlets behind it are counted, so a story's grade is the number of independent newsrooms carrying it. The register accumulates across scheduled runs and drops stories not seen for two years.",
   "refusal": "Nothing here is written by this project. A story is a headline someone else published, the outlets that published it, and what a keyword classifier made of it. No prose is generated, no claim is verified, and a high corroboration count means many newsrooms carried something — not that it is true.",
@@ -12,15 +12,15 @@
     "Which stories matter. Ordering is by corroboration and recency, both mechanical. Neither is a judgement about significance."
   ],
   "counts": {
-    "stories": 500,
-    "createdThisRun": 1,
+    "stories": 503,
+    "createdThisRun": 3,
     "corroboratedThisRun": 1,
     "feedsAnswered": 14,
     "feedsTried": 14,
-    "itemsSeen": 227,
+    "itemsSeen": 226,
     "corroboration": {
-      "one": 433,
-      "two": 34,
+      "one": 435,
+      "two": 35,
       "threePlus": 33
     }
   },
@@ -28,7 +28,7 @@
     {
       "id": "drone",
       "label": "Drones and loitering munitions",
-      "n": 267
+      "n": 269
     },
     {
       "id": "autonomy",
@@ -43,7 +43,7 @@
     {
       "id": "targeting",
       "label": "Targeting, ISR and decision systems",
-      "n": 40
+      "n": 41
     },
     {
       "id": "military-ai",
@@ -55,7 +55,7 @@
     {
       "iso": "USA",
       "name": "United States",
-      "n": 62
+      "n": 63
     },
     {
       "iso": "IND",
@@ -65,7 +65,7 @@
     {
       "iso": "UKR",
       "name": "Ukraine",
-      "n": 22
+      "n": 23
     },
     {
       "iso": "GBR",
@@ -147,32 +147,32 @@
     {
       "outlet": "The War Zone",
       "ok": true,
-      "items": 39,
+      "items": 37,
       "kept": 3
     },
     {
       "outlet": "Indian Defence Research Wing",
       "ok": true,
       "items": 30,
-      "kept": 1
+      "kept": 0
     },
     {
       "outlet": "Military Times",
       "ok": true,
       "items": 10,
-      "kept": 1
+      "kept": 0
     },
     {
       "outlet": "Army Times",
       "ok": true,
       "items": 10,
-      "kept": 1
+      "kept": 0
     },
     {
       "outlet": "C4ISRNET",
       "ok": true,
       "items": 10,
-      "kept": 1
+      "kept": 2
     },
     {
       "outlet": "DefenseScoop",
@@ -201,7 +201,7 @@
     {
       "outlet": "Defense One",
       "ok": true,
-      "items": 23,
+      "items": 24,
       "kept": 3
     },
     {
@@ -214,7 +214,7 @@
       "outlet": "Defence Blog",
       "ok": true,
       "items": 10,
-      "kept": 0
+      "kept": 1
     },
     {
       "outlet": "UK Ministry of Defence",
@@ -1334,6 +1334,28 @@
       ]
     },
     {
+      "id": "https://www.c4isrnet.com/battlefield-tech/directed-energy/2026/12/17/eu-defense-rd-fund-to-cover-railgun-lasers-and-drone-swarms-in-2027/",
+      "headline": "EU defense R&D fund to cover railgun, lasers and drone swarms in 2027",
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "themes": [
+        "drone"
+      ],
+      "countries": [],
+      "sources": [
+        {
+          "outlet": "C4ISRNET",
+          "url": "https://www.c4isrnet.com/battlefield-tech/directed-energy/2026/12/17/eu-defense-rd-fund-to-cover-railgun-lasers-and-drone-swarms-in-2027/",
+          "published": "2026-12-17"
+        },
+        {
+          "outlet": "Defense News",
+          "url": "https://www.defensenews.com/global/europe/2026/12/17/eu-defense-rd-fund-to-cover-railgun-lasers-and-drone-swarms-in-2027/",
+          "published": "2026-12-17"
+        }
+      ]
+    },
+    {
       "id": "https://defence-industry.eu/u-s-army-western-hemisphere-command-launches-first-autonomous-cargo-mission-with-saronics-marauder/",
       "headline": "U.S. Army Western Hemisphere Command launches first autonomous cargo mission with Saronic’s Marauder",
       "firstSeen": "2026-12-15",
@@ -2170,6 +2192,49 @@
         {
           "outlet": "Naval News",
           "url": "https://www.navalnews.com/features/2026/12/french-navy-stands-up-flottille-41f-drone-squadron/",
+          "published": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "https://defensescoop.com/2026/12/17/marine-corps-recruiting-warrant-officers-c2-interface-control/",
+      "headline": "Marine Corps issues recruiting notice for troops interested in becoming warrant officers for C2 interface control",
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "themes": [
+        "targeting"
+      ],
+      "countries": [],
+      "sources": [
+        {
+          "outlet": "DefenseScoop",
+          "url": "https://defensescoop.com/2026/12/17/marine-corps-recruiting-warrant-officers-c2-interface-control/",
+          "published": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "https://defence-blog.com/u-s-startup-to-build-ukraines-vampire-drone-for-pentagon/",
+      "headline": "U.S. startup to build Ukraine’s Vampire drone for Pentagon",
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "themes": [
+        "drone"
+      ],
+      "countries": [
+        {
+          "iso": "USA",
+          "name": "United States"
+        },
+        {
+          "iso": "UKR",
+          "name": "Ukraine"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "Defence Blog",
+          "url": "https://defence-blog.com/u-s-startup-to-build-ukraines-vampire-drone-for-pentagon/",
           "published": "2026-12-17"
         }
       ]
