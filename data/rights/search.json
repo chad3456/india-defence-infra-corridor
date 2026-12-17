@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-16T21:26:49.881Z",
+  "builtAt": "2026-12-17T06:41:41.602Z",
   "source": "Google News and Bing News keyless RSS, queried separately per tier, three seconds apart, merged across runs. Each item carries the outlet the index names as its source.",
   "method": "Queries are asked separately rather than as one broad search, so the rarest tier — a court finding a complaint false — is reached instead of being buried under the commonest. Every item is classified from its own headline, not from the query that returned it, and an item whose headline is not on subject is dropped and counted.",
   "refusal": "An item here is evidence that an outlet published a headline on a date. It is not a verified fact and it is not a sample of coverage. No rate of any kind is computed from these.",
@@ -10,25 +10,25 @@
     "That a headline is accurate. The register records that it was published, by whom, and when. The link is there so a reader goes and reads it."
   ],
   "counts": {
-    "items": 1646,
-    "addedThisRun": 3,
-    "carriedFromEarlierRuns": 1643,
-    "withOutlet": 1509,
+    "items": 1651,
+    "addedThisRun": 5,
+    "carriedFromEarlierRuns": 1646,
+    "withOutlet": 1514,
     "bySubject": {
-      "scst": 1132,
-      "pmshri": 514
+      "scst": 1136,
+      "pmshri": 515
     },
     "queriesAsked": 20,
-    "offSubjectDropped": 295
+    "offSubjectDropped": 287
   },
   "byFacet": [
     {
       "key": "unclassified",
-      "n": 798
+      "n": 800
     },
     {
       "key": "use",
-      "n": 584
+      "n": 587
     },
     {
       "key": "acquittal",
@@ -50,11 +50,11 @@
   "byOutlet": [
     {
       "key": "Lawtext",
-      "n": 153
+      "n": 154
     },
     {
       "key": "The Times of India",
-      "n": 126
+      "n": 127
     },
     {
       "key": "The Indian Express",
@@ -62,7 +62,7 @@
     },
     {
       "key": "The New Indian Express",
-      "n": 60
+      "n": 61
     },
     {
       "key": "The Hindu",
@@ -117,16 +117,16 @@
       "n": 18
     },
     {
+      "key": "Deccan Herald",
+      "n": 17
+    },
+    {
       "key": "ANI News",
       "n": 17
     },
     {
-      "key": "Deccan Herald",
-      "n": 16
-    },
-    {
       "key": "Maktoob",
-      "n": 15
+      "n": 16
     },
     {
       "key": "Onmanorama",
@@ -307,8 +307,8 @@
       "expect": "use",
       "google": 100,
       "bing": 2,
-      "kept": 0,
-      "offSubject": 12
+      "kept": 1,
+      "offSubject": 10
     },
     {
       "id": "act-convicted",
@@ -318,17 +318,17 @@
       "google": 100,
       "bing": 1,
       "kept": 0,
-      "offSubject": 44
+      "offSubject": 45
     },
     {
       "id": "act-atrocity",
       "label": "Atrocities reported",
       "subject": "scst",
       "expect": "use",
-      "google": 55,
+      "google": 54,
       "bing": 5,
-      "kept": 2,
-      "offSubject": 9
+      "kept": 1,
+      "offSubject": 8
     },
     {
       "id": "act-compensation",
@@ -337,8 +337,8 @@
       "expect": "use",
       "google": 47,
       "bing": 0,
-      "kept": 0,
-      "offSubject": 13
+      "kept": 2,
+      "offSubject": 11
     },
     {
       "id": "act-pendency",
@@ -348,17 +348,17 @@
       "google": 50,
       "bing": 0,
       "kept": 0,
-      "offSubject": 17
+      "offSubject": 18
     },
     {
       "id": "act-acquittal",
       "label": "Acquittals",
       "subject": "scst",
       "expect": "acquittal",
-      "google": 94,
+      "google": 92,
       "bing": 5,
       "kept": 0,
-      "offSubject": 45
+      "offSubject": 43
     },
     {
       "id": "act-hostile",
@@ -375,7 +375,7 @@
       "label": "Misuse alleged",
       "subject": "scst",
       "expect": "allegation",
-      "google": 45,
+      "google": 44,
       "bing": 0,
       "kept": 0,
       "offSubject": 8
@@ -395,10 +395,10 @@
       "label": "Complaints found false",
       "subject": "scst",
       "expect": "false-finding",
-      "google": 48,
+      "google": 49,
       "bing": 2,
       "kept": 0,
-      "offSubject": 16
+      "offSubject": 15
     },
     {
       "id": "act-fabricated",
@@ -418,24 +418,24 @@
       "google": 100,
       "bing": 5,
       "kept": 0,
-      "offSubject": 10
+      "offSubject": 7
     },
     {
       "id": "shri-sanctioned",
       "label": "Schools sanctioned",
       "subject": "pmshri",
       "expect": "use",
-      "google": 34,
+      "google": 35,
       "bing": 1,
       "kept": 0,
-      "offSubject": 6
+      "offSubject": 7
     },
     {
       "id": "shri-funds",
       "label": "Funds released",
       "subject": "pmshri",
       "expect": "use",
-      "google": 61,
+      "google": 60,
       "bing": 2,
       "kept": 0,
       "offSubject": 21
@@ -446,8 +446,8 @@
       "subject": "pmshri",
       "expect": "use",
       "google": 57,
-      "bing": 0,
-      "kept": 1,
+      "bing": 1,
+      "kept": 0,
       "offSubject": 14
     },
     {
@@ -455,7 +455,7 @@
       "label": "States and the memorandum",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 46,
+      "google": 45,
       "bing": 1,
       "kept": 0,
       "offSubject": 4
@@ -468,7 +468,7 @@
       "google": 23,
       "bing": 2,
       "kept": 0,
-      "offSubject": 8
+      "offSubject": 9
     },
     {
       "id": "shri-nep",
@@ -476,16 +476,16 @@
       "subject": "pmshri",
       "expect": "dispute",
       "google": 53,
-      "bing": 4,
-      "kept": 0,
-      "offSubject": 10
+      "bing": 3,
+      "kept": 1,
+      "offSubject": 9
     },
     {
       "id": "shri-criticism",
       "label": "Criticism of the scheme",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 37,
+      "google": 36,
       "bing": 0,
       "kept": 0,
       "offSubject": 26
@@ -5123,7 +5123,8 @@
       "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPSTEwbE1XVndfLXF4MFpwWjMxbHpGdk4zSjEtUk00QTZEVnQ3NjZUZTdPU0xMci16M1J3SlN0QTJNMG9BR0Fuc1h4Z2pxMi1pc3BuT1BHV1QtYmRvMmd2NExsUlNxRGZPMUFPZGhhTEFxU1ZZdmhfUVNpWmFPeHdWY2pJdkNid2ZxSmFaOEdXNWMwWGg1Wjk0WVZHTFBzSnI2bUZ4N1JvN3A1RDQ5NWJxY2tmcmdZdWR5M3VCY2NmV3N4N3ZFbkpuX202T0NYU3NSUDJraElNd1dvbU9Eb01oa2xR?oc=5",
       "queries": [
         "act-compensation",
-        "act-general"
+        "act-general",
+        "act-registered"
       ],
       "indexes": [
         "google"
@@ -13193,7 +13194,8 @@
       "published": "2026-09-23",
       "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNbC1RT2R1Wk9HN1lSWkJzMW5nTk9rMFJmSllheUFjcFVZTEJaNnZsd1ZsYnFSU2NMdWZqbkNYYU04dW1WNXRScXpxdXc2OEtRTDB5YTNsNGdTeTJDazJQdjJ3U3h6Wlh6YU5KYVdIaHAwcmEtY0tkaXdpejBTZ1NvTHMxbndWSWxwUU43emY0TVk3ZDdHQlZPNWkwcV9QT0tmeks4TjFCQWVSZTRqb1U1aXhSSVJSYVJXUWFSeTRRdkYtWXhRa0pwM2c3bzhRMkU5a2FtZEJxbjhGY0MzbzNla0t3ZnUzeFg0d1RzQjVR0gH7AUFVX3lxTE85bEFIMmw0bkxJRndsMU1hd1VYVEROdUs2aE1CNmFoVlV1ai0tTmlud1EwT1g0b2RNVzZGbXI1VzhGaWcwT2h4RWRsOE5IbFNabTlyM24yR1BTVEVfbzdDaVJpT093SXhlZmtfQU4taXhldjB0VVVIWHc4Wl95Nzd1TFVESmRHR3dacEhjdjBmZDAyQjk4OEdueE1qQkNYMXo3QzZMcC1XVXU4Qk5CYUVXRndhSEhxOVZpNkhFODBCMnhGVWkzMlpPN2RoWTQyYnVvOUllOTd5ZTdPb2ZqTm9KdWQ3OUVCSExzSGpsbkxIdER2cENSQUpWbG84?oc=5",
       "queries": [
-        "act-registered"
+        "act-registered",
+        "act-compensation"
       ],
       "indexes": [
         "google"
@@ -23550,7 +23552,8 @@
         "act-false"
       ],
       "indexes": [
-        "bing"
+        "bing",
+        "google"
       ],
       "firstSeen": "2026-11-17"
     },
@@ -27339,7 +27342,8 @@
       "published": "2026-12-15",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94SXZ3UG1pRlJfZF9JZ0RhNDh6TW1kTGxUaDlWOHZNTE5Uel9SaEhFZTctWDl4Y19KUG1RQVRFNjlEV0tHSDZOaFhCRDJyNmFGYkdSMWE5WnotVHkyMGVucGFidVVhbk0?oc=5",
       "queries": [
-        "act-hostile"
+        "act-hostile",
+        "act-convicted"
       ],
       "indexes": [
         "google"
@@ -27441,6 +27445,87 @@
         "google"
       ],
       "firstSeen": "2026-12-16"
+    },
+    {
+      "id": "karnataka high court hears quashing petition in sc st and pocso case accused seek to quash",
+      "headline": "Karnataka High Court Hears Quashing Petition in SC/ST and POCSO Case. Accused Seek to Quash Charge Sheet and Cognizance Order in Offences Including Rape and Caste-Based Atrocities Under Multiple Acts.",
+      "subject": "scst",
+      "facet": "use",
+      "outlet": "Lawtext",
+      "published": "2026-12-12",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5oSFZGRGw4NzRtNl8wcGYwT282RUdEMTZKcHUxaHozakRtMU9NblhuTjZYSjRIV0FYWFhCTGFkd1F2S1lQR3RVYzEtdEgxaFJpYXNzRF9HdERkRlh1SGZ5b3RtaUxpUQ?oc=5",
+      "queries": [
+        "act-registered",
+        "act-false"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "id": "assault and placing scorpion in 8 year old dalit student s pants three teachers booked in ",
+      "headline": "Assault and placing scorpion in 8-year-old Dalit student’s pants: Three teachers booked in Shimla",
+      "subject": "scst",
+      "facet": "use",
+      "outlet": "Maktoob",
+      "published": "2025-11-04",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNdklERUtaMFBUVWtUemtLb0lyYUpzMW0yOHUxc1FPWmNJTUt6VF9XbjVBYlBfN0p5Z3dRcnQ2dHdZTTBrTGRHVTF0Q0hJaFJnTTVHLTlySWlwdEV0RFNHekEzdEc5dzlJcUlHVzJBUmE5Y3ZjMnJhUndOZmxnVFdsRVpxc3l5cWtPb1MyZDQyVDBfYmZGTXRiR0tYX0Z0b0hZaG9IVHlWTkNVRDRkbEpUVWk3QkFfam9iVUtKMkVxcTdMRzlIdkVmUllMMUR6ZWtyMXdsNlBQZzIxeWU2MFVISXBYTkVmQ0tIZ2NocQ?oc=5",
+      "queries": [
+        "act-atrocity"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "id": "dalit activists allege sop dilutes sc st act tamil nadu government denies charges",
+      "headline": "Dalit activists allege SOP dilutes SC/ST Act; Tamil Nadu government denies charges",
+      "subject": "scst",
+      "facet": "unclassified",
+      "outlet": "The New Indian Express",
+      "published": "2025-05-20",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQMGRkM3BSRkNuYW9wd0oyeEdOVEYxSEtkbUxCUS1PYXA2Mjg3blRrN3hRSnY4U2pUWHk5SklxWHBOcHA3YXpQUThRajRWaVUzam80QkxkVlg3UWY4c0MtN0RSZXpiSjlrb3RQS1lTYUttMXk0TjBVYkhlRlpaSFhxV0lDeDZzcW1VSW5lV3I1Rk9Td25LOU94RzI3dzk2anVKaUJoT3BvampKZEdUMlpGcWxESERTS2x5SEE1SDVXd2xJS3RsTUdUWTVhRVh3VW45Und6N1ZwRjJQSUXSAegBQVVfeXFMTkMzMHQ4a3U2ZDE5Wm1VTDhITXRiOHdldHZNMjFjTXN5ZUQ3NjljejBIMjhRVXVoclNwSEo1RTdEeE1FTWhNQ1VPXzZtTkg3M0lrN3E2TTdkck1FbHFwSnFEUlQ0enpMRWdLeXRveDdGUVJWM1JnaXBjWjRTbDdxbVY1bmNTSm5MVHlFTlk3T2FlQ1FVdWhveV9TR0Nzc3ZWR1gxNG1nbjNscjJCcGFBRzhKRHpoSV9hb2E5WlRhUm9oWWw1OHVQX3NhdWtveHV4d2hZb2o2OUotbVE1VTRSUE9PMzYtazhQZA?oc=5",
+      "queries": [
+        "act-compensation"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "id": "cm directs immediate compensation for sc st assault victims",
+      "headline": "CM directs immediate compensation for SC/ST assault victims",
+      "subject": "scst",
+      "facet": "use",
+      "outlet": "The Times of India",
+      "published": "2026-09-23",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRFZOcmNBVzE1TkJ4NXprdHdua213ZUdleUU5MHlkYUV0dElQSUxVckNKcENXODBTTDZLMUFwM2dGT0JUSHZiRnVIRDZOamluOFF6Q21NaUJHbHlzODFjNWpfS2xQTU81YnlYY2dVcm5oYUZsbndfeWF3b3Q3dERxMWFTRE12OVFFeVU0M05hM3dxbmpRa1ljWkpxdjNJbnI2dzJtRHRzYnl1UVRJNXJJMG1zc3o2empkYmJia0NiVTA2TXdtVHlfVVpQdnNtM3k2ckHSAdcBQVVfeXFMTzg0UU15MDkzX2hQZzEzMzQ2akRNZ2hxT3V1SWNHSUtTMlFWNVRoS1l5cXlCb2NMSGFyakl5QXpHaGx3alBTeU5MZXVfRmVlWWxxMHVrWFJWUmoyNGNVVlU1NVZGRUpoZ0lTRUl4STlyaGdQNF9LNFZjU1BjamdVUWI2Z2JHRkNYa0tfaDY2UlpubS1XcFNMWWlhTW9tVVl2XzA2cFFlckQzVlhaSmZQLTVYU1FuMWhUYUFnRmVXdDRaZTkyYzk4R3dZbG5BSy1OQURzblNuZ1U?oc=5",
+      "queries": [
+        "act-compensation"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "id": "former cm pinarayi vijayan slams congress for implementing pm shri scheme in kerala",
+      "headline": "Former CM Pinarayi Vijayan slams Congress for implementing PM-SHRI scheme in Kerala",
+      "subject": "pmshri",
+      "facet": "unclassified",
+      "outlet": "Deccan Herald",
+      "published": "2026-06-18",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQVXJJYjlLaTV4NlJOVFhnb0E1a1RjUjl0MUM4QUhkMUdIUFV3VTVrVEQ0cmxyYkgxMmdDYUI2ZUJTOU5aRnZuWGlKcVIydVFhQXM1X2FaaWpHZDQ3LVNqX2RsTlJyajVPSzNVQkJneXAzVk53THc2dzZ1ZV9BWXVERXJ5RTRTYnhhNFcyazJrNkZOd3ZBdmZaczRKVDNfS2NCdHFRWVd1NFdCU0Q1M25HSmRaMkMwUHR4Yk5Ra1ZzcFJfVVFOZnlrREV2ZUJsUG8?oc=5",
+      "queries": [
+        "shri-nep"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-17"
     }
   ]
 }
