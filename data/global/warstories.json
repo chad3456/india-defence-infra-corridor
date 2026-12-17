@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-16T23:03:02.355Z",
-  "previousBuild": "2026-12-16T15:24:02.559Z",
+  "builtAt": "2026-12-17T05:51:15.668Z",
+  "previousBuild": "2026-12-16T23:03:02.355Z",
   "source": "14 defence and security publishers, read as RSS. Each was probed before being added; outlets whose feeds did not answer are absent rather than listed and broken.",
   "method": "Every item is tested twice — once against a military vocabulary and once against five theme vocabularies — and kept only when both match, because 'AI' and 'drone' appear constantly in civil reporting. Items whose headlines are near-duplicates are folded into one story and the outlets behind it are counted, so a story's grade is the number of independent newsrooms carrying it. The register accumulates across scheduled runs and drops stories not seen for two years.",
   "refusal": "Nothing here is written by this project. A story is a headline someone else published, the outlets that published it, and what a keyword classifier made of it. No prose is generated, no claim is verified, and a high corroboration count means many newsrooms carried something — not that it is true.",
@@ -13,11 +13,11 @@
   ],
   "counts": {
     "stories": 499,
-    "createdThisRun": 3,
-    "corroboratedThisRun": 4,
+    "createdThisRun": 0,
+    "corroboratedThisRun": 0,
     "feedsAnswered": 14,
     "feedsTried": 14,
-    "itemsSeen": 206,
+    "itemsSeen": 196,
     "corroboration": {
       "one": 433,
       "two": 33,
@@ -147,14 +147,14 @@
     {
       "outlet": "The War Zone",
       "ok": true,
-      "items": 37,
+      "items": 38,
       "kept": 3
     },
     {
       "outlet": "Indian Defence Research Wing",
       "ok": true,
-      "items": 30,
-      "kept": 4
+      "items": 0,
+      "kept": 0
     },
     {
       "outlet": "Military Times",
@@ -166,7 +166,7 @@
       "outlet": "Army Times",
       "ok": true,
       "items": 10,
-      "kept": 2
+      "kept": 1
     },
     {
       "outlet": "C4ISRNET",
@@ -201,7 +201,7 @@
     {
       "outlet": "Defense One",
       "ok": true,
-      "items": 24,
+      "items": 23,
       "kept": 3
     },
     {
@@ -225,7 +225,7 @@
     {
       "outlet": "Press Information Bureau (India)",
       "ok": true,
-      "items": 0,
+      "items": 20,
       "kept": 0
     }
   ],
