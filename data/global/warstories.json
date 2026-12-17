@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-17T05:51:15.668Z",
-  "previousBuild": "2026-12-16T23:03:02.355Z",
+  "builtAt": "2026-12-17T15:04:57.932Z",
+  "previousBuild": "2026-12-17T05:51:15.668Z",
   "source": "14 defence and security publishers, read as RSS. Each was probed before being added; outlets whose feeds did not answer are absent rather than listed and broken.",
   "method": "Every item is tested twice — once against a military vocabulary and once against five theme vocabularies — and kept only when both match, because 'AI' and 'drone' appear constantly in civil reporting. Items whose headlines are near-duplicates are folded into one story and the outlets behind it are counted, so a story's grade is the number of independent newsrooms carrying it. The register accumulates across scheduled runs and drops stories not seen for two years.",
   "refusal": "Nothing here is written by this project. A story is a headline someone else published, the outlets that published it, and what a keyword classifier made of it. No prose is generated, no claim is verified, and a high corroboration count means many newsrooms carried something — not that it is true.",
@@ -12,15 +12,15 @@
     "Which stories matter. Ordering is by corroboration and recency, both mechanical. Neither is a judgement about significance."
   ],
   "counts": {
-    "stories": 499,
-    "createdThisRun": 0,
-    "corroboratedThisRun": 0,
+    "stories": 500,
+    "createdThisRun": 1,
+    "corroboratedThisRun": 1,
     "feedsAnswered": 14,
     "feedsTried": 14,
-    "itemsSeen": 196,
+    "itemsSeen": 227,
     "corroboration": {
       "one": 433,
-      "two": 33,
+      "two": 34,
       "threePlus": 33
     }
   },
@@ -28,7 +28,7 @@
     {
       "id": "drone",
       "label": "Drones and loitering munitions",
-      "n": 266
+      "n": 267
     },
     {
       "id": "autonomy",
@@ -80,7 +80,7 @@
     {
       "iso": "FRA",
       "name": "France",
-      "n": 12
+      "n": 13
     },
     {
       "iso": "RUS",
@@ -147,14 +147,14 @@
     {
       "outlet": "The War Zone",
       "ok": true,
-      "items": 38,
+      "items": 39,
       "kept": 3
     },
     {
       "outlet": "Indian Defence Research Wing",
       "ok": true,
-      "items": 0,
-      "kept": 0
+      "items": 30,
+      "kept": 1
     },
     {
       "outlet": "Military Times",
@@ -184,13 +184,13 @@
       "outlet": "Defence Industry Europe",
       "ok": true,
       "items": 10,
-      "kept": 2
+      "kept": 1
     },
     {
       "outlet": "Defense News",
       "ok": true,
       "items": 10,
-      "kept": 2
+      "kept": 1
     },
     {
       "outlet": "Breaking Defense",
@@ -208,13 +208,13 @@
       "outlet": "Naval News",
       "ok": true,
       "items": 10,
-      "kept": 1
+      "kept": 2
     },
     {
       "outlet": "Defence Blog",
       "ok": true,
       "items": 10,
-      "kept": 4
+      "kept": 0
     },
     {
       "outlet": "UK Ministry of Defence",
@@ -1312,6 +1312,28 @@
       ]
     },
     {
+      "id": "https://idrw.org/anduril-official-says-fury-combat-drone-is-ready-to-be-pitched-to-iaf/",
+      "headline": "Anduril Official Says Fury Combat Drone Is Ready to Be Pitched to IAF",
+      "firstSeen": "2026-10-31",
+      "lastSeen": "2026-12-17",
+      "themes": [
+        "drone"
+      ],
+      "countries": [],
+      "sources": [
+        {
+          "outlet": "Indian Defence Research Wing",
+          "url": "https://idrw.org/anduril-official-says-fury-combat-drone-is-ready-to-be-pitched-to-iaf/",
+          "published": "2026-10-31"
+        },
+        {
+          "outlet": "Defence Industry Europe",
+          "url": "https://defence-industry.eu/anduril-industries-says-fury-combat-drone-is-ready-for-scaled-production-at-ohios-arsenal-1-facility/",
+          "published": "2026-12-17"
+        }
+      ]
+    },
+    {
       "id": "https://defence-industry.eu/u-s-army-western-hemisphere-command-launches-first-autonomous-cargo-mission-with-saronics-marauder/",
       "headline": "U.S. Army Western Hemisphere Command launches first autonomous cargo mission with Saronic’s Marauder",
       "firstSeen": "2026-12-15",
@@ -2127,6 +2149,28 @@
           "outlet": "Defense News",
           "url": "https://www.defensenews.com/news/your-military/2026/09/16/us-military-must-adapt-as-formations-will-be-hunted-by-autonomous-systems-caine-says/",
           "published": "2026-09-16"
+        }
+      ]
+    },
+    {
+      "id": "https://www.navalnews.com/features/2026/12/french-navy-stands-up-flottille-41f-drone-squadron/",
+      "headline": "French Navy Stands Up Flottille 41F, Its First Dedicated Aerial Drone Squadron",
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-17",
+      "themes": [
+        "drone"
+      ],
+      "countries": [
+        {
+          "iso": "FRA",
+          "name": "France"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "Naval News",
+          "url": "https://www.navalnews.com/features/2026/12/french-navy-stands-up-flottille-41f-drone-squadron/",
+          "published": "2026-12-17"
         }
       ]
     },
@@ -6040,23 +6084,6 @@
           "outlet": "Indian Defence Research Wing",
           "url": "https://idrw.org/sagar-defence-to-showcase-its-swarm-boats-at-euronaval-2026-in-paris/",
           "published": "2026-11-01"
-        }
-      ]
-    },
-    {
-      "id": "https://idrw.org/anduril-official-says-fury-combat-drone-is-ready-to-be-pitched-to-iaf/",
-      "headline": "Anduril Official Says Fury Combat Drone Is Ready to Be Pitched to IAF",
-      "firstSeen": "2026-10-31",
-      "lastSeen": "2026-10-31",
-      "themes": [
-        "drone"
-      ],
-      "countries": [],
-      "sources": [
-        {
-          "outlet": "Indian Defence Research Wing",
-          "url": "https://idrw.org/anduril-official-says-fury-combat-drone-is-ready-to-be-pitched-to-iaf/",
-          "published": "2026-10-31"
         }
       ]
     },
