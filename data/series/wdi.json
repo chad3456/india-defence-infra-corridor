@@ -165,171 +165,6 @@
     ]
   },
   {
-    "id": "wdi-gdp-growth",
-    "title": "GDP growth",
-    "definition": "Annual percentage growth of GDP at constant local prices.",
-    "category": "economy",
-    "unit": "% per year",
-    "unitShort": "%",
-    "frequency": "annual",
-    "higherIsBetter": true,
-    "points": [
-      {
-        "period": "2001",
-        "value": 4.82396626397303
-      },
-      {
-        "period": "2002",
-        "value": 3.80397532120038
-      },
-      {
-        "period": "2003",
-        "value": 7.86038147545045
-      },
-      {
-        "period": "2004",
-        "value": 7.92293661307978
-      },
-      {
-        "period": "2005",
-        "value": 7.92343062131789
-      },
-      {
-        "period": "2006",
-        "value": 8.06073257305057
-      },
-      {
-        "period": "2007",
-        "value": 7.66081506510766
-      },
-      {
-        "period": "2008",
-        "value": 3.08669805950082
-      },
-      {
-        "period": "2009",
-        "value": 7.8618888330338
-      },
-      {
-        "period": "2010",
-        "value": 8.49758470165625
-      },
-      {
-        "period": "2011",
-        "value": 5.24131620024293
-      },
-      {
-        "period": "2012",
-        "value": 5.45638755164772
-      },
-      {
-        "period": "2013",
-        "value": 6.38610640091713
-      },
-      {
-        "period": "2014",
-        "value": 7.41022760516977
-      },
-      {
-        "period": "2015",
-        "value": 7.99625378567987
-      },
-      {
-        "period": "2016",
-        "value": 8.25630550176662
-      },
-      {
-        "period": "2017",
-        "value": 6.79538341902422
-      },
-      {
-        "period": "2018",
-        "value": 6.45385134495295
-      },
-      {
-        "period": "2019",
-        "value": 3.87143694070524
-      },
-      {
-        "period": "2020",
-        "value": -5.77772470687303
-      },
-      {
-        "period": "2021",
-        "value": 9.68959249191741
-      },
-      {
-        "period": "2022",
-        "value": 7.6093649776932
-      },
-      {
-        "period": "2023",
-        "value": 7.210224629335
-      },
-      {
-        "period": "2024",
-        "value": 7.09927893176518
-      },
-      {
-        "period": "2025",
-        "value": 7.56666179284244
-      }
-    ],
-    "sourceIds": [
-      "worldbank-wdi"
-    ],
-    "provenance": "multilateral",
-    "confidence": "high",
-    "lastVerified": "2026-12-17",
-    "notes": [
-      "World Bank indicator NY.GDP.MKTP.KD.ZG. History is restated by the World Bank as national accounts are revised; this series is rewritten in full on every pipeline run rather than appended to."
-    ],
-    "peers": [
-      {
-        "country": "India",
-        "iso3": "IND",
-        "value": 7.56666179284244,
-        "period": "2025",
-        "sourceId": "worldbank-wdi"
-      },
-      {
-        "country": "China",
-        "iso3": "CHN",
-        "value": 4.95994886240992,
-        "period": "2025",
-        "sourceId": "worldbank-wdi"
-      },
-      {
-        "country": "Vietnam",
-        "iso3": "VNM",
-        "value": 8.01882998978245,
-        "period": "2025",
-        "sourceId": "worldbank-wdi"
-      },
-      {
-        "country": "Brazil",
-        "iso3": "BRA",
-        "value": 2.2857464902475,
-        "period": "2025",
-        "sourceId": "worldbank-wdi"
-      },
-      {
-        "country": "Indonesia",
-        "iso3": "IDN",
-        "value": 5.10808904438025,
-        "period": "2025",
-        "sourceId": "worldbank-wdi"
-      },
-      {
-        "country": "United States",
-        "iso3": "USA",
-        "value": 2.16138195623856,
-        "period": "2025",
-        "sourceId": "worldbank-wdi"
-      }
-    ]
-  },
-  {
     "id": "wdi-gdp-per-capita",
     "title": "GDP per capita (current US$)",
     "definition": "GDP divided by midyear population.",
@@ -425,19 +260,19 @@
       },
       {
         "period": "2022",
-        "value": 2285.16465192042
+        "value": 2279.98145719369
       },
       {
         "period": "2023",
-        "value": 2441.95535031146
+        "value": 2434.44826340989
       },
       {
         "period": "2024",
-        "value": 2591.27580724352
+        "value": 2591.9916607122
       },
       {
         "period": "2025",
-        "value": 2670.30209540351
+        "value": 2702.47987141553
       }
     ],
     "sourceIds": [
@@ -454,7 +289,7 @@
       {
         "country": "India",
         "iso3": "IND",
-        "value": 2670.30209540351,
+        "value": 2702.47987141553,
         "period": "2025",
         "sourceId": "worldbank-wdi"
       },
@@ -468,7 +303,7 @@
       {
         "country": "Vietnam",
         "iso3": "VNM",
-        "value": 5065.99091906064,
+        "value": 5065.99091899299,
         "period": "2025",
         "sourceId": "worldbank-wdi"
       },
@@ -482,172 +317,7 @@
       {
         "country": "Indonesia",
         "iso3": "IDN",
-        "value": 5059.62596404457,
-        "period": "2025",
-        "sourceId": "worldbank-wdi"
-      },
-      {
-        "country": "United States",
-        "iso3": "USA",
-        "value": 90026.5163005744,
-        "period": "2025",
-        "sourceId": "worldbank-wdi"
-      }
-    ]
-  },
-  {
-    "id": "wdi-gdp-per-capita-ppp",
-    "title": "GDP per capita, PPP",
-    "definition": "GDP per capita converted at purchasing power parity.",
-    "category": "economy",
-    "unit": "current international $",
-    "unitShort": "int$",
-    "frequency": "annual",
-    "higherIsBetter": true,
-    "points": [
-      {
-        "period": "2001",
-        "value": 2136.32325134947
-      },
-      {
-        "period": "2002",
-        "value": 2211.62562513784
-      },
-      {
-        "period": "2003",
-        "value": 2390.73827838828
-      },
-      {
-        "period": "2004",
-        "value": 2604.78313814891
-      },
-      {
-        "period": "2005",
-        "value": 2852.39802783007
-      },
-      {
-        "period": "2006",
-        "value": 3128.06450193583
-      },
-      {
-        "period": "2007",
-        "value": 3407.23838129709
-      },
-      {
-        "period": "2008",
-        "value": 3528.94302493162
-      },
-      {
-        "period": "2009",
-        "value": 3774.87966856294
-      },
-      {
-        "period": "2010",
-        "value": 4085.5641012345
-      },
-      {
-        "period": "2011",
-        "value": 4326.67118367021
-      },
-      {
-        "period": "2012",
-        "value": 4681.12393706313
-      },
-      {
-        "period": "2013",
-        "value": 4870.23562464539
-      },
-      {
-        "period": "2014",
-        "value": 5042.38256477318
-      },
-      {
-        "period": "2015",
-        "value": 5269.11774528716
-      },
-      {
-        "period": "2016",
-        "value": 5633.77275665841
-      },
-      {
-        "period": "2017",
-        "value": 5968.11490280172
-      },
-      {
-        "period": "2018",
-        "value": 6521.97490856972
-      },
-      {
-        "period": "2019",
-        "value": 6945.40309824538
-      },
-      {
-        "period": "2020",
-        "value": 6766.06119055994
-      },
-      {
-        "period": "2021",
-        "value": 7818.65701757504
-      },
-      {
-        "period": "2022",
-        "value": 8941.09277447514
-      },
-      {
-        "period": "2023",
-        "value": 9853.04309264591
-      },
-      {
-        "period": "2024",
-        "value": 10718.5934040662
-      },
-      {
-        "period": "2025",
-        "value": 11747.9160436011
-      }
-    ],
-    "sourceIds": [
-      "worldbank-wdi"
-    ],
-    "provenance": "multilateral",
-    "confidence": "high",
-    "lastVerified": "2026-12-17",
-    "notes": [
-      "World Bank indicator NY.GDP.PCAP.PP.CD. History is restated by the World Bank as national accounts are revised; this series is rewritten in full on every pipeline run rather than appended to."
-    ],
-    "peers": [
-      {
-        "country": "India",
-        "iso3": "IND",
-        "value": 11747.9160436011,
-        "period": "2025",
-        "sourceId": "worldbank-wdi"
-      },
-      {
-        "country": "China",
-        "iso3": "CHN",
-        "value": 29333.3311051433,
-        "period": "2025",
-        "sourceId": "worldbank-wdi"
-      },
-      {
-        "country": "Vietnam",
-        "iso3": "VNM",
-        "value": 18088.491587163,
-        "period": "2025",
-        "sourceId": "worldbank-wdi"
-      },
-      {
-        "country": "Brazil",
-        "iso3": "BRA",
-        "value": 23433.2897595431,
-        "period": "2025",
-        "sourceId": "worldbank-wdi"
-      },
-      {
-        "country": "Indonesia",
-        "iso3": "IDN",
-        "value": 17659.7921291587,
+        "value": 5059.62596411213,
         "period": "2025",
         "sourceId": "worldbank-wdi"
       },
@@ -821,172 +491,6 @@
         "iso3": "USA",
         "value": 88810,
         "period": "2025",
-        "sourceId": "worldbank-wdi"
-      }
-    ]
-  },
-  {
-    "id": "wdi-inflation",
-    "title": "Inflation, consumer prices",
-    "definition": "Annual percentage change in the consumer price index.",
-    "category": "economy",
-    "unit": "% per year",
-    "unitShort": "%",
-    "frequency": "annual",
-    "higherIsBetter": false,
-    "points": [
-      {
-        "period": "2001",
-        "value": 3.77929312235637
-      },
-      {
-        "period": "2002",
-        "value": 4.29715203929561
-      },
-      {
-        "period": "2003",
-        "value": 3.80585899528852
-      },
-      {
-        "period": "2004",
-        "value": 3.76725173477517
-      },
-      {
-        "period": "2005",
-        "value": 4.24634362031923
-      },
-      {
-        "period": "2006",
-        "value": 5.79652337561633
-      },
-      {
-        "period": "2007",
-        "value": 6.37288135593231
-      },
-      {
-        "period": "2008",
-        "value": 8.34926704907574
-      },
-      {
-        "period": "2009",
-        "value": 10.8823529411764
-      },
-      {
-        "period": "2010",
-        "value": 11.9893899204244
-      },
-      {
-        "period": "2011",
-        "value": 8.9117933648336
-      },
-      {
-        "period": "2012",
-        "value": 9.47899691419792
-      },
-      {
-        "period": "2013",
-        "value": 10.0178784746104
-      },
-      {
-        "period": "2014",
-        "value": 6.66565671867899
-      },
-      {
-        "period": "2015",
-        "value": 4.90697344127249
-      },
-      {
-        "period": "2016",
-        "value": 4.94821634062134
-      },
-      {
-        "period": "2017",
-        "value": 3.32817337461304
-      },
-      {
-        "period": "2018",
-        "value": 3.93882646691642
-      },
-      {
-        "period": "2019",
-        "value": 3.72950573539123
-      },
-      {
-        "period": "2020",
-        "value": 6.62343677628529
-      },
-      {
-        "period": "2021",
-        "value": 5.13140747176363
-      },
-      {
-        "period": "2022",
-        "value": 6.69903414079857
-      },
-      {
-        "period": "2023",
-        "value": 5.64914318907925
-      },
-      {
-        "period": "2024",
-        "value": 4.9530355097366
-      },
-      {
-        "period": "2025",
-        "value": 2.39884954182294
-      }
-    ],
-    "sourceIds": [
-      "worldbank-wdi"
-    ],
-    "provenance": "multilateral",
-    "confidence": "high",
-    "lastVerified": "2026-12-17",
-    "notes": [
-      "World Bank indicator FP.CPI.TOTL.ZG. History is restated by the World Bank as national accounts are revised; this series is rewritten in full on every pipeline run rather than appended to.",
-      "Peer comparison uses each country's latest available year (2024, 2025), which are not all the same."
-    ],
-    "peers": [
-      {
-        "country": "India",
-        "iso3": "IND",
-        "value": 2.39884954182294,
-        "period": "2025",
-        "sourceId": "worldbank-wdi"
-      },
-      {
-        "country": "China",
-        "iso3": "CHN",
-        "value": 0.0595646916565402,
-        "period": "2025",
-        "sourceId": "worldbank-wdi"
-      },
-      {
-        "country": "Vietnam",
-        "iso3": "VNM",
-        "value": 3.30999314219739,
-        "period": "2025",
-        "sourceId": "worldbank-wdi"
-      },
-      {
-        "country": "Brazil",
-        "iso3": "BRA",
-        "value": 5.01675279604836,
-        "period": "2025",
-        "sourceId": "worldbank-wdi"
-      },
-      {
-        "country": "Indonesia",
-        "iso3": "IDN",
-        "value": 1.91333443295079,
-        "period": "2025",
-        "sourceId": "worldbank-wdi"
-      },
-      {
-        "country": "United States",
-        "iso3": "USA",
-        "value": 2.94952520485207,
-        "period": "2024",
         "sourceId": "worldbank-wdi"
       }
     ]
@@ -1544,19 +1048,19 @@
       },
       {
         "period": "2022",
-        "value": 31.7941969900494
+        "value": 31.7228452235234
       },
       {
         "period": "2023",
-        "value": 32.8913417357203
+        "value": 32.8023209871546
       },
       {
         "period": "2024",
-        "value": 32.8269324325985
+        "value": 32.3133647912023
       },
       {
         "period": "2025",
-        "value": 32.559492763302
+        "value": 32.3142245068528
       }
     ],
     "sourceIds": [
@@ -1573,15 +1077,15 @@
       {
         "country": "India",
         "iso3": "IND",
-        "value": 32.559492763302,
+        "value": 32.3142245068528,
         "period": "2025",
         "sourceId": "worldbank-wdi"
       },
       {
         "country": "China",
         "iso3": "CHN",
-        "value": 43.3210475865354,
-        "period": "2024",
+        "value": 43.0885628376539,
+        "period": "2025",
         "sourceId": "worldbank-wdi"
       },
       {
@@ -1698,7 +1202,7 @@
       },
       {
         "period": "2022",
-        "value": 6.93372148022965
+        "value": 6.91799446091717
       }
     ],
     "sourceIds": [
@@ -1710,13 +1214,13 @@
     "notes": [
       "India's tax-to-GDP ratio is low for its income level, which constrains every spending series on this site.",
       "World Bank indicator GC.TAX.TOTL.GD.ZS. History is restated by the World Bank as national accounts are revised; this series is rewritten in full on every pipeline run rather than appended to.",
-      "Peer comparison uses each country's latest available year (2009, 2022, 2024), which are not all the same."
+      "Peer comparison uses each country's latest available year (2009, 2022, 2024, 2025), which are not all the same."
     ],
     "peers": [
       {
         "country": "India",
         "iso3": "IND",
-        "value": 6.93372148022965,
+        "value": 6.91799446091717,
         "period": "2022",
         "sourceId": "worldbank-wdi"
       },
@@ -1730,8 +1234,8 @@
       {
         "country": "Brazil",
         "iso3": "BRA",
-        "value": 15.4102340832552,
-        "period": "2024",
+        "value": 15.5692226243733,
+        "period": "2025",
         "sourceId": "worldbank-wdi"
       },
       {
@@ -1744,8 +1248,8 @@
       {
         "country": "United States",
         "iso3": "USA",
-        "value": 10.7694743667429,
-        "period": "2024",
+        "value": 11.7407865530051,
+        "period": "2025",
         "sourceId": "worldbank-wdi"
       }
     ]
@@ -2185,11 +1689,11 @@
       },
       {
         "period": "2024",
-        "value": 829785193474.459
+        "value": 830075081060.014
       },
       {
         "period": "2025",
-        "value": 880740846621.545
+        "value": 868031851783.716
       }
     ],
     "sourceIds": [
@@ -2206,21 +1710,21 @@
       {
         "country": "India",
         "iso3": "IND",
-        "value": 880740846621.545,
+        "value": 868031851783.716,
         "period": "2025",
         "sourceId": "worldbank-wdi"
       },
       {
         "country": "China",
         "iso3": "CHN",
-        "value": 4108470555117.51,
+        "value": 4108470555120.53,
         "period": "2025",
         "sourceId": "worldbank-wdi"
       },
       {
         "country": "Vietnam",
         "iso3": "VNM",
-        "value": 505661231330.217,
+        "value": 505661231336.969,
         "period": "2025",
         "sourceId": "worldbank-wdi"
       },
@@ -2234,7 +1738,7 @@
       {
         "country": "Indonesia",
         "iso3": "IDN",
-        "value": 330279431218.799,
+        "value": 330279431214.39,
         "period": "2025",
         "sourceId": "worldbank-wdi"
       },
@@ -2343,19 +1847,19 @@
       },
       {
         "period": "2022",
-        "value": 24.0401716365956
+        "value": 23.9856438848418
       },
       {
         "period": "2023",
-        "value": 22.354801966733
+        "value": 22.2860785803656
       },
       {
         "period": "2024",
-        "value": 22.0639816354399
+        "value": 22.0777871635234
       },
       {
         "period": "2025",
-        "value": 22.2630410669804
+        "value": 22.2061915674267
       }
     ],
     "sourceIds": [
@@ -2372,14 +1876,14 @@
       {
         "country": "India",
         "iso3": "IND",
-        "value": 22.2630410669804,
+        "value": 22.2061915674267,
         "period": "2025",
         "sourceId": "worldbank-wdi"
       },
       {
         "country": "China",
         "iso3": "CHN",
-        "value": 21.0711983566772,
+        "value": 21.0711983566927,
         "period": "2025",
         "sourceId": "worldbank-wdi"
       },
@@ -2408,6 +1912,502 @@
         "country": "United States",
         "iso3": "USA",
         "value": 10.97469647515,
+        "period": "2024",
+        "sourceId": "worldbank-wdi"
+      }
+    ]
+  },
+  {
+    "id": "wdi-gdp-growth",
+    "title": "GDP growth",
+    "definition": "Annual percentage growth of GDP at constant local prices.",
+    "category": "economy",
+    "unit": "% per year",
+    "unitShort": "%",
+    "frequency": "annual",
+    "higherIsBetter": true,
+    "points": [
+      {
+        "period": "2001",
+        "value": 4.82396626397303
+      },
+      {
+        "period": "2002",
+        "value": 3.80397532120038
+      },
+      {
+        "period": "2003",
+        "value": 7.86038147545045
+      },
+      {
+        "period": "2004",
+        "value": 7.92293661307978
+      },
+      {
+        "period": "2005",
+        "value": 7.92343062131789
+      },
+      {
+        "period": "2006",
+        "value": 8.06073257305057
+      },
+      {
+        "period": "2007",
+        "value": 7.66081506510766
+      },
+      {
+        "period": "2008",
+        "value": 3.08669805950082
+      },
+      {
+        "period": "2009",
+        "value": 7.8618888330338
+      },
+      {
+        "period": "2010",
+        "value": 8.49758470165625
+      },
+      {
+        "period": "2011",
+        "value": 5.24131620024293
+      },
+      {
+        "period": "2012",
+        "value": 5.45638755164772
+      },
+      {
+        "period": "2013",
+        "value": 6.38610640091713
+      },
+      {
+        "period": "2014",
+        "value": 7.41022760516977
+      },
+      {
+        "period": "2015",
+        "value": 7.99625378567987
+      },
+      {
+        "period": "2016",
+        "value": 8.25630550176662
+      },
+      {
+        "period": "2017",
+        "value": 6.79538341902422
+      },
+      {
+        "period": "2018",
+        "value": 6.45385134495295
+      },
+      {
+        "period": "2019",
+        "value": 3.87143694070524
+      },
+      {
+        "period": "2020",
+        "value": -5.77772470687303
+      },
+      {
+        "period": "2021",
+        "value": 9.68959249191741
+      },
+      {
+        "period": "2022",
+        "value": 7.6093649776932
+      },
+      {
+        "period": "2023",
+        "value": 7.210224629335
+      },
+      {
+        "period": "2024",
+        "value": 7.09927893176518
+      },
+      {
+        "period": "2025",
+        "value": 7.56666179284244
+      }
+    ],
+    "sourceIds": [
+      "worldbank-wdi"
+    ],
+    "provenance": "multilateral",
+    "confidence": "high",
+    "lastVerified": "2026-12-17",
+    "notes": [
+      "World Bank indicator NY.GDP.MKTP.KD.ZG. History is restated by the World Bank as national accounts are revised; this series is rewritten in full on every pipeline run rather than appended to."
+    ],
+    "peers": [
+      {
+        "country": "India",
+        "iso3": "IND",
+        "value": 7.56666179284244,
+        "period": "2025",
+        "sourceId": "worldbank-wdi"
+      },
+      {
+        "country": "China",
+        "iso3": "CHN",
+        "value": 4.95994886240992,
+        "period": "2025",
+        "sourceId": "worldbank-wdi"
+      },
+      {
+        "country": "Vietnam",
+        "iso3": "VNM",
+        "value": 8.01882998978245,
+        "period": "2025",
+        "sourceId": "worldbank-wdi"
+      },
+      {
+        "country": "Brazil",
+        "iso3": "BRA",
+        "value": 2.2857464902475,
+        "period": "2025",
+        "sourceId": "worldbank-wdi"
+      },
+      {
+        "country": "Indonesia",
+        "iso3": "IDN",
+        "value": 5.10808904438025,
+        "period": "2025",
+        "sourceId": "worldbank-wdi"
+      },
+      {
+        "country": "United States",
+        "iso3": "USA",
+        "value": 2.16138195623856,
+        "period": "2025",
+        "sourceId": "worldbank-wdi"
+      }
+    ]
+  },
+  {
+    "id": "wdi-gdp-per-capita-ppp",
+    "title": "GDP per capita, PPP",
+    "definition": "GDP per capita converted at purchasing power parity.",
+    "category": "economy",
+    "unit": "current international $",
+    "unitShort": "int$",
+    "frequency": "annual",
+    "higherIsBetter": true,
+    "points": [
+      {
+        "period": "2001",
+        "value": 2136.32325134947
+      },
+      {
+        "period": "2002",
+        "value": 2211.62562513784
+      },
+      {
+        "period": "2003",
+        "value": 2390.73827838828
+      },
+      {
+        "period": "2004",
+        "value": 2604.78313814891
+      },
+      {
+        "period": "2005",
+        "value": 2852.39802783007
+      },
+      {
+        "period": "2006",
+        "value": 3128.06450193583
+      },
+      {
+        "period": "2007",
+        "value": 3407.23838129709
+      },
+      {
+        "period": "2008",
+        "value": 3528.94302493162
+      },
+      {
+        "period": "2009",
+        "value": 3774.87966856294
+      },
+      {
+        "period": "2010",
+        "value": 4085.5641012345
+      },
+      {
+        "period": "2011",
+        "value": 4326.67118367021
+      },
+      {
+        "period": "2012",
+        "value": 4681.12393706313
+      },
+      {
+        "period": "2013",
+        "value": 4870.23562464539
+      },
+      {
+        "period": "2014",
+        "value": 5042.38256477318
+      },
+      {
+        "period": "2015",
+        "value": 5269.11774528716
+      },
+      {
+        "period": "2016",
+        "value": 5633.77275665841
+      },
+      {
+        "period": "2017",
+        "value": 5968.11490280172
+      },
+      {
+        "period": "2018",
+        "value": 6521.97490856972
+      },
+      {
+        "period": "2019",
+        "value": 6945.40309824538
+      },
+      {
+        "period": "2020",
+        "value": 6766.06119055994
+      },
+      {
+        "period": "2021",
+        "value": 7818.65701757504
+      },
+      {
+        "period": "2022",
+        "value": 8941.09277447514
+      },
+      {
+        "period": "2023",
+        "value": 9853.04309264591
+      },
+      {
+        "period": "2024",
+        "value": 10718.5934040662
+      },
+      {
+        "period": "2025",
+        "value": 11747.9160436011
+      }
+    ],
+    "sourceIds": [
+      "worldbank-wdi"
+    ],
+    "provenance": "multilateral",
+    "confidence": "high",
+    "lastVerified": "2026-12-17",
+    "notes": [
+      "World Bank indicator NY.GDP.PCAP.PP.CD. History is restated by the World Bank as national accounts are revised; this series is rewritten in full on every pipeline run rather than appended to."
+    ],
+    "peers": [
+      {
+        "country": "India",
+        "iso3": "IND",
+        "value": 11747.9160436011,
+        "period": "2025",
+        "sourceId": "worldbank-wdi"
+      },
+      {
+        "country": "China",
+        "iso3": "CHN",
+        "value": 29333.3311051433,
+        "period": "2025",
+        "sourceId": "worldbank-wdi"
+      },
+      {
+        "country": "Vietnam",
+        "iso3": "VNM",
+        "value": 18088.491587163,
+        "period": "2025",
+        "sourceId": "worldbank-wdi"
+      },
+      {
+        "country": "Brazil",
+        "iso3": "BRA",
+        "value": 23433.2897595431,
+        "period": "2025",
+        "sourceId": "worldbank-wdi"
+      },
+      {
+        "country": "Indonesia",
+        "iso3": "IDN",
+        "value": 17659.7921291587,
+        "period": "2025",
+        "sourceId": "worldbank-wdi"
+      },
+      {
+        "country": "United States",
+        "iso3": "USA",
+        "value": 90026.5163005744,
+        "period": "2025",
+        "sourceId": "worldbank-wdi"
+      }
+    ]
+  },
+  {
+    "id": "wdi-inflation",
+    "title": "Inflation, consumer prices",
+    "definition": "Annual percentage change in the consumer price index.",
+    "category": "economy",
+    "unit": "% per year",
+    "unitShort": "%",
+    "frequency": "annual",
+    "higherIsBetter": false,
+    "points": [
+      {
+        "period": "2001",
+        "value": 3.77929312235637
+      },
+      {
+        "period": "2002",
+        "value": 4.29715203929561
+      },
+      {
+        "period": "2003",
+        "value": 3.80585899528852
+      },
+      {
+        "period": "2004",
+        "value": 3.76725173477517
+      },
+      {
+        "period": "2005",
+        "value": 4.24634362031923
+      },
+      {
+        "period": "2006",
+        "value": 5.79652337561633
+      },
+      {
+        "period": "2007",
+        "value": 6.37288135593231
+      },
+      {
+        "period": "2008",
+        "value": 8.34926704907574
+      },
+      {
+        "period": "2009",
+        "value": 10.8823529411764
+      },
+      {
+        "period": "2010",
+        "value": 11.9893899204244
+      },
+      {
+        "period": "2011",
+        "value": 8.9117933648336
+      },
+      {
+        "period": "2012",
+        "value": 9.47899691419792
+      },
+      {
+        "period": "2013",
+        "value": 10.0178784746104
+      },
+      {
+        "period": "2014",
+        "value": 6.66565671867899
+      },
+      {
+        "period": "2015",
+        "value": 4.90697344127249
+      },
+      {
+        "period": "2016",
+        "value": 4.94821634062134
+      },
+      {
+        "period": "2017",
+        "value": 3.32817337461304
+      },
+      {
+        "period": "2018",
+        "value": 3.93882646691642
+      },
+      {
+        "period": "2019",
+        "value": 3.72950573539123
+      },
+      {
+        "period": "2020",
+        "value": 6.62343677628529
+      },
+      {
+        "period": "2021",
+        "value": 5.13140747176363
+      },
+      {
+        "period": "2022",
+        "value": 6.69903414079857
+      },
+      {
+        "period": "2023",
+        "value": 5.64914318907925
+      },
+      {
+        "period": "2024",
+        "value": 4.9530355097366
+      },
+      {
+        "period": "2025",
+        "value": 2.39884954182294
+      }
+    ],
+    "sourceIds": [
+      "worldbank-wdi"
+    ],
+    "provenance": "multilateral",
+    "confidence": "high",
+    "lastVerified": "2026-12-17",
+    "notes": [
+      "World Bank indicator FP.CPI.TOTL.ZG. History is restated by the World Bank as national accounts are revised; this series is rewritten in full on every pipeline run rather than appended to.",
+      "Peer comparison uses each country's latest available year (2024, 2025), which are not all the same."
+    ],
+    "peers": [
+      {
+        "country": "India",
+        "iso3": "IND",
+        "value": 2.39884954182294,
+        "period": "2025",
+        "sourceId": "worldbank-wdi"
+      },
+      {
+        "country": "China",
+        "iso3": "CHN",
+        "value": 0.0595646916565402,
+        "period": "2025",
+        "sourceId": "worldbank-wdi"
+      },
+      {
+        "country": "Vietnam",
+        "iso3": "VNM",
+        "value": 3.30999314219739,
+        "period": "2025",
+        "sourceId": "worldbank-wdi"
+      },
+      {
+        "country": "Brazil",
+        "iso3": "BRA",
+        "value": 5.01675279604836,
+        "period": "2025",
+        "sourceId": "worldbank-wdi"
+      },
+      {
+        "country": "Indonesia",
+        "iso3": "IDN",
+        "value": 1.91333443295079,
+        "period": "2025",
+        "sourceId": "worldbank-wdi"
+      },
+      {
+        "country": "United States",
+        "iso3": "USA",
+        "value": 2.94952520485207,
         "period": "2024",
         "sourceId": "worldbank-wdi"
       }
