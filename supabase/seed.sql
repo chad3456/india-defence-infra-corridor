@@ -99,36 +99,36 @@ INSERT INTO bharat_tracker.series (id,title,definition,category,unit,unit_short,
 INSERT INTO bharat_tracker.series (id,title,definition,category,unit,unit_short,frequency,higher_is_better,provenance,confidence,last_verified,notes,source_ids,updated_at) VALUES ('isro-launches-by-vehicle','ISRO missions by launch vehicle','Count of missions flown by each Indian launch vehicle family.','space','missions','missions','point-in-time',NULL,'press','medium','2026-08-17',ARRAY['PSLV has carried roughly every second ISRO satellite. That dependence is a single-point risk, underlined by third-stage failures on PSLV-C61 (May 2025) and PSLV-C62 (January 2026).']::text[],ARRAY['thefederal-isro-100','factly-pslv']::text[],now()) ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,definition=EXCLUDED.definition,category=EXCLUDED.category,unit=EXCLUDED.unit,unit_short=EXCLUDED.unit_short,frequency=EXCLUDED.frequency,higher_is_better=EXCLUDED.higher_is_better,provenance=EXCLUDED.provenance,confidence=EXCLUDED.confidence,last_verified=EXCLUDED.last_verified,notes=EXCLUDED.notes,source_ids=EXCLUDED.source_ids,updated_at=now();
 INSERT INTO bharat_tracker.series (id,title,definition,category,unit,unit_short,frequency,higher_is_better,provenance,confidence,last_verified,notes,source_ids,updated_at) VALUES ('isro-record-single-launch','Satellites on a single launch','Largest number of satellites placed in orbit by India on one launch vehicle.','space','satellites','sats','point-in-time',true,'press','high','2026-08-17',ARRAY['The 2017 PSLV-C37 record of 104 satellites stood as a world record until surpassed by SpaceX Transporter missions.']::text[],ARRAY['factly-pslv']::text[],now()) ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,definition=EXCLUDED.definition,category=EXCLUDED.category,unit=EXCLUDED.unit,unit_short=EXCLUDED.unit_short,frequency=EXCLUDED.frequency,higher_is_better=EXCLUDED.higher_is_better,provenance=EXCLUDED.provenance,confidence=EXCLUDED.confidence,last_verified=EXCLUDED.last_verified,notes=EXCLUDED.notes,source_ids=EXCLUDED.source_ids,updated_at=now();
 INSERT INTO bharat_tracker.series (id,title,definition,category,unit,unit_short,frequency,higher_is_better,provenance,confidence,last_verified,notes,source_ids,updated_at) VALUES ('wdi-gdp-current-usd','GDP (current US$)','Gross domestic product at current market prices.','economy','current US$','US$','annual',true,'multilateral','high','2026-12-17',ARRAY['World Bank indicator NY.GDP.MKTP.CD. History is restated by the World Bank as national accounts are revised; this series is rewritten in full on every pipeline run rather than appended to.']::text[],ARRAY['worldbank-wdi']::text[],now()) ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,definition=EXCLUDED.definition,category=EXCLUDED.category,unit=EXCLUDED.unit,unit_short=EXCLUDED.unit_short,frequency=EXCLUDED.frequency,higher_is_better=EXCLUDED.higher_is_better,provenance=EXCLUDED.provenance,confidence=EXCLUDED.confidence,last_verified=EXCLUDED.last_verified,notes=EXCLUDED.notes,source_ids=EXCLUDED.source_ids,updated_at=now();
+INSERT INTO bharat_tracker.series (id,title,definition,category,unit,unit_short,frequency,higher_is_better,provenance,confidence,last_verified,notes,source_ids,updated_at) VALUES ('wdi-gdp-growth','GDP growth','Annual percentage growth of GDP at constant local prices.','economy','% per year','%','annual',true,'multilateral','high','2026-12-17',ARRAY['World Bank indicator NY.GDP.MKTP.KD.ZG. History is restated by the World Bank as national accounts are revised; this series is rewritten in full on every pipeline run rather than appended to.']::text[],ARRAY['worldbank-wdi']::text[],now()) ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,definition=EXCLUDED.definition,category=EXCLUDED.category,unit=EXCLUDED.unit,unit_short=EXCLUDED.unit_short,frequency=EXCLUDED.frequency,higher_is_better=EXCLUDED.higher_is_better,provenance=EXCLUDED.provenance,confidence=EXCLUDED.confidence,last_verified=EXCLUDED.last_verified,notes=EXCLUDED.notes,source_ids=EXCLUDED.source_ids,updated_at=now();
 INSERT INTO bharat_tracker.series (id,title,definition,category,unit,unit_short,frequency,higher_is_better,provenance,confidence,last_verified,notes,source_ids,updated_at) VALUES ('wdi-gdp-per-capita','GDP per capita (current US$)','GDP divided by midyear population.','economy','current US$','US$','annual',true,'multilateral','high','2026-12-17',ARRAY['The measure that matters for living standards. India''s headline GDP rank flatters a per-capita position outside the world''s top 130.','World Bank indicator NY.GDP.PCAP.CD. History is restated by the World Bank as national accounts are revised; this series is rewritten in full on every pipeline run rather than appended to.']::text[],ARRAY['worldbank-wdi']::text[],now()) ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,definition=EXCLUDED.definition,category=EXCLUDED.category,unit=EXCLUDED.unit,unit_short=EXCLUDED.unit_short,frequency=EXCLUDED.frequency,higher_is_better=EXCLUDED.higher_is_better,provenance=EXCLUDED.provenance,confidence=EXCLUDED.confidence,last_verified=EXCLUDED.last_verified,notes=EXCLUDED.notes,source_ids=EXCLUDED.source_ids,updated_at=now();
+INSERT INTO bharat_tracker.series (id,title,definition,category,unit,unit_short,frequency,higher_is_better,provenance,confidence,last_verified,notes,source_ids,updated_at) VALUES ('wdi-gdp-per-capita-ppp','GDP per capita, PPP','GDP per capita converted at purchasing power parity.','economy','current international $','int$','annual',true,'multilateral','high','2026-12-17',ARRAY['World Bank indicator NY.GDP.PCAP.PP.CD. History is restated by the World Bank as national accounts are revised; this series is rewritten in full on every pipeline run rather than appended to.']::text[],ARRAY['worldbank-wdi']::text[],now()) ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,definition=EXCLUDED.definition,category=EXCLUDED.category,unit=EXCLUDED.unit,unit_short=EXCLUDED.unit_short,frequency=EXCLUDED.frequency,higher_is_better=EXCLUDED.higher_is_better,provenance=EXCLUDED.provenance,confidence=EXCLUDED.confidence,last_verified=EXCLUDED.last_verified,notes=EXCLUDED.notes,source_ids=EXCLUDED.source_ids,updated_at=now();
 INSERT INTO bharat_tracker.series (id,title,definition,category,unit,unit_short,frequency,higher_is_better,provenance,confidence,last_verified,notes,source_ids,updated_at) VALUES ('wdi-gni-per-capita','GNI per capita, Atlas method','Gross national income per capita, Atlas conversion.','economy','current US$','US$','annual',true,'multilateral','high','2026-12-17',ARRAY['World Bank indicator NY.GNP.PCAP.CD. History is restated by the World Bank as national accounts are revised; this series is rewritten in full on every pipeline run rather than appended to.']::text[],ARRAY['worldbank-wdi']::text[],now()) ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,definition=EXCLUDED.definition,category=EXCLUDED.category,unit=EXCLUDED.unit,unit_short=EXCLUDED.unit_short,frequency=EXCLUDED.frequency,higher_is_better=EXCLUDED.higher_is_better,provenance=EXCLUDED.provenance,confidence=EXCLUDED.confidence,last_verified=EXCLUDED.last_verified,notes=EXCLUDED.notes,source_ids=EXCLUDED.source_ids,updated_at=now();
+INSERT INTO bharat_tracker.series (id,title,definition,category,unit,unit_short,frequency,higher_is_better,provenance,confidence,last_verified,notes,source_ids,updated_at) VALUES ('wdi-inflation','Inflation, consumer prices','Annual percentage change in the consumer price index.','economy','% per year','%','annual',false,'multilateral','high','2026-12-17',ARRAY['World Bank indicator FP.CPI.TOTL.ZG. History is restated by the World Bank as national accounts are revised; this series is rewritten in full on every pipeline run rather than appended to.','Peer comparison uses each country''s latest available year (2024, 2025), which are not all the same.']::text[],ARRAY['worldbank-wdi']::text[],now()) ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,definition=EXCLUDED.definition,category=EXCLUDED.category,unit=EXCLUDED.unit,unit_short=EXCLUDED.unit_short,frequency=EXCLUDED.frequency,higher_is_better=EXCLUDED.higher_is_better,provenance=EXCLUDED.provenance,confidence=EXCLUDED.confidence,last_verified=EXCLUDED.last_verified,notes=EXCLUDED.notes,source_ids=EXCLUDED.source_ids,updated_at=now();
 INSERT INTO bharat_tracker.series (id,title,definition,category,unit,unit_short,frequency,higher_is_better,provenance,confidence,last_verified,notes,source_ids,updated_at) VALUES ('wdi-gross-capital-formation','Gross capital formation','Investment in fixed assets plus inventory change, as a share of GDP.','economy','% of GDP','%','annual',true,'multilateral','high','2026-12-17',ARRAY['The best single proxy for how much of national income is being converted into future capacity.','World Bank indicator NE.GDI.TOTL.ZS. History is restated by the World Bank as national accounts are revised; this series is rewritten in full on every pipeline run rather than appended to.','Peer comparison uses each country''s latest available year (2024, 2025), which are not all the same.']::text[],ARRAY['worldbank-wdi']::text[],now()) ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,definition=EXCLUDED.definition,category=EXCLUDED.category,unit=EXCLUDED.unit,unit_short=EXCLUDED.unit_short,frequency=EXCLUDED.frequency,higher_is_better=EXCLUDED.higher_is_better,provenance=EXCLUDED.provenance,confidence=EXCLUDED.confidence,last_verified=EXCLUDED.last_verified,notes=EXCLUDED.notes,source_ids=EXCLUDED.source_ids,updated_at=now();
 INSERT INTO bharat_tracker.series (id,title,definition,category,unit,unit_short,frequency,higher_is_better,provenance,confidence,last_verified,notes,source_ids,updated_at) VALUES ('wdi-fixed-capital-formation','Gross fixed capital formation','Fixed asset investment as a share of GDP.','economy','% of GDP','%','annual',true,'multilateral','high','2026-12-17',ARRAY['World Bank indicator NE.GDI.FTOT.ZS. History is restated by the World Bank as national accounts are revised; this series is rewritten in full on every pipeline run rather than appended to.','Peer comparison uses each country''s latest available year (2024, 2025), which are not all the same.']::text[],ARRAY['worldbank-wdi']::text[],now()) ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,definition=EXCLUDED.definition,category=EXCLUDED.category,unit=EXCLUDED.unit,unit_short=EXCLUDED.unit_short,frequency=EXCLUDED.frequency,higher_is_better=EXCLUDED.higher_is_better,provenance=EXCLUDED.provenance,confidence=EXCLUDED.confidence,last_verified=EXCLUDED.last_verified,notes=EXCLUDED.notes,source_ids=EXCLUDED.source_ids,updated_at=now();
-INSERT INTO bharat_tracker.series (id,title,definition,category,unit,unit_short,frequency,higher_is_better,provenance,confidence,last_verified,notes,source_ids,updated_at) VALUES ('wdi-govt-debt','Central government debt','Total central government debt stock as a share of GDP.','finance','% of GDP','%','annual',false,'multilateral','high','2026-12-17',ARRAY['World Bank indicator GC.DOD.TOTL.GD.ZS. History is restated by the World Bank as national accounts are revised; this series is rewritten in full on every pipeline run rather than appended to.','Peer comparison uses each country''s latest available year (2009, 2018, 2024), which are not all the same.']::text[],ARRAY['worldbank-wdi']::text[],now()) ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,definition=EXCLUDED.definition,category=EXCLUDED.category,unit=EXCLUDED.unit,unit_short=EXCLUDED.unit_short,frequency=EXCLUDED.frequency,higher_is_better=EXCLUDED.higher_is_better,provenance=EXCLUDED.provenance,confidence=EXCLUDED.confidence,last_verified=EXCLUDED.last_verified,notes=EXCLUDED.notes,source_ids=EXCLUDED.source_ids,updated_at=now();
+INSERT INTO bharat_tracker.series (id,title,definition,category,unit,unit_short,frequency,higher_is_better,provenance,confidence,last_verified,notes,source_ids,updated_at) VALUES ('wdi-govt-debt','Central government debt','Total central government debt stock as a share of GDP.','finance','% of GDP','%','annual',false,'multilateral','high','2026-12-17',ARRAY['World Bank indicator GC.DOD.TOTL.GD.ZS. History is restated by the World Bank as national accounts are revised; this series is rewritten in full on every pipeline run rather than appended to.','Peer comparison uses each country''s latest available year (2009, 2018, 2025), which are not all the same.']::text[],ARRAY['worldbank-wdi']::text[],now()) ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,definition=EXCLUDED.definition,category=EXCLUDED.category,unit=EXCLUDED.unit,unit_short=EXCLUDED.unit_short,frequency=EXCLUDED.frequency,higher_is_better=EXCLUDED.higher_is_better,provenance=EXCLUDED.provenance,confidence=EXCLUDED.confidence,last_verified=EXCLUDED.last_verified,notes=EXCLUDED.notes,source_ids=EXCLUDED.source_ids,updated_at=now();
 INSERT INTO bharat_tracker.series (id,title,definition,category,unit,unit_short,frequency,higher_is_better,provenance,confidence,last_verified,notes,source_ids,updated_at) VALUES ('wdi-gross-savings','Gross domestic savings','GDP less final consumption expenditure, as a share of GDP.','economy','% of GDP','%','annual',true,'multilateral','high','2026-12-17',ARRAY['World Bank indicator NY.GDS.TOTL.ZS. History is restated by the World Bank as national accounts are revised; this series is rewritten in full on every pipeline run rather than appended to.','Peer comparison uses each country''s latest available year (2024, 2025), which are not all the same.']::text[],ARRAY['worldbank-wdi']::text[],now()) ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,definition=EXCLUDED.definition,category=EXCLUDED.category,unit=EXCLUDED.unit,unit_short=EXCLUDED.unit_short,frequency=EXCLUDED.frequency,higher_is_better=EXCLUDED.higher_is_better,provenance=EXCLUDED.provenance,confidence=EXCLUDED.confidence,last_verified=EXCLUDED.last_verified,notes=EXCLUDED.notes,source_ids=EXCLUDED.source_ids,updated_at=now();
 INSERT INTO bharat_tracker.series (id,title,definition,category,unit,unit_short,frequency,higher_is_better,provenance,confidence,last_verified,notes,source_ids,updated_at) VALUES ('wdi-tax-revenue','Tax revenue','Compulsory transfers to central government, as a share of GDP.','economy','% of GDP','%','annual',NULL,'multilateral','high','2026-12-17',ARRAY['India''s tax-to-GDP ratio is low for its income level, which constrains every spending series on this site.','World Bank indicator GC.TAX.TOTL.GD.ZS. History is restated by the World Bank as national accounts are revised; this series is rewritten in full on every pipeline run rather than appended to.','Peer comparison uses each country''s latest available year (2009, 2022, 2024, 2025), which are not all the same.']::text[],ARRAY['worldbank-wdi']::text[],now()) ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,definition=EXCLUDED.definition,category=EXCLUDED.category,unit=EXCLUDED.unit,unit_short=EXCLUDED.unit_short,frequency=EXCLUDED.frequency,higher_is_better=EXCLUDED.higher_is_better,provenance=EXCLUDED.provenance,confidence=EXCLUDED.confidence,last_verified=EXCLUDED.last_verified,notes=EXCLUDED.notes,source_ids=EXCLUDED.source_ids,updated_at=now();
 INSERT INTO bharat_tracker.series (id,title,definition,category,unit,unit_short,frequency,higher_is_better,provenance,confidence,last_verified,notes,source_ids,updated_at) VALUES ('wdi-unemployment','Unemployment rate','Share of the labour force without work but available for and seeking employment (ILO estimate).','economy','% of labour force','%','annual',false,'multilateral','high','2026-12-17',ARRAY['World Bank indicator SL.UEM.TOTL.ZS. History is restated by the World Bank as national accounts are revised; this series is rewritten in full on every pipeline run rather than appended to.']::text[],ARRAY['worldbank-wdi']::text[],now()) ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,definition=EXCLUDED.definition,category=EXCLUDED.category,unit=EXCLUDED.unit,unit_short=EXCLUDED.unit_short,frequency=EXCLUDED.frequency,higher_is_better=EXCLUDED.higher_is_better,provenance=EXCLUDED.provenance,confidence=EXCLUDED.confidence,last_verified=EXCLUDED.last_verified,notes=EXCLUDED.notes,source_ids=EXCLUDED.source_ids,updated_at=now();
 INSERT INTO bharat_tracker.series (id,title,definition,category,unit,unit_short,frequency,higher_is_better,provenance,confidence,last_verified,notes,source_ids,updated_at) VALUES ('wdi-female-labour-participation','Female labour force participation','Share of women aged 15+ economically active (ILO estimate).','economy','% of female pop 15+','%','annual',true,'multilateral','high','2026-12-17',ARRAY['One of India''s weakest indicators against every peer — and a direct constraint on growth.','World Bank indicator SL.TLF.CACT.FE.ZS. History is restated by the World Bank as national accounts are revised; this series is rewritten in full on every pipeline run rather than appended to.']::text[],ARRAY['worldbank-wdi']::text[],now()) ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,definition=EXCLUDED.definition,category=EXCLUDED.category,unit=EXCLUDED.unit,unit_short=EXCLUDED.unit_short,frequency=EXCLUDED.frequency,higher_is_better=EXCLUDED.higher_is_better,provenance=EXCLUDED.provenance,confidence=EXCLUDED.confidence,last_verified=EXCLUDED.last_verified,notes=EXCLUDED.notes,source_ids=EXCLUDED.source_ids,updated_at=now();
 INSERT INTO bharat_tracker.series (id,title,definition,category,unit,unit_short,frequency,higher_is_better,provenance,confidence,last_verified,notes,source_ids,updated_at) VALUES ('wdi-exports-usd','Exports of goods and services','Value of all goods and services provided to the rest of the world.','trade','current US$','US$','annual',true,'multilateral','high','2026-12-17',ARRAY['World Bank indicator NE.EXP.GNFS.CD. History is restated by the World Bank as national accounts are revised; this series is rewritten in full on every pipeline run rather than appended to.','Peer comparison uses each country''s latest available year (2024, 2025), which are not all the same.']::text[],ARRAY['worldbank-wdi']::text[],now()) ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,definition=EXCLUDED.definition,category=EXCLUDED.category,unit=EXCLUDED.unit,unit_short=EXCLUDED.unit_short,frequency=EXCLUDED.frequency,higher_is_better=EXCLUDED.higher_is_better,provenance=EXCLUDED.provenance,confidence=EXCLUDED.confidence,last_verified=EXCLUDED.last_verified,notes=EXCLUDED.notes,source_ids=EXCLUDED.source_ids,updated_at=now();
 INSERT INTO bharat_tracker.series (id,title,definition,category,unit,unit_short,frequency,higher_is_better,provenance,confidence,last_verified,notes,source_ids,updated_at) VALUES ('wdi-exports-gdp','Exports as share of GDP','Exports of goods and services as a percentage of GDP.','trade','% of GDP','%','annual',true,'multilateral','high','2026-12-17',ARRAY['World Bank indicator NE.EXP.GNFS.ZS. History is restated by the World Bank as national accounts are revised; this series is rewritten in full on every pipeline run rather than appended to.','Peer comparison uses each country''s latest available year (2024, 2025), which are not all the same.']::text[],ARRAY['worldbank-wdi']::text[],now()) ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,definition=EXCLUDED.definition,category=EXCLUDED.category,unit=EXCLUDED.unit,unit_short=EXCLUDED.unit_short,frequency=EXCLUDED.frequency,higher_is_better=EXCLUDED.higher_is_better,provenance=EXCLUDED.provenance,confidence=EXCLUDED.confidence,last_verified=EXCLUDED.last_verified,notes=EXCLUDED.notes,source_ids=EXCLUDED.source_ids,updated_at=now();
-INSERT INTO bharat_tracker.series (id,title,definition,category,unit,unit_short,frequency,higher_is_better,provenance,confidence,last_verified,notes,source_ids,updated_at) VALUES ('wdi-gdp-growth','GDP growth','Annual percentage growth of GDP at constant local prices.','economy','% per year','%','annual',true,'multilateral','high','2026-12-17',ARRAY['World Bank indicator NY.GDP.MKTP.KD.ZG. History is restated by the World Bank as national accounts are revised; this series is rewritten in full on every pipeline run rather than appended to.']::text[],ARRAY['worldbank-wdi']::text[],now()) ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,definition=EXCLUDED.definition,category=EXCLUDED.category,unit=EXCLUDED.unit,unit_short=EXCLUDED.unit_short,frequency=EXCLUDED.frequency,higher_is_better=EXCLUDED.higher_is_better,provenance=EXCLUDED.provenance,confidence=EXCLUDED.confidence,last_verified=EXCLUDED.last_verified,notes=EXCLUDED.notes,source_ids=EXCLUDED.source_ids,updated_at=now();
-INSERT INTO bharat_tracker.series (id,title,definition,category,unit,unit_short,frequency,higher_is_better,provenance,confidence,last_verified,notes,source_ids,updated_at) VALUES ('wdi-gdp-per-capita-ppp','GDP per capita, PPP','GDP per capita converted at purchasing power parity.','economy','current international $','int$','annual',true,'multilateral','high','2026-12-17',ARRAY['World Bank indicator NY.GDP.PCAP.PP.CD. History is restated by the World Bank as national accounts are revised; this series is rewritten in full on every pipeline run rather than appended to.']::text[],ARRAY['worldbank-wdi']::text[],now()) ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,definition=EXCLUDED.definition,category=EXCLUDED.category,unit=EXCLUDED.unit,unit_short=EXCLUDED.unit_short,frequency=EXCLUDED.frequency,higher_is_better=EXCLUDED.higher_is_better,provenance=EXCLUDED.provenance,confidence=EXCLUDED.confidence,last_verified=EXCLUDED.last_verified,notes=EXCLUDED.notes,source_ids=EXCLUDED.source_ids,updated_at=now();
-INSERT INTO bharat_tracker.series (id,title,definition,category,unit,unit_short,frequency,higher_is_better,provenance,confidence,last_verified,notes,source_ids,updated_at) VALUES ('wdi-inflation','Inflation, consumer prices','Annual percentage change in the consumer price index.','economy','% per year','%','annual',false,'multilateral','high','2026-12-17',ARRAY['World Bank indicator FP.CPI.TOTL.ZG. History is restated by the World Bank as national accounts are revised; this series is rewritten in full on every pipeline run rather than appended to.','Peer comparison uses each country''s latest available year (2024, 2025), which are not all the same.']::text[],ARRAY['worldbank-wdi']::text[],now()) ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,definition=EXCLUDED.definition,category=EXCLUDED.category,unit=EXCLUDED.unit,unit_short=EXCLUDED.unit_short,frequency=EXCLUDED.frequency,higher_is_better=EXCLUDED.higher_is_better,provenance=EXCLUDED.provenance,confidence=EXCLUDED.confidence,last_verified=EXCLUDED.last_verified,notes=EXCLUDED.notes,source_ids=EXCLUDED.source_ids,updated_at=now();
 INSERT INTO bharat_tracker.series (id,title,definition,category,unit,unit_short,frequency,higher_is_better,provenance,confidence,last_verified,notes,source_ids,updated_at) VALUES ('wdi-imports-usd','Imports of goods and services','Value of all goods and services received from the rest of the world.','trade','current US$','US$','annual',NULL,'multilateral','high','2026-12-17',ARRAY['World Bank indicator NE.IMP.GNFS.CD. History is restated by the World Bank as national accounts are revised; this series is rewritten in full on every pipeline run rather than appended to.','Peer comparison uses each country''s latest available year (2024, 2025), which are not all the same.']::text[],ARRAY['worldbank-wdi']::text[],now()) ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,definition=EXCLUDED.definition,category=EXCLUDED.category,unit=EXCLUDED.unit,unit_short=EXCLUDED.unit_short,frequency=EXCLUDED.frequency,higher_is_better=EXCLUDED.higher_is_better,provenance=EXCLUDED.provenance,confidence=EXCLUDED.confidence,last_verified=EXCLUDED.last_verified,notes=EXCLUDED.notes,source_ids=EXCLUDED.source_ids,updated_at=now();
 INSERT INTO bharat_tracker.series (id,title,definition,category,unit,unit_short,frequency,higher_is_better,provenance,confidence,last_verified,notes,source_ids,updated_at) VALUES ('wdi-trade-openness','Trade openness','Sum of exports and imports as a share of GDP.','trade','% of GDP','%','annual',NULL,'multilateral','high','2026-12-17',ARRAY['World Bank indicator NE.TRD.GNFS.ZS. History is restated by the World Bank as national accounts are revised; this series is rewritten in full on every pipeline run rather than appended to.','Peer comparison uses each country''s latest available year (2024, 2025), which are not all the same.']::text[],ARRAY['worldbank-wdi']::text[],now()) ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,definition=EXCLUDED.definition,category=EXCLUDED.category,unit=EXCLUDED.unit,unit_short=EXCLUDED.unit_short,frequency=EXCLUDED.frequency,higher_is_better=EXCLUDED.higher_is_better,provenance=EXCLUDED.provenance,confidence=EXCLUDED.confidence,last_verified=EXCLUDED.last_verified,notes=EXCLUDED.notes,source_ids=EXCLUDED.source_ids,updated_at=now();
-INSERT INTO bharat_tracker.series (id,title,definition,category,unit,unit_short,frequency,higher_is_better,provenance,confidence,last_verified,notes,source_ids,updated_at) VALUES ('wdi-hightech-exports-share','High-technology exports','Share of manufactured exports with high R&D intensity — aerospace, computers, pharmaceuticals, instruments.','trade','% of manufactured exports','%','annual',true,'multilateral','high','2026-12-17',ARRAY['The sharpest test of whether manufacturing is moving up the value chain. Compare against Vietnam.','World Bank indicator TX.VAL.TECH.MF.ZS. History is restated by the World Bank as national accounts are revised; this series is rewritten in full on every pipeline run rather than appended to.','Peer comparison uses each country''s latest available year (2023, 2024), which are not all the same.']::text[],ARRAY['worldbank-wdi']::text[],now()) ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,definition=EXCLUDED.definition,category=EXCLUDED.category,unit=EXCLUDED.unit,unit_short=EXCLUDED.unit_short,frequency=EXCLUDED.frequency,higher_is_better=EXCLUDED.higher_is_better,provenance=EXCLUDED.provenance,confidence=EXCLUDED.confidence,last_verified=EXCLUDED.last_verified,notes=EXCLUDED.notes,source_ids=EXCLUDED.source_ids,updated_at=now();
-INSERT INTO bharat_tracker.series (id,title,definition,category,unit,unit_short,frequency,higher_is_better,provenance,confidence,last_verified,notes,source_ids,updated_at) VALUES ('wdi-hightech-exports-usd','High-technology exports (US$)','Value of high-technology manufactured exports.','trade','current US$','US$','annual',true,'multilateral','high','2026-12-17',ARRAY['World Bank indicator TX.VAL.TECH.CD. History is restated by the World Bank as national accounts are revised; this series is rewritten in full on every pipeline run rather than appended to.','Peer comparison uses each country''s latest available year (2023, 2024), which are not all the same.']::text[],ARRAY['worldbank-wdi']::text[],now()) ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,definition=EXCLUDED.definition,category=EXCLUDED.category,unit=EXCLUDED.unit,unit_short=EXCLUDED.unit_short,frequency=EXCLUDED.frequency,higher_is_better=EXCLUDED.higher_is_better,provenance=EXCLUDED.provenance,confidence=EXCLUDED.confidence,last_verified=EXCLUDED.last_verified,notes=EXCLUDED.notes,source_ids=EXCLUDED.source_ids,updated_at=now();
+INSERT INTO bharat_tracker.series (id,title,definition,category,unit,unit_short,frequency,higher_is_better,provenance,confidence,last_verified,notes,source_ids,updated_at) VALUES ('wdi-hightech-exports-share','High-technology exports','Share of manufactured exports with high R&D intensity — aerospace, computers, pharmaceuticals, instruments.','trade','% of manufactured exports','%','annual',true,'multilateral','high','2026-12-17',ARRAY['The sharpest test of whether manufacturing is moving up the value chain. Compare against Vietnam.','World Bank indicator TX.VAL.TECH.MF.ZS. History is restated by the World Bank as national accounts are revised; this series is rewritten in full on every pipeline run rather than appended to.','Peer comparison uses each country''s latest available year (2023, 2025), which are not all the same.']::text[],ARRAY['worldbank-wdi']::text[],now()) ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,definition=EXCLUDED.definition,category=EXCLUDED.category,unit=EXCLUDED.unit,unit_short=EXCLUDED.unit_short,frequency=EXCLUDED.frequency,higher_is_better=EXCLUDED.higher_is_better,provenance=EXCLUDED.provenance,confidence=EXCLUDED.confidence,last_verified=EXCLUDED.last_verified,notes=EXCLUDED.notes,source_ids=EXCLUDED.source_ids,updated_at=now();
+INSERT INTO bharat_tracker.series (id,title,definition,category,unit,unit_short,frequency,higher_is_better,provenance,confidence,last_verified,notes,source_ids,updated_at) VALUES ('wdi-hightech-exports-usd','High-technology exports (US$)','Value of high-technology manufactured exports.','trade','current US$','US$','annual',true,'multilateral','high','2026-12-17',ARRAY['World Bank indicator TX.VAL.TECH.CD. History is restated by the World Bank as national accounts are revised; this series is rewritten in full on every pipeline run rather than appended to.','Peer comparison uses each country''s latest available year (2023, 2025), which are not all the same.']::text[],ARRAY['worldbank-wdi']::text[],now()) ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,definition=EXCLUDED.definition,category=EXCLUDED.category,unit=EXCLUDED.unit,unit_short=EXCLUDED.unit_short,frequency=EXCLUDED.frequency,higher_is_better=EXCLUDED.higher_is_better,provenance=EXCLUDED.provenance,confidence=EXCLUDED.confidence,last_verified=EXCLUDED.last_verified,notes=EXCLUDED.notes,source_ids=EXCLUDED.source_ids,updated_at=now();
 INSERT INTO bharat_tracker.series (id,title,definition,category,unit,unit_short,frequency,higher_is_better,provenance,confidence,last_verified,notes,source_ids,updated_at) VALUES ('wdi-fdi-inflows','Foreign direct investment, net inflows','Net inflows of investment acquiring a lasting management interest.','trade','current US$','US$','annual',true,'multilateral','high','2026-12-17',ARRAY['World Bank indicator BX.KLT.DINV.CD.WD. History is restated by the World Bank as national accounts are revised; this series is rewritten in full on every pipeline run rather than appended to.']::text[],ARRAY['worldbank-wdi']::text[],now()) ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,definition=EXCLUDED.definition,category=EXCLUDED.category,unit=EXCLUDED.unit,unit_short=EXCLUDED.unit_short,frequency=EXCLUDED.frequency,higher_is_better=EXCLUDED.higher_is_better,provenance=EXCLUDED.provenance,confidence=EXCLUDED.confidence,last_verified=EXCLUDED.last_verified,notes=EXCLUDED.notes,source_ids=EXCLUDED.source_ids,updated_at=now();
 INSERT INTO bharat_tracker.series (id,title,definition,category,unit,unit_short,frequency,higher_is_better,provenance,confidence,last_verified,notes,source_ids,updated_at) VALUES ('wdi-fdi-gdp','FDI net inflows as share of GDP','Foreign direct investment inflows relative to economy size.','trade','% of GDP','%','annual',true,'multilateral','high','2026-12-17',ARRAY['World Bank indicator BX.KLT.DINV.WD.GD.ZS. History is restated by the World Bank as national accounts are revised; this series is rewritten in full on every pipeline run rather than appended to.']::text[],ARRAY['worldbank-wdi']::text[],now()) ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,definition=EXCLUDED.definition,category=EXCLUDED.category,unit=EXCLUDED.unit,unit_short=EXCLUDED.unit_short,frequency=EXCLUDED.frequency,higher_is_better=EXCLUDED.higher_is_better,provenance=EXCLUDED.provenance,confidence=EXCLUDED.confidence,last_verified=EXCLUDED.last_verified,notes=EXCLUDED.notes,source_ids=EXCLUDED.source_ids,updated_at=now();
 INSERT INTO bharat_tracker.series (id,title,definition,category,unit,unit_short,frequency,higher_is_better,provenance,confidence,last_verified,notes,source_ids,updated_at) VALUES ('wdi-current-account','Current account balance','Net trade, income and transfers with the rest of the world, as a share of GDP.','trade','% of GDP','%','annual',NULL,'multilateral','high','2026-12-17',ARRAY['World Bank indicator BN.CAB.XOKA.GD.ZS. History is restated by the World Bank as national accounts are revised; this series is rewritten in full on every pipeline run rather than appended to.']::text[],ARRAY['worldbank-wdi']::text[],now()) ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,definition=EXCLUDED.definition,category=EXCLUDED.category,unit=EXCLUDED.unit,unit_short=EXCLUDED.unit_short,frequency=EXCLUDED.frequency,higher_is_better=EXCLUDED.higher_is_better,provenance=EXCLUDED.provenance,confidence=EXCLUDED.confidence,last_verified=EXCLUDED.last_verified,notes=EXCLUDED.notes,source_ids=EXCLUDED.source_ids,updated_at=now();
 INSERT INTO bharat_tracker.series (id,title,definition,category,unit,unit_short,frequency,higher_is_better,provenance,confidence,last_verified,notes,source_ids,updated_at) VALUES ('wdi-reserves','Total reserves including gold','Foreign exchange reserves, SDRs, IMF position and gold.','trade','current US$','US$','annual',true,'multilateral','high','2026-12-17',ARRAY['World Bank indicator FI.RES.TOTL.CD. History is restated by the World Bank as national accounts are revised; this series is rewritten in full on every pipeline run rather than appended to.']::text[],ARRAY['worldbank-wdi']::text[],now()) ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,definition=EXCLUDED.definition,category=EXCLUDED.category,unit=EXCLUDED.unit,unit_short=EXCLUDED.unit_short,frequency=EXCLUDED.frequency,higher_is_better=EXCLUDED.higher_is_better,provenance=EXCLUDED.provenance,confidence=EXCLUDED.confidence,last_verified=EXCLUDED.last_verified,notes=EXCLUDED.notes,source_ids=EXCLUDED.source_ids,updated_at=now();
 INSERT INTO bharat_tracker.series (id,title,definition,category,unit,unit_short,frequency,higher_is_better,provenance,confidence,last_verified,notes,source_ids,updated_at) VALUES ('wdi-remittances','Personal remittances received','Transfers received from nationals working abroad.','trade','current US$','US$','annual',NULL,'multilateral','high','2026-12-17',ARRAY['India is the world''s largest remittance recipient — a strength that is also a measure of how many skilled workers left.','World Bank indicator BX.TRF.PWKR.CD.DT. History is restated by the World Bank as national accounts are revised; this series is rewritten in full on every pipeline run rather than appended to.','Peer comparison uses each country''s latest available year (2004, 2025), which are not all the same.']::text[],ARRAY['worldbank-wdi']::text[],now()) ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,definition=EXCLUDED.definition,category=EXCLUDED.category,unit=EXCLUDED.unit,unit_short=EXCLUDED.unit_short,frequency=EXCLUDED.frequency,higher_is_better=EXCLUDED.higher_is_better,provenance=EXCLUDED.provenance,confidence=EXCLUDED.confidence,last_verified=EXCLUDED.last_verified,notes=EXCLUDED.notes,source_ids=EXCLUDED.source_ids,updated_at=now();
 INSERT INTO bharat_tracker.series (id,title,definition,category,unit,unit_short,frequency,higher_is_better,provenance,confidence,last_verified,notes,source_ids,updated_at) VALUES ('wdi-merch-exports','Merchandise exports','Value of goods exported, customs basis.','trade','current US$','US$','annual',true,'multilateral','high','2026-12-17',ARRAY['World Bank indicator TX.VAL.MRCH.CD.WT. History is restated by the World Bank as national accounts are revised; this series is rewritten in full on every pipeline run rather than appended to.']::text[],ARRAY['worldbank-wdi']::text[],now()) ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,definition=EXCLUDED.definition,category=EXCLUDED.category,unit=EXCLUDED.unit,unit_short=EXCLUDED.unit_short,frequency=EXCLUDED.frequency,higher_is_better=EXCLUDED.higher_is_better,provenance=EXCLUDED.provenance,confidence=EXCLUDED.confidence,last_verified=EXCLUDED.last_verified,notes=EXCLUDED.notes,source_ids=EXCLUDED.source_ids,updated_at=now();
-INSERT INTO bharat_tracker.series (id,title,definition,category,unit,unit_short,frequency,higher_is_better,provenance,confidence,last_verified,notes,source_ids,updated_at) VALUES ('wdi-manufacturing-gdp','Manufacturing value added','Manufacturing output net of intermediate inputs, as a share of GDP.','manufacturing','% of GDP','%','annual',true,'multilateral','high','2026-12-17',ARRAY['The single most damaging number on this site: essentially flat since 2001 despite a decade of Make in India. The 25% target has never been approached.','World Bank indicator NV.IND.MANF.ZS. History is restated by the World Bank as national accounts are revised; this series is rewritten in full on every pipeline run rather than appended to.','Peer comparison uses each country''s latest available year (2021, 2025), which are not all the same.']::text[],ARRAY['worldbank-wdi']::text[],now()) ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,definition=EXCLUDED.definition,category=EXCLUDED.category,unit=EXCLUDED.unit,unit_short=EXCLUDED.unit_short,frequency=EXCLUDED.frequency,higher_is_better=EXCLUDED.higher_is_better,provenance=EXCLUDED.provenance,confidence=EXCLUDED.confidence,last_verified=EXCLUDED.last_verified,notes=EXCLUDED.notes,source_ids=EXCLUDED.source_ids,updated_at=now();
-INSERT INTO bharat_tracker.series (id,title,definition,category,unit,unit_short,frequency,higher_is_better,provenance,confidence,last_verified,notes,source_ids,updated_at) VALUES ('wdi-manufacturing-usd','Manufacturing value added (US$)','Absolute manufacturing value added.','manufacturing','current US$','US$','annual',true,'multilateral','high','2026-12-17',ARRAY['World Bank indicator NV.IND.MANF.CD. History is restated by the World Bank as national accounts are revised; this series is rewritten in full on every pipeline run rather than appended to.','Peer comparison uses each country''s latest available year (2021, 2025), which are not all the same.']::text[],ARRAY['worldbank-wdi']::text[],now()) ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,definition=EXCLUDED.definition,category=EXCLUDED.category,unit=EXCLUDED.unit,unit_short=EXCLUDED.unit_short,frequency=EXCLUDED.frequency,higher_is_better=EXCLUDED.higher_is_better,provenance=EXCLUDED.provenance,confidence=EXCLUDED.confidence,last_verified=EXCLUDED.last_verified,notes=EXCLUDED.notes,source_ids=EXCLUDED.source_ids,updated_at=now();
-INSERT INTO bharat_tracker.series (id,title,definition,category,unit,unit_short,frequency,higher_is_better,provenance,confidence,last_verified,notes,source_ids,updated_at) VALUES ('wdi-manufacturing-growth','Manufacturing value added growth','Annual growth in real manufacturing value added.','manufacturing','% per year','%','annual',true,'multilateral','high','2026-12-17',ARRAY['World Bank indicator NV.IND.MANF.KD.ZG. History is restated by the World Bank as national accounts are revised; this series is rewritten in full on every pipeline run rather than appended to.']::text[],ARRAY['worldbank-wdi']::text[],now()) ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,definition=EXCLUDED.definition,category=EXCLUDED.category,unit=EXCLUDED.unit,unit_short=EXCLUDED.unit_short,frequency=EXCLUDED.frequency,higher_is_better=EXCLUDED.higher_is_better,provenance=EXCLUDED.provenance,confidence=EXCLUDED.confidence,last_verified=EXCLUDED.last_verified,notes=EXCLUDED.notes,source_ids=EXCLUDED.source_ids,updated_at=now();
-INSERT INTO bharat_tracker.series (id,title,definition,category,unit,unit_short,frequency,higher_is_better,provenance,confidence,last_verified,notes,source_ids,updated_at) VALUES ('wdi-industry-gdp','Industry value added','Mining, manufacturing, construction and utilities, as a share of GDP.','manufacturing','% of GDP','%','annual',true,'multilateral','high','2026-12-17',ARRAY['World Bank indicator NV.IND.TOTL.ZS. History is restated by the World Bank as national accounts are revised; this series is rewritten in full on every pipeline run rather than appended to.','Peer comparison uses each country''s latest available year (2021, 2025), which are not all the same.']::text[],ARRAY['worldbank-wdi']::text[],now()) ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,definition=EXCLUDED.definition,category=EXCLUDED.category,unit=EXCLUDED.unit,unit_short=EXCLUDED.unit_short,frequency=EXCLUDED.frequency,higher_is_better=EXCLUDED.higher_is_better,provenance=EXCLUDED.provenance,confidence=EXCLUDED.confidence,last_verified=EXCLUDED.last_verified,notes=EXCLUDED.notes,source_ids=EXCLUDED.source_ids,updated_at=now();
-INSERT INTO bharat_tracker.series (id,title,definition,category,unit,unit_short,frequency,higher_is_better,provenance,confidence,last_verified,notes,source_ids,updated_at) VALUES ('wdi-agriculture-gdp','Agriculture value added','Agriculture, forestry and fishing, as a share of GDP.','manufacturing','% of GDP','%','annual',NULL,'multilateral','high','2026-12-17',ARRAY['World Bank indicator NV.AGR.TOTL.ZS. History is restated by the World Bank as national accounts are revised; this series is rewritten in full on every pipeline run rather than appended to.','Peer comparison uses each country''s latest available year (2021, 2025), which are not all the same.']::text[],ARRAY['worldbank-wdi']::text[],now()) ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,definition=EXCLUDED.definition,category=EXCLUDED.category,unit=EXCLUDED.unit,unit_short=EXCLUDED.unit_short,frequency=EXCLUDED.frequency,higher_is_better=EXCLUDED.higher_is_better,provenance=EXCLUDED.provenance,confidence=EXCLUDED.confidence,last_verified=EXCLUDED.last_verified,notes=EXCLUDED.notes,source_ids=EXCLUDED.source_ids,updated_at=now();
-INSERT INTO bharat_tracker.series (id,title,definition,category,unit,unit_short,frequency,higher_is_better,provenance,confidence,last_verified,notes,source_ids,updated_at) VALUES ('wdi-services-gdp','Services value added','Services sector output as a share of GDP.','manufacturing','% of GDP','%','annual',NULL,'multilateral','high','2026-12-17',ARRAY['India industrialised out of order — services grew before manufacturing did. This chart is that anomaly.','World Bank indicator NV.SRV.TOTL.ZS. History is restated by the World Bank as national accounts are revised; this series is rewritten in full on every pipeline run rather than appended to.','Peer comparison uses each country''s latest available year (2021, 2025), which are not all the same.']::text[],ARRAY['worldbank-wdi']::text[],now()) ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,definition=EXCLUDED.definition,category=EXCLUDED.category,unit=EXCLUDED.unit,unit_short=EXCLUDED.unit_short,frequency=EXCLUDED.frequency,higher_is_better=EXCLUDED.higher_is_better,provenance=EXCLUDED.provenance,confidence=EXCLUDED.confidence,last_verified=EXCLUDED.last_verified,notes=EXCLUDED.notes,source_ids=EXCLUDED.source_ids,updated_at=now();
+INSERT INTO bharat_tracker.series (id,title,definition,category,unit,unit_short,frequency,higher_is_better,provenance,confidence,last_verified,notes,source_ids,updated_at) VALUES ('wdi-manufacturing-gdp','Manufacturing value added','Manufacturing output net of intermediate inputs, as a share of GDP.','manufacturing','% of GDP','%','annual',true,'multilateral','high','2026-12-17',ARRAY['The single most damaging number on this site: essentially flat since 2001 despite a decade of Make in India. The 25% target has never been approached.','World Bank indicator NV.IND.MANF.ZS. History is restated by the World Bank as national accounts are revised; this series is rewritten in full on every pipeline run rather than appended to.','Peer comparison uses each country''s latest available year (2024, 2025), which are not all the same.']::text[],ARRAY['worldbank-wdi']::text[],now()) ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,definition=EXCLUDED.definition,category=EXCLUDED.category,unit=EXCLUDED.unit,unit_short=EXCLUDED.unit_short,frequency=EXCLUDED.frequency,higher_is_better=EXCLUDED.higher_is_better,provenance=EXCLUDED.provenance,confidence=EXCLUDED.confidence,last_verified=EXCLUDED.last_verified,notes=EXCLUDED.notes,source_ids=EXCLUDED.source_ids,updated_at=now();
+INSERT INTO bharat_tracker.series (id,title,definition,category,unit,unit_short,frequency,higher_is_better,provenance,confidence,last_verified,notes,source_ids,updated_at) VALUES ('wdi-manufacturing-usd','Manufacturing value added (US$)','Absolute manufacturing value added.','manufacturing','current US$','US$','annual',true,'multilateral','high','2026-12-17',ARRAY['World Bank indicator NV.IND.MANF.CD. History is restated by the World Bank as national accounts are revised; this series is rewritten in full on every pipeline run rather than appended to.','Peer comparison uses each country''s latest available year (2024, 2025), which are not all the same.']::text[],ARRAY['worldbank-wdi']::text[],now()) ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,definition=EXCLUDED.definition,category=EXCLUDED.category,unit=EXCLUDED.unit,unit_short=EXCLUDED.unit_short,frequency=EXCLUDED.frequency,higher_is_better=EXCLUDED.higher_is_better,provenance=EXCLUDED.provenance,confidence=EXCLUDED.confidence,last_verified=EXCLUDED.last_verified,notes=EXCLUDED.notes,source_ids=EXCLUDED.source_ids,updated_at=now();
+INSERT INTO bharat_tracker.series (id,title,definition,category,unit,unit_short,frequency,higher_is_better,provenance,confidence,last_verified,notes,source_ids,updated_at) VALUES ('wdi-manufacturing-growth','Manufacturing value added growth','Annual growth in real manufacturing value added.','manufacturing','% per year','%','annual',true,'multilateral','high','2026-12-17',ARRAY['World Bank indicator NV.IND.MANF.KD.ZG. History is restated by the World Bank as national accounts are revised; this series is rewritten in full on every pipeline run rather than appended to.','Peer comparison uses each country''s latest available year (2024, 2025), which are not all the same.']::text[],ARRAY['worldbank-wdi']::text[],now()) ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,definition=EXCLUDED.definition,category=EXCLUDED.category,unit=EXCLUDED.unit,unit_short=EXCLUDED.unit_short,frequency=EXCLUDED.frequency,higher_is_better=EXCLUDED.higher_is_better,provenance=EXCLUDED.provenance,confidence=EXCLUDED.confidence,last_verified=EXCLUDED.last_verified,notes=EXCLUDED.notes,source_ids=EXCLUDED.source_ids,updated_at=now();
+INSERT INTO bharat_tracker.series (id,title,definition,category,unit,unit_short,frequency,higher_is_better,provenance,confidence,last_verified,notes,source_ids,updated_at) VALUES ('wdi-industry-gdp','Industry value added','Mining, manufacturing, construction and utilities, as a share of GDP.','manufacturing','% of GDP','%','annual',true,'multilateral','high','2026-12-17',ARRAY['World Bank indicator NV.IND.TOTL.ZS. History is restated by the World Bank as national accounts are revised; this series is rewritten in full on every pipeline run rather than appended to.','Peer comparison uses each country''s latest available year (2024, 2025), which are not all the same.']::text[],ARRAY['worldbank-wdi']::text[],now()) ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,definition=EXCLUDED.definition,category=EXCLUDED.category,unit=EXCLUDED.unit,unit_short=EXCLUDED.unit_short,frequency=EXCLUDED.frequency,higher_is_better=EXCLUDED.higher_is_better,provenance=EXCLUDED.provenance,confidence=EXCLUDED.confidence,last_verified=EXCLUDED.last_verified,notes=EXCLUDED.notes,source_ids=EXCLUDED.source_ids,updated_at=now();
+INSERT INTO bharat_tracker.series (id,title,definition,category,unit,unit_short,frequency,higher_is_better,provenance,confidence,last_verified,notes,source_ids,updated_at) VALUES ('wdi-agriculture-gdp','Agriculture value added','Agriculture, forestry and fishing, as a share of GDP.','manufacturing','% of GDP','%','annual',NULL,'multilateral','high','2026-12-17',ARRAY['World Bank indicator NV.AGR.TOTL.ZS. History is restated by the World Bank as national accounts are revised; this series is rewritten in full on every pipeline run rather than appended to.','Peer comparison uses each country''s latest available year (2024, 2025), which are not all the same.']::text[],ARRAY['worldbank-wdi']::text[],now()) ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,definition=EXCLUDED.definition,category=EXCLUDED.category,unit=EXCLUDED.unit,unit_short=EXCLUDED.unit_short,frequency=EXCLUDED.frequency,higher_is_better=EXCLUDED.higher_is_better,provenance=EXCLUDED.provenance,confidence=EXCLUDED.confidence,last_verified=EXCLUDED.last_verified,notes=EXCLUDED.notes,source_ids=EXCLUDED.source_ids,updated_at=now();
+INSERT INTO bharat_tracker.series (id,title,definition,category,unit,unit_short,frequency,higher_is_better,provenance,confidence,last_verified,notes,source_ids,updated_at) VALUES ('wdi-services-gdp','Services value added','Services sector output as a share of GDP.','manufacturing','% of GDP','%','annual',NULL,'multilateral','high','2026-12-17',ARRAY['India industrialised out of order — services grew before manufacturing did. This chart is that anomaly.','World Bank indicator NV.SRV.TOTL.ZS. History is restated by the World Bank as national accounts are revised; this series is rewritten in full on every pipeline run rather than appended to.','Peer comparison uses each country''s latest available year (2024, 2025), which are not all the same.']::text[],ARRAY['worldbank-wdi']::text[],now()) ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,definition=EXCLUDED.definition,category=EXCLUDED.category,unit=EXCLUDED.unit,unit_short=EXCLUDED.unit_short,frequency=EXCLUDED.frequency,higher_is_better=EXCLUDED.higher_is_better,provenance=EXCLUDED.provenance,confidence=EXCLUDED.confidence,last_verified=EXCLUDED.last_verified,notes=EXCLUDED.notes,source_ids=EXCLUDED.source_ids,updated_at=now();
 INSERT INTO bharat_tracker.series (id,title,definition,category,unit,unit_short,frequency,higher_is_better,provenance,confidence,last_verified,notes,source_ids,updated_at) VALUES ('wdi-industry-employment','Employment in industry','Share of total employment in the industrial sector (ILO estimate).','manufacturing','% of employment','%','annual',true,'multilateral','high','2026-12-17',ARRAY['World Bank indicator SL.IND.EMPL.ZS. History is restated by the World Bank as national accounts are revised; this series is rewritten in full on every pipeline run rather than appended to.']::text[],ARRAY['worldbank-wdi']::text[],now()) ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,definition=EXCLUDED.definition,category=EXCLUDED.category,unit=EXCLUDED.unit,unit_short=EXCLUDED.unit_short,frequency=EXCLUDED.frequency,higher_is_better=EXCLUDED.higher_is_better,provenance=EXCLUDED.provenance,confidence=EXCLUDED.confidence,last_verified=EXCLUDED.last_verified,notes=EXCLUDED.notes,source_ids=EXCLUDED.source_ids,updated_at=now();
 INSERT INTO bharat_tracker.series (id,title,definition,category,unit,unit_short,frequency,higher_is_better,provenance,confidence,last_verified,notes,source_ids,updated_at) VALUES ('wdi-agriculture-employment','Employment in agriculture','Share of total employment in agriculture (ILO estimate).','manufacturing','% of employment','%','annual',false,'multilateral','high','2026-12-17',ARRAY['Still over 40%. Structural transformation has stalled — the workers left agriculture for construction and services, not factories.','World Bank indicator SL.AGR.EMPL.ZS. History is restated by the World Bank as national accounts are revised; this series is rewritten in full on every pipeline run rather than appended to.']::text[],ARRAY['worldbank-wdi']::text[],now()) ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,definition=EXCLUDED.definition,category=EXCLUDED.category,unit=EXCLUDED.unit,unit_short=EXCLUDED.unit_short,frequency=EXCLUDED.frequency,higher_is_better=EXCLUDED.higher_is_better,provenance=EXCLUDED.provenance,confidence=EXCLUDED.confidence,last_verified=EXCLUDED.last_verified,notes=EXCLUDED.notes,source_ids=EXCLUDED.source_ids,updated_at=now();
 INSERT INTO bharat_tracker.series (id,title,definition,category,unit,unit_short,frequency,higher_is_better,provenance,confidence,last_verified,notes,source_ids,updated_at) VALUES ('wdi-rd-spending','Research and development expenditure','Gross domestic R&D spending as a share of GDP.','ai-science','% of GDP','%','annual',true,'multilateral','high','2026-12-17',ARRAY['India spends around 0.65% of GDP on R&D against China''s 2.4%. No defence-industrial ambition survives that gap indefinitely.','World Bank indicator GB.XPD.RSDV.GD.ZS. History is restated by the World Bank as national accounts are revised; this series is rewritten in full on every pipeline run rather than appended to.','Peer comparison uses each country''s latest available year (2020, 2023), which are not all the same.']::text[],ARRAY['worldbank-wdi']::text[],now()) ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,definition=EXCLUDED.definition,category=EXCLUDED.category,unit=EXCLUDED.unit,unit_short=EXCLUDED.unit_short,frequency=EXCLUDED.frequency,higher_is_better=EXCLUDED.higher_is_better,provenance=EXCLUDED.provenance,confidence=EXCLUDED.confidence,last_verified=EXCLUDED.last_verified,notes=EXCLUDED.notes,source_ids=EXCLUDED.source_ids,updated_at=now();
@@ -915,10 +915,35 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-gdp-current-usd','2019',2835606256558.19,NULL,false,NULL,18),
   ('wdi-gdp-current-usd','2020',2674851578587.27,NULL,false,NULL,19),
   ('wdi-gdp-current-usd','2021',3167270623260.47,NULL,false,NULL,20),
-  ('wdi-gdp-current-usd','2022',3249938492013.47,NULL,false,NULL,21),
-  ('wdi-gdp-current-usd','2023',3500906030644.76,NULL,false,NULL,22),
-  ('wdi-gdp-current-usd','2024',3760813470500.86,NULL,false,NULL,23),
-  ('wdi-gdp-current-usd','2025',3956067115771.63,NULL,false,NULL,24),
+  ('wdi-gdp-current-usd','2022',3257326738089.27,NULL,false,NULL,21),
+  ('wdi-gdp-current-usd','2023',3511701744072.44,NULL,false,NULL,22),
+  ('wdi-gdp-current-usd','2024',3759774813082.04,NULL,false,NULL,23),
+  ('wdi-gdp-current-usd','2025',3908963178796.46,NULL,false,NULL,24),
+  ('wdi-gdp-growth','2001',4.82396626397303,NULL,false,NULL,0),
+  ('wdi-gdp-growth','2002',3.80397532120038,NULL,false,NULL,1),
+  ('wdi-gdp-growth','2003',7.86038147545045,NULL,false,NULL,2),
+  ('wdi-gdp-growth','2004',7.92293661307978,NULL,false,NULL,3),
+  ('wdi-gdp-growth','2005',7.92343062131789,NULL,false,NULL,4),
+  ('wdi-gdp-growth','2006',8.06073257305057,NULL,false,NULL,5),
+  ('wdi-gdp-growth','2007',7.66081506510766,NULL,false,NULL,6),
+  ('wdi-gdp-growth','2008',3.08669805950082,NULL,false,NULL,7),
+  ('wdi-gdp-growth','2009',7.8618888330338,NULL,false,NULL,8),
+  ('wdi-gdp-growth','2010',8.49758470165625,NULL,false,NULL,9),
+  ('wdi-gdp-growth','2011',5.24131620024293,NULL,false,NULL,10),
+  ('wdi-gdp-growth','2012',5.45638755164772,NULL,false,NULL,11),
+  ('wdi-gdp-growth','2013',6.38610640091713,NULL,false,NULL,12),
+  ('wdi-gdp-growth','2014',7.41022760516977,NULL,false,NULL,13),
+  ('wdi-gdp-growth','2015',7.99625378567987,NULL,false,NULL,14),
+  ('wdi-gdp-growth','2016',8.25630550176662,NULL,false,NULL,15),
+  ('wdi-gdp-growth','2017',6.79538341902422,NULL,false,NULL,16),
+  ('wdi-gdp-growth','2018',6.45385134495295,NULL,false,NULL,17),
+  ('wdi-gdp-growth','2019',3.87143694070524,NULL,false,NULL,18),
+  ('wdi-gdp-growth','2020',-5.77772470687303,NULL,false,NULL,19),
+  ('wdi-gdp-growth','2021',9.68959249191741,NULL,false,NULL,20),
+  ('wdi-gdp-growth','2022',7.85399867475213,NULL,false,NULL,21),
+  ('wdi-gdp-growth','2023',7.32458491438675,NULL,false,NULL,22),
+  ('wdi-gdp-growth','2024',7.19386279098725,NULL,false,NULL,23),
+  ('wdi-gdp-growth','2025',7.81882437165595,NULL,false,NULL,24),
   ('wdi-gdp-per-capita','2001',450.357900514128,NULL,false,NULL,0),
   ('wdi-gdp-per-capita','2002',469.149928973927,NULL,false,NULL,1),
   ('wdi-gdp-per-capita','2003',544.143133545002,NULL,false,NULL,2),
@@ -940,10 +965,35 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-gdp-per-capita','2019',2041.42863698585,NULL,false,NULL,18),
   ('wdi-gdp-per-capita','2020',1907.04251637669,NULL,false,NULL,19),
   ('wdi-gdp-per-capita','2021',2239.61384367482,NULL,false,NULL,20),
-  ('wdi-gdp-per-capita','2022',2279.98145719369,NULL,false,NULL,21),
-  ('wdi-gdp-per-capita','2023',2434.44826340989,NULL,false,NULL,22),
-  ('wdi-gdp-per-capita','2024',2591.9916607122,NULL,false,NULL,23),
-  ('wdi-gdp-per-capita','2025',2702.47987141553,NULL,false,NULL,24),
+  ('wdi-gdp-per-capita','2022',2285.16465192042,NULL,false,NULL,21),
+  ('wdi-gdp-per-capita','2023',2441.95535031146,NULL,false,NULL,22),
+  ('wdi-gdp-per-capita','2024',2591.27580724352,NULL,false,NULL,23),
+  ('wdi-gdp-per-capita','2025',2670.30209540351,NULL,false,NULL,24),
+  ('wdi-gdp-per-capita-ppp','2001',2136.3232513275,NULL,false,NULL,0),
+  ('wdi-gdp-per-capita-ppp','2002',2211.6256251151,NULL,false,NULL,1),
+  ('wdi-gdp-per-capita-ppp','2003',2390.73827836369,NULL,false,NULL,2),
+  ('wdi-gdp-per-capita-ppp','2004',2604.78313812214,NULL,false,NULL,3),
+  ('wdi-gdp-per-capita-ppp','2005',2852.39802780075,NULL,false,NULL,4),
+  ('wdi-gdp-per-capita-ppp','2006',3128.06450190367,NULL,false,NULL,5),
+  ('wdi-gdp-per-capita-ppp','2007',3407.23838126207,NULL,false,NULL,6),
+  ('wdi-gdp-per-capita-ppp','2008',3528.94302489534,NULL,false,NULL,7),
+  ('wdi-gdp-per-capita-ppp','2009',3774.87966852413,NULL,false,NULL,8),
+  ('wdi-gdp-per-capita-ppp','2010',4085.56410119249,NULL,false,NULL,9),
+  ('wdi-gdp-per-capita-ppp','2011',4326.67118362572,NULL,false,NULL,10),
+  ('wdi-gdp-per-capita-ppp','2012',4681.12393701501,NULL,false,NULL,11),
+  ('wdi-gdp-per-capita-ppp','2013',4870.23562459531,NULL,false,NULL,12),
+  ('wdi-gdp-per-capita-ppp','2014',5042.38256472134,NULL,false,NULL,13),
+  ('wdi-gdp-per-capita-ppp','2015',5269.11774523296,NULL,false,NULL,14),
+  ('wdi-gdp-per-capita-ppp','2016',5633.77275660048,NULL,false,NULL,15),
+  ('wdi-gdp-per-capita-ppp','2017',5968.11490274035,NULL,false,NULL,16),
+  ('wdi-gdp-per-capita-ppp','2018',6521.97490850264,NULL,false,NULL,17),
+  ('wdi-gdp-per-capita-ppp','2019',6945.40309817396,NULL,false,NULL,18),
+  ('wdi-gdp-per-capita-ppp','2020',6766.0611904904,NULL,false,NULL,19),
+  ('wdi-gdp-per-capita-ppp','2021',7818.65701749467,NULL,false,NULL,20),
+  ('wdi-gdp-per-capita-ppp','2022',8961.4190032537,NULL,false,NULL,21),
+  ('wdi-gdp-per-capita-ppp','2023',9885.97655838072,NULL,false,NULL,22),
+  ('wdi-gdp-per-capita-ppp','2024',10763.9176213719,NULL,false,NULL,23),
+  ('wdi-gdp-per-capita-ppp','2025',11825.2492582842,NULL,false,NULL,24),
   ('wdi-gni-per-capita','2001',450,NULL,false,NULL,0),
   ('wdi-gni-per-capita','2002',460,NULL,false,NULL,1),
   ('wdi-gni-per-capita','2003',510,NULL,false,NULL,2),
@@ -965,10 +1015,36 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-gni-per-capita','2019',2070,NULL,false,NULL,18),
   ('wdi-gni-per-capita','2020',1900,NULL,false,NULL,19),
   ('wdi-gni-per-capita','2021',2170,NULL,false,NULL,20),
-  ('wdi-gni-per-capita','2022',2360,NULL,false,NULL,21),
+  ('wdi-gni-per-capita','2022',2370,NULL,false,NULL,21),
   ('wdi-gni-per-capita','2023',2490,NULL,false,NULL,22),
-  ('wdi-gni-per-capita','2024',2550,NULL,false,NULL,23),
-  ('wdi-gni-per-capita','2025',2760,NULL,false,NULL,24),
+  ('wdi-gni-per-capita','2024',2560,NULL,false,NULL,23),
+  ('wdi-gni-per-capita','2025',2750,NULL,false,NULL,24),
+  ('wdi-inflation','2001',3.77929312235637,NULL,false,NULL,0),
+  ('wdi-inflation','2002',4.29715203929561,NULL,false,NULL,1),
+  ('wdi-inflation','2003',3.80585899528852,NULL,false,NULL,2),
+  ('wdi-inflation','2004',3.76725173477517,NULL,false,NULL,3),
+  ('wdi-inflation','2005',4.24634362031923,NULL,false,NULL,4),
+  ('wdi-inflation','2006',5.79652337561633,NULL,false,NULL,5),
+  ('wdi-inflation','2007',6.37288135593231,NULL,false,NULL,6),
+  ('wdi-inflation','2008',8.34926704907574,NULL,false,NULL,7),
+  ('wdi-inflation','2009',10.8823529411764,NULL,false,NULL,8),
+  ('wdi-inflation','2010',11.9893899204244,NULL,false,NULL,9),
+  ('wdi-inflation','2011',8.9117933648336,NULL,false,NULL,10),
+  ('wdi-inflation','2012',9.47899691419792,NULL,false,NULL,11),
+  ('wdi-inflation','2013',10.0178784746104,NULL,false,NULL,12),
+  ('wdi-inflation','2014',6.66565671867899,NULL,false,NULL,13),
+  ('wdi-inflation','2015',4.90697344127249,NULL,false,NULL,14),
+  ('wdi-inflation','2016',4.94821634062134,NULL,false,NULL,15),
+  ('wdi-inflation','2017',3.32817337461304,NULL,false,NULL,16),
+  ('wdi-inflation','2018',3.93882646691642,NULL,false,NULL,17),
+  ('wdi-inflation','2019',3.72950573539123,NULL,false,NULL,18),
+  ('wdi-inflation','2020',6.62343677628529,NULL,false,NULL,19),
+  ('wdi-inflation','2021',5.13140747176363,NULL,false,NULL,20),
+  ('wdi-inflation','2022',6.69903414079857,NULL,false,NULL,21);
+INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised,note,ordinal) VALUES
+  ('wdi-inflation','2023',5.64914318907925,NULL,false,NULL,22),
+  ('wdi-inflation','2024',4.9530355097366,NULL,false,NULL,23),
+  ('wdi-inflation','2025',2.39884954182294,NULL,false,NULL,24),
   ('wdi-gross-capital-formation','2001',29.9078889827325,NULL,false,NULL,0),
   ('wdi-gross-capital-formation','2002',30.2513001207186,NULL,false,NULL,1),
   ('wdi-gross-capital-formation','2003',30.8396999424416,NULL,false,NULL,2),
@@ -990,10 +1066,10 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-gross-capital-formation','2019',30.0961975685688,NULL,false,NULL,18),
   ('wdi-gross-capital-formation','2020',28.9223840080659,NULL,false,NULL,19),
   ('wdi-gross-capital-formation','2021',32.1158221755014,NULL,false,NULL,20),
-  ('wdi-gross-capital-formation','2022',34.4117962357355,NULL,false,NULL,21),
-  ('wdi-gross-capital-formation','2023',34.504684353812,NULL,false,NULL,22),
-  ('wdi-gross-capital-formation','2024',34.3459060404746,NULL,false,NULL,23),
-  ('wdi-gross-capital-formation','2025',34.6030048968457,NULL,false,NULL,24),
+  ('wdi-gross-capital-formation','2022',34.3345061011688,NULL,false,NULL,21),
+  ('wdi-gross-capital-formation','2023',34.4107060422087,NULL,false,NULL,22),
+  ('wdi-gross-capital-formation','2024',34.4331409677633,NULL,false,NULL,23),
+  ('wdi-gross-capital-formation','2025',34.9120814601464,NULL,false,NULL,24),
   ('wdi-fixed-capital-formation','2001',29.9323096392457,NULL,false,NULL,0),
   ('wdi-fixed-capital-formation','2002',28.3325248092936,NULL,false,NULL,1),
   ('wdi-fixed-capital-formation','2003',28.3348257062433,NULL,false,NULL,2),
@@ -1015,10 +1091,10 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-fixed-capital-formation','2019',28.4545443348195,NULL,false,NULL,18),
   ('wdi-fixed-capital-formation','2020',27.3243213738562,NULL,false,NULL,19),
   ('wdi-fixed-capital-formation','2021',29.5780345158487,NULL,false,NULL,20),
-  ('wdi-fixed-capital-formation','2022',32.3670520604315,NULL,false,NULL,21),
-  ('wdi-fixed-capital-formation','2023',31.8996031813541,NULL,false,NULL,22),
-  ('wdi-fixed-capital-formation','2024',31.6434415327216,NULL,false,NULL,23),
-  ('wdi-fixed-capital-formation','2025',31.6790977460161,NULL,false,NULL,24),
+  ('wdi-fixed-capital-formation','2022',32.2915318781913,NULL,false,NULL,21),
+  ('wdi-fixed-capital-formation','2023',31.8015728478193,NULL,false,NULL,22),
+  ('wdi-fixed-capital-formation','2024',31.6522216621128,NULL,false,NULL,23),
+  ('wdi-fixed-capital-formation','2025',31.6547572716837,NULL,false,NULL,24),
   ('wdi-govt-debt','2001',59.0179097968845,NULL,false,NULL,0),
   ('wdi-govt-debt','2002',62.5527712945573,NULL,false,NULL,1),
   ('wdi-govt-debt','2003',62.1900538960464,NULL,false,NULL,2),
@@ -1040,8 +1116,7 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-gross-savings','2001',24.0916926834607,NULL,false,NULL,0),
   ('wdi-gross-savings','2002',25.6562581746682,NULL,false,NULL,1),
   ('wdi-gross-savings','2003',27.6200324775481,NULL,false,NULL,2),
-  ('wdi-gross-savings','2004',31.2437497123137,NULL,false,NULL,3);
-INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised,note,ordinal) VALUES
+  ('wdi-gross-savings','2004',31.2437497123137,NULL,false,NULL,3),
   ('wdi-gross-savings','2005',32.255129867281,NULL,false,NULL,4),
   ('wdi-gross-savings','2006',34.0875841266633,NULL,false,NULL,5),
   ('wdi-gross-savings','2007',34.3773731960541,NULL,false,NULL,6),
@@ -1182,81 +1257,6 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-exports-gdp','2023',22.2860785803656,NULL,false,NULL,22),
   ('wdi-exports-gdp','2024',22.0777871635234,NULL,false,NULL,23),
   ('wdi-exports-gdp','2025',22.2061915674267,NULL,false,NULL,24),
-  ('wdi-gdp-growth','2001',4.82396626397303,NULL,false,NULL,0),
-  ('wdi-gdp-growth','2002',3.80397532120038,NULL,false,NULL,1),
-  ('wdi-gdp-growth','2003',7.86038147545045,NULL,false,NULL,2),
-  ('wdi-gdp-growth','2004',7.92293661307978,NULL,false,NULL,3),
-  ('wdi-gdp-growth','2005',7.92343062131789,NULL,false,NULL,4),
-  ('wdi-gdp-growth','2006',8.06073257305057,NULL,false,NULL,5),
-  ('wdi-gdp-growth','2007',7.66081506510766,NULL,false,NULL,6),
-  ('wdi-gdp-growth','2008',3.08669805950082,NULL,false,NULL,7),
-  ('wdi-gdp-growth','2009',7.8618888330338,NULL,false,NULL,8),
-  ('wdi-gdp-growth','2010',8.49758470165625,NULL,false,NULL,9),
-  ('wdi-gdp-growth','2011',5.24131620024293,NULL,false,NULL,10),
-  ('wdi-gdp-growth','2012',5.45638755164772,NULL,false,NULL,11),
-  ('wdi-gdp-growth','2013',6.38610640091713,NULL,false,NULL,12),
-  ('wdi-gdp-growth','2014',7.41022760516977,NULL,false,NULL,13),
-  ('wdi-gdp-growth','2015',7.99625378567987,NULL,false,NULL,14),
-  ('wdi-gdp-growth','2016',8.25630550176662,NULL,false,NULL,15),
-  ('wdi-gdp-growth','2017',6.79538341902422,NULL,false,NULL,16),
-  ('wdi-gdp-growth','2018',6.45385134495295,NULL,false,NULL,17),
-  ('wdi-gdp-growth','2019',3.87143694070524,NULL,false,NULL,18),
-  ('wdi-gdp-growth','2020',-5.77772470687303,NULL,false,NULL,19),
-  ('wdi-gdp-growth','2021',9.68959249191741,NULL,false,NULL,20),
-  ('wdi-gdp-growth','2022',7.6093649776932,NULL,false,NULL,21),
-  ('wdi-gdp-growth','2023',7.210224629335,NULL,false,NULL,22),
-  ('wdi-gdp-growth','2024',7.09927893176518,NULL,false,NULL,23),
-  ('wdi-gdp-growth','2025',7.56666179284244,NULL,false,NULL,24),
-  ('wdi-gdp-per-capita-ppp','2001',2136.32325134947,NULL,false,NULL,0),
-  ('wdi-gdp-per-capita-ppp','2002',2211.62562513784,NULL,false,NULL,1),
-  ('wdi-gdp-per-capita-ppp','2003',2390.73827838828,NULL,false,NULL,2),
-  ('wdi-gdp-per-capita-ppp','2004',2604.78313814891,NULL,false,NULL,3),
-  ('wdi-gdp-per-capita-ppp','2005',2852.39802783007,NULL,false,NULL,4),
-  ('wdi-gdp-per-capita-ppp','2006',3128.06450193583,NULL,false,NULL,5),
-  ('wdi-gdp-per-capita-ppp','2007',3407.23838129709,NULL,false,NULL,6),
-  ('wdi-gdp-per-capita-ppp','2008',3528.94302493162,NULL,false,NULL,7),
-  ('wdi-gdp-per-capita-ppp','2009',3774.87966856294,NULL,false,NULL,8),
-  ('wdi-gdp-per-capita-ppp','2010',4085.5641012345,NULL,false,NULL,9),
-  ('wdi-gdp-per-capita-ppp','2011',4326.67118367021,NULL,false,NULL,10),
-  ('wdi-gdp-per-capita-ppp','2012',4681.12393706313,NULL,false,NULL,11),
-  ('wdi-gdp-per-capita-ppp','2013',4870.23562464539,NULL,false,NULL,12),
-  ('wdi-gdp-per-capita-ppp','2014',5042.38256477318,NULL,false,NULL,13),
-  ('wdi-gdp-per-capita-ppp','2015',5269.11774528716,NULL,false,NULL,14),
-  ('wdi-gdp-per-capita-ppp','2016',5633.77275665841,NULL,false,NULL,15),
-  ('wdi-gdp-per-capita-ppp','2017',5968.11490280172,NULL,false,NULL,16),
-  ('wdi-gdp-per-capita-ppp','2018',6521.97490856972,NULL,false,NULL,17),
-  ('wdi-gdp-per-capita-ppp','2019',6945.40309824538,NULL,false,NULL,18),
-  ('wdi-gdp-per-capita-ppp','2020',6766.06119055994,NULL,false,NULL,19),
-  ('wdi-gdp-per-capita-ppp','2021',7818.65701757504,NULL,false,NULL,20),
-  ('wdi-gdp-per-capita-ppp','2022',8941.09277447514,NULL,false,NULL,21),
-  ('wdi-gdp-per-capita-ppp','2023',9853.04309264591,NULL,false,NULL,22),
-  ('wdi-gdp-per-capita-ppp','2024',10718.5934040662,NULL,false,NULL,23),
-  ('wdi-gdp-per-capita-ppp','2025',11747.9160436011,NULL,false,NULL,24),
-  ('wdi-inflation','2001',3.77929312235637,NULL,false,NULL,0),
-  ('wdi-inflation','2002',4.29715203929561,NULL,false,NULL,1),
-  ('wdi-inflation','2003',3.80585899528852,NULL,false,NULL,2),
-  ('wdi-inflation','2004',3.76725173477517,NULL,false,NULL,3),
-  ('wdi-inflation','2005',4.24634362031923,NULL,false,NULL,4),
-  ('wdi-inflation','2006',5.79652337561633,NULL,false,NULL,5),
-  ('wdi-inflation','2007',6.37288135593231,NULL,false,NULL,6),
-  ('wdi-inflation','2008',8.34926704907574,NULL,false,NULL,7),
-  ('wdi-inflation','2009',10.8823529411764,NULL,false,NULL,8),
-  ('wdi-inflation','2010',11.9893899204244,NULL,false,NULL,9),
-  ('wdi-inflation','2011',8.9117933648336,NULL,false,NULL,10),
-  ('wdi-inflation','2012',9.47899691419792,NULL,false,NULL,11),
-  ('wdi-inflation','2013',10.0178784746104,NULL,false,NULL,12),
-  ('wdi-inflation','2014',6.66565671867899,NULL,false,NULL,13),
-  ('wdi-inflation','2015',4.90697344127249,NULL,false,NULL,14),
-  ('wdi-inflation','2016',4.94821634062134,NULL,false,NULL,15),
-  ('wdi-inflation','2017',3.32817337461304,NULL,false,NULL,16),
-  ('wdi-inflation','2018',3.93882646691642,NULL,false,NULL,17),
-  ('wdi-inflation','2019',3.72950573539123,NULL,false,NULL,18),
-  ('wdi-inflation','2020',6.62343677628529,NULL,false,NULL,19),
-  ('wdi-inflation','2021',5.13140747176363,NULL,false,NULL,20),
-  ('wdi-inflation','2022',6.69903414079857,NULL,false,NULL,21),
-  ('wdi-inflation','2023',5.64914318907925,NULL,false,NULL,22),
-  ('wdi-inflation','2024',4.9530355097366,NULL,false,NULL,23),
-  ('wdi-inflation','2025',2.39884954182294,NULL,false,NULL,24),
   ('wdi-imports-usd','2001',65218276482.1322,NULL,false,NULL,0),
   ('wdi-imports-usd','2002',78498759285.7313,NULL,false,NULL,1),
   ('wdi-imports-usd','2003',95071869378.5573,NULL,false,NULL,2),
@@ -1278,10 +1278,10 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-imports-usd','2019',602315056052.526,NULL,false,NULL,18),
   ('wdi-imports-usd','2020',510244747372.174,NULL,false,NULL,19),
   ('wdi-imports-usd','2021',760902891806.013,NULL,false,NULL,20),
-  ('wdi-imports-usd','2022',866361019118.766,NULL,false,NULL,21),
-  ('wdi-imports-usd','2023',839102411987.341,NULL,false,NULL,22),
-  ('wdi-imports-usd','2024',897055898132,NULL,false,NULL,23),
-  ('wdi-imports-usd','2025',949660225776.158,NULL,false,NULL,24),
+  ('wdi-imports-usd','2022',866361092117.125,NULL,false,NULL,21),
+  ('wdi-imports-usd','2023',839102337769.205,NULL,false,NULL,22),
+  ('wdi-imports-usd','2024',897070697458.066,NULL,false,NULL,23),
+  ('wdi-imports-usd','2025',956169020548.284,NULL,false,NULL,24),
   ('wdi-trade-openness','2001',25.9932547534365,NULL,false,NULL,0),
   ('wdi-trade-openness','2002',29.5086629350614,NULL,false,NULL,1),
   ('wdi-trade-openness','2003',30.592436132908,NULL,false,NULL,2),
@@ -1304,10 +1304,10 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-trade-openness','2019',39.9054035306442,NULL,false,NULL,18),
   ('wdi-trade-openness','2020',37.7581053292768,NULL,false,NULL,19),
   ('wdi-trade-openness','2021',45.4230887840446,NULL,false,NULL,20),
-  ('wdi-trade-openness','2022',50.6979382758042,NULL,false,NULL,21),
-  ('wdi-trade-openness','2023',46.3229520582338,NULL,false,NULL,22),
-  ('wdi-trade-openness','2024',45.9166907678748,NULL,false,NULL,23),
-  ('wdi-trade-openness','2025',46.2682006859907,NULL,false,NULL,24),
+  ('wdi-trade-openness','2022',50.5829478023889,NULL,false,NULL,21),
+  ('wdi-trade-openness','2023',46.1805433988988,NULL,false,NULL,22),
+  ('wdi-trade-openness','2024',45.9374793540432,NULL,false,NULL,23),
+  ('wdi-trade-openness','2025',46.6671285681861,NULL,false,NULL,24),
   ('wdi-hightech-exports-share','2009',9.56909614274288,NULL,false,NULL,0),
   ('wdi-hightech-exports-share','2010',7.73016032755592,NULL,false,NULL,1),
   ('wdi-hightech-exports-share','2011',7.87117262454535,NULL,false,NULL,2),
@@ -1324,6 +1324,7 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-hightech-exports-share','2022',12.6822794807287,NULL,false,NULL,13),
   ('wdi-hightech-exports-share','2023',14.9343472986716,NULL,false,NULL,14),
   ('wdi-hightech-exports-share','2024',18.5723946411049,NULL,false,NULL,15),
+  ('wdi-hightech-exports-share','2025',20.4141814565831,NULL,false,NULL,16),
   ('wdi-hightech-exports-usd','2009',11219528624,NULL,false,NULL,0),
   ('wdi-hightech-exports-usd','2010',10668887032,NULL,false,NULL,1),
   ('wdi-hightech-exports-usd','2011',14508694707,NULL,false,NULL,2),
@@ -1340,6 +1341,7 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-hightech-exports-usd','2022',35784973166,NULL,false,NULL,13),
   ('wdi-hightech-exports-usd','2023',40942449667,NULL,false,NULL,14),
   ('wdi-hightech-exports-usd','2024',54140883629,NULL,false,NULL,15),
+  ('wdi-hightech-exports-usd','2025',63799074596,NULL,false,NULL,16),
   ('wdi-fdi-inflows','2001',5128093561.62688,NULL,false,NULL,0),
   ('wdi-fdi-inflows','2002',5208967106.27894,NULL,false,NULL,1),
   ('wdi-fdi-inflows','2003',3681984671.43428,NULL,false,NULL,2),
@@ -1386,10 +1388,10 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-fdi-gdp','2019',1.78482633957161,NULL,false,NULL,18),
   ('wdi-fdi-gdp','2020',2.40620322673636,NULL,false,NULL,19),
   ('wdi-fdi-gdp','2021',1.41217101040888,NULL,false,NULL,20),
-  ('wdi-fdi-gdp','2022',1.53665241748393,NULL,false,NULL,21),
-  ('wdi-fdi-gdp','2023',0.802254995836756,NULL,false,NULL,22),
-  ('wdi-fdi-gdp','2024',0.721648483526777,NULL,false,NULL,23),
-  ('wdi-fdi-gdp','2025',1.03111732367627,NULL,false,NULL,24),
+  ('wdi-fdi-gdp','2022',1.53316699305273,NULL,false,NULL,21),
+  ('wdi-fdi-gdp','2023',0.799788694407374,NULL,false,NULL,22),
+  ('wdi-fdi-gdp','2024',0.721847842687487,NULL,false,NULL,23),
+  ('wdi-fdi-gdp','2025',1.0435425329215,NULL,false,NULL,24),
   ('wdi-current-account','2001',0.290495460210206,NULL,false,NULL,0),
   ('wdi-current-account','2002',1.37093793900847,NULL,false,NULL,1),
   ('wdi-current-account','2003',1.44355773291234,NULL,false,NULL,2),
@@ -1411,10 +1413,10 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-current-account','2019',-1.04961203910072,NULL,false,NULL,18),
   ('wdi-current-account','2020',1.22362111042791,NULL,false,NULL,19),
   ('wdi-current-account','2021',-1.05524166809383,NULL,false,NULL,20),
-  ('wdi-current-account','2022',-2.43238270956779,NULL,false,NULL,21),
-  ('wdi-current-account','2023',-0.912777939495826,NULL,false,NULL,22),
-  ('wdi-current-account','2024',-0.851289719084461,NULL,false,NULL,23),
-  ('wdi-current-account','2025',-0.511308076227287,NULL,false,NULL,24),
+  ('wdi-current-account','2022',-2.42686559585652,NULL,false,NULL,21),
+  ('wdi-current-account','2023',-0.909971867176464,NULL,false,NULL,22),
+  ('wdi-current-account','2024',-0.851524892313243,NULL,false,NULL,23),
+  ('wdi-current-account','2025',-0.517469460281285,NULL,false,NULL,24),
   ('wdi-reserves','2001',49050841138.7213,NULL,false,NULL,0),
   ('wdi-reserves','2002',71607865093.6968,NULL,false,NULL,1),
   ('wdi-reserves','2003',103737208055.967,NULL,false,NULL,2),
@@ -1489,7 +1491,7 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-merch-exports','2022',453415000000,NULL,false,NULL,21),
   ('wdi-merch-exports','2023',431559000000,NULL,false,NULL,22),
   ('wdi-merch-exports','2024',442886000000,NULL,false,NULL,23),
-  ('wdi-merch-exports','2025',445278000000,NULL,false,NULL,24),
+  ('wdi-merch-exports','2025',445036000000,NULL,false,NULL,24),
   ('wdi-manufacturing-gdp','2001',15.3070212831531,NULL,false,NULL,0),
   ('wdi-manufacturing-gdp','2002',15.5587017262956,NULL,false,NULL,1),
   ('wdi-manufacturing-gdp','2003',15.587386648646,NULL,false,NULL,2),
@@ -1511,10 +1513,10 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-manufacturing-gdp','2019',13.4558075633394,NULL,false,NULL,18),
   ('wdi-manufacturing-gdp','2020',14.1204853576923,NULL,false,NULL,19),
   ('wdi-manufacturing-gdp','2021',14.3770288531286,NULL,false,NULL,20),
-  ('wdi-manufacturing-gdp','2022',13.3327202623974,NULL,false,NULL,21),
-  ('wdi-manufacturing-gdp','2023',13.312843875072,NULL,false,NULL,22),
-  ('wdi-manufacturing-gdp','2024',13.1392199491326,NULL,false,NULL,23),
-  ('wdi-manufacturing-gdp','2025',13.4710550684648,NULL,false,NULL,24),
+  ('wdi-manufacturing-gdp','2022',13.3049903740366,NULL,false,NULL,21),
+  ('wdi-manufacturing-gdp','2023',13.2738094535561,NULL,false,NULL,22),
+  ('wdi-manufacturing-gdp','2024',13.1600524772311,NULL,false,NULL,23),
+  ('wdi-manufacturing-gdp','2025',13.5234340415156,NULL,false,NULL,24),
   ('wdi-manufacturing-usd','2001',74306425424.9504,NULL,false,NULL,0),
   ('wdi-manufacturing-usd','2002',80117844914.1458,NULL,false,NULL,1),
   ('wdi-manufacturing-usd','2003',94724655786.1599,NULL,false,NULL,2),
@@ -1536,14 +1538,14 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-manufacturing-usd','2019',381553721136.483,NULL,false,NULL,18),
   ('wdi-manufacturing-usd','2020',377702025494.416,NULL,false,NULL,19),
   ('wdi-manufacturing-usd','2021',455359411362.824,NULL,false,NULL,20),
-  ('wdi-manufacturing-usd','2022',433305207840.131,NULL,false,NULL,21),
-  ('wdi-manufacturing-usd','2023',466070154072.719,NULL,false,NULL,22),
-  ('wdi-manufacturing-usd','2024',494141553765.715,NULL,false,NULL,23),
-  ('wdi-manufacturing-usd','2025',532923979711.023,NULL,false,NULL,24),
-  ('wdi-manufacturing-growth','2001',2.27032519378486,NULL,false,NULL,0),
-  ('wdi-manufacturing-growth','2002',6.86676360765024,NULL,false,NULL,1),
-  ('wdi-manufacturing-growth','2003',6.33661032255091,NULL,false,NULL,2);
+  ('wdi-manufacturing-usd','2022',433387008953.697,NULL,false,NULL,21),
+  ('wdi-manufacturing-usd','2023',466136598085.381,NULL,false,NULL,22),
+  ('wdi-manufacturing-usd','2024',494788338427.316,NULL,false,NULL,23),
+  ('wdi-manufacturing-usd','2025',528626057191.672,NULL,false,NULL,24),
+  ('wdi-manufacturing-growth','2001',2.27032519378486,NULL,false,NULL,0);
 INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised,note,ordinal) VALUES
+  ('wdi-manufacturing-growth','2002',6.86676360765024,NULL,false,NULL,1),
+  ('wdi-manufacturing-growth','2003',6.33661032255091,NULL,false,NULL,2),
   ('wdi-manufacturing-growth','2004',7.38325331065973,NULL,false,NULL,3),
   ('wdi-manufacturing-growth','2005',9.34908869114692,NULL,false,NULL,4),
   ('wdi-manufacturing-growth','2006',17.7877923179772,NULL,false,NULL,5),
@@ -1562,10 +1564,10 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-manufacturing-growth','2019',-2.97496294208385,NULL,false,NULL,18),
   ('wdi-manufacturing-growth','2020',3.07361099351033,NULL,false,NULL,19),
   ('wdi-manufacturing-growth','2021',9.95521967174959,NULL,false,NULL,20),
-  ('wdi-manufacturing-growth','2022',-1.74419656345441,NULL,false,NULL,21),
-  ('wdi-manufacturing-growth','2023',12.7070256487047,NULL,false,NULL,22),
-  ('wdi-manufacturing-growth','2024',9.28903365598556,NULL,false,NULL,23),
-  ('wdi-manufacturing-growth','2025',11.5318729245421,NULL,false,NULL,24),
+  ('wdi-manufacturing-growth','2022',-1.7256474345956,NULL,false,NULL,21),
+  ('wdi-manufacturing-growth','2023',10.6703331312203,NULL,false,NULL,22),
+  ('wdi-manufacturing-growth','2024',9.99170971639272,NULL,false,NULL,23),
+  ('wdi-manufacturing-growth','2025',8.78627752287844,NULL,false,NULL,24),
   ('wdi-industry-gdp','2001',26.4877773440307,NULL,false,NULL,0),
   ('wdi-industry-gdp','2002',27.6606541607882,NULL,false,NULL,1),
   ('wdi-industry-gdp','2003',27.4741071211988,NULL,false,NULL,2),
@@ -1587,10 +1589,10 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-industry-gdp','2019',24.5914753075066,NULL,false,NULL,18),
   ('wdi-industry-gdp','2020',25.1229058078344,NULL,false,NULL,19),
   ('wdi-industry-gdp','2021',26.466523606501,NULL,false,NULL,20),
-  ('wdi-industry-gdp','2022',25.6040259797277,NULL,false,NULL,21),
-  ('wdi-industry-gdp','2023',25.5525555206094,NULL,false,NULL,22),
-  ('wdi-industry-gdp','2024',25.1722625905927,NULL,false,NULL,23),
-  ('wdi-industry-gdp','2025',25.2049600095376,NULL,false,NULL,24),
+  ('wdi-industry-gdp','2022',25.5668379686619,NULL,false,NULL,21),
+  ('wdi-industry-gdp','2023',25.4758978640946,NULL,false,NULL,22),
+  ('wdi-industry-gdp','2024',25.2041533689031,NULL,false,NULL,23),
+  ('wdi-industry-gdp','2025',25.2398599304029,NULL,false,NULL,24),
   ('wdi-agriculture-gdp','2001',21.6188848861438,NULL,false,NULL,0),
   ('wdi-agriculture-gdp','2002',19.5345432709546,NULL,false,NULL,1),
   ('wdi-agriculture-gdp','2003',19.5919979784251,NULL,false,NULL,2),
@@ -1612,10 +1614,10 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-agriculture-gdp','2019',16.7555683032837,NULL,false,NULL,18),
   ('wdi-agriculture-gdp','2020',18.6685376603727,NULL,false,NULL,19),
   ('wdi-agriculture-gdp','2021',17.3725615260314,NULL,false,NULL,20),
-  ('wdi-agriculture-gdp','2022',18.2106659929942,NULL,false,NULL,21),
-  ('wdi-agriculture-gdp','2023',17.6565389328245,NULL,false,NULL,22),
-  ('wdi-agriculture-gdp','2024',17.5735799524173,NULL,false,NULL,23),
-  ('wdi-agriculture-gdp','2025',16.2342483910129,NULL,false,NULL,24),
+  ('wdi-agriculture-gdp','2022',18.1248952722369,NULL,false,NULL,21),
+  ('wdi-agriculture-gdp','2023',17.5609748459808,NULL,false,NULL,22),
+  ('wdi-agriculture-gdp','2024',17.5376363762046,NULL,false,NULL,23),
+  ('wdi-agriculture-gdp','2025',16.5435987397818,NULL,false,NULL,24),
   ('wdi-services-gdp','2001',43.8089612621243,NULL,false,NULL,0),
   ('wdi-services-gdp','2002',44.7288275521667,NULL,false,NULL,1),
   ('wdi-services-gdp','2003',44.7046456542143,NULL,false,NULL,2),
@@ -1637,10 +1639,10 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-services-gdp','2019',50.0849578546822,NULL,false,NULL,18),
   ('wdi-services-gdp','2020',47.9326881092162,NULL,false,NULL,19),
   ('wdi-services-gdp','2021',47.8472234596709,NULL,false,NULL,20),
-  ('wdi-services-gdp','2022',47.1727519374304,NULL,false,NULL,21),
-  ('wdi-services-gdp','2023',47.5864648020094,NULL,false,NULL,22),
-  ('wdi-services-gdp','2024',47.9706270733631,NULL,false,NULL,23),
-  ('wdi-services-gdp','2025',49.337715077834,NULL,false,NULL,24),
+  ('wdi-services-gdp','2022',47.3161528868734,NULL,false,NULL,21),
+  ('wdi-services-gdp','2023',47.7869829417196,NULL,false,NULL,22),
+  ('wdi-services-gdp','2024',47.9721152229115,NULL,false,NULL,23),
+  ('wdi-services-gdp','2025',49.1186951058979,NULL,false,NULL,24),
   ('wdi-industry-employment','2001',16.7528345033409,NULL,false,NULL,0),
   ('wdi-industry-employment','2002',17.0567268841005,NULL,false,NULL,1),
   ('wdi-industry-employment','2003',17.6938066486046,NULL,false,NULL,2),
@@ -1791,10 +1793,10 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-manufactured-exports-share','2007',63.7277544117078,NULL,false,NULL,6),
   ('wdi-manufactured-exports-share','2008',62.2409355579434,NULL,false,NULL,7),
   ('wdi-manufactured-exports-share','2009',66.3295920111388,NULL,false,NULL,8),
-  ('wdi-manufactured-exports-share','2010',62.6184457828865,NULL,false,NULL,9),
-  ('wdi-manufactured-exports-share','2011',61.1400397369621,NULL,false,NULL,10),
-  ('wdi-manufactured-exports-share','2012',62.2249099108651,NULL,false,NULL,11);
+  ('wdi-manufactured-exports-share','2010',62.6184457828865,NULL,false,NULL,9);
 INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised,note,ordinal) VALUES
+  ('wdi-manufactured-exports-share','2011',61.1400397369621,NULL,false,NULL,10),
+  ('wdi-manufactured-exports-share','2012',62.2249099108651,NULL,false,NULL,11),
   ('wdi-manufactured-exports-share','2013',60.0804931317347,NULL,false,NULL,12),
   ('wdi-manufactured-exports-share','2014',62.6143035432105,NULL,false,NULL,13),
   ('wdi-manufactured-exports-share','2015',68.7631584732676,NULL,false,NULL,14),
@@ -2042,10 +2044,10 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-co2-per-capita','2003',0.969744882653011,NULL,false,NULL,2),
   ('wdi-co2-per-capita','2004',1.02822643182898,NULL,false,NULL,3),
   ('wdi-co2-per-capita','2005',1.05460489385527,NULL,false,NULL,4),
-  ('wdi-co2-per-capita','2006',1.10810989189174,NULL,false,NULL,5),
-  ('wdi-co2-per-capita','2007',1.18862350046436,NULL,false,NULL,6),
-  ('wdi-co2-per-capita','2008',1.25815998206335,NULL,false,NULL,7);
+  ('wdi-co2-per-capita','2006',1.10810989189174,NULL,false,NULL,5);
 INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised,note,ordinal) VALUES
+  ('wdi-co2-per-capita','2007',1.18862350046436,NULL,false,NULL,6),
+  ('wdi-co2-per-capita','2008',1.25815998206335,NULL,false,NULL,7),
   ('wdi-co2-per-capita','2009',1.32284533301467,NULL,false,NULL,8),
   ('wdi-co2-per-capita','2010',1.39129863287623,NULL,false,NULL,9),
   ('wdi-co2-per-capita','2011',1.46337391608571,NULL,false,NULL,10),
@@ -2293,10 +2295,10 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-infant-mortality','2019',29.8,NULL,false,NULL,18),
   ('wdi-infant-mortality','2020',28.3,NULL,false,NULL,19),
   ('wdi-infant-mortality','2021',27,NULL,false,NULL,20),
-  ('wdi-infant-mortality','2022',25.7,NULL,false,NULL,21),
-  ('wdi-infant-mortality','2023',24.5,NULL,false,NULL,22),
-  ('wdi-infant-mortality','2024',23.3,NULL,false,NULL,23);
+  ('wdi-infant-mortality','2022',25.7,NULL,false,NULL,21);
 INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised,note,ordinal) VALUES
+  ('wdi-infant-mortality','2023',24.5,NULL,false,NULL,22),
+  ('wdi-infant-mortality','2024',23.3,NULL,false,NULL,23),
   ('wdi-maternal-mortality','2001',349,NULL,false,NULL,0),
   ('wdi-maternal-mortality','2002',330,NULL,false,NULL,1),
   ('wdi-maternal-mortality','2003',313,NULL,false,NULL,2),
@@ -2544,10 +2546,10 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-population','2014',1312277191,NULL,false,NULL,13),
   ('wdi-population','2015',1328024498,NULL,false,NULL,14),
   ('wdi-population','2016',1343944296,NULL,false,NULL,15),
-  ('wdi-population','2017',1359657400,NULL,false,NULL,16),
-  ('wdi-population','2018',1374659064,NULL,false,NULL,17),
-  ('wdi-population','2019',1389030312,NULL,false,NULL,18);
+  ('wdi-population','2017',1359657400,NULL,false,NULL,16);
 INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised,note,ordinal) VALUES
+  ('wdi-population','2018',1374659064,NULL,false,NULL,17),
+  ('wdi-population','2019',1389030312,NULL,false,NULL,18),
   ('wdi-population','2020',1402617695,NULL,false,NULL,19),
   ('wdi-population','2021',1414203896,NULL,false,NULL,20),
   ('wdi-population','2022',1425423212,NULL,false,NULL,21),
@@ -2795,10 +2797,10 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-food-production-index','2007',77.93,NULL,false,NULL,6),
   ('wdi-food-production-index','2008',79.43,NULL,false,NULL,7),
   ('wdi-food-production-index','2009',78.26,NULL,false,NULL,8),
-  ('wdi-food-production-index','2010',83.73,NULL,false,NULL,9),
-  ('wdi-food-production-index','2011',89.25,NULL,false,NULL,10),
-  ('wdi-food-production-index','2012',91.48,NULL,false,NULL,11);
+  ('wdi-food-production-index','2010',83.73,NULL,false,NULL,9);
 INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised,note,ordinal) VALUES
+  ('wdi-food-production-index','2011',89.25,NULL,false,NULL,10),
+  ('wdi-food-production-index','2012',91.48,NULL,false,NULL,11),
   ('wdi-food-production-index','2013',95.49,NULL,false,NULL,12),
   ('wdi-food-production-index','2014',98.3,NULL,false,NULL,13),
   ('wdi-food-production-index','2015',98.45,NULL,false,NULL,14),
@@ -3046,10 +3048,10 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-youth-unemployment','2017',25.591,NULL,false,NULL,16),
   ('wdi-youth-unemployment','2018',26.003,NULL,false,NULL,17),
   ('wdi-youth-unemployment','2019',22.947,NULL,false,NULL,18),
-  ('wdi-youth-unemployment','2020',24.666,NULL,false,NULL,19),
-  ('wdi-youth-unemployment','2021',20.824,NULL,false,NULL,20),
-  ('wdi-youth-unemployment','2022',17.732,NULL,false,NULL,21);
+  ('wdi-youth-unemployment','2020',24.666,NULL,false,NULL,19);
 INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised,note,ordinal) VALUES
+  ('wdi-youth-unemployment','2021',20.824,NULL,false,NULL,20),
+  ('wdi-youth-unemployment','2022',17.732,NULL,false,NULL,21),
   ('wdi-youth-unemployment','2023',15.595,NULL,false,NULL,22),
   ('wdi-youth-unemployment','2024',15.746,NULL,false,NULL,23),
   ('wdi-youth-unemployment','2025',16.022,NULL,false,NULL,24),
@@ -3297,10 +3299,10 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-ms-mil-xprt-kd','2011',3000000,NULL,false,NULL,10),
   ('wdi-ms-mil-xprt-kd','2013',18000000,NULL,false,NULL,11),
   ('wdi-ms-mil-xprt-kd','2014',40000000,NULL,false,NULL,12),
-  ('wdi-ms-mil-xprt-kd','2015',42000000,NULL,false,NULL,13),
-  ('wdi-ms-mil-xprt-kd','2016',49000000,NULL,false,NULL,14),
-  ('wdi-ms-mil-xprt-kd','2017',56000000,NULL,false,NULL,15);
+  ('wdi-ms-mil-xprt-kd','2015',42000000,NULL,false,NULL,13);
 INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised,note,ordinal) VALUES
+  ('wdi-ms-mil-xprt-kd','2016',49000000,NULL,false,NULL,14),
+  ('wdi-ms-mil-xprt-kd','2017',56000000,NULL,false,NULL,15),
   ('wdi-ms-mil-xprt-kd','2018',47000000,NULL,false,NULL,16),
   ('wdi-ms-mil-xprt-kd','2019',20000000,NULL,false,NULL,17),
   ('wdi-ms-mil-xprt-kd','2020',153000000,NULL,false,NULL,18),
@@ -3548,10 +3550,10 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-ne-con-totl-zs','2012',67.1448100211522,NULL,false,NULL,11),
   ('wdi-ne-con-totl-zs','2013',67.9409262328002,NULL,false,NULL,12),
   ('wdi-ne-con-totl-zs','2014',68.5685739094317,NULL,false,NULL,13),
-  ('wdi-ne-con-totl-zs','2015',69.4355717869932,NULL,false,NULL,14),
-  ('wdi-ne-con-totl-zs','2016',69.6038293075294,NULL,false,NULL,15),
-  ('wdi-ne-con-totl-zs','2017',69.4923486310466,NULL,false,NULL,16);
+  ('wdi-ne-con-totl-zs','2015',69.4355717869932,NULL,false,NULL,14);
 INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised,note,ordinal) VALUES
+  ('wdi-ne-con-totl-zs','2016',69.6038293075294,NULL,false,NULL,15),
+  ('wdi-ne-con-totl-zs','2017',69.4923486310466,NULL,false,NULL,16),
   ('wdi-ne-con-totl-zs','2018',70.1115413382452,NULL,false,NULL,17),
   ('wdi-ne-con-totl-zs','2019',71.9139631514218,NULL,false,NULL,18),
   ('wdi-ne-con-totl-zs','2020',72.7105811209123,NULL,false,NULL,19),
@@ -3799,10 +3801,10 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-ne-rsb-gnfs-cd','2012',-122906076681.132,NULL,false,NULL,11),
   ('wdi-ne-rsb-gnfs-cd','2013',-55375035765.8071,NULL,false,NULL,12),
   ('wdi-ne-rsb-gnfs-cd','2014',-60893612907.7324,NULL,false,NULL,13),
-  ('wdi-ne-rsb-gnfs-cd','2015',-48309654578.3717,NULL,false,NULL,14),
-  ('wdi-ne-rsb-gnfs-cd','2016',-40526477691.9238,NULL,false,NULL,15),
-  ('wdi-ne-rsb-gnfs-cd','2017',-83759204290.0468,NULL,false,NULL,16);
+  ('wdi-ne-rsb-gnfs-cd','2015',-48309654578.3717,NULL,false,NULL,14);
 INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised,note,ordinal) VALUES
+  ('wdi-ne-rsb-gnfs-cd','2016',-40526477691.9238,NULL,false,NULL,15),
+  ('wdi-ne-rsb-gnfs-cd','2017',-83759204290.0468,NULL,false,NULL,16),
   ('wdi-ne-rsb-gnfs-cd','2018',-101665620603.104,NULL,false,NULL,17),
   ('wdi-ne-rsb-gnfs-cd','2019',-73069992885.3108,NULL,false,NULL,18),
   ('wdi-ne-rsb-gnfs-cd','2020',-10516218299.5447,NULL,false,NULL,19),
@@ -4050,10 +4052,10 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-nv-srv-totl-kd','2012',776914585642.936,NULL,false,NULL,11),
   ('wdi-nv-srv-totl-kd','2013',836426204633.9,NULL,false,NULL,12),
   ('wdi-nv-srv-totl-kd','2014',918484576096.231,NULL,false,NULL,13),
-  ('wdi-nv-srv-totl-kd','2015',1005173363454.9,NULL,false,NULL,14),
-  ('wdi-nv-srv-totl-kd','2016',1090241826994.6,NULL,false,NULL,15),
-  ('wdi-nv-srv-totl-kd','2017',1159396551829.8,NULL,false,NULL,16);
+  ('wdi-nv-srv-totl-kd','2015',1005173363454.9,NULL,false,NULL,14);
 INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised,note,ordinal) VALUES
+  ('wdi-nv-srv-totl-kd','2016',1090241826994.6,NULL,false,NULL,15),
+  ('wdi-nv-srv-totl-kd','2017',1159396551829.8,NULL,false,NULL,16),
   ('wdi-nv-srv-totl-kd','2018',1242547474039.97,NULL,false,NULL,17),
   ('wdi-nv-srv-totl-kd','2019',1322437158059.98,NULL,false,NULL,18),
   ('wdi-nv-srv-totl-kd','2020',1211992853617.35,NULL,false,NULL,19),
@@ -4301,10 +4303,10 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-cm-mkt-trnr','2012',45.8452220726783,NULL,false,NULL,11),
   ('wdi-cm-mkt-trnr','2013',45.1355726426548,NULL,false,NULL,12),
   ('wdi-cm-mkt-trnr','2014',45.1432401713636,NULL,false,NULL,13),
-  ('wdi-cm-mkt-trnr','2015',45.9662724641824,NULL,false,NULL,14),
-  ('wdi-cm-mkt-trnr','2016',46.2890841379545,NULL,false,NULL,15),
-  ('wdi-cm-mkt-trnr','2017',47.1366776809853,NULL,false,NULL,16);
+  ('wdi-cm-mkt-trnr','2015',45.9662724641824,NULL,false,NULL,14);
 INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised,note,ordinal) VALUES
+  ('wdi-cm-mkt-trnr','2016',46.2890841379545,NULL,false,NULL,15),
+  ('wdi-cm-mkt-trnr','2017',47.1366776809853,NULL,false,NULL,16),
   ('wdi-cm-mkt-trnr','2018',30.422133,NULL,false,NULL,17),
   ('wdi-cm-mkt-trnr','2019',55.8341742,NULL,false,NULL,18),
   ('wdi-cm-mkt-trnr','2020',72.182099,NULL,false,NULL,19),
@@ -4552,10 +4554,10 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-fr-inr-lend','2007',13.0208333333333,NULL,false,NULL,6),
   ('wdi-fr-inr-lend','2008',13.3125,NULL,false,NULL,7),
   ('wdi-fr-inr-lend','2009',12.1875,NULL,false,NULL,8),
-  ('wdi-fr-inr-lend','2010',8.33335,NULL,false,NULL,9),
-  ('wdi-fr-inr-lend','2011',10.1666666666667,NULL,false,NULL,10),
-  ('wdi-fr-inr-lend','2012',10.6041666666667,NULL,false,NULL,11);
+  ('wdi-fr-inr-lend','2010',8.33335,NULL,false,NULL,9);
 INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised,note,ordinal) VALUES
+  ('wdi-fr-inr-lend','2011',10.1666666666667,NULL,false,NULL,10),
+  ('wdi-fr-inr-lend','2012',10.6041666666667,NULL,false,NULL,11),
   ('wdi-fr-inr-lend','2013',10.2916666666667,NULL,false,NULL,12),
   ('wdi-fr-inr-lend','2014',10.25,NULL,false,NULL,13),
   ('wdi-fr-inr-lend','2015',10.0083333333333,NULL,false,NULL,14),
@@ -4803,10 +4805,10 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-ny-adj-dngy-gn-zs','2003',0.819592968436801,NULL,false,NULL,2),
   ('wdi-ny-adj-dngy-gn-zs','2004',1.10715672736029,NULL,false,NULL,3),
   ('wdi-ny-adj-dngy-gn-zs','2005',1.19300805301211,NULL,false,NULL,4),
-  ('wdi-ny-adj-dngy-gn-zs','2006',1.22182190122872,NULL,false,NULL,5),
-  ('wdi-ny-adj-dngy-gn-zs','2007',1.07291727902525,NULL,false,NULL,6),
-  ('wdi-ny-adj-dngy-gn-zs','2008',1.66142827807217,NULL,false,NULL,7);
+  ('wdi-ny-adj-dngy-gn-zs','2006',1.22182190122872,NULL,false,NULL,5);
 INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised,note,ordinal) VALUES
+  ('wdi-ny-adj-dngy-gn-zs','2007',1.07291727902525,NULL,false,NULL,6),
+  ('wdi-ny-adj-dngy-gn-zs','2008',1.66142827807217,NULL,false,NULL,7),
   ('wdi-ny-adj-dngy-gn-zs','2009',0.775417579734654,NULL,false,NULL,8),
   ('wdi-ny-adj-dngy-gn-zs','2010',0.986014030556976,NULL,false,NULL,9),
   ('wdi-ny-adj-dngy-gn-zs','2011',1.45102210281334,NULL,false,NULL,10),
@@ -5054,10 +5056,10 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-ny-adj-svng-cd','2001',62596028517.0578,NULL,false,NULL,0),
   ('wdi-ny-adj-svng-cd','2002',74547528342.3489,NULL,false,NULL,1),
   ('wdi-ny-adj-svng-cd','2003',105330016066.999,NULL,false,NULL,2),
-  ('wdi-ny-adj-svng-cd','2004',139242622437.395,NULL,false,NULL,3),
-  ('wdi-ny-adj-svng-cd','2005',168719561256.454,NULL,false,NULL,4),
-  ('wdi-ny-adj-svng-cd','2006',211826786607.1,NULL,false,NULL,5);
+  ('wdi-ny-adj-svng-cd','2004',139242622437.395,NULL,false,NULL,3);
 INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised,note,ordinal) VALUES
+  ('wdi-ny-adj-svng-cd','2005',168719561256.454,NULL,false,NULL,4),
+  ('wdi-ny-adj-svng-cd','2006',211826786607.1,NULL,false,NULL,5),
   ('wdi-ny-adj-svng-cd','2007',282896964552.912,NULL,false,NULL,6),
   ('wdi-ny-adj-svng-cd','2008',250220642383.017,NULL,false,NULL,7),
   ('wdi-ny-adj-svng-cd','2009',293736513352.904,NULL,false,NULL,8),
@@ -5305,10 +5307,10 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-gfdd-di-04','2020',92.11465,NULL,false,NULL,19),
   ('wdi-gfdd-di-04','2021',91.44674,NULL,false,NULL,20),
   ('wdi-gfdd-di-05','2001',57.73908,NULL,false,NULL,0),
-  ('wdi-gfdd-di-05','2002',62.61941,NULL,false,NULL,1),
-  ('wdi-gfdd-di-05','2003',63.17927,NULL,false,NULL,2),
-  ('wdi-gfdd-di-05','2004',64.63577,NULL,false,NULL,3);
+  ('wdi-gfdd-di-05','2002',62.61941,NULL,false,NULL,1);
 INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised,note,ordinal) VALUES
+  ('wdi-gfdd-di-05','2003',63.17927,NULL,false,NULL,2),
+  ('wdi-gfdd-di-05','2004',64.63577,NULL,false,NULL,3),
   ('wdi-gfdd-di-05','2005',68.1039,NULL,false,NULL,4),
   ('wdi-gfdd-di-05','2006',71.52599,NULL,false,NULL,5),
   ('wdi-gfdd-di-05','2007',75.10877,NULL,false,NULL,6),
@@ -5556,10 +5558,10 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-gfdd-ei-10','2018',-2.15492,NULL,false,NULL,17),
   ('wdi-gfdd-ei-10','2019',5.03745,NULL,false,NULL,18),
   ('wdi-gfdd-ei-10','2020',11.24623,NULL,false,NULL,19),
-  ('wdi-gfdd-ei-10','2021',13.91449,NULL,false,NULL,20),
-  ('wdi-gfdd-om-02','2001',21.20362,NULL,false,NULL,0),
-  ('wdi-gfdd-om-02','2002',11.62699,NULL,false,NULL,1);
+  ('wdi-gfdd-ei-10','2021',13.91449,NULL,false,NULL,20);
 INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised,note,ordinal) VALUES
+  ('wdi-gfdd-om-02','2001',21.20362,NULL,false,NULL,0),
+  ('wdi-gfdd-om-02','2002',11.62699,NULL,false,NULL,1),
   ('wdi-gfdd-om-02','2003',-37.01661,NULL,false,NULL,2),
   ('wdi-gfdd-om-02','2004',45.18616,NULL,false,NULL,3),
   ('wdi-gfdd-om-02','2005',12.91473,NULL,false,NULL,4),
@@ -5807,10 +5809,10 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-gfdd-dm-09','2002',0.0732445,NULL,false,NULL,1),
   ('wdi-gfdd-dm-09','2003',0.0286403,NULL,false,NULL,2),
   ('wdi-gfdd-dm-09','2004',0.0352574,NULL,false,NULL,3),
-  ('wdi-gfdd-dm-09','2005',0.0928999,NULL,false,NULL,4),
-  ('wdi-gfdd-dm-09','2006',0.0719171,NULL,false,NULL,5),
-  ('wdi-gfdd-dm-09','2007',0.0473039,NULL,false,NULL,6);
+  ('wdi-gfdd-dm-09','2005',0.0928999,NULL,false,NULL,4);
 INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised,note,ordinal) VALUES
+  ('wdi-gfdd-dm-09','2006',0.0719171,NULL,false,NULL,5),
+  ('wdi-gfdd-dm-09','2007',0.0473039,NULL,false,NULL,6),
   ('wdi-gfdd-dm-09','2008',0.0385198,NULL,false,NULL,7),
   ('wdi-gfdd-dm-09','2009',0.0735051,NULL,false,NULL,8),
   ('wdi-gfdd-dm-09','2010',0.1039598,NULL,false,NULL,9),
@@ -6058,10 +6060,10 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-gc-nfn-totl-gd-zs','2017',-0.31154399079254,NULL,false,NULL,16),
   ('wdi-gc-nfn-totl-gd-zs','2018',-0.157198524868855,NULL,false,NULL,17),
   ('wdi-gc-nfn-totl-gd-zs','2022',0.916652728262129,NULL,false,NULL,18),
-  ('wdi-gc-nld-totl-gd-zs','2001',-4.3480533950568,NULL,false,NULL,0),
-  ('wdi-gc-nld-totl-gd-zs','2002',-4.66165278845976,NULL,false,NULL,1),
-  ('wdi-gc-nld-totl-gd-zs','2003',-3.43004355011113,NULL,false,NULL,2);
+  ('wdi-gc-nld-totl-gd-zs','2001',-4.3480533950568,NULL,false,NULL,0);
 INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised,note,ordinal) VALUES
+  ('wdi-gc-nld-totl-gd-zs','2002',-4.66165278845976,NULL,false,NULL,1),
+  ('wdi-gc-nld-totl-gd-zs','2003',-3.43004355011113,NULL,false,NULL,2),
   ('wdi-gc-nld-totl-gd-zs','2004',-3.25615794219875,NULL,false,NULL,3),
   ('wdi-gc-nld-totl-gd-zs','2005',-3.23146948310993,NULL,false,NULL,4),
   ('wdi-gc-nld-totl-gd-zs','2006',-2.26402820004874,NULL,false,NULL,5),
@@ -6309,10 +6311,10 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-gfdd-am-01','2001',36.75193,NULL,false,NULL,0),
   ('wdi-gfdd-am-01','2002',45.52799,NULL,false,NULL,1),
   ('wdi-gfdd-am-01','2003',56.52528,NULL,false,NULL,2),
-  ('wdi-gfdd-am-01','2004',63.85003,NULL,false,NULL,3),
-  ('wdi-gfdd-am-01','2005',88.5806,NULL,false,NULL,4),
-  ('wdi-gfdd-am-01','2006',76.50777,NULL,false,NULL,5);
+  ('wdi-gfdd-am-01','2004',63.85003,NULL,false,NULL,3);
 INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised,note,ordinal) VALUES
+  ('wdi-gfdd-am-01','2005',88.5806,NULL,false,NULL,4),
+  ('wdi-gfdd-am-01','2006',76.50777,NULL,false,NULL,5),
   ('wdi-gfdd-am-01','2007',77.95975,NULL,false,NULL,6),
   ('wdi-gfdd-am-01','2008',69.87883,NULL,false,NULL,7),
   ('wdi-gfdd-am-01','2009',71.76836,NULL,false,NULL,8),
@@ -6560,10 +6562,10 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-gfdd-di-11','2008',17.542277,NULL,false,NULL,4),
   ('wdi-gfdd-di-11','2009',15.929858,NULL,false,NULL,5),
   ('wdi-gfdd-di-11','2010',18.322739,NULL,false,NULL,6),
-  ('wdi-gfdd-di-11','2011',18.492995,NULL,false,NULL,7),
-  ('wdi-gfdd-di-11','2012',18.128568,NULL,false,NULL,8),
-  ('wdi-gfdd-di-11','2013',16.418171,NULL,false,NULL,9);
+  ('wdi-gfdd-di-11','2011',18.492995,NULL,false,NULL,7);
 INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised,note,ordinal) VALUES
+  ('wdi-gfdd-di-11','2012',18.128568,NULL,false,NULL,8),
+  ('wdi-gfdd-di-11','2013',16.418171,NULL,false,NULL,9),
   ('wdi-gfdd-di-11','2014',16.704008,NULL,false,NULL,10),
   ('wdi-gfdd-di-11','2015',17.356624,NULL,false,NULL,11),
   ('wdi-gfdd-di-11','2016',17.369482,NULL,false,NULL,12),
@@ -6811,10 +6813,10 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-se-sec-tchr-fe-zs','2001',34.2769317626953,NULL,false,NULL,0),
   ('wdi-se-sec-tchr-fe-zs','2002',34.1702499389648,NULL,false,NULL,1),
   ('wdi-se-sec-tchr-fe-zs','2003',34.6285018920898,NULL,false,NULL,2),
-  ('wdi-se-sec-tchr-fe-zs','2004',33.9211692810059,NULL,false,NULL,3),
-  ('wdi-se-sec-tchr-fe-zs','2009',38.9808082580566,NULL,false,NULL,4),
-  ('wdi-se-sec-tchr-fe-zs','2010',40.0437316894531,NULL,false,NULL,5);
+  ('wdi-se-sec-tchr-fe-zs','2004',33.9211692810059,NULL,false,NULL,3);
 INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised,note,ordinal) VALUES
+  ('wdi-se-sec-tchr-fe-zs','2009',38.9808082580566,NULL,false,NULL,4),
+  ('wdi-se-sec-tchr-fe-zs','2010',40.0437316894531,NULL,false,NULL,5),
   ('wdi-se-sec-tchr-fe-zs','2011',41.072729361332,NULL,false,NULL,6),
   ('wdi-se-sec-tchr-fe-zs','2013',45.1456359489289,NULL,false,NULL,7),
   ('wdi-se-sec-tchr-fe-zs','2014',43.2132848397017,NULL,false,NULL,8),
@@ -7062,10 +7064,10 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-se-adt-1524-lt-ma-zs','2020',96.5368465179683,NULL,false,NULL,8),
   ('wdi-se-adt-1524-lt-ma-zs','2021',97.0747038269129,NULL,false,NULL,9),
   ('wdi-se-adt-1524-lt-ma-zs','2022',97.4400024414062,NULL,false,NULL,10),
-  ('wdi-se-adt-1524-lt-ma-zs','2023',97.9300003051758,NULL,false,NULL,11),
-  ('wdi-se-adt-1524-lt-ma-zs','2024',97.9901116105317,NULL,false,NULL,12),
-  ('wdi-se-prm-rept-fe-zs','2001',3.70901,NULL,false,NULL,0);
+  ('wdi-se-adt-1524-lt-ma-zs','2023',97.9300003051758,NULL,false,NULL,11);
 INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised,note,ordinal) VALUES
+  ('wdi-se-adt-1524-lt-ma-zs','2024',97.9901116105317,NULL,false,NULL,12),
+  ('wdi-se-prm-rept-fe-zs','2001',3.70901,NULL,false,NULL,0),
   ('wdi-se-prm-rept-fe-zs','2002',3.66448,NULL,false,NULL,1),
   ('wdi-se-prm-rept-fe-zs','2003',3.60952,NULL,false,NULL,2),
   ('wdi-se-prm-rept-fe-zs','2007',3.48472,NULL,false,NULL,3),
@@ -7313,10 +7315,10 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-en-urb-lcty-ur-zs','2014',5.92036443689044,NULL,false,NULL,13),
   ('wdi-en-urb-lcty-ur-zs','2015',5.98420047761674,NULL,false,NULL,14),
   ('wdi-en-urb-lcty-ur-zs','2016',6.04950650927527,NULL,false,NULL,15),
-  ('wdi-en-urb-lcty-ur-zs','2017',6.11801880420581,NULL,false,NULL,16),
-  ('wdi-en-urb-lcty-ur-zs','2018',6.19204037145898,NULL,false,NULL,17),
-  ('wdi-en-urb-lcty-ur-zs','2019',6.25931647437957,NULL,false,NULL,18);
+  ('wdi-en-urb-lcty-ur-zs','2017',6.11801880420581,NULL,false,NULL,16);
 INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised,note,ordinal) VALUES
+  ('wdi-en-urb-lcty-ur-zs','2018',6.19204037145898,NULL,false,NULL,17),
+  ('wdi-en-urb-lcty-ur-zs','2019',6.25931647437957,NULL,false,NULL,18),
   ('wdi-en-urb-lcty-ur-zs','2020',6.32781804538546,NULL,false,NULL,19),
   ('wdi-en-urb-lcty-ur-zs','2021',6.40159127087179,NULL,false,NULL,20),
   ('wdi-en-urb-lcty-ur-zs','2022',6.47251891436035,NULL,false,NULL,21),
@@ -7564,10 +7566,10 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-en-ghg-ch4-ic-mt-ce-ar5','2021',3.8258,NULL,false,NULL,20),
   ('wdi-en-ghg-ch4-ic-mt-ce-ar5','2022',4.0564,NULL,false,NULL,21),
   ('wdi-en-ghg-ch4-ic-mt-ce-ar5','2023',4.3373,NULL,false,NULL,22),
-  ('wdi-en-ghg-ch4-ic-mt-ce-ar5','2024',4.3877,NULL,false,NULL,23),
-  ('wdi-en-ghg-ch4-ip-mt-ce-ar5','2001',0.099,NULL,false,NULL,0),
-  ('wdi-en-ghg-ch4-ip-mt-ce-ar5','2002',0.1072,NULL,false,NULL,1);
+  ('wdi-en-ghg-ch4-ic-mt-ce-ar5','2024',4.3877,NULL,false,NULL,23);
 INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised,note,ordinal) VALUES
+  ('wdi-en-ghg-ch4-ip-mt-ce-ar5','2001',0.099,NULL,false,NULL,0),
+  ('wdi-en-ghg-ch4-ip-mt-ce-ar5','2002',0.1072,NULL,false,NULL,1),
   ('wdi-en-ghg-ch4-ip-mt-ce-ar5','2003',0.1174,NULL,false,NULL,2),
   ('wdi-en-ghg-ch4-ip-mt-ce-ar5','2004',0.1196,NULL,false,NULL,3),
   ('wdi-en-ghg-ch4-ip-mt-ce-ar5','2005',0.127,NULL,false,NULL,4),
@@ -7815,10 +7817,10 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-en-ghg-co2-ip-mt-ce-ar5','2007',107.1392,NULL,false,NULL,6),
   ('wdi-en-ghg-co2-ip-mt-ce-ar5','2008',111.9573,NULL,false,NULL,7),
   ('wdi-en-ghg-co2-ip-mt-ce-ar5','2009',117.6758,NULL,false,NULL,8),
-  ('wdi-en-ghg-co2-ip-mt-ce-ar5','2010',125.5471,NULL,false,NULL,9),
-  ('wdi-en-ghg-co2-ip-mt-ce-ar5','2011',140.7798,NULL,false,NULL,10),
-  ('wdi-en-ghg-co2-ip-mt-ce-ar5','2012',161.6135,NULL,false,NULL,11);
+  ('wdi-en-ghg-co2-ip-mt-ce-ar5','2010',125.5471,NULL,false,NULL,9);
 INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised,note,ordinal) VALUES
+  ('wdi-en-ghg-co2-ip-mt-ce-ar5','2011',140.7798,NULL,false,NULL,10),
+  ('wdi-en-ghg-co2-ip-mt-ce-ar5','2012',161.6135,NULL,false,NULL,11),
   ('wdi-en-ghg-co2-ip-mt-ce-ar5','2013',166.6472,NULL,false,NULL,12),
   ('wdi-en-ghg-co2-ip-mt-ce-ar5','2014',157.529,NULL,false,NULL,13),
   ('wdi-en-ghg-co2-ip-mt-ce-ar5','2015',165.0019,NULL,false,NULL,14),
@@ -8066,10 +8068,10 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-en-ghg-n2o-fe-mt-ce-ar5','2017',0.1828,NULL,false,NULL,16),
   ('wdi-en-ghg-n2o-fe-mt-ce-ar5','2018',0.1761,NULL,false,NULL,17),
   ('wdi-en-ghg-n2o-fe-mt-ce-ar5','2019',0.1723,NULL,false,NULL,18),
-  ('wdi-en-ghg-n2o-fe-mt-ce-ar5','2020',0.1656,NULL,false,NULL,19),
-  ('wdi-en-ghg-n2o-fe-mt-ce-ar5','2021',0.163,NULL,false,NULL,20),
-  ('wdi-en-ghg-n2o-fe-mt-ce-ar5','2022',0.1619,NULL,false,NULL,21);
+  ('wdi-en-ghg-n2o-fe-mt-ce-ar5','2020',0.1656,NULL,false,NULL,19);
 INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised,note,ordinal) VALUES
+  ('wdi-en-ghg-n2o-fe-mt-ce-ar5','2021',0.163,NULL,false,NULL,20),
+  ('wdi-en-ghg-n2o-fe-mt-ce-ar5','2022',0.1619,NULL,false,NULL,21),
   ('wdi-en-ghg-n2o-fe-mt-ce-ar5','2023',0.1612,NULL,false,NULL,22),
   ('wdi-en-ghg-n2o-fe-mt-ce-ar5','2024',0.1621,NULL,false,NULL,23),
   ('wdi-en-ghg-n2o-ic-mt-ce-ar5','2001',1.9399,NULL,false,NULL,0),
@@ -8317,10 +8319,10 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-er-fsh-prod-mt','2003',6074846,NULL,false,NULL,2),
   ('wdi-er-fsh-prod-mt','2004',6230871.001,NULL,false,NULL,3),
   ('wdi-er-fsh-prod-mt','2005',6698487.999,NULL,false,NULL,4),
-  ('wdi-er-fsh-prod-mt','2006',7060154,NULL,false,NULL,5),
-  ('wdi-er-fsh-prod-mt','2007',7005055,NULL,false,NULL,6),
-  ('wdi-er-fsh-prod-mt','2008',7984490,NULL,false,NULL,7);
+  ('wdi-er-fsh-prod-mt','2006',7060154,NULL,false,NULL,5);
 INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised,note,ordinal) VALUES
+  ('wdi-er-fsh-prod-mt','2007',7005055,NULL,false,NULL,6),
+  ('wdi-er-fsh-prod-mt','2008',7984490,NULL,false,NULL,7),
   ('wdi-er-fsh-prod-mt','2009',7893597.999,NULL,false,NULL,8),
   ('wdi-er-fsh-prod-mt','2010',8505837,NULL,false,NULL,9),
   ('wdi-er-fsh-prod-mt','2011',8016715.999,NULL,false,NULL,10),
@@ -8568,10 +8570,10 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-eg-use-crnw-zs','2013',21.3488974108461,NULL,false,NULL,12),
   ('wdi-eg-use-crnw-zs','2014',20.4915296854126,NULL,false,NULL,13),
   ('wdi-eg-use-crnw-zs','2015',20.4500408543908,NULL,false,NULL,14),
-  ('wdi-eg-use-crnw-zs','2016',20.8209235460095,NULL,false,NULL,15),
-  ('wdi-eg-use-crnw-zs','2017',20.930943125769,NULL,false,NULL,16),
-  ('wdi-eg-use-crnw-zs','2018',20.4871885726242,NULL,false,NULL,17);
+  ('wdi-eg-use-crnw-zs','2016',20.8209235460095,NULL,false,NULL,15);
 INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised,note,ordinal) VALUES
+  ('wdi-eg-use-crnw-zs','2017',20.930943125769,NULL,false,NULL,16),
+  ('wdi-eg-use-crnw-zs','2018',20.4871885726242,NULL,false,NULL,17),
   ('wdi-eg-use-crnw-zs','2019',20.42101392429,NULL,false,NULL,18),
   ('wdi-eg-use-crnw-zs','2020',22.086607175835,NULL,false,NULL,19),
   ('wdi-eg-use-crnw-zs','2021',21.060878623185,NULL,false,NULL,20),
@@ -8819,10 +8821,10 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-er-h2o-fwag-zs','2005',90.88522678,NULL,false,NULL,4),
   ('wdi-er-h2o-fwag-zs','2006',90.7814373,NULL,false,NULL,5),
   ('wdi-er-h2o-fwag-zs','2007',90.68201503,NULL,false,NULL,6),
-  ('wdi-er-h2o-fwag-zs','2008',90.58669002,NULL,false,NULL,7),
-  ('wdi-er-h2o-fwag-zs','2009',90.49521409,NULL,false,NULL,8),
-  ('wdi-er-h2o-fwag-zs','2010',90.40735874,NULL,false,NULL,9);
+  ('wdi-er-h2o-fwag-zs','2008',90.58669002,NULL,false,NULL,7);
 INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised,note,ordinal) VALUES
+  ('wdi-er-h2o-fwag-zs','2009',90.49521409,NULL,false,NULL,8),
+  ('wdi-er-h2o-fwag-zs','2010',90.40735874,NULL,false,NULL,9),
   ('wdi-er-h2o-fwag-zs','2011',90.40735874,NULL,false,NULL,10),
   ('wdi-er-h2o-fwag-zs','2012',90.40735874,NULL,false,NULL,11),
   ('wdi-er-h2o-fwag-zs','2013',90.40735874,NULL,false,NULL,12),
@@ -9070,10 +9072,10 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-eg-elc-rnwx-zs','2015',4.84231325066918,NULL,false,NULL,14),
   ('wdi-eg-elc-rnwx-zs','2016',3.98366412235052,NULL,false,NULL,15),
   ('wdi-eg-elc-rnwx-zs','2017',4.77207995321647,NULL,false,NULL,16),
-  ('wdi-eg-elc-rnwx-zs','2018',5.60596477900939,NULL,false,NULL,17),
-  ('wdi-eg-elc-rnwx-zs','2019',6.35392213253904,NULL,false,NULL,18),
-  ('wdi-eg-elc-rnwx-zs','2020',9.2858024169145,NULL,false,NULL,19);
+  ('wdi-eg-elc-rnwx-zs','2018',5.60596477900939,NULL,false,NULL,17);
 INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised,note,ordinal) VALUES
+  ('wdi-eg-elc-rnwx-zs','2019',6.35392213253904,NULL,false,NULL,18),
+  ('wdi-eg-elc-rnwx-zs','2020',9.2858024169145,NULL,false,NULL,19),
   ('wdi-eg-elc-rnwx-zs','2021',9.20378927120657,NULL,false,NULL,20),
   ('wdi-en-ghg-co2-lu-os-mt-ce-ar5','2001',0,NULL,false,NULL,0),
   ('wdi-en-ghg-co2-lu-os-mt-ce-ar5','2002',0,NULL,false,NULL,1),
@@ -9321,10 +9323,10 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-it-mlt-main-p2','2005',4.34550428063597,NULL,false,NULL,4),
   ('wdi-it-mlt-main-p2','2006',3.47606222156492,NULL,false,NULL,5),
   ('wdi-it-mlt-main-p2','2007',3.29644666624222,NULL,false,NULL,6),
-  ('wdi-it-mlt-main-p2','2008',3.13759652906786,NULL,false,NULL,7),
-  ('wdi-it-mlt-main-p2','2009',3.02401072759075,NULL,false,NULL,8),
-  ('wdi-it-mlt-main-p2','2010',2.82191558088914,NULL,false,NULL,9);
+  ('wdi-it-mlt-main-p2','2008',3.13759652906786,NULL,false,NULL,7);
 INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised,note,ordinal) VALUES
+  ('wdi-it-mlt-main-p2','2009',3.02401072759075,NULL,false,NULL,8),
+  ('wdi-it-mlt-main-p2','2010',2.82191558088914,NULL,false,NULL,9),
   ('wdi-it-mlt-main-p2','2011',2.60344206605351,NULL,false,NULL,10),
   ('wdi-it-mlt-main-p2','2012',2.41974153325222,NULL,false,NULL,11),
   ('wdi-it-mlt-main-p2','2013',2.24049334835684,NULL,false,NULL,12),
@@ -9572,10 +9574,10 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-nv-ind-totl-kd','2001',214058562721.429,NULL,false,NULL,0),
   ('wdi-nv-ind-totl-kd','2002',229631437228.661,NULL,false,NULL,1),
   ('wdi-nv-ind-totl-kd','2003',245881807671.45,NULL,false,NULL,2),
-  ('wdi-nv-ind-totl-kd','2004',269846130229.185,NULL,false,NULL,3),
-  ('wdi-nv-ind-totl-kd','2005',295679275083.158,NULL,false,NULL,4),
-  ('wdi-nv-ind-totl-kd','2006',334829675854.333,NULL,false,NULL,5);
+  ('wdi-nv-ind-totl-kd','2004',269846130229.185,NULL,false,NULL,3);
 INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised,note,ordinal) VALUES
+  ('wdi-nv-ind-totl-kd','2005',295679275083.158,NULL,false,NULL,4),
+  ('wdi-nv-ind-totl-kd','2006',334829675854.333,NULL,false,NULL,5),
   ('wdi-nv-ind-totl-kd','2007',361695975405.939,NULL,false,NULL,6),
   ('wdi-nv-ind-totl-kd','2008',376161017390.533,NULL,false,NULL,7),
   ('wdi-nv-ind-totl-kd','2009',409430861084,NULL,false,NULL,8),
@@ -9823,10 +9825,10 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-sh-sta-bass-ur-zs','2014',69.7626619269271,NULL,false,NULL,13),
   ('wdi-sh-sta-bass-ur-zs','2015',71.4908828327006,NULL,false,NULL,14),
   ('wdi-sh-sta-bass-ur-zs','2016',73.2384001554442,NULL,false,NULL,15),
-  ('wdi-sh-sta-bass-ur-zs','2017',75.0052138951575,NULL,false,NULL,16),
-  ('wdi-sh-sta-bass-ur-zs','2018',76.7913240518409,NULL,false,NULL,17),
-  ('wdi-sh-sta-bass-ur-zs','2019',78.5967306254945,NULL,false,NULL,18);
+  ('wdi-sh-sta-bass-ur-zs','2017',75.0052138951575,NULL,false,NULL,16);
 INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised,note,ordinal) VALUES
+  ('wdi-sh-sta-bass-ur-zs','2018',76.7913240518409,NULL,false,NULL,17),
+  ('wdi-sh-sta-bass-ur-zs','2019',78.5967306254945,NULL,false,NULL,18),
   ('wdi-sh-sta-bass-ur-zs','2020',80.4214336161174,NULL,false,NULL,19),
   ('wdi-sh-sta-bass-ur-zs','2021',82.2654330237108,NULL,false,NULL,20),
   ('wdi-sh-sta-bass-ur-zs','2022',84.1287288482735,NULL,false,NULL,21),
@@ -10074,10 +10076,10 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-sh-dth-mort','2024',615030,NULL,false,NULL,23),
   ('wdi-sh-dth-mort-fe','2001',1281651,NULL,false,NULL,0),
   ('wdi-sh-dth-mort-fe','2002',1235430,NULL,false,NULL,1),
-  ('wdi-sh-dth-mort-fe','2003',1178998,NULL,false,NULL,2),
-  ('wdi-sh-dth-mort-fe','2004',1111487,NULL,false,NULL,3),
-  ('wdi-sh-dth-mort-fe','2005',1055838,NULL,false,NULL,4);
+  ('wdi-sh-dth-mort-fe','2003',1178998,NULL,false,NULL,2);
 INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised,note,ordinal) VALUES
+  ('wdi-sh-dth-mort-fe','2004',1111487,NULL,false,NULL,3),
+  ('wdi-sh-dth-mort-fe','2005',1055838,NULL,false,NULL,4),
   ('wdi-sh-dth-mort-fe','2006',992514,NULL,false,NULL,5),
   ('wdi-sh-dth-mort-fe','2007',936532,NULL,false,NULL,6),
   ('wdi-sh-dth-mort-fe','2008',882121,NULL,false,NULL,7),
@@ -10325,10 +10327,10 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-sh-sta-ob18-fe-zs','2010',4.72,NULL,false,NULL,9),
   ('wdi-sh-sta-ob18-fe-zs','2011',5.01,NULL,false,NULL,10),
   ('wdi-sh-sta-ob18-fe-zs','2012',5.32,NULL,false,NULL,11),
-  ('wdi-sh-sta-ob18-fe-zs','2013',5.64,NULL,false,NULL,12),
-  ('wdi-sh-sta-ob18-fe-zs','2014',5.99,NULL,false,NULL,13),
-  ('wdi-sh-sta-ob18-fe-zs','2015',6.37,NULL,false,NULL,14);
+  ('wdi-sh-sta-ob18-fe-zs','2013',5.64,NULL,false,NULL,12);
 INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised,note,ordinal) VALUES
+  ('wdi-sh-sta-ob18-fe-zs','2014',5.99,NULL,false,NULL,13),
+  ('wdi-sh-sta-ob18-fe-zs','2015',6.37,NULL,false,NULL,14),
   ('wdi-sh-sta-ob18-fe-zs','2016',6.77,NULL,false,NULL,15),
   ('wdi-sh-sta-ob18-fe-zs','2017',7.18,NULL,false,NULL,16),
   ('wdi-sh-sta-ob18-fe-zs','2018',7.61,NULL,false,NULL,17),
@@ -10576,10 +10578,10 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-sh-dyn-ncom-fe-zs','2011',19,NULL,false,NULL,10),
   ('wdi-sh-dyn-ncom-fe-zs','2012',19.6,NULL,false,NULL,11),
   ('wdi-sh-dyn-ncom-fe-zs','2013',19.3,NULL,false,NULL,12),
-  ('wdi-sh-dyn-ncom-fe-zs','2014',19.1,NULL,false,NULL,13),
-  ('wdi-sh-dyn-ncom-fe-zs','2015',19.7,NULL,false,NULL,14),
-  ('wdi-sh-dyn-ncom-fe-zs','2016',20,NULL,false,NULL,15);
+  ('wdi-sh-dyn-ncom-fe-zs','2014',19.1,NULL,false,NULL,13);
 INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised,note,ordinal) VALUES
+  ('wdi-sh-dyn-ncom-fe-zs','2015',19.7,NULL,false,NULL,14),
+  ('wdi-sh-dyn-ncom-fe-zs','2016',20,NULL,false,NULL,15),
   ('wdi-sh-dyn-ncom-fe-zs','2017',20.2,NULL,false,NULL,16),
   ('wdi-sh-dyn-ncom-fe-zs','2018',20.7,NULL,false,NULL,17),
   ('wdi-sh-dyn-ncom-fe-zs','2019',20.6,NULL,false,NULL,18),
@@ -10827,10 +10829,10 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-sh-sta-traf-p5','2018',15.5,NULL,false,NULL,17),
   ('wdi-sh-sta-traf-p5','2019',15.6,NULL,false,NULL,18),
   ('wdi-sh-med-numw-p3','2001',0.748,NULL,false,NULL,0),
-  ('wdi-sh-med-numw-p3','2003',0.752,NULL,false,NULL,1),
-  ('wdi-sh-med-numw-p3','2004',1.208,NULL,false,NULL,2),
-  ('wdi-sh-med-numw-p3','2005',1.283,NULL,false,NULL,3);
+  ('wdi-sh-med-numw-p3','2003',0.752,NULL,false,NULL,1);
 INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised,note,ordinal) VALUES
+  ('wdi-sh-med-numw-p3','2004',1.208,NULL,false,NULL,2),
+  ('wdi-sh-med-numw-p3','2005',1.283,NULL,false,NULL,3),
   ('wdi-sh-med-numw-p3','2006',0.775,NULL,false,NULL,4),
   ('wdi-sh-med-numw-p3','2007',0.782,NULL,false,NULL,5),
   ('wdi-sh-med-numw-p3','2008',0.804,NULL,false,NULL,6),
@@ -11078,10 +11080,10 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-vc-ihr-psrc-fe-p5','2020',2.45278069752815,NULL,false,NULL,19),
   ('wdi-vc-ihr-psrc-fe-p5','2021',2.48617246080331,NULL,false,NULL,20),
   ('wdi-vc-ihr-psrc-fe-p5','2022',2.37412375860714,NULL,false,NULL,21),
-  ('wdi-vc-ihr-psrc-ma-p5','2001',5.63944901104693,NULL,false,NULL,0),
-  ('wdi-vc-ihr-psrc-ma-p5','2002',5.49724879020027,NULL,false,NULL,1),
-  ('wdi-vc-ihr-psrc-ma-p5','2003',5.16726401424718,NULL,false,NULL,2);
+  ('wdi-vc-ihr-psrc-ma-p5','2001',5.63944901104693,NULL,false,NULL,0);
 INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised,note,ordinal) VALUES
+  ('wdi-vc-ihr-psrc-ma-p5','2002',5.49724879020027,NULL,false,NULL,1),
+  ('wdi-vc-ihr-psrc-ma-p5','2003',5.16726401424718,NULL,false,NULL,2),
   ('wdi-vc-ihr-psrc-ma-p5','2004',5.21058172340703,NULL,false,NULL,3),
   ('wdi-vc-ihr-psrc-ma-p5','2005',4.99258323447398,NULL,false,NULL,4),
   ('wdi-vc-ihr-psrc-ma-p5','2006',4.84316160386738,NULL,false,NULL,5),
@@ -11329,10 +11331,10 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-sm-pop-netm','2023',-979179,NULL,false,NULL,22),
   ('wdi-sm-pop-netm','2024',-630830,NULL,false,NULL,23),
   ('wdi-sm-pop-netm','2025',-495753,NULL,false,NULL,24),
-  ('wdi-nv-agr-empl-kd','2001',1043.98227353867,NULL,false,NULL,0),
-  ('wdi-nv-agr-empl-kd','2002',966.310898388574,NULL,false,NULL,1),
-  ('wdi-nv-agr-empl-kd','2003',1050.52269816937,NULL,false,NULL,2);
+  ('wdi-nv-agr-empl-kd','2001',1043.98227353867,NULL,false,NULL,0);
 INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised,note,ordinal) VALUES
+  ('wdi-nv-agr-empl-kd','2002',966.310898388574,NULL,false,NULL,1),
+  ('wdi-nv-agr-empl-kd','2003',1050.52269816937,NULL,false,NULL,2),
   ('wdi-nv-agr-empl-kd','2004',1052.09034281603,NULL,false,NULL,3),
   ('wdi-nv-agr-empl-kd','2005',1099.52091166474,NULL,false,NULL,4),
   ('wdi-nv-agr-empl-kd','2006',1140.47998261564,NULL,false,NULL,5),
@@ -11580,10 +11582,10 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-sl-tlf-acti-zs','2023',57.925,NULL,false,NULL,22),
   ('wdi-sl-tlf-acti-zs','2024',58.991,NULL,false,NULL,23),
   ('wdi-sl-tlf-acti-zs','2025',59.11,NULL,false,NULL,24),
-  ('wdi-sl-tlf-cact-ma-zs','2001',83.92,NULL,false,NULL,0),
-  ('wdi-sl-tlf-cact-ma-zs','2002',83.534,NULL,false,NULL,1),
-  ('wdi-sl-tlf-cact-ma-zs','2003',83.144,NULL,false,NULL,2);
+  ('wdi-sl-tlf-cact-ma-zs','2001',83.92,NULL,false,NULL,0);
 INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised,note,ordinal) VALUES
+  ('wdi-sl-tlf-cact-ma-zs','2002',83.534,NULL,false,NULL,1),
+  ('wdi-sl-tlf-cact-ma-zs','2003',83.144,NULL,false,NULL,2),
   ('wdi-sl-tlf-cact-ma-zs','2004',82.751,NULL,false,NULL,3),
   ('wdi-sl-tlf-cact-ma-zs','2005',82.363,NULL,false,NULL,4),
   ('wdi-sl-tlf-cact-ma-zs','2006',81.813,NULL,false,NULL,5),
@@ -11831,10 +11833,10 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-sl-emp-self-ma-zs','2023',74.6135325531991,NULL,false,NULL,22),
   ('wdi-sl-emp-self-ma-zs','2024',73.8103976689413,NULL,false,NULL,23),
   ('wdi-sl-emp-self-ma-zs','2025',73.3439312384593,NULL,false,NULL,24),
-  ('wdi-sl-emp-totl-sp-fe-zs','2001',31.836,NULL,false,NULL,0),
-  ('wdi-sl-emp-totl-sp-fe-zs','2002',31.895,NULL,false,NULL,1),
-  ('wdi-sl-emp-totl-sp-fe-zs','2003',31.993,NULL,false,NULL,2);
+  ('wdi-sl-emp-totl-sp-fe-zs','2001',31.836,NULL,false,NULL,0);
 INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised,note,ordinal) VALUES
+  ('wdi-sl-emp-totl-sp-fe-zs','2002',31.895,NULL,false,NULL,1),
+  ('wdi-sl-emp-totl-sp-fe-zs','2003',31.993,NULL,false,NULL,2),
   ('wdi-sl-emp-totl-sp-fe-zs','2004',32.09,NULL,false,NULL,3),
   ('wdi-sl-emp-totl-sp-fe-zs','2005',32.196,NULL,false,NULL,4),
   ('wdi-sl-emp-totl-sp-fe-zs','2006',30.946,NULL,false,NULL,5),
@@ -12082,10 +12084,10 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-sl-srv-empl-ma-zs','2023',34.8786409733252,NULL,false,NULL,22),
   ('wdi-sl-srv-empl-ma-zs','2024',35.7156104431582,NULL,false,NULL,23),
   ('wdi-sl-srv-empl-ma-zs','2025',35.9280617451093,NULL,false,NULL,24),
-  ('wdi-sl-tlf-totl-fe-in','2001',116971228,NULL,false,NULL,0),
-  ('wdi-sl-tlf-totl-fe-in','2002',120129693,NULL,false,NULL,1),
-  ('wdi-sl-tlf-totl-fe-in','2003',123295029,NULL,false,NULL,2);
+  ('wdi-sl-tlf-totl-fe-in','2001',116971228,NULL,false,NULL,0);
 INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised,note,ordinal) VALUES
+  ('wdi-sl-tlf-totl-fe-in','2002',120129693,NULL,false,NULL,1),
+  ('wdi-sl-tlf-totl-fe-in','2003',123295029,NULL,false,NULL,2),
   ('wdi-sl-tlf-totl-fe-in','2004',126556592,NULL,false,NULL,3),
   ('wdi-sl-tlf-totl-fe-in','2005',129847450,NULL,false,NULL,4),
   ('wdi-sl-tlf-totl-fe-in','2006',127624438,NULL,false,NULL,5),
@@ -12333,10 +12335,10 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-ag-con-fert-pt-zs','2004',121.48632440882,NULL,false,NULL,3),
   ('wdi-ag-con-fert-pt-zs','2005',132.896008909816,NULL,false,NULL,4),
   ('wdi-ag-con-fert-pt-zs','2006',152.551053782092,NULL,false,NULL,5),
-  ('wdi-ag-con-fert-pt-zs','2007',172.230339025303,NULL,false,NULL,6),
-  ('wdi-ag-con-fert-pt-zs','2008',188.965017924367,NULL,false,NULL,7),
-  ('wdi-ag-con-fert-pt-zs','2009',181.231008642721,NULL,false,NULL,8);
+  ('wdi-ag-con-fert-pt-zs','2007',172.230339025303,NULL,false,NULL,6);
 INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised,note,ordinal) VALUES
+  ('wdi-ag-con-fert-pt-zs','2008',188.965017924367,NULL,false,NULL,7),
+  ('wdi-ag-con-fert-pt-zs','2009',181.231008642721,NULL,false,NULL,8),
   ('wdi-ag-con-fert-pt-zs','2010',171.491764074282,NULL,false,NULL,9),
   ('wdi-ag-con-fert-pt-zs','2011',171.196237140606,NULL,false,NULL,10),
   ('wdi-ag-con-fert-pt-zs','2012',159.54027888951,NULL,false,NULL,11),
@@ -12584,10 +12586,10 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-ag-lnd-irig-ag-zs','2013',36.7856069627931,NULL,false,NULL,12),
   ('wdi-ag-lnd-irig-ag-zs','2014',37.899492566545,NULL,false,NULL,13),
   ('wdi-ag-lnd-irig-ag-zs','2015',38.0592736886044,NULL,false,NULL,14),
-  ('wdi-ag-lnd-irig-ag-zs','2016',37.4767510496831,NULL,false,NULL,15),
-  ('wdi-ag-lnd-irig-ag-zs','2017',38.3008993728938,NULL,false,NULL,16),
-  ('wdi-ag-lnd-irig-ag-zs','2018',38.7893878827129,NULL,false,NULL,17);
+  ('wdi-ag-lnd-irig-ag-zs','2016',37.4767510496831,NULL,false,NULL,15);
 INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised,note,ordinal) VALUES
+  ('wdi-ag-lnd-irig-ag-zs','2017',38.3008993728938,NULL,false,NULL,16),
+  ('wdi-ag-lnd-irig-ag-zs','2018',38.7893878827129,NULL,false,NULL,17),
   ('wdi-ag-lnd-irig-ag-zs','2019',39.9642547962803,NULL,false,NULL,18),
   ('wdi-ag-lnd-irig-ag-zs','2020',42.2656390034056,NULL,false,NULL,19),
   ('wdi-ag-lnd-irig-ag-zs','2021',42.9821488271157,NULL,false,NULL,20),
@@ -12835,10 +12837,10 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-bx-gsr-fcty-cd','2024',51081169194.7043,NULL,false,NULL,23),
   ('wdi-bx-gsr-fcty-cd','2025',54205313419.3365,NULL,false,NULL,24),
   ('wdi-bx-gsr-gnfs-cd','2001',62130222527.4737,NULL,false,NULL,0),
-  ('wdi-bx-gsr-gnfs-cd','2002',70619282935.6583,NULL,false,NULL,1),
-  ('wdi-bx-gsr-gnfs-cd','2003',84795030552.851,NULL,false,NULL,2),
-  ('wdi-bx-gsr-gnfs-cd','2004',116019759652.382,NULL,false,NULL,3);
+  ('wdi-bx-gsr-gnfs-cd','2002',70619282935.6583,NULL,false,NULL,1);
 INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised,note,ordinal) VALUES
+  ('wdi-bx-gsr-gnfs-cd','2003',84795030552.851,NULL,false,NULL,2),
+  ('wdi-bx-gsr-gnfs-cd','2004',116019759652.382,NULL,false,NULL,3),
   ('wdi-bx-gsr-gnfs-cd','2005',154582031679.649,NULL,false,NULL,4),
   ('wdi-bx-gsr-gnfs-cd','2006',193316062904.371,NULL,false,NULL,5),
   ('wdi-bx-gsr-gnfs-cd','2007',240082039833.715,NULL,false,NULL,6),
@@ -13086,10 +13088,10 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-bx-trf-pwkr-cd','2024',129430244556.097,NULL,false,NULL,23),
   ('wdi-bx-trf-pwkr-cd','2025',142143286804.194,NULL,false,NULL,24),
   ('wdi-bx-trf-pwkr-dt-gd-zs','2001',2.94022220760942,NULL,false,NULL,0),
-  ('wdi-bx-trf-pwkr-dt-gd-zs','2002',3.05584389568309,NULL,false,NULL,1),
-  ('wdi-bx-trf-pwkr-dt-gd-zs','2003',3.45550884243655,NULL,false,NULL,2),
-  ('wdi-bx-trf-pwkr-dt-gd-zs','2004',2.64405343790174,NULL,false,NULL,3);
+  ('wdi-bx-trf-pwkr-dt-gd-zs','2002',3.05584389568309,NULL,false,NULL,1);
 INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised,note,ordinal) VALUES
+  ('wdi-bx-trf-pwkr-dt-gd-zs','2003',3.45550884243655,NULL,false,NULL,2),
+  ('wdi-bx-trf-pwkr-dt-gd-zs','2004',2.64405343790174,NULL,false,NULL,3),
   ('wdi-bx-trf-pwkr-dt-gd-zs','2005',2.69691947410043,NULL,false,NULL,4),
   ('wdi-bx-trf-pwkr-dt-gd-zs','2006',3.01338413110281,NULL,false,NULL,5),
   ('wdi-bx-trf-pwkr-dt-gd-zs','2007',3.05873598319171,NULL,false,NULL,6),
@@ -13337,10 +13339,10 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-tx-val-othr-zs-wt','2024',78.6025770397298,NULL,false,NULL,23),
   ('wdi-tx-val-othr-zs-wt','2025',81.8048025020051,NULL,false,NULL,24),
   ('wdi-tx-val-serv-cd-wt','2001',16799112201.5704,NULL,false,NULL,0),
-  ('wdi-tx-val-serv-cd-wt','2002',19125314434.8821,NULL,false,NULL,1),
-  ('wdi-tx-val-serv-cd-wt','2003',23632701560.2379,NULL,false,NULL,2),
-  ('wdi-tx-val-serv-cd-wt','2004',37747867268.5401,NULL,false,NULL,3);
+  ('wdi-tx-val-serv-cd-wt','2002',19125314434.8821,NULL,false,NULL,1);
 INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised,note,ordinal) VALUES
+  ('wdi-tx-val-serv-cd-wt','2003',23632701560.2379,NULL,false,NULL,2),
+  ('wdi-tx-val-serv-cd-wt','2004',37747867268.5401,NULL,false,NULL,3),
   ('wdi-tx-val-serv-cd-wt','2005',51850802483.4048,NULL,false,NULL,4),
   ('wdi-tx-val-serv-cd-wt','2006',69165839662.6303,NULL,false,NULL,5),
   ('wdi-tx-val-serv-cd-wt','2007',86235067782.9634,NULL,false,NULL,6),
@@ -13588,10 +13590,10 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-tm-val-ictg-zs-un','2024',10.02,NULL,false,NULL,23),
   ('wdi-tm-uvi-mrch-xd-wd','2001',64.5,NULL,false,NULL,0),
   ('wdi-tm-uvi-mrch-xd-wd','2002',69.3,NULL,false,NULL,1),
-  ('wdi-tm-uvi-mrch-xd-wd','2003',72.1,NULL,false,NULL,2),
-  ('wdi-tm-uvi-mrch-xd-wd','2004',84.9,NULL,false,NULL,3),
-  ('wdi-tm-uvi-mrch-xd-wd','2005',94.7,NULL,false,NULL,4);
+  ('wdi-tm-uvi-mrch-xd-wd','2003',72.1,NULL,false,NULL,2);
 INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised,note,ordinal) VALUES
+  ('wdi-tm-uvi-mrch-xd-wd','2004',84.9,NULL,false,NULL,3),
+  ('wdi-tm-uvi-mrch-xd-wd','2005',94.7,NULL,false,NULL,4),
   ('wdi-tm-uvi-mrch-xd-wd','2006',106.1,NULL,false,NULL,5),
   ('wdi-tm-uvi-mrch-xd-wd','2007',119.9,NULL,false,NULL,6),
   ('wdi-tm-uvi-mrch-xd-wd','2008',133,NULL,false,NULL,7),
@@ -13839,10 +13841,10 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-tm-val-mrch-r1-zs','2008',16.3719436164113,NULL,false,NULL,7),
   ('wdi-tm-val-mrch-r1-zs','2009',18.0815675101231,NULL,false,NULL,8),
   ('wdi-tm-val-mrch-r1-zs','2010',18.3004908354991,NULL,false,NULL,9),
-  ('wdi-tm-val-mrch-r1-zs','2011',18.8665173996386,NULL,false,NULL,10),
-  ('wdi-tm-val-mrch-r1-zs','2012',17.7135650634184,NULL,false,NULL,11),
-  ('wdi-tm-val-mrch-r1-zs','2013',18.506321539511,NULL,false,NULL,12);
+  ('wdi-tm-val-mrch-r1-zs','2011',18.8665173996386,NULL,false,NULL,10);
 INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised,note,ordinal) VALUES
+  ('wdi-tm-val-mrch-r1-zs','2012',17.7135650634184,NULL,false,NULL,11),
+  ('wdi-tm-val-mrch-r1-zs','2013',18.506321539511,NULL,false,NULL,12),
   ('wdi-tm-val-mrch-r1-zs','2014',20.9898774790637,NULL,false,NULL,13),
   ('wdi-tm-val-mrch-r1-zs','2015',24.8966279062143,NULL,false,NULL,14),
   ('wdi-tm-val-mrch-r1-zs','2016',26.4060709364891,NULL,false,NULL,15),
@@ -14090,10 +14092,10 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-tx-val-mrch-or-zs','2005',24.4540646502461,NULL,false,NULL,4),
   ('wdi-tx-val-mrch-or-zs','2006',26.4015590679072,NULL,false,NULL,5),
   ('wdi-tx-val-mrch-or-zs','2007',28.4603527837259,NULL,false,NULL,6),
-  ('wdi-tx-val-mrch-or-zs','2008',27.0788997447652,NULL,false,NULL,7),
-  ('wdi-tx-val-mrch-or-zs','2009',26.945775957539,NULL,false,NULL,8),
-  ('wdi-tx-val-mrch-or-zs','2010',29.5474610694738,NULL,false,NULL,9);
+  ('wdi-tx-val-mrch-or-zs','2008',27.0788997447652,NULL,false,NULL,7);
 INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised,note,ordinal) VALUES
+  ('wdi-tx-val-mrch-or-zs','2009',26.945775957539,NULL,false,NULL,8),
+  ('wdi-tx-val-mrch-or-zs','2010',29.5474610694738,NULL,false,NULL,9),
   ('wdi-tx-val-mrch-or-zs','2011',28.1762764180908,NULL,false,NULL,10),
   ('wdi-tx-val-mrch-or-zs','2012',28.9590276805235,NULL,false,NULL,11),
   ('wdi-tx-val-mrch-or-zs','2013',30.5549636545735,NULL,false,NULL,12),
@@ -14341,10 +14343,10 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-tm-tax-manf-bc-zs','2001',73.45,NULL,false,NULL,0),
   ('wdi-tm-tax-manf-bc-zs','2002',72.35,NULL,false,NULL,1),
   ('wdi-tm-tax-manf-bc-zs','2003',72.35,NULL,false,NULL,2),
-  ('wdi-tm-tax-manf-bc-zs','2004',72.35,NULL,false,NULL,3),
-  ('wdi-tm-tax-manf-bc-zs','2005',72.35,NULL,false,NULL,4),
-  ('wdi-tm-tax-manf-bc-zs','2006',72.35,NULL,false,NULL,5);
+  ('wdi-tm-tax-manf-bc-zs','2004',72.35,NULL,false,NULL,3);
 INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised,note,ordinal) VALUES
+  ('wdi-tm-tax-manf-bc-zs','2005',72.35,NULL,false,NULL,4),
+  ('wdi-tm-tax-manf-bc-zs','2006',72.35,NULL,false,NULL,5),
   ('wdi-tm-tax-manf-bc-zs','2007',73.37,NULL,false,NULL,6),
   ('wdi-tm-tax-manf-bc-zs','2008',73.37,NULL,false,NULL,7),
   ('wdi-tm-tax-manf-bc-zs','2009',73.37,NULL,false,NULL,8),
@@ -14592,10 +14594,10 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-tm-tax-tcom-sm-ar-zs','2021',17.15,NULL,false,NULL,19),
   ('wdi-tm-tax-tcom-sm-ar-zs','2022',17.27,NULL,false,NULL,20),
   ('wdi-tm-tax-tcom-sm-fn-zs','2001',34.66,NULL,false,NULL,0),
-  ('wdi-tm-tax-tcom-sm-fn-zs','2002',30.9,NULL,false,NULL,1),
-  ('wdi-tm-tax-tcom-sm-fn-zs','2003',30.46,NULL,false,NULL,2),
-  ('wdi-tm-tax-tcom-sm-fn-zs','2004',31.17,NULL,false,NULL,3);
+  ('wdi-tm-tax-tcom-sm-fn-zs','2002',30.9,NULL,false,NULL,1);
 INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised,note,ordinal) VALUES
+  ('wdi-tm-tax-tcom-sm-fn-zs','2003',30.46,NULL,false,NULL,2),
+  ('wdi-tm-tax-tcom-sm-fn-zs','2004',31.17,NULL,false,NULL,3),
   ('wdi-tm-tax-tcom-sm-fn-zs','2005',28.36,NULL,false,NULL,4),
   ('wdi-tm-tax-tcom-sm-fn-zs','2006',24.82,NULL,false,NULL,5),
   ('wdi-tm-tax-tcom-sm-fn-zs','2007',27.84,NULL,false,NULL,6),
@@ -14843,10 +14845,10 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-ne-con-prvt-cd','2001',311394593993.008,NULL,false,NULL,0),
   ('wdi-ne-con-prvt-cd','2002',324564321153.821,NULL,false,NULL,1),
   ('wdi-ne-con-prvt-cd','2003',373758757683.006,NULL,false,NULL,2),
-  ('wdi-ne-con-prvt-cd','2004',413801594528.279,NULL,false,NULL,3),
-  ('wdi-ne-con-prvt-cd','2005',470725784099.706,NULL,false,NULL,4),
-  ('wdi-ne-con-prvt-cd','2006',527579310268.622,NULL,false,NULL,5);
+  ('wdi-ne-con-prvt-cd','2004',413801594528.279,NULL,false,NULL,3);
 INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised,note,ordinal) VALUES
+  ('wdi-ne-con-prvt-cd','2005',470725784099.706,NULL,false,NULL,4),
+  ('wdi-ne-con-prvt-cd','2006',527579310268.622,NULL,false,NULL,5),
   ('wdi-ne-con-prvt-cd','2007',678458456736.447,NULL,false,NULL,6),
   ('wdi-ne-con-prvt-cd','2008',679495591747.003,NULL,false,NULL,7),
   ('wdi-ne-con-prvt-cd','2009',750919037637.281,NULL,false,NULL,8),
@@ -15094,10 +15096,10 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-dt-dod-dstc-ir-zs','2002',5.71585257379818,NULL,false,NULL,1),
   ('wdi-dt-dod-dstc-ir-zs','2003',6.09906620639582,NULL,false,NULL,2),
   ('wdi-dt-dod-dstc-ir-zs','2004',5.21457144335347,NULL,false,NULL,3),
-  ('wdi-dt-dod-dstc-ir-zs','2005',6.39652529340118,NULL,false,NULL,4),
-  ('wdi-dt-dod-dstc-ir-zs','2006',14.095495417715,NULL,false,NULL,5),
-  ('wdi-dt-dod-dstc-ir-zs','2007',13.0498401661876,NULL,false,NULL,6);
+  ('wdi-dt-dod-dstc-ir-zs','2005',6.39652529340118,NULL,false,NULL,4);
 INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised,note,ordinal) VALUES
+  ('wdi-dt-dod-dstc-ir-zs','2006',14.095495417715,NULL,false,NULL,5),
+  ('wdi-dt-dod-dstc-ir-zs','2007',13.0498401661876,NULL,false,NULL,6),
   ('wdi-dt-dod-dstc-ir-zs','2008',17.0231229178886,NULL,false,NULL,7),
   ('wdi-dt-dod-dstc-ir-zs','2009',16.3701444593907,NULL,false,NULL,8),
   ('wdi-dt-dod-dstc-ir-zs','2010',18.7859319395341,NULL,false,NULL,9),
@@ -15345,10 +15347,10 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-dt-dod-mida-cd','2005',22728227000,NULL,false,NULL,4),
   ('wdi-dt-dod-mida-cd','2006',24433023000,NULL,false,NULL,5),
   ('wdi-dt-dod-mida-cd','2007',25318674000,NULL,false,NULL,6),
-  ('wdi-dt-dod-mida-cd','2008',25365082000,NULL,false,NULL,7),
-  ('wdi-dt-dod-mida-cd','2009',26049870000,NULL,false,NULL,8),
-  ('wdi-dt-dod-mida-cd','2010',25888349000,NULL,false,NULL,9);
+  ('wdi-dt-dod-mida-cd','2008',25365082000,NULL,false,NULL,7);
 INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised,note,ordinal) VALUES
+  ('wdi-dt-dod-mida-cd','2009',26049870000,NULL,false,NULL,8),
+  ('wdi-dt-dod-mida-cd','2010',25888349000,NULL,false,NULL,9),
   ('wdi-dt-dod-mida-cd','2011',26604766000,NULL,false,NULL,10),
   ('wdi-dt-dod-mida-cd','2012',26383891000,NULL,false,NULL,11),
   ('wdi-dt-dod-mida-cd','2013',26405903000,NULL,false,NULL,12),
@@ -15596,10 +15598,10 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-gfdd-oi-09','2008',3.558442,NULL,false,NULL,7),
   ('wdi-gfdd-oi-09','2009',3.341192,NULL,false,NULL,8),
   ('wdi-gfdd-oi-09','2010',2.736786,NULL,false,NULL,9),
-  ('wdi-gfdd-oi-09','2011',2.781109,NULL,false,NULL,10),
-  ('wdi-gfdd-oi-09','2012',3.034573,NULL,false,NULL,11),
-  ('wdi-gfdd-oi-09','2013',3.860352,NULL,false,NULL,12);
+  ('wdi-gfdd-oi-09','2011',2.781109,NULL,false,NULL,10);
 INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised,note,ordinal) VALUES
+  ('wdi-gfdd-oi-09','2012',3.034573,NULL,false,NULL,11),
+  ('wdi-gfdd-oi-09','2013',3.860352,NULL,false,NULL,12),
   ('wdi-gfdd-oi-09','2014',4.208908,NULL,false,NULL,13),
   ('wdi-gfdd-oi-09','2015',4.135744,NULL,false,NULL,14),
   ('wdi-gfdd-oi-09','2016',3.654526,NULL,false,NULL,15),
@@ -15847,50 +15849,68 @@ INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised
   ('wdi-nv-agr-totl-cd','2017',439039895543.654,NULL,false,NULL,16),
   ('wdi-nv-agr-totl-cd','2018',433323697863.684,NULL,false,NULL,17),
   ('wdi-nv-agr-totl-cd','2019',475121943129.794,NULL,false,NULL,18),
-  ('wdi-nv-agr-totl-cd','2020',499355674307.637,NULL,false,NULL,19),
-  ('wdi-nv-agr-totl-cd','2021',550236037721.842,NULL,false,NULL,20),
-  ('wdi-nv-agr-totl-cd','2022',591835443758.325,NULL,false,NULL,21);
+  ('wdi-nv-agr-totl-cd','2020',499355674307.637,NULL,false,NULL,19);
 INSERT INTO bharat_tracker.data_points (series_id,period,value,source_id,revised,note,ordinal) VALUES
+  ('wdi-nv-agr-totl-cd','2021',550236037721.842,NULL,false,NULL,20),
+  ('wdi-nv-agr-totl-cd','2022',591835443758.325,NULL,false,NULL,21),
   ('wdi-nv-agr-totl-cd','2023',618138836302.393,NULL,false,NULL,22),
   ('wdi-nv-agr-totl-cd','2024',660909562099.749,NULL,false,NULL,23),
   ('wdi-nv-agr-totl-cd','2025',642237762089.545,NULL,false,NULL,24);
 INSERT INTO bharat_tracker.series_peers (series_id,iso3,country,value,period,source_id) VALUES
   ('nuclear-warheads','CHN','China',600,'2025','sipri-yb25-nuclear'),
   ('nuclear-warheads','IND','India',180,'2025','sipri-yb25-nuclear'),
-  ('wdi-gdp-current-usd','IND','India',3956067115771.63,'2025','worldbank-wdi'),
+  ('wdi-gdp-current-usd','IND','India',3908963178796.46,'2025','worldbank-wdi'),
   ('wdi-gdp-current-usd','CHN','China',19498039388042.6,'2025','worldbank-wdi'),
-  ('wdi-gdp-current-usd','VNM','Vietnam',514697215165.065,'2025','worldbank-wdi'),
+  ('wdi-gdp-current-usd','VNM','Vietnam',514697215171.937,'2025','worldbank-wdi'),
   ('wdi-gdp-current-usd','BRA','Brazil',2279920092492.13,'2025','worldbank-wdi'),
-  ('wdi-gdp-current-usd','IDN','Indonesia',1445642584163.81,'2025','worldbank-wdi'),
+  ('wdi-gdp-current-usd','IDN','Indonesia',1445642584144.51,'2025','worldbank-wdi'),
   ('wdi-gdp-current-usd','USA','United States',30769700000000,'2025','worldbank-wdi'),
-  ('wdi-gdp-per-capita','IND','India',2702.47987141553,'2025','worldbank-wdi'),
+  ('wdi-gdp-growth','IND','India',7.81882437165595,'2025','worldbank-wdi'),
+  ('wdi-gdp-growth','CHN','China',4.95994886238805,'2025','worldbank-wdi'),
+  ('wdi-gdp-growth','VNM','Vietnam',8.01882998978245,'2025','worldbank-wdi'),
+  ('wdi-gdp-growth','BRA','Brazil',2.2857464902475,'2025','worldbank-wdi'),
+  ('wdi-gdp-growth','IDN','Indonesia',5.10808904438025,'2025','worldbank-wdi'),
+  ('wdi-gdp-growth','USA','United States',2.16138195623856,'2025','worldbank-wdi'),
+  ('wdi-gdp-per-capita','IND','India',2670.30209540351,'2025','worldbank-wdi'),
   ('wdi-gdp-per-capita','CHN','China',13861.970224368,'2025','worldbank-wdi'),
-  ('wdi-gdp-per-capita','VNM','Vietnam',5065.99091899299,'2025','worldbank-wdi'),
+  ('wdi-gdp-per-capita','VNM','Vietnam',5065.99091906064,'2025','worldbank-wdi'),
   ('wdi-gdp-per-capita','BRA','Brazil',10713.2856869511,'2025','worldbank-wdi'),
-  ('wdi-gdp-per-capita','IDN','Indonesia',5059.62596411213,'2025','worldbank-wdi'),
+  ('wdi-gdp-per-capita','IDN','Indonesia',5059.62596404457,'2025','worldbank-wdi'),
   ('wdi-gdp-per-capita','USA','United States',90026.5163005744,'2025','worldbank-wdi'),
-  ('wdi-gni-per-capita','IND','India',2760,'2025','worldbank-wdi'),
+  ('wdi-gdp-per-capita-ppp','IND','India',11825.2492582842,'2025','worldbank-wdi'),
+  ('wdi-gdp-per-capita-ppp','CHN','China',29333.3311051253,'2025','worldbank-wdi'),
+  ('wdi-gdp-per-capita-ppp','VNM','Vietnam',18088.491587163,'2025','worldbank-wdi'),
+  ('wdi-gdp-per-capita-ppp','BRA','Brazil',23433.2897595431,'2025','worldbank-wdi'),
+  ('wdi-gdp-per-capita-ppp','IDN','Indonesia',17659.7921291587,'2025','worldbank-wdi'),
+  ('wdi-gdp-per-capita-ppp','USA','United States',90026.5163005744,'2025','worldbank-wdi'),
+  ('wdi-gni-per-capita','IND','India',2750,'2025','worldbank-wdi'),
   ('wdi-gni-per-capita','CHN','China',14230,'2025','worldbank-wdi'),
   ('wdi-gni-per-capita','VNM','Vietnam',4970,'2025','worldbank-wdi'),
-  ('wdi-gni-per-capita','BRA','Brazil',10550,'2025','worldbank-wdi'),
+  ('wdi-gni-per-capita','BRA','Brazil',10570,'2025','worldbank-wdi'),
   ('wdi-gni-per-capita','IDN','Indonesia',5120,'2025','worldbank-wdi'),
-  ('wdi-gni-per-capita','USA','United States',88810,'2025','worldbank-wdi'),
-  ('wdi-gross-capital-formation','IND','India',34.6030048968457,'2025','worldbank-wdi'),
-  ('wdi-gross-capital-formation','CHN','China',40.4815134449629,'2024','worldbank-wdi'),
+  ('wdi-gni-per-capita','USA','United States',89200,'2025','worldbank-wdi'),
+  ('wdi-inflation','IND','India',2.39884954182294,'2025','worldbank-wdi'),
+  ('wdi-inflation','CHN','China',0.0595646916565402,'2025','worldbank-wdi'),
+  ('wdi-inflation','VNM','Vietnam',3.30999314219739,'2025','worldbank-wdi'),
+  ('wdi-inflation','BRA','Brazil',5.01675279604836,'2025','worldbank-wdi'),
+  ('wdi-inflation','IDN','Indonesia',1.91333443295079,'2025','worldbank-wdi'),
+  ('wdi-inflation','USA','United States',2.94952520485207,'2024','worldbank-wdi'),
+  ('wdi-gross-capital-formation','IND','India',34.9120814601464,'2025','worldbank-wdi'),
+  ('wdi-gross-capital-formation','CHN','China',38.9336613311618,'2025','worldbank-wdi'),
   ('wdi-gross-capital-formation','VNM','Vietnam',30.7951346149846,'2025','worldbank-wdi'),
   ('wdi-gross-capital-formation','BRA','Brazil',17.0759965150742,'2025','worldbank-wdi'),
-  ('wdi-gross-capital-formation','IDN','Indonesia',30.6186915015727,'2025','worldbank-wdi'),
+  ('wdi-gross-capital-formation','IDN','Indonesia',30.6186915015726,'2025','worldbank-wdi'),
   ('wdi-gross-capital-formation','USA','United States',21.5325967668865,'2024','worldbank-wdi'),
-  ('wdi-fixed-capital-formation','IND','India',31.6790977460161,'2025','worldbank-wdi'),
-  ('wdi-fixed-capital-formation','CHN','China',39.6519325237885,'2024','worldbank-wdi'),
+  ('wdi-fixed-capital-formation','IND','India',31.6547572716837,'2025','worldbank-wdi'),
+  ('wdi-fixed-capital-formation','CHN','China',37.8375469155973,'2025','worldbank-wdi'),
   ('wdi-fixed-capital-formation','VNM','Vietnam',29.2054970780168,'2025','worldbank-wdi'),
   ('wdi-fixed-capital-formation','BRA','Brazil',16.8390252318469,'2025','worldbank-wdi'),
   ('wdi-fixed-capital-formation','IDN','Indonesia',28.7670039932789,'2025','worldbank-wdi'),
   ('wdi-fixed-capital-formation','USA','United States',21.3498335194267,'2024','worldbank-wdi'),
   ('wdi-govt-debt','IND','India',46.5224986659322,'2018','worldbank-wdi'),
-  ('wdi-govt-debt','BRA','Brazil',81.8554431191023,'2024','worldbank-wdi'),
+  ('wdi-govt-debt','BRA','Brazil',90.7045109014234,'2025','worldbank-wdi'),
   ('wdi-govt-debt','IDN','Indonesia',29.997306381567,'2009','worldbank-wdi'),
-  ('wdi-govt-debt','USA','United States',115.788609964778,'2024','worldbank-wdi'),
+  ('wdi-govt-debt','USA','United States',117.610178194783,'2025','worldbank-wdi'),
   ('wdi-gross-savings','IND','India',32.3142245068528,'2025','worldbank-wdi'),
   ('wdi-gross-savings','CHN','China',43.0885628376539,'2025','worldbank-wdi'),
   ('wdi-gross-savings','VNM','Vietnam',37.4122487716134,'2025','worldbank-wdi'),
@@ -15926,65 +15946,47 @@ INSERT INTO bharat_tracker.series_peers (series_id,iso3,country,value,period,sou
   ('wdi-exports-gdp','BRA','Brazil',17.8207228961707,'2025','worldbank-wdi'),
   ('wdi-exports-gdp','IDN','Indonesia',22.8465482987858,'2025','worldbank-wdi'),
   ('wdi-exports-gdp','USA','United States',10.97469647515,'2024','worldbank-wdi'),
-  ('wdi-gdp-growth','IND','India',7.56666179284244,'2025','worldbank-wdi'),
-  ('wdi-gdp-growth','CHN','China',4.95994886240992,'2025','worldbank-wdi'),
-  ('wdi-gdp-growth','VNM','Vietnam',8.01882998978245,'2025','worldbank-wdi'),
-  ('wdi-gdp-growth','BRA','Brazil',2.2857464902475,'2025','worldbank-wdi'),
-  ('wdi-gdp-growth','IDN','Indonesia',5.10808904438025,'2025','worldbank-wdi'),
-  ('wdi-gdp-growth','USA','United States',2.16138195623856,'2025','worldbank-wdi'),
-  ('wdi-gdp-per-capita-ppp','IND','India',11747.9160436011,'2025','worldbank-wdi'),
-  ('wdi-gdp-per-capita-ppp','CHN','China',29333.3311051433,'2025','worldbank-wdi'),
-  ('wdi-gdp-per-capita-ppp','VNM','Vietnam',18088.491587163,'2025','worldbank-wdi'),
-  ('wdi-gdp-per-capita-ppp','BRA','Brazil',23433.2897595431,'2025','worldbank-wdi'),
-  ('wdi-gdp-per-capita-ppp','IDN','Indonesia',17659.7921291587,'2025','worldbank-wdi'),
-  ('wdi-gdp-per-capita-ppp','USA','United States',90026.5163005744,'2025','worldbank-wdi'),
-  ('wdi-inflation','IND','India',2.39884954182294,'2025','worldbank-wdi'),
-  ('wdi-inflation','CHN','China',0.0595646916565402,'2025','worldbank-wdi'),
-  ('wdi-inflation','VNM','Vietnam',3.30999314219739,'2025','worldbank-wdi'),
-  ('wdi-inflation','BRA','Brazil',5.01675279604836,'2025','worldbank-wdi'),
-  ('wdi-inflation','IDN','Indonesia',1.91333443295079,'2025','worldbank-wdi'),
-  ('wdi-inflation','USA','United States',2.94952520485207,'2024','worldbank-wdi'),
-  ('wdi-imports-usd','IND','India',949660225776.158,'2025','worldbank-wdi'),
-  ('wdi-imports-usd','CHN','China',3292280901123.49,'2025','worldbank-wdi'),
-  ('wdi-imports-usd','VNM','Vietnam',473997023086.435,'2025','worldbank-wdi'),
+  ('wdi-imports-usd','IND','India',956169020548.284,'2025','worldbank-wdi'),
+  ('wdi-imports-usd','CHN','China',3292280901129.87,'2025','worldbank-wdi'),
+  ('wdi-imports-usd','VNM','Vietnam',473997023092.765,'2025','worldbank-wdi'),
   ('wdi-imports-usd','BRA','Brazil',398319353081.263,'2025','worldbank-wdi'),
-  ('wdi-imports-usd','IDN','Indonesia',297002335694.886,'2025','worldbank-wdi'),
+  ('wdi-imports-usd','IDN','Indonesia',297002335690.921,'2025','worldbank-wdi'),
   ('wdi-imports-usd','USA','United States',4113828000000,'2024','worldbank-wdi'),
-  ('wdi-trade-openness','IND','India',46.2682006859907,'2025','worldbank-wdi'),
-  ('wdi-trade-openness','CHN','China',37.9563878652312,'2025','worldbank-wdi'),
+  ('wdi-trade-openness','IND','India',46.6671285681861,'2025','worldbank-wdi'),
+  ('wdi-trade-openness','CHN','China',37.9563878652794,'2025','worldbank-wdi'),
   ('wdi-trade-openness','VNM','Vietnam',190.336808817292,'2025','worldbank-wdi'),
   ('wdi-trade-openness','BRA','Brazil',35.2914822615074,'2025','worldbank-wdi'),
   ('wdi-trade-openness','IDN','Indonesia',43.3912070511204,'2025','worldbank-wdi'),
   ('wdi-trade-openness','USA','United States',25.0160172978284,'2024','worldbank-wdi'),
-  ('wdi-hightech-exports-share','IND','India',18.5723946411049,'2024','worldbank-wdi'),
-  ('wdi-hightech-exports-share','CHN','China',26.2777380479223,'2024','worldbank-wdi'),
+  ('wdi-hightech-exports-share','IND','India',20.4141814565831,'2025','worldbank-wdi'),
+  ('wdi-hightech-exports-share','CHN','China',26.7290103127882,'2025','worldbank-wdi'),
   ('wdi-hightech-exports-share','VNM','Vietnam',44.256885251682,'2023','worldbank-wdi'),
-  ('wdi-hightech-exports-share','BRA','Brazil',11.1103644206652,'2024','worldbank-wdi'),
-  ('wdi-hightech-exports-share','IDN','Indonesia',8.7110437578916,'2024','worldbank-wdi'),
-  ('wdi-hightech-exports-share','USA','United States',24.322982844202,'2024','worldbank-wdi'),
-  ('wdi-hightech-exports-usd','IND','India',54140883629,'2024','worldbank-wdi'),
-  ('wdi-hightech-exports-usd','CHN','China',856764726389,'2024','worldbank-wdi'),
+  ('wdi-hightech-exports-share','BRA','Brazil',11.2150070769434,'2025','worldbank-wdi'),
+  ('wdi-hightech-exports-share','IDN','Indonesia',10.5431250549475,'2025','worldbank-wdi'),
+  ('wdi-hightech-exports-share','USA','United States',26.5019241179886,'2025','worldbank-wdi'),
+  ('wdi-hightech-exports-usd','IND','India',63799074596,'2025','worldbank-wdi'),
+  ('wdi-hightech-exports-usd','CHN','China',913953896393,'2025','worldbank-wdi'),
   ('wdi-hightech-exports-usd','VNM','Vietnam',132776576635,'2023','worldbank-wdi'),
-  ('wdi-hightech-exports-usd','BRA','Brazil',8694667841,'2024','worldbank-wdi'),
-  ('wdi-hightech-exports-usd','IDN','Indonesia',10407239550,'2024','worldbank-wdi'),
-  ('wdi-hightech-exports-usd','USA','United States',232906639404,'2024','worldbank-wdi'),
+  ('wdi-hightech-exports-usd','BRA','Brazil',9325223473,'2025','worldbank-wdi'),
+  ('wdi-hightech-exports-usd','IDN','Indonesia',14088459924,'2025','worldbank-wdi'),
+  ('wdi-hightech-exports-usd','USA','United States',256030171708,'2025','worldbank-wdi'),
   ('wdi-fdi-inflows','IND','India',40791693366.9814,'2025','worldbank-wdi'),
   ('wdi-fdi-inflows','CHN','China',79979865650.02,'2025','worldbank-wdi'),
   ('wdi-fdi-inflows','VNM','Vietnam',21990000000,'2025','worldbank-wdi'),
-  ('wdi-fdi-inflows','BRA','Brazil',77676162911.61,'2025','worldbank-wdi'),
+  ('wdi-fdi-inflows','BRA','Brazil',85044506339.95,'2025','worldbank-wdi'),
   ('wdi-fdi-inflows','IDN','Indonesia',22698158405.2659,'2025','worldbank-wdi'),
   ('wdi-fdi-inflows','USA','United States',307018000000,'2025','worldbank-wdi'),
-  ('wdi-fdi-gdp','IND','India',1.03111732367627,'2025','worldbank-wdi'),
+  ('wdi-fdi-gdp','IND','India',1.0435425329215,'2025','worldbank-wdi'),
   ('wdi-fdi-gdp','CHN','China',0.410194399848574,'2025','worldbank-wdi'),
-  ('wdi-fdi-gdp','VNM','Vietnam',4.27241480079657,'2025','worldbank-wdi'),
-  ('wdi-fdi-gdp','BRA','Brazil',3.40696865505948,'2025','worldbank-wdi'),
-  ('wdi-fdi-gdp','IDN','Indonesia',1.57010859073407,'2025','worldbank-wdi'),
+  ('wdi-fdi-gdp','VNM','Vietnam',4.27241480073952,'2025','worldbank-wdi'),
+  ('wdi-fdi-gdp','BRA','Brazil',3.73015293913172,'2025','worldbank-wdi'),
+  ('wdi-fdi-gdp','IDN','Indonesia',1.57010859075503,'2025','worldbank-wdi'),
   ('wdi-fdi-gdp','USA','United States',0.997793283652424,'2025','worldbank-wdi'),
-  ('wdi-current-account','IND','India',-0.511308076227287,'2025','worldbank-wdi'),
+  ('wdi-current-account','IND','India',-0.517469460281285,'2025','worldbank-wdi'),
   ('wdi-current-account','CHN','China',3.76972243689338,'2025','worldbank-wdi'),
-  ('wdi-current-account','VNM','Vietnam',6.43776554908569,'2025','worldbank-wdi'),
-  ('wdi-current-account','BRA','Brazil',-2.92630139201733,'2025','worldbank-wdi'),
-  ('wdi-current-account','IDN','Indonesia',-0.0866434374916221,'2025','worldbank-wdi'),
+  ('wdi-current-account','VNM','Vietnam',6.45350295686057,'2025','worldbank-wdi'),
+  ('wdi-current-account','BRA','Brazil',-2.95645778306165,'2025','worldbank-wdi'),
+  ('wdi-current-account','IDN','Indonesia',-0.0865973611518088,'2025','worldbank-wdi'),
   ('wdi-current-account','USA','United States',-3.8254126624569,'2025','worldbank-wdi'),
   ('wdi-reserves','IND','India',700073798240.701,'2025','worldbank-wdi'),
   ('wdi-reserves','CHN','China',3748744952817.94,'2025','worldbank-wdi'),
@@ -15998,46 +16000,47 @@ INSERT INTO bharat_tracker.series_peers (series_id,iso3,country,value,period,sou
   ('wdi-remittances','BRA','Brazil',4758109116.62,'2025','worldbank-wdi'),
   ('wdi-remittances','IDN','Indonesia',17601348404.982,'2025','worldbank-wdi'),
   ('wdi-remittances','USA','United States',9345000000,'2025','worldbank-wdi'),
-  ('wdi-merch-exports','IND','India',445278000000,'2025','worldbank-wdi'),
-  ('wdi-merch-exports','CHN','China',3771842000000,'2025','worldbank-wdi'),
+  ('wdi-merch-exports','IND','India',445036000000,'2025','worldbank-wdi'),
+  ('wdi-merch-exports','CHN','China',3770544000000,'2025','worldbank-wdi'),
   ('wdi-merch-exports','VNM','Vietnam',472929000000,'2025','worldbank-wdi'),
   ('wdi-merch-exports','BRA','Brazil',348278000000,'2025','worldbank-wdi'),
   ('wdi-merch-exports','IDN','Indonesia',282909000000,'2025','worldbank-wdi'),
-  ('wdi-merch-exports','USA','United States',2185220000000,'2025','worldbank-wdi'),
-  ('wdi-manufacturing-gdp','IND','India',13.4710550684648,'2025','worldbank-wdi'),
+  ('wdi-merch-exports','USA','United States',2179891000000,'2025','worldbank-wdi'),
+  ('wdi-manufacturing-gdp','IND','India',13.5234340415156,'2025','worldbank-wdi'),
   ('wdi-manufacturing-gdp','CHN','China',24.7344421687689,'2025','worldbank-wdi'),
   ('wdi-manufacturing-gdp','VNM','Vietnam',24.5280159649268,'2025','worldbank-wdi'),
   ('wdi-manufacturing-gdp','BRA','Brazil',11.7722632755736,'2025','worldbank-wdi'),
   ('wdi-manufacturing-gdp','IDN','Indonesia',19.0651099808827,'2025','worldbank-wdi'),
-  ('wdi-manufacturing-gdp','USA','United States',10.5250313827085,'2021','worldbank-wdi'),
-  ('wdi-manufacturing-usd','IND','India',532923979711.023,'2025','worldbank-wdi'),
+  ('wdi-manufacturing-gdp','USA','United States',9.88312756909487,'2024','worldbank-wdi'),
+  ('wdi-manufacturing-usd','IND','India',528626057191.672,'2025','worldbank-wdi'),
   ('wdi-manufacturing-usd','CHN','China',4822731276479.18,'2025','worldbank-wdi'),
-  ('wdi-manufacturing-usd','VNM','Vietnam',126245015106.721,'2025','worldbank-wdi'),
+  ('wdi-manufacturing-usd','VNM','Vietnam',126245015108.406,'2025','worldbank-wdi'),
   ('wdi-manufacturing-usd','BRA','Brazil',268398195760.876,'2025','worldbank-wdi'),
-  ('wdi-manufacturing-usd','IDN','Indonesia',275613348601.304,'2025','worldbank-wdi'),
-  ('wdi-manufacturing-usd','USA','United States',2497131582000,'2021','worldbank-wdi'),
-  ('wdi-manufacturing-growth','IND','India',11.5318729245421,'2025','worldbank-wdi'),
+  ('wdi-manufacturing-usd','IDN','Indonesia',275613348597.625,'2025','worldbank-wdi'),
+  ('wdi-manufacturing-usd','USA','United States',2895560000000,'2024','worldbank-wdi'),
+  ('wdi-manufacturing-growth','IND','India',8.78627752287844,'2025','worldbank-wdi'),
   ('wdi-manufacturing-growth','VNM','Vietnam',9.96745166346183,'2025','worldbank-wdi'),
   ('wdi-manufacturing-growth','BRA','Brazil',-0.155256291465804,'2025','worldbank-wdi'),
   ('wdi-manufacturing-growth','IDN','Indonesia',5.29742297634328,'2025','worldbank-wdi'),
-  ('wdi-industry-gdp','IND','India',25.2049600095376,'2025','worldbank-wdi'),
+  ('wdi-manufacturing-growth','USA','United States',2.99615632217352,'2024','worldbank-wdi'),
+  ('wdi-industry-gdp','IND','India',25.2398599304029,'2025','worldbank-wdi'),
   ('wdi-industry-gdp','CHN','China',35.6416587106792,'2025','worldbank-wdi'),
   ('wdi-industry-gdp','VNM','Vietnam',37.6491235864782,'2025','worldbank-wdi'),
   ('wdi-industry-gdp','BRA','Brazil',20.1499461312909,'2025','worldbank-wdi'),
   ('wdi-industry-gdp','IDN','Indonesia',38.7077414834802,'2025','worldbank-wdi'),
-  ('wdi-industry-gdp','USA','United States',17.5751653495616,'2021','worldbank-wdi'),
-  ('wdi-agriculture-gdp','IND','India',16.2342483910129,'2025','worldbank-wdi'),
+  ('wdi-industry-gdp','USA','United States',17.3433263204573,'2024','worldbank-wdi'),
+  ('wdi-agriculture-gdp','IND','India',16.5435987397818,'2025','worldbank-wdi'),
   ('wdi-agriculture-gdp','CHN','China',6.65869070601804,'2025','worldbank-wdi'),
   ('wdi-agriculture-gdp','VNM','Vietnam',11.6440301326976,'2025','worldbank-wdi'),
   ('wdi-agriculture-gdp','BRA','Brazil',6.08621695565171,'2025','worldbank-wdi'),
   ('wdi-agriculture-gdp','IDN','Indonesia',13.0995463199278,'2025','worldbank-wdi'),
-  ('wdi-agriculture-gdp','USA','United States',0.942961672907101,'2021','worldbank-wdi'),
-  ('wdi-services-gdp','IND','India',49.337715077834,'2025','worldbank-wdi'),
+  ('wdi-agriculture-gdp','USA','United States',0.941326635359196,'2024','worldbank-wdi'),
+  ('wdi-services-gdp','IND','India',49.1186951058979,'2025','worldbank-wdi'),
   ('wdi-services-gdp','CHN','China',57.6996434500205,'2025','worldbank-wdi'),
   ('wdi-services-gdp','VNM','Vietnam',42.7438415027506,'2025','worldbank-wdi'),
   ('wdi-services-gdp','BRA','Brazil',59.7388368058983,'2025','worldbank-wdi'),
   ('wdi-services-gdp','IDN','Indonesia',43.941698402252,'2025','worldbank-wdi'),
-  ('wdi-services-gdp','USA','United States',76.2563816410471,'2021','worldbank-wdi'),
+  ('wdi-services-gdp','USA','United States',78.2669118209484,'2024','worldbank-wdi'),
   ('wdi-industry-employment','IND','India',25.8173073806381,'2025','worldbank-wdi'),
   ('wdi-industry-employment','CHN','China',31.7923235092111,'2025','worldbank-wdi'),
   ('wdi-industry-employment','VNM','Vietnam',34.8260889132074,'2025','worldbank-wdi'),
@@ -16103,9 +16106,9 @@ INSERT INTO bharat_tracker.series_peers (series_id,iso3,country,value,period,sou
   ('wdi-armed-forces','VNM','Vietnam',522000,'2020','worldbank-wdi'),
   ('wdi-armed-forces','BRA','Brazil',762000,'2020','worldbank-wdi'),
   ('wdi-armed-forces','IDN','Indonesia',676000,'2020','worldbank-wdi'),
-  ('wdi-armed-forces','USA','United States',1395000,'2020','worldbank-wdi'),
-  ('wdi-armed-forces-share','IND','India',0.576119558133425,'2020','worldbank-wdi');
+  ('wdi-armed-forces','USA','United States',1395000,'2020','worldbank-wdi');
 INSERT INTO bharat_tracker.series_peers (series_id,iso3,country,value,period,source_id) VALUES
+  ('wdi-armed-forces-share','IND','India',0.576119558133425,'2020','worldbank-wdi'),
   ('wdi-armed-forces-share','CHN','China',0.333167806104506,'2020','worldbank-wdi'),
   ('wdi-armed-forces-share','VNM','Vietnam',0.94651623006067,'2020','worldbank-wdi'),
   ('wdi-armed-forces-share','BRA','Brazil',0.7619857203876,'2020','worldbank-wdi'),
@@ -16354,9 +16357,9 @@ INSERT INTO bharat_tracker.series_peers (series_id,iso3,country,value,period,sou
   ('wdi-food-production-index','IND','India',139.26,'2024','worldbank-wdi'),
   ('wdi-food-production-index','CHN','China',115.23,'2024','worldbank-wdi'),
   ('wdi-food-production-index','VNM','Vietnam',118.27,'2024','worldbank-wdi'),
-  ('wdi-food-production-index','BRA','Brazil',126.09,'2024','worldbank-wdi'),
-  ('wdi-food-production-index','IDN','Indonesia',115.54,'2024','worldbank-wdi');
+  ('wdi-food-production-index','BRA','Brazil',126.09,'2024','worldbank-wdi');
 INSERT INTO bharat_tracker.series_peers (series_id,iso3,country,value,period,source_id) VALUES
+  ('wdi-food-production-index','IDN','Indonesia',115.54,'2024','worldbank-wdi'),
   ('wdi-food-production-index','USA','United States',104.12,'2024','worldbank-wdi'),
   ('wdi-undernourishment','IND','India',9.8,'2024','worldbank-wdi'),
   ('wdi-undernourishment','CHN','China',2.5,'2024','worldbank-wdi'),
@@ -16605,9 +16608,9 @@ INSERT INTO bharat_tracker.series_peers (series_id,iso3,country,value,period,sou
   ('wdi-ne-gdi-totl-kd','IND','India',1264185567326.02,'2025','worldbank-wdi'),
   ('wdi-ne-gdi-totl-kd','CHN','China',7359864995217.44,'2025','worldbank-wdi'),
   ('wdi-ne-gdi-totl-kd','VNM','Vietnam',148924233516.959,'2025','worldbank-wdi'),
-  ('wdi-ne-gdi-totl-kd','BRA','Brazil',344801247270.708,'2025','worldbank-wdi'),
-  ('wdi-ne-gdi-totl-kd','IDN','Indonesia',428532019564.746,'2025','worldbank-wdi');
+  ('wdi-ne-gdi-totl-kd','BRA','Brazil',344801247270.708,'2025','worldbank-wdi');
 INSERT INTO bharat_tracker.series_peers (series_id,iso3,country,value,period,source_id) VALUES
+  ('wdi-ne-gdi-totl-kd','IDN','Indonesia',428532019564.746,'2025','worldbank-wdi'),
   ('wdi-ne-gdi-totl-kd','USA','United States',5120848822009.95,'2024','worldbank-wdi'),
   ('wdi-ne-imp-gnfs-kd','IND','India',788970298360.698,'2025','worldbank-wdi'),
   ('wdi-ne-imp-gnfs-kd','CHN','China',2003260696070.09,'2015','worldbank-wdi'),
@@ -16856,9 +16859,9 @@ INSERT INTO bharat_tracker.series_peers (series_id,iso3,country,value,period,sou
   ('wdi-ny-adj-dkap-cd','VNM','Vietnam',49545696713.6169,'2021','worldbank-wdi'),
   ('wdi-ny-adj-dkap-cd','BRA','Brazil',296643158145.024,'2021','worldbank-wdi'),
   ('wdi-ny-adj-dkap-cd','IDN','Indonesia',234492387370.547,'2021','worldbank-wdi'),
-  ('wdi-ny-adj-dkap-cd','USA','United States',3831586928396.06,'2021','worldbank-wdi'),
-  ('wdi-ny-adj-dmin-cd','IND','India',29569823471.8373,'2021','worldbank-wdi');
+  ('wdi-ny-adj-dkap-cd','USA','United States',3831586928396.06,'2021','worldbank-wdi');
 INSERT INTO bharat_tracker.series_peers (series_id,iso3,country,value,period,source_id) VALUES
+  ('wdi-ny-adj-dmin-cd','IND','India',29569823471.8373,'2021','worldbank-wdi'),
   ('wdi-ny-adj-dmin-cd','CHN','China',56606890821.586,'2021','worldbank-wdi'),
   ('wdi-ny-adj-dmin-cd','VNM','Vietnam',140743010.208368,'2021','worldbank-wdi'),
   ('wdi-ny-adj-dmin-cd','BRA','Brazil',23221623969.3388,'2021','worldbank-wdi'),
@@ -17107,9 +17110,9 @@ INSERT INTO bharat_tracker.series_peers (series_id,iso3,country,value,period,sou
   ('wdi-gfdd-si-04','IND','India',71.9641,'2021','worldbank-wdi'),
   ('wdi-gfdd-si-04','CHN','China',365.9997,'2021','worldbank-wdi'),
   ('wdi-gfdd-si-04','VNM','Vietnam',535.7143,'2021','worldbank-wdi'),
-  ('wdi-gfdd-si-04','BRA','Brazil',100.071,'2021','worldbank-wdi'),
-  ('wdi-gfdd-si-04','IDN','Indonesia',77.46078,'2021','worldbank-wdi');
+  ('wdi-gfdd-si-04','BRA','Brazil',100.071,'2021','worldbank-wdi');
 INSERT INTO bharat_tracker.series_peers (series_id,iso3,country,value,period,source_id) VALUES
+  ('wdi-gfdd-si-04','IDN','Indonesia',77.46078,'2021','worldbank-wdi'),
   ('wdi-gfdd-si-04','USA','United States',53.913,'2020','worldbank-wdi'),
   ('wdi-gfdd-si-06','IND','India',14.02921,'2021','worldbank-wdi'),
   ('wdi-gfdd-si-06','CHN','China',18.89793,'2021','worldbank-wdi'),
@@ -17358,9 +17361,9 @@ INSERT INTO bharat_tracker.series_peers (series_id,iso3,country,value,period,sou
   ('wdi-gfdd-ai-02','IND','India',14.742684,'2020','worldbank-wdi'),
   ('wdi-gfdd-ai-02','CHN','China',8.7937613,'2020','worldbank-wdi'),
   ('wdi-gfdd-ai-02','VNM','Vietnam',10.418343,'2021','worldbank-wdi'),
-  ('wdi-gfdd-ai-02','BRA','Brazil',17.881209,'2020','worldbank-wdi'),
-  ('wdi-gfdd-ai-02','IDN','Indonesia',15.224413,'2020','worldbank-wdi');
+  ('wdi-gfdd-ai-02','BRA','Brazil',17.881209,'2020','worldbank-wdi');
 INSERT INTO bharat_tracker.series_peers (series_id,iso3,country,value,period,source_id) VALUES
+  ('wdi-gfdd-ai-02','IDN','Indonesia',15.224413,'2020','worldbank-wdi'),
   ('wdi-gfdd-ai-02','USA','United States',138.25501,'2021','worldbank-wdi'),
   ('wdi-gfdd-ai-25','IND','India',21.496549,'2020','worldbank-wdi'),
   ('wdi-gfdd-ai-25','CHN','China',87.876942,'2020','worldbank-wdi'),
@@ -17609,9 +17612,9 @@ INSERT INTO bharat_tracker.series_peers (series_id,iso3,country,value,period,sou
   ('wdi-se-sec-prog-fe-zs','IND','India',91.5643,'2017','worldbank-wdi'),
   ('wdi-se-sec-prog-fe-zs','CHN','China',100,'2008','worldbank-wdi'),
   ('wdi-se-sec-prog-fe-zs','VNM','Vietnam',99.6571,'2015','worldbank-wdi'),
-  ('wdi-se-sec-prog-fe-zs','IDN','Indonesia',87.35649,'2016','worldbank-wdi'),
-  ('wdi-se-sec-prog-fe-zs','USA','United States',98.43563,'2016','worldbank-wdi');
+  ('wdi-se-sec-prog-fe-zs','IDN','Indonesia',87.35649,'2016','worldbank-wdi');
 INSERT INTO bharat_tracker.series_peers (series_id,iso3,country,value,period,source_id) VALUES
+  ('wdi-se-sec-prog-fe-zs','USA','United States',98.43563,'2016','worldbank-wdi'),
   ('wdi-se-sec-prog-ma-zs','IND','India',90.96657,'2017','worldbank-wdi'),
   ('wdi-se-sec-prog-ma-zs','CHN','China',98.79232,'2008','worldbank-wdi'),
   ('wdi-se-sec-prog-ma-zs','VNM','Vietnam',99.92343,'2015','worldbank-wdi'),
@@ -17860,9 +17863,9 @@ INSERT INTO bharat_tracker.series_peers (series_id,iso3,country,value,period,sou
   ('wdi-en-ghg-tot-zg-ar5','IND','India',222.916625728049,'2024','worldbank-wdi'),
   ('wdi-en-ghg-tot-zg-ar5','CHN','China',318.453923980802,'2024','worldbank-wdi'),
   ('wdi-en-ghg-tot-zg-ar5','VNM','Vietnam',535.786852849768,'2024','worldbank-wdi'),
-  ('wdi-en-ghg-tot-zg-ar5','BRA','Brazil',100.109082059528,'2024','worldbank-wdi'),
-  ('wdi-en-ghg-tot-zg-ar5','IDN','Indonesia',291.602416627791,'2024','worldbank-wdi');
+  ('wdi-en-ghg-tot-zg-ar5','BRA','Brazil',100.109082059528,'2024','worldbank-wdi');
 INSERT INTO bharat_tracker.series_peers (series_id,iso3,country,value,period,source_id) VALUES
+  ('wdi-en-ghg-tot-zg-ar5','IDN','Indonesia',291.602416627791,'2024','worldbank-wdi'),
   ('wdi-en-ghg-tot-zg-ar5','USA','United States',-4.88566358282501,'2024','worldbank-wdi'),
   ('wdi-er-fsh-aqua-mt','IND','India',12094195,'2024','worldbank-wdi'),
   ('wdi-er-fsh-aqua-mt','CHN','China',81949672.68,'2024','worldbank-wdi'),
@@ -18111,9 +18114,9 @@ INSERT INTO bharat_tracker.series_peers (series_id,iso3,country,value,period,sou
   ('wdi-en-atm-pm25-mc-t2-zs','IDN','Indonesia',6.53886526799405,'2017','worldbank-wdi'),
   ('wdi-en-atm-pm25-mc-t2-zs','USA','United States',0.0545981931093675,'2017','worldbank-wdi'),
   ('wdi-en-atm-pm25-mc-t3-zs','IND','India',99.9389164237351,'2017','worldbank-wdi'),
-  ('wdi-en-atm-pm25-mc-t3-zs','CHN','China',99.9382823977342,'2017','worldbank-wdi'),
-  ('wdi-en-atm-pm25-mc-t3-zs','VNM','Vietnam',99.2342288664906,'2017','worldbank-wdi');
+  ('wdi-en-atm-pm25-mc-t3-zs','CHN','China',99.9382823977342,'2017','worldbank-wdi');
 INSERT INTO bharat_tracker.series_peers (series_id,iso3,country,value,period,source_id) VALUES
+  ('wdi-en-atm-pm25-mc-t3-zs','VNM','Vietnam',99.2342288664906,'2017','worldbank-wdi'),
   ('wdi-en-atm-pm25-mc-t3-zs','BRA','Brazil',19.0164942213565,'2017','worldbank-wdi'),
   ('wdi-en-atm-pm25-mc-t3-zs','IDN','Indonesia',51.9725798701313,'2017','worldbank-wdi'),
   ('wdi-en-atm-pm25-mc-t3-zs','USA','United States',0.277272840949727,'2017','worldbank-wdi'),
@@ -18362,9 +18365,9 @@ INSERT INTO bharat_tracker.series_peers (series_id,iso3,country,value,period,sou
   ('wdi-sh-dth-mort-ma','IDN','Indonesia',44754,'2024','worldbank-wdi'),
   ('wdi-sh-dth-mort-ma','USA','United States',13132,'2024','worldbank-wdi'),
   ('wdi-sh-dth-nmrt','IND','India',386212,'2024','worldbank-wdi'),
-  ('wdi-sh-dth-nmrt','CHN','China',22892,'2024','worldbank-wdi'),
-  ('wdi-sh-dth-nmrt','VNM','Vietnam',11993,'2024','worldbank-wdi');
+  ('wdi-sh-dth-nmrt','CHN','China',22892,'2024','worldbank-wdi');
 INSERT INTO bharat_tracker.series_peers (series_id,iso3,country,value,period,source_id) VALUES
+  ('wdi-sh-dth-nmrt','VNM','Vietnam',11993,'2024','worldbank-wdi'),
   ('wdi-sh-dth-nmrt','BRA','Brazil',18331,'2024','worldbank-wdi'),
   ('wdi-sh-dth-nmrt','IDN','Indonesia',40915,'2024','worldbank-wdi'),
   ('wdi-sh-dth-nmrt','USA','United States',13347,'2024','worldbank-wdi'),
@@ -18613,9 +18616,9 @@ INSERT INTO bharat_tracker.series_peers (series_id,iso3,country,value,period,sou
   ('wdi-sh-prv-smok-fe','USA','United States',11.6,'2024','worldbank-wdi'),
   ('wdi-sh-prv-smok-ma','IND','India',35.6,'2024','worldbank-wdi'),
   ('wdi-sh-prv-smok-ma','CHN','China',44.2,'2024','worldbank-wdi'),
-  ('wdi-sh-prv-smok-ma','VNM','Vietnam',41.1,'2024','worldbank-wdi'),
-  ('wdi-sh-prv-smok-ma','BRA','Brazil',15.4,'2024','worldbank-wdi');
+  ('wdi-sh-prv-smok-ma','VNM','Vietnam',41.1,'2024','worldbank-wdi');
 INSERT INTO bharat_tracker.series_peers (series_id,iso3,country,value,period,source_id) VALUES
+  ('wdi-sh-prv-smok-ma','BRA','Brazil',15.4,'2024','worldbank-wdi'),
   ('wdi-sh-prv-smok-ma','IDN','Indonesia',59.3,'2024','worldbank-wdi'),
   ('wdi-sh-prv-smok-ma','USA','United States',20,'2024','worldbank-wdi'),
   ('wdi-vc-btl-deth','IND','India',437,'2024','worldbank-wdi'),
@@ -18864,9 +18867,9 @@ INSERT INTO bharat_tracker.series_peers (series_id,iso3,country,value,period,sou
   ('wdi-sl-srv-empl-ma-zs','IND','India',35.9280617451093,'2025','worldbank-wdi'),
   ('wdi-sl-srv-empl-ma-zs','CHN','China',38.1359733134377,'2025','worldbank-wdi'),
   ('wdi-sl-srv-empl-ma-zs','VNM','Vietnam',35.8051385613607,'2025','worldbank-wdi'),
-  ('wdi-sl-srv-empl-ma-zs','BRA','Brazil',61.5986294147553,'2025','worldbank-wdi'),
-  ('wdi-sl-srv-empl-ma-zs','IDN','Indonesia',44.5813207382271,'2025','worldbank-wdi');
+  ('wdi-sl-srv-empl-ma-zs','BRA','Brazil',61.5986294147553,'2025','worldbank-wdi');
 INSERT INTO bharat_tracker.series_peers (series_id,iso3,country,value,period,source_id) VALUES
+  ('wdi-sl-srv-empl-ma-zs','IDN','Indonesia',44.5813207382271,'2025','worldbank-wdi'),
   ('wdi-sl-srv-empl-ma-zs','USA','United States',70.1365840960806,'2025','worldbank-wdi'),
   ('wdi-sl-tlf-totl-fe-in','IND','India',174859282,'2025','worldbank-wdi'),
   ('wdi-sl-tlf-totl-fe-in','CHN','China',348520851,'2025','worldbank-wdi'),
@@ -19115,9 +19118,9 @@ INSERT INTO bharat_tracker.series_peers (series_id,iso3,country,value,period,sou
   ('wdi-bx-trf-pwkr-dt-gd-zs','BRA','Brazil',0.20869631055442,'2025','worldbank-wdi'),
   ('wdi-bx-trf-pwkr-dt-gd-zs','IDN','Indonesia',1.2175449587467,'2025','worldbank-wdi'),
   ('wdi-bx-trf-pwkr-dt-gd-zs','USA','United States',0.0303707868455006,'2025','worldbank-wdi'),
-  ('wdi-tg-val-totl-gd-zs','IND','India',30.3017862164399,'2025','worldbank-wdi'),
-  ('wdi-tg-val-totl-gd-zs','CHN','China',32.5916769041769,'2025','worldbank-wdi');
+  ('wdi-tg-val-totl-gd-zs','IND','India',30.3017862164399,'2025','worldbank-wdi');
 INSERT INTO bharat_tracker.series_peers (series_id,iso3,country,value,period,source_id) VALUES
+  ('wdi-tg-val-totl-gd-zs','CHN','China',32.5916769041769,'2025','worldbank-wdi'),
   ('wdi-tg-val-totl-gd-zs','VNM','Vietnam',180.048963292487,'2025','worldbank-wdi'),
   ('wdi-tg-val-totl-gd-zs','BRA','Brazil',28.1577412346181,'2025','worldbank-wdi'),
   ('wdi-tg-val-totl-gd-zs','IDN','Indonesia',36.2998438029229,'2025','worldbank-wdi'),
@@ -19366,9 +19369,9 @@ INSERT INTO bharat_tracker.series_peers (series_id,iso3,country,value,period,sou
   ('wdi-tx-val-mrch-r3-zs','IND','India',4.13063632862852,'2023','worldbank-wdi'),
   ('wdi-tx-val-mrch-r3-zs','CHN','China',5.99792227216724,'2023','worldbank-wdi'),
   ('wdi-tx-val-mrch-r3-zs','VNM','Vietnam',2.55331387383655,'2023','worldbank-wdi'),
-  ('wdi-tx-val-mrch-r3-zs','BRA','Brazil',12.4881571910492,'2023','worldbank-wdi'),
-  ('wdi-tx-val-mrch-r3-zs','IDN','Indonesia',2.02113127558216,'2023','worldbank-wdi');
+  ('wdi-tx-val-mrch-r3-zs','BRA','Brazil',12.4881571910492,'2023','worldbank-wdi');
 INSERT INTO bharat_tracker.series_peers (series_id,iso3,country,value,period,source_id) VALUES
+  ('wdi-tx-val-mrch-r3-zs','IDN','Indonesia',2.02113127558216,'2023','worldbank-wdi'),
   ('wdi-tx-val-mrch-r3-zs','USA','United States',23.4115953284258,'2023','worldbank-wdi'),
   ('wdi-tx-val-mrch-r4-zs','IND','India',3.62942830673803,'2023','worldbank-wdi'),
   ('wdi-tx-val-mrch-r4-zs','CHN','China',2.22842715872024,'2023','worldbank-wdi'),
@@ -19617,9 +19620,9 @@ INSERT INTO bharat_tracker.series_peers (series_id,iso3,country,value,period,sou
   ('wdi-dt-dod-dstc-ir-zs','CHN','China',37.7853640314702,'2024','worldbank-wdi'),
   ('wdi-dt-dod-dstc-ir-zs','VNM','Vietnam',44.639579988541,'2024','worldbank-wdi'),
   ('wdi-dt-dod-dstc-ir-zs','BRA','Brazil',25.5607937833689,'2024','worldbank-wdi'),
-  ('wdi-dt-dod-dstc-ir-zs','IDN','Indonesia',41.8237340121998,'2024','worldbank-wdi'),
-  ('wdi-dt-dod-dstc-xp-zs','IND','India',15.9831069638835,'2024','worldbank-wdi');
+  ('wdi-dt-dod-dstc-ir-zs','IDN','Indonesia',41.8237340121998,'2024','worldbank-wdi');
 INSERT INTO bharat_tracker.series_peers (series_id,iso3,country,value,period,source_id) VALUES
+  ('wdi-dt-dod-dstc-xp-zs','IND','India',15.9831069638835,'2024','worldbank-wdi'),
   ('wdi-dt-dod-dstc-xp-zs','CHN','China',31.0042808629893,'2024','worldbank-wdi'),
   ('wdi-dt-dod-dstc-xp-zs','VNM','Vietnam',8.48505027250618,'2024','worldbank-wdi'),
   ('wdi-dt-dod-dstc-xp-zs','BRA','Brazil',19.7036134970028,'2024','worldbank-wdi'),
@@ -19826,6 +19829,8 @@ INSERT INTO bharat_tracker.events (id,title,category,date,place_id,place_name,st
 INSERT INTO bharat_tracker.events (id,title,category,date,place_id,place_name,state,lon,lat,outlet,url,summary,status) VALUES ('bl-companies:aHR0cHM6Ly93d3cudGhlaGluZHVi','Tata Motors to invest ₹4,000 crore in new Sanand manufacturing unit','manufacturing','2026-12-17','sanand','Sanand','Gujarat',72.38,22.99,'BusinessLine (Companies)','https://www.thehindubusinessline.com/companies/tata-motors-to-invest-4000-crore-in-new-sanand-manufacturing-unit/article71822093.ece','The proposed unit is expected to commence operations in 2028 and generate around 1,000 employment opportunities','reported') ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,category=EXCLUDED.category,date=EXCLUDED.date,place_id=EXCLUDED.place_id,place_name=EXCLUDED.place_name,state=EXCLUDED.state,lon=EXCLUDED.lon,lat=EXCLUDED.lat,outlet=EXCLUDED.outlet,url=EXCLUDED.url,summary=EXCLUDED.summary,status=EXCLUDED.status;
 INSERT INTO bharat_tracker.events (id,title,category,date,place_id,place_name,state,lon,lat,outlet,url,summary,status) VALUES ('bharatshakti:aHR0cHM6Ly9iaGFyYXRzaGFrdGku','Indian Coast Guard Inducts Second Indigenous Pollution Control Vessel Samudra Prachet','ports','2026-12-17','goa','Goa','Goa',74.12,15.3,'Bharat Shakti','https://bharatshakti.in/indian-coast-guard-inducts-second-indigenous-pollution-control-vessel-samudra-prachet/','The Indian Coast Guard (ICG) on Wednesday inducted Samudra Prachet, its second indigenously designed and built Pollution Control Vessel (PCV), at Goa Shipyard Limited (GSL), marking the completion of the two-vessel project and a significant boost to India’s capabilities in combating marine pollution. The 114.5-metre-long vessel, designated Yard 1268, was formally handed over to the […] The post In','reported') ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,category=EXCLUDED.category,date=EXCLUDED.date,place_id=EXCLUDED.place_id,place_name=EXCLUDED.place_name,state=EXCLUDED.state,lon=EXCLUDED.lon,lat=EXCLUDED.lat,outlet=EXCLUDED.outlet,url=EXCLUDED.url,summary=EXCLUDED.summary,status=EXCLUDED.status;
 INSERT INTO bharat_tracker.events (id,title,category,date,place_id,place_name,state,lon,lat,outlet,url,summary,status) VALUES ('indiandefensenews:aHR0cHM6Ly93d3cuaW5kaWFuZGVm','VyomIC Secures $11.5 Million To Build Indigenous Global Satellite Navigation Network','startups','2026-12-17','bengaluru','Bengaluru','Karnataka',77.5581,12.9719,'Indian Defence News','https://www.indiandefensenews.in/2026/12/vyomic-secures-115-million-to-build.html','VyomIC Secures $11.5 Million To Build Indigenous Global Satellite Navigation Network | Indian Defence News | Due to technical reasons we are facing difficulties with postings on IDN, inconvenience regretted. We will be back soon | The Year India Reset Rules Of Engagement With Pak','reported') ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,category=EXCLUDED.category,date=EXCLUDED.date,place_id=EXCLUDED.place_id,place_name=EXCLUDED.place_name,state=EXCLUDED.state,lon=EXCLUDED.lon,lat=EXCLUDED.lat,outlet=EXCLUDED.outlet,url=EXCLUDED.url,summary=EXCLUDED.summary,status=EXCLUDED.status;
+INSERT INTO bharat_tracker.events (id,title,category,date,place_id,place_name,state,lon,lat,outlet,url,summary,status) VALUES ('risingkashmir:aHR0cHM6Ly9yaXNpbmdrYXNobWly','Srinagar Airport runway cleared, flight Op’s decision after 11 AM amid bad weather','defence','2026-12-17','srinagar','Srinagar','Jammu and Kashmir',74.8131,34.1019,'Rising Kashmir','https://risingkashmir.com/jammu-and-kashmir-news/kashmir/srinagarairportflightoperation-12917056','Srinagar, Dec 17 : The runway at Srinagar International Airport was declared operational on Thursday morning after the Indian Air Force (IAF) completed a safety inspection, while a fresh decision on flight operations was scheduled to be taken after 11:00 am in consultation with airlines, officials said. They said nine morning flights had been cancelled amid prevailing adverse weather conditions, e','reported') ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,category=EXCLUDED.category,date=EXCLUDED.date,place_id=EXCLUDED.place_id,place_name=EXCLUDED.place_name,state=EXCLUDED.state,lon=EXCLUDED.lon,lat=EXCLUDED.lat,outlet=EXCLUDED.outlet,url=EXCLUDED.url,summary=EXCLUDED.summary,status=EXCLUDED.status;
+INSERT INTO bharat_tracker.events (id,title,category,date,place_id,place_name,state,lon,lat,outlet,url,summary,status) VALUES ('find-space-1:aHR0cHM6Ly9uZXdzLmdvb2dsZS5j','First uncrewed Gaganyaan launch next month','space','2026-12-17','kerala','Kerala','Kerala',76.27,10.85,'Kerala Kaumudi','https://news.google.com/rss/articles/CBMioAFBVV95cUxNQmxjNHJKV3ZRRG96MWhheFRONnZWc3l1dm5IbUJSbGtPUWdqaGMxbGZWQnpzZDNaejRhZjFmdjZpcGZlWkpZZTg2ZDc5XzF1a1pGU2lXS2E5QmFwX3FmalNhbEJwWndzaTk3Rm4tZ3RZZW15TjJRM1dmN2kzRXlPaTUxWl9yNmlRU0FQcHlKUG9US2pKSFV2ZF9ONVl6WVNo?oc=5','<a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxNQmxjNHJKV3ZRRG96MWhheFRONnZWc3l1dm5IbUJSbGtPUWdqaGMxbGZWQnpzZDNaejRhZjFmdjZpcGZlWkpZZTg2ZDc5XzF1a1pGU2lXS2E5QmFwX3FmalNhbEJwWndzaTk3Rm4tZ3RZZW15TjJRM1dmN2kzRXlPaTUxWl9yNmlRU0FQcHlKUG9US2pKSFV2ZF9ONVl6WVNo?oc=5" target="_blank">First uncrewed Gaganyaan launch next month</a>&nbsp;&nbsp;<font color="#6f6f6f">Kerala Kaumudi</font>','reported') ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,category=EXCLUDED.category,date=EXCLUDED.date,place_id=EXCLUDED.place_id,place_name=EXCLUDED.place_name,state=EXCLUDED.state,lon=EXCLUDED.lon,lat=EXCLUDED.lat,outlet=EXCLUDED.outlet,url=EXCLUDED.url,summary=EXCLUDED.summary,status=EXCLUDED.status;
 INSERT INTO bharat_tracker.events (id,title,category,date,place_id,place_name,state,lon,lat,outlet,url,summary,status) VALUES ('news18:aHR0cHM6Ly93d3cubmV3czE4LmNv','India’s Global Trade Power Play: EU, US, UK, Canada & Australia Deals Explained | Brass Tacks','trade-deals','2026-12-16','new-delhi','New Delhi','Delhi',77.2,28.6,'News18','https://www.news18.com/videos/breaking-news/india-s-global-trade-power-play-eu-us-uk-canada-australia-deals-explained-brass-tacks-10470594.html','India is accelerating its trade diplomacy, striking or advancing major agreements with some of the world''s biggest economies. From the European Union and the United Kingdom to Australia, Canada and the United States, New Delhi is building a wider network of economic partnerships that could reshape its global position.The latest breakthrough is the India-EU Free Trade Agreement, the so-called “Moth','reported') ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,category=EXCLUDED.category,date=EXCLUDED.date,place_id=EXCLUDED.place_id,place_name=EXCLUDED.place_name,state=EXCLUDED.state,lon=EXCLUDED.lon,lat=EXCLUDED.lat,outlet=EXCLUDED.outlet,url=EXCLUDED.url,summary=EXCLUDED.summary,status=EXCLUDED.status;
 INSERT INTO bharat_tracker.events (id,title,category,date,place_id,place_name,state,lon,lat,outlet,url,summary,status) VALUES ('yourstory:aHR0cHM6Ly95b3Vyc3RvcnkuY29t','Bihar plans Rs 500 Cr aerospace park in Bhagalpur with Paras Defence','trade-deals','2026-12-16','bhagalpur','Bhagalpur','Bihar',86.98,25.23,'YourStory','https://yourstory.com/2026/12/bihar-plans-rs-500-cr-aerospace-park-in-bhagalpur-with-paras-defence','Bihar has signed an MoU with Paras Defence to develop a Rs 500 crore aerospace and defence manufacturing hub across 210 acres in Bhagalpur under a PPP model.','reported') ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,category=EXCLUDED.category,date=EXCLUDED.date,place_id=EXCLUDED.place_id,place_name=EXCLUDED.place_name,state=EXCLUDED.state,lon=EXCLUDED.lon,lat=EXCLUDED.lat,outlet=EXCLUDED.outlet,url=EXCLUDED.url,summary=EXCLUDED.summary,status=EXCLUDED.status;
 INSERT INTO bharat_tracker.events (id,title,category,date,place_id,place_name,state,lon,lat,outlet,url,summary,status) VALUES ('thehindu-scitech:aHR0cHM6Ly93d3cudGhlaGluZHUu','Gaganyaan: ISRO conducts new test to validate design of main parachute','space','2026-12-16','madhya-pradesh','Madhya Pradesh','Madhya Pradesh',78.66,22.97,'The Hindu (Science & Tech)','https://www.thehindu.com/sci-tech/science/gaganyaan-isro-conducts-new-test-to-validate-design-of-main-parachute/article71819784.ece','The space agency said that the test conducted in Sheopur, Madhya Pradesh, was the first time that a two-stage reefing configuration was introduced in a parachute system in India','reported') ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,category=EXCLUDED.category,date=EXCLUDED.date,place_id=EXCLUDED.place_id,place_name=EXCLUDED.place_name,state=EXCLUDED.state,lon=EXCLUDED.lon,lat=EXCLUDED.lat,outlet=EXCLUDED.outlet,url=EXCLUDED.url,summary=EXCLUDED.summary,status=EXCLUDED.status;
@@ -19836,7 +19841,6 @@ INSERT INTO bharat_tracker.events (id,title,category,date,place_id,place_name,st
 INSERT INTO bharat_tracker.events (id,title,category,date,place_id,place_name,state,lon,lat,outlet,url,summary,status) VALUES ('find-infrastructure-3:aHR0cHM6Ly9uZXdzLmdvb2dsZS5j','Intuitive to Invest Over â‚¹820 Crore in Tamil Nadu for First India Manufacturing Plant','manufacturing','2026-12-16','tamil-nadu','Tamil Nadu','Tamil Nadu',78.66,11.13,'LiveChennai','https://news.google.com/rss/articles/CBMickFVX3lxTE9mMHViU0hIMG1BTFRxelVQQzFEenQ4dUgtRzd4WmxpZkRzV092NW14Z0pmZm05S3pQaURvTXphZDBFajRMdlBrVmViajl2dVd6REd5ZmgwRmVSZi12SW5XQjBNcUphWk9fcWY3ZVNvLTU1UQ?oc=5','<a href="https://news.google.com/rss/articles/CBMickFVX3lxTE9mMHViU0hIMG1BTFRxelVQQzFEenQ4dUgtRzd4WmxpZkRzV092NW14Z0pmZm05S3pQaURvTXphZDBFajRMdlBrVmViajl2dVd6REd5ZmgwRmVSZi12SW5XQjBNcUphWk9fcWY3ZVNvLTU1UQ?oc=5" target="_blank">Intuitive to Invest Over â‚¹820 Crore in Tamil Nadu for First India Manufacturing Plant</a>&nbsp;&nbsp;<font color="#6f6f6f">LiveChennai</font>','reported') ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,category=EXCLUDED.category,date=EXCLUDED.date,place_id=EXCLUDED.place_id,place_name=EXCLUDED.place_name,state=EXCLUDED.state,lon=EXCLUDED.lon,lat=EXCLUDED.lat,outlet=EXCLUDED.outlet,url=EXCLUDED.url,summary=EXCLUDED.summary,status=EXCLUDED.status;
 INSERT INTO bharat_tracker.events (id,title,category,date,place_id,place_name,state,lon,lat,outlet,url,summary,status) VALUES ('et-foreign-trade:aHR0cHM6Ly9lY29ub21pY3RpbWVz','Mahindra Lifespace leases 41-acre Chennai land parcel to Princeton Digital Group','manufacturing','2026-12-16','chennai','Chennai','Tamil Nadu',80.2781,13.0919,'Economic Times (Foreign Trade)','https://economictimes.indiatimes.com/markets/digital-real-estate/realty-news/mahindra-lifespace-leases-41-acre-chennai-land-parcel-to-princeton-digital-group/articleshow/136792276.cms','Mahindra Lifespace has leased 41.32 acres at its Chennai industrial park to Princeton Digital Group (PDG), expanding the company’s development footprint at Origins by Mahindra to more than 51 acres. The park is a joint venture between Mahindra World City Developers and Sumitomo Corporation. The deal supports PDG’s plans to grow its Chennai data-centre operations.','reported') ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,category=EXCLUDED.category,date=EXCLUDED.date,place_id=EXCLUDED.place_id,place_name=EXCLUDED.place_name,state=EXCLUDED.state,lon=EXCLUDED.lon,lat=EXCLUDED.lat,outlet=EXCLUDED.outlet,url=EXCLUDED.url,summary=EXCLUDED.summary,status=EXCLUDED.status;
 INSERT INTO bharat_tracker.events (id,title,category,date,place_id,place_name,state,lon,lat,outlet,url,summary,status) VALUES ('rediff:aHR0cHM6Ly93d3cucmVkaWZmLmNv','Major Boost For India''s Quantum Ambitions With IonQ-IISc CoE','trade-deals','2026-12-16','bengaluru','Bengaluru','Karnataka',77.5581,12.9719,'Rediff News','https://www.rediff.com/news/report/ionq-iisc-sign-mou-to-set-up-quantum-computing-coe-in-bengaluru/20261216.htm','US-based quantum computing firm IonQ has signed an MoU with IISc, Bengaluru, to establish a joint Centre of Excellence (CoE) for quantum computing in India. This collaboration aims to provide IISc faculty, researchers, and students with cloud access to IonQ''s trapped-ion quantum computers via Amazon Braket, offer training through IonQ Academy, and foster joint application development. The initiati','reported') ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,category=EXCLUDED.category,date=EXCLUDED.date,place_id=EXCLUDED.place_id,place_name=EXCLUDED.place_name,state=EXCLUDED.state,lon=EXCLUDED.lon,lat=EXCLUDED.lat,outlet=EXCLUDED.outlet,url=EXCLUDED.url,summary=EXCLUDED.summary,status=EXCLUDED.status;
-INSERT INTO bharat_tracker.events (id,title,category,date,place_id,place_name,state,lon,lat,outlet,url,summary,status) VALUES ('risingkashmir:aHR0cHM6Ly9yaXNpbmdrYXNobWly','3rd Jmu-Sgr Vande Bharat Express to be inaugurated today','infrastructure','2026-12-16','srinagar','Srinagar','Jammu and Kashmir',74.8131,34.1019,'Rising Kashmir','https://risingkashmir.com/top-stories/3rd-jmu-sgr-vande-bharat-express-to-be-inaugurated-today-12916599','Srinagar, Dec 16: In a significant development, the direct train services to Kashmir are adding one more feat on Thursday (December 17) as the Ministry of Railways has approved the introduction of a new Vande Bharat Express between Jammu Tawi and Srinagar. According to the details, the inaugural run is scheduled for December 17, 2026, with Union Railway Minister Ashwini Vaishnaw expected to flag o','reported') ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,category=EXCLUDED.category,date=EXCLUDED.date,place_id=EXCLUDED.place_id,place_name=EXCLUDED.place_name,state=EXCLUDED.state,lon=EXCLUDED.lon,lat=EXCLUDED.lat,outlet=EXCLUDED.outlet,url=EXCLUDED.url,summary=EXCLUDED.summary,status=EXCLUDED.status;
 INSERT INTO bharat_tracker.events (id,title,category,date,place_id,place_name,state,lon,lat,outlet,url,summary,status) VALUES ('thehindubusinessline:aHR0cHM6Ly93d3cudGhlaGluZHVi','L&T exits Hyderabad Metro Rail as Telangana government acquires entire stake','infrastructure','2026-12-16','hyderabad','Hyderabad','Telangana',78.478,17.4019,'BusinessLine','https://www.thehindubusinessline.com/economy/logistics/lt-exits-hyderabad-metro-rail-as-telangana-government-acquires-entire-stake/article71821462.ece','The ownership transfer has triggered a management change, with Telangana government bureaucrats joining the company’s board and L&T officials stepping down','reported') ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,category=EXCLUDED.category,date=EXCLUDED.date,place_id=EXCLUDED.place_id,place_name=EXCLUDED.place_name,state=EXCLUDED.state,lon=EXCLUDED.lon,lat=EXCLUDED.lat,outlet=EXCLUDED.outlet,url=EXCLUDED.url,summary=EXCLUDED.summary,status=EXCLUDED.status;
 INSERT INTO bharat_tracker.events (id,title,category,date,place_id,place_name,state,lon,lat,outlet,url,summary,status) VALUES ('via-constructionworld:aHR0cHM6Ly9uZXdzLmdvb2dsZS5j','Ceigall India Commissions 23 MW Solar Projects in Maharashtra','energy','2026-12-16','maharashtra','Maharashtra','Maharashtra',75.71,19.75,'Construction World','https://news.google.com/rss/articles/CBMi5AFBVV95cUxOV05jZ1RYLXpSclVnX0pqcURRZWFpYkYtbUI3V3hqbmVMVzc0VWVIRF9iTktRSGxpOWpiZmhVZUJIRno3X3NqanBublhXNFFRSzNlOTRtQndEbUd6VURXem1LX01RelFzN2JJRWhadTN4VXNRbnVVS21Sa0N0LXZlQnR1M2dCTDc0aHZwN0RXMmhrdExKalg3YlFqNWoxSjBJczVUMHR4TU4yakRHQ3J6MkFuV1pPM19TdFlfNF9CWXpLUkIwOVVKQVY2eTFYNHV1XzVtVWE4OUNjOWtKdER0MzRONWQ?oc=5','<a href="https://news.google.com/rss/articles/CBMi5AFBVV95cUxOV05jZ1RYLXpSclVnX0pqcURRZWFpYkYtbUI3V3hqbmVMVzc0VWVIRF9iTktRSGxpOWpiZmhVZUJIRno3X3NqanBublhXNFFRSzNlOTRtQndEbUd6VURXem1LX01RelFzN2JJRWhadTN4VXNRbnVVS21Sa0N0LXZlQnR1M2dCTDc0aHZwN0RXMmhrdExKalg3YlFqNWoxSjBJczVUMHR4TU4yakRHQ3J6MkFuV1pPM19TdFlfNF9CWXpLUkIwOVVKQVY2eTFYNHV1XzVtVWE4OUNjOWtKdER0MzRONWQ?oc=5" target="_blank">Ceigall India Commis','reported') ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,category=EXCLUDED.category,date=EXCLUDED.date,place_id=EXCLUDED.place_id,place_name=EXCLUDED.place_name,state=EXCLUDED.state,lon=EXCLUDED.lon,lat=EXCLUDED.lat,outlet=EXCLUDED.outlet,url=EXCLUDED.url,summary=EXCLUDED.summary,status=EXCLUDED.status;
 INSERT INTO bharat_tracker.events (id,title,category,date,place_id,place_name,state,lon,lat,outlet,url,summary,status) VALUES ('find-infrastructure-1:aHR0cHM6Ly9uZXdzLmdvb2dsZS5j','Belagavi Flyover Tender Process Completed; CM To Lay Foundation Stone','roads-airports','2026-12-16','belagavi','Belagavi','Karnataka',74.505,15.865,'All About Belgaum','https://news.google.com/rss/articles/CBMipAFBVV95cUxPaW40Y1p4Tm5SV1BaUWRLZU9BellyYU9uOU9pemZsbmZpelBhSVpfcDlOSDlIWmFSWGs2Z0xVY19LeVRGQlEwMHJJOE1xSEx0SjVkVEw5X1p4d3VBeVdvT1Z2T0htMV9JSDhtY0stLVZuTlJzTGdEbDJiYl9jNE9SVGpCRjR1V3VKcGtmOTVSMGpCUDJFOE1HclBDcmprY3JuZ0dsQw?oc=5','<a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxPaW40Y1p4Tm5SV1BaUWRLZU9BellyYU9uOU9pemZsbmZpelBhSVpfcDlOSDlIWmFSWGs2Z0xVY19LeVRGQlEwMHJJOE1xSEx0SjVkVEw5X1p4d3VBeVdvT1Z2T0htMV9JSDhtY0stLVZuTlJzTGdEbDJiYl9jNE9SVGpCRjR1V3VKcGtmOTVSMGpCUDJFOE1HclBDcmprY3JuZ0dsQw?oc=5" target="_blank">Belagavi Flyover Tender Process Completed; CM To Lay Foundation Stone</a>&nbsp;&nbsp;<font color="#6f6f6f','reported') ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,category=EXCLUDED.category,date=EXCLUDED.date,place_id=EXCLUDED.place_id,place_name=EXCLUDED.place_name,state=EXCLUDED.state,lon=EXCLUDED.lon,lat=EXCLUDED.lat,outlet=EXCLUDED.outlet,url=EXCLUDED.url,summary=EXCLUDED.summary,status=EXCLUDED.status;
@@ -19857,7 +19861,6 @@ INSERT INTO bharat_tracker.events (id,title,category,date,place_id,place_name,st
 INSERT INTO bharat_tracker.events (id,title,category,date,place_id,place_name,state,lon,lat,outlet,url,summary,status) VALUES ('ndtv:aHR0cHM6Ly93d3cubmR0di5jb20v','UP Cabinet Approves Renaming Jewar Airport After PM Modi','roads-airports','2026-12-13','jewar','Jewar','Uttar Pradesh',77.56,28.12,'NDTV','https://www.ndtv.com/india-news/yogi-adityanath-cabinet-approves-kamal-scheme-for-cash-loan-to-women-12454966#publisher=newsstand','The cabinet has approved a proposal to rename the Noida International Airport in Jewar as ''Narendra Modi International Airport, Noida (Jewar)''.','reported') ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,category=EXCLUDED.category,date=EXCLUDED.date,place_id=EXCLUDED.place_id,place_name=EXCLUDED.place_name,state=EXCLUDED.state,lon=EXCLUDED.lon,lat=EXCLUDED.lat,outlet=EXCLUDED.outlet,url=EXCLUDED.url,summary=EXCLUDED.summary,status=EXCLUDED.status;
 INSERT INTO bharat_tracker.events (id,title,category,date,place_id,place_name,state,lon,lat,outlet,url,summary,status) VALUES ('find-manufacturing-2:aHR0cHM6Ly9uZXdzLmdvb2dsZS5j','HTL Co. Japan to set up facility in Gujarat to support Tata semiconductor fab, says Union Minister Ashwini Vaishnaw','manufacturing','2026-12-13','gujarat','Gujarat','Gujarat',71.19,22.26,'News On AIR','https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcVpBX3dNemh3ekJCYm1sNm5LNi1iVGpkVjduc0ZPb0ZfMGpuZ3VJTkZDcmlTTFlCZFFMb2dDSzh2UGg3VVRQdXVTSHoyTHNOcXhhWUlpblh4S0tRYVBsZ3loeW1RSlFRcmhhMGIxcjBfb1JuQ1JjcnNsNmJjblYzbEprNUxyUlpHR1hBUEJKbU13eXEwcmlDWThxYWk1aFBxTDNEckpXWGJManh4R1ZJUFZUcXVtcW5lVTYybEdzdml4MVNXWkdBVGNpc09uZVp2UmZFZmxn?oc=5','<a href="https://news.google.com/rss/articles/CBMi1gFBVV95cUxPcVpBX3dNemh3ekJCYm1sNm5LNi1iVGpkVjduc0ZPb0ZfMGpuZ3VJTkZDcmlTTFlCZFFMb2dDSzh2UGg3VVRQdXVTSHoyTHNOcXhhWUlpblh4S0tRYVBsZ3loeW1RSlFRcmhhMGIxcjBfb1JuQ1JjcnNsNmJjblYzbEprNUxyUlpHR1hBUEJKbU13eXEwcmlDWThxYWk1aFBxTDNEckpXWGJManh4R1ZJUFZUcXVtcW5lVTYybEdzdml4MVNXWkdBVGNpc09uZVp2UmZFZmxn?oc=5" target="_blank">HTL Co. Japan to set up facility in Guj','reported') ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,category=EXCLUDED.category,date=EXCLUDED.date,place_id=EXCLUDED.place_id,place_name=EXCLUDED.place_name,state=EXCLUDED.state,lon=EXCLUDED.lon,lat=EXCLUDED.lat,outlet=EXCLUDED.outlet,url=EXCLUDED.url,summary=EXCLUDED.summary,status=EXCLUDED.status;
 INSERT INTO bharat_tracker.events (id,title,category,date,place_id,place_name,state,lon,lat,outlet,url,summary,status) VALUES ('idrw:aHR0cHM6Ly9pZHJ3Lm9yZy9kcmRv','DRDO Transfers Pralay and QRSAM Missile Technology to BEL','defence','2026-12-13','bengaluru','Bengaluru','Karnataka',77.5581,12.9719,'IDRW','https://idrw.org/drdo-pralay-qrsam-technology-transfer-bel/','This article was originally published on idrw.org. Hon’ble Raksha Mantri Shri Rajnath Singh awarded the License Agreements for Transfer of Technology (LAToT) for the... Read the full article on idrw.org: DRDO Transfers Pralay and QRSAM Missile Technology to BEL','reported') ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,category=EXCLUDED.category,date=EXCLUDED.date,place_id=EXCLUDED.place_id,place_name=EXCLUDED.place_name,state=EXCLUDED.state,lon=EXCLUDED.lon,lat=EXCLUDED.lat,outlet=EXCLUDED.outlet,url=EXCLUDED.url,summary=EXCLUDED.summary,status=EXCLUDED.status;
-INSERT INTO bharat_tracker.events (id,title,category,date,place_id,place_name,state,lon,lat,outlet,url,summary,status) VALUES ('find-space-1:aHR0cHM6Ly9uZXdzLmdvb2dsZS5j','Hyderabad-based Skyroot Aerospace gets target of one rocket launch a week from PM Modi','space','2026-12-13','hyderabad','Hyderabad','Telangana',78.478,17.4019,'Telangana Today','https://news.google.com/rss/articles/CBMiswFBVV95cUxNWTdtZTBjYkVUNmhKWkpXR0hTYllJYWpQdm03LU1ad3FnY0ZuaENxYUJULTFvWWFrdFI1MEczUzdXUk45NC11Si15QVFKVGRSTFpFbnczYkhYeG9pYlh5XzZERzNmNFc4VmJUNW5ESzI3aExPNDFyNDVvajRUWWZtTlFHdmhoOEFQS1p2RkYwaUxYX0s2MTF0a2RrU3NWYUZSVDdvMFl6YlBkV2F0cW1WTnZKWQ?oc=5','<a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxNWTdtZTBjYkVUNmhKWkpXR0hTYllJYWpQdm03LU1ad3FnY0ZuaENxYUJULTFvWWFrdFI1MEczUzdXUk45NC11Si15QVFKVGRSTFpFbnczYkhYeG9pYlh5XzZERzNmNFc4VmJUNW5ESzI3aExPNDFyNDVvajRUWWZtTlFHdmhoOEFQS1p2RkYwaUxYX0s2MTF0a2RrU3NWYUZSVDdvMFl6YlBkV2F0cW1WTnZKWQ?oc=5" target="_blank">Hyderabad-based Skyroot Aerospace gets target of one rocket launch a week from PM Mod','reported') ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,category=EXCLUDED.category,date=EXCLUDED.date,place_id=EXCLUDED.place_id,place_name=EXCLUDED.place_name,state=EXCLUDED.state,lon=EXCLUDED.lon,lat=EXCLUDED.lat,outlet=EXCLUDED.outlet,url=EXCLUDED.url,summary=EXCLUDED.summary,status=EXCLUDED.status;
 INSERT INTO bharat_tracker.events (id,title,category,date,place_id,place_name,state,lon,lat,outlet,url,summary,status) VALUES ('idrw:aHR0cHM6Ly9pZHJ3Lm9yZy9za3ly','Skyroot Targets Monthly Rocket Launches with $500 Million Funding','space','2026-12-13','hyderabad','Hyderabad','Telangana',78.478,17.4019,'IDRW','https://idrw.org/skyroot-500-million-funding-monthly-rocket-launches-2027/','This article was originally published on idrw.org. Skyroot Aerospace Pvt., India’s first private-sector company to successfully launch a rocket, will need about $500 million... Read the full article on idrw.org: Skyroot Targets Monthly Rocket Launches with $500 Million Funding','reported') ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,category=EXCLUDED.category,date=EXCLUDED.date,place_id=EXCLUDED.place_id,place_name=EXCLUDED.place_name,state=EXCLUDED.state,lon=EXCLUDED.lon,lat=EXCLUDED.lat,outlet=EXCLUDED.outlet,url=EXCLUDED.url,summary=EXCLUDED.summary,status=EXCLUDED.status;
 INSERT INTO bharat_tracker.events (id,title,category,date,place_id,place_name,state,lon,lat,outlet,url,summary,status) VALUES ('find-trade-deals-1:aHR0cHM6Ly9uZXdzLmdvb2dsZS5j','India-Canada CEPA: What Ottawa’s $100-billion-plus investment push means for New Delhi and which sectors could benefit','trade-deals','2026-12-13','new-delhi','New Delhi','Delhi',77.2,28.6,'Livemint','https://news.google.com/rss/articles/CBMigAJBVV95cUxPMkZ0M3hqNFRObng0Ukp6WHNhVkNaaE5QSHVZQ284Z2tNb3JaWHY4cUtBLVVGMnhZV0ZZUXJ5b3o0ZGFUS3hGNjJ5cFFCa2hDOWJPVmw5aGVxRVYwVXF4Qko1eGotdDh2cW1yTlVLNHItMXFNMnU5eDBjaUtoeUxMZXFRckZ6d0lmR3lsYk5DWFk3MDFPQ0czRTNZNlRpZ2dpV2dmX21PNnRQWjljbGdhamFNZ1VTZmM0Y3pibzZqeHFXVnVVbmgyeXdrNHY1SGU2ek1PVHl1ZFdObFVTdGZxUjNtazRINlA0LWx3c082ejhtZmJTMFl5cUs0X3NHNFJz0gGGAkFVX3lxTE9TSm1MREdfZ09WU0V2bjVSWmY2TU9DeUpHWEdORXNPckdoNzNhbEp5US11OEZVcExST3loUEhkeHo3djcwcFVNVXpUVzJYbHpRQ2hkMjNhZ1Jvb2ZjYjBVM1RUbnA4QW8yaHNuYzNhaGZCQVM3b1E4STJzVl9JWkhtc3RwdmZRb1AybkxpQzJVN1huT0RzUnpuS254Y1NlcDhQTkYxMEJWN2xUZXR0S1p6Ni1ZeTRwN2lyR2FTS3V0amFwY0dXU2MyaG1GdmlHai00UzNkMVJ1NUFFbzZhc2ZGYTNOYWE0bG5zOE03SFUxYmc2QWNJT2NKRjdkVGkxc0JGRGRvSVE?oc=5','<a href="https://news.google.com/rss/articles/CBMigAJBVV95cUxPMkZ0M3hqNFRObng0Ukp6WHNhVkNaaE5QSHVZQ284Z2tNb3JaWHY4cUtBLVVGMnhZV0ZZUXJ5b3o0ZGFUS3hGNjJ5cFFCa2hDOWJPVmw5aGVxRVYwVXF4Qko1eGotdDh2cW1yTlVLNHItMXFNMnU5eDBjaUtoeUxMZXFRckZ6d0lmR3lsYk5DWFk3MDFPQ0czRTNZNlRpZ2dpV2dmX21PNnRQWjljbGdhamFNZ1VTZmM0Y3pibzZqeHFXVnVVbmgyeXdrNHY1SGU2ek1PVHl1ZFdObFVTdGZxUjNtazRINlA0LWx3c082ejhtZmJTMFl5cUs0X3NHNFJz0gGGAk','reported') ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,category=EXCLUDED.category,date=EXCLUDED.date,place_id=EXCLUDED.place_id,place_name=EXCLUDED.place_name,state=EXCLUDED.state,lon=EXCLUDED.lon,lat=EXCLUDED.lat,outlet=EXCLUDED.outlet,url=EXCLUDED.url,summary=EXCLUDED.summary,status=EXCLUDED.status;
 INSERT INTO bharat_tracker.events (id,title,category,date,place_id,place_name,state,lon,lat,outlet,url,summary,status) VALUES ('bs-economy:aHR0cHM6Ly93d3cuYnVzaW5lc3Mt','India secures Canada FDI commitment significantly above EFTA''s $100 billion','trade-deals','2026-12-13','new-delhi','New Delhi','Delhi',77.2,28.6,'Business Standard (Economy)','https://www.business-standard.com/economy/news/india-secures-canada-fdi-commitment-significantly-above-efta-s-100-billion-126121300320_1.html','India has secured an unilateral FDI commitment under the India-Canada Comprehensive Economic Partnership Agreement that is significantly higher than the USD 100 billion investment pledged by the EFTA bloc under its trade pact with New Delhi, an official said. India and Canada on Saturday announced that they have concluded negotiations for the CEPA, which will roll out next year. Without giving exa','reported') ON CONFLICT (id) DO UPDATE SET title=EXCLUDED.title,category=EXCLUDED.category,date=EXCLUDED.date,place_id=EXCLUDED.place_id,place_name=EXCLUDED.place_name,state=EXCLUDED.state,lon=EXCLUDED.lon,lat=EXCLUDED.lat,outlet=EXCLUDED.outlet,url=EXCLUDED.url,summary=EXCLUDED.summary,status=EXCLUDED.status;
