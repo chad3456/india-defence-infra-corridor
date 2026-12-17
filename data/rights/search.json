@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-17T20:50:15.755Z",
+  "builtAt": "2026-12-17T23:58:03.216Z",
   "source": "Google News and Bing News keyless RSS, queried separately per tier, three seconds apart, merged across runs. Each item carries the outlet the index names as its source.",
   "method": "Queries are asked separately rather than as one broad search, so the rarest tier — a court finding a complaint false — is reached instead of being buried under the commonest. Every item is classified from its own headline, not from the query that returned it, and an item whose headline is not on subject is dropped and counted.",
   "refusal": "An item here is evidence that an outlet published a headline on a date. It is not a verified fact and it is not a sample of coverage. No rate of any kind is computed from these.",
@@ -10,21 +10,21 @@
     "That a headline is accurate. The register records that it was published, by whom, and when. The link is there so a reader goes and reads it."
   ],
   "counts": {
-    "items": 1669,
+    "items": 1671,
     "addedThisRun": 2,
-    "carriedFromEarlierRuns": 1667,
-    "withOutlet": 1530,
+    "carriedFromEarlierRuns": 1669,
+    "withOutlet": 1531,
     "bySubject": {
-      "scst": 1152,
-      "pmshri": 517
+      "scst": 1153,
+      "pmshri": 518
     },
     "queriesAsked": 20,
-    "offSubjectDropped": 296
+    "offSubjectDropped": 309
   },
   "byFacet": [
     {
       "key": "unclassified",
-      "n": 809
+      "n": 811
     },
     {
       "key": "use",
@@ -137,6 +137,10 @@
       "n": 14
     },
     {
+      "key": "Mathrubhumi English",
+      "n": 14
+    },
+    {
       "key": "Telegraph India",
       "n": 13
     },
@@ -146,10 +150,6 @@
     },
     {
       "key": "SabrangIndia",
-      "n": 13
-    },
-    {
-      "key": "Mathrubhumi English",
       "n": 13
     },
     {
@@ -298,7 +298,7 @@
       "google": 100,
       "bing": 0,
       "kept": 0,
-      "offSubject": 4
+      "offSubject": 5
     },
     {
       "id": "act-registered",
@@ -308,7 +308,7 @@
       "google": 100,
       "bing": 3,
       "kept": 1,
-      "offSubject": 13
+      "offSubject": 15
     },
     {
       "id": "act-convicted",
@@ -318,17 +318,17 @@
       "google": 100,
       "bing": 1,
       "kept": 0,
-      "offSubject": 43
+      "offSubject": 45
     },
     {
       "id": "act-atrocity",
       "label": "Atrocities reported",
       "subject": "scst",
       "expect": "use",
-      "google": 54,
+      "google": 53,
       "bing": 6,
-      "kept": 1,
-      "offSubject": 9
+      "kept": 0,
+      "offSubject": 8
     },
     {
       "id": "act-compensation",
@@ -338,27 +338,27 @@
       "google": 47,
       "bing": 0,
       "kept": 0,
-      "offSubject": 11
+      "offSubject": 13
     },
     {
       "id": "act-pendency",
       "label": "Pendency and special courts",
       "subject": "scst",
       "expect": "use",
-      "google": 52,
+      "google": 53,
       "bing": 0,
       "kept": 0,
-      "offSubject": 18
+      "offSubject": 19
     },
     {
       "id": "act-acquittal",
       "label": "Acquittals",
       "subject": "scst",
       "expect": "acquittal",
-      "google": 92,
+      "google": 91,
       "bing": 5,
       "kept": 0,
-      "offSubject": 44
+      "offSubject": 43
     },
     {
       "id": "act-hostile",
@@ -395,8 +395,8 @@
       "label": "Complaints found false",
       "subject": "scst",
       "expect": "false-finding",
-      "google": 49,
-      "bing": 1,
+      "google": 48,
+      "bing": 2,
       "kept": 0,
       "offSubject": 14
     },
@@ -405,10 +405,10 @@
       "label": "Fabricated complaints",
       "subject": "scst",
       "expect": "false-finding",
-      "google": 30,
+      "google": 29,
       "bing": 0,
       "kept": 0,
-      "offSubject": 19
+      "offSubject": 18
     },
     {
       "id": "shri-general",
@@ -416,9 +416,9 @@
       "subject": "pmshri",
       "expect": "use",
       "google": 100,
-      "bing": 4,
-      "kept": 0,
-      "offSubject": 8
+      "bing": 7,
+      "kept": 1,
+      "offSubject": 12
     },
     {
       "id": "shri-sanctioned",
@@ -435,20 +435,20 @@
       "label": "Funds released",
       "subject": "pmshri",
       "expect": "use",
-      "google": 60,
+      "google": 61,
       "bing": 2,
       "kept": 0,
-      "offSubject": 22
+      "offSubject": 24
     },
     {
       "id": "shri-upgrade",
       "label": "Upgrades and facilities",
       "subject": "pmshri",
       "expect": "use",
-      "google": 59,
+      "google": 58,
       "bing": 0,
       "kept": 0,
-      "offSubject": 16
+      "offSubject": 15
     },
     {
       "id": "shri-mou",
@@ -458,7 +458,7 @@
       "google": 47,
       "bing": 1,
       "kept": 0,
-      "offSubject": 4
+      "offSubject": 5
     },
     {
       "id": "shri-withheld",
@@ -475,10 +475,10 @@
       "label": "The policy behind it",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 55,
+      "google": 56,
       "bing": 3,
       "kept": 0,
-      "offSubject": 8
+      "offSubject": 9
     },
     {
       "id": "shri-criticism",
@@ -488,7 +488,7 @@
       "google": 37,
       "bing": 0,
       "kept": 0,
-      "offSubject": 28
+      "offSubject": 29
     }
   ],
   "items": [
@@ -12803,7 +12803,8 @@
       "published": "2026-09-22",
       "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQS2lWUVF3TUdfYVRhem40bEJNQmpDNXBrandOMHYtbmJrWk9KbnRIMnd6U2dsbUpfSmF0N2ZPanlKVVdwc3JyLTFOYjU5VUxKQXFxbnpzSUJfWVlQSHR2OE9iNHl1S2R5OTNmTnpQay1LRWNPbmgyLTUzNWNyRnh1cHF4UHJYYnVRTWF6MkJ4cXNOS0stLUMzWU4yY2JqOWE5UHVYVlp6MmdVWXhqMHgyV3RuTWNDc1F2SEhXZFBKR3h1LVR1eTFNS253c3NxdFRteGRYWW9wRlRNTjhYZDhuZnNjRjV3cGRnaE0xTmNoTVA2SS1mbDZTaFoyMWY3S3VSMlBLQnY2M3NXMXY5WTFJ0gGWAkFVX3lxTE1USGl6YjdEcDkyMTJYaUtJMHhyREZ0TVlYeG5wRWY0SXhIWUYxN0dxTU9IZEp4VUQtMWc2endtWndQeTFuT0xTVVdmM01LUEwtNlZ0YWwxQVJNMy00SzdrQkJWbUhITVRRanRuYnRJMzVmdDNZcWNxTDl6TWxPbjA5c1JRS09mNnNqdE1IOXZfNXlxQnNtWGJBZmtLSUdGTWZFMnRzcnEtd05ndWJUV1pGVFkwUjNRanVBNFpzbFNHTlg0b05qOWlwTzJrTU8td2F3eTZOdGw5d0JqcUpQSDZWQTZfaGFuQ2VidDJXZl85dDg5X2hscWlJNktaWjFnc0xXRGh0NTU4TEVtOWlXb1VKalQ5MzJB?oc=5",
       "queries": [
-        "act-registered"
+        "act-registered",
+        "act-general"
       ],
       "indexes": [
         "google",
@@ -19319,7 +19320,8 @@
       "published": "2026-10-14",
       "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUlgyVjNLSkpYQmZlVFo0N05TTkxDTW5NRnNaS2pwSjBodlJXdFZlVlN2bUw1MUFUaGZleHBUeV9rS2JNZ19JaG53WFBZcEF4ZnU3WmxxNW9ndmpMdzU1V0t6QUdfcTBRd0dVSGg3aEtYRGo5WndNSkszMWN1YnN2MV9qTjVnOUFDM3VMYUFWOV9JV1l5RlQ5MVpzY0NPMjRoUVV5RFgxaWU1Wl95STRwV21SVE8zSm5tQndBc0ZUeWRYUUtoSXpvenZR0gHPAUFVX3lxTE5HLWwwVHFiT3hWUDE5THRKSW9ocWd3RGJERlRTY0FNcW5LSGxyeDVCUHVrUW5VcXczdHJLekM1aXljLU1KNzNGNVd6OFJ5TEQxQlNmU2ppMWMwWGUwSHdmQmhXTmdPT0VGM3FNdHplS2Ywb08yTlBybm9wRFhQQUpZTFlPdVNBbVR3MVlvZEtYaVZyRUxoMEtHeHVGLXhXTW1uOG5YTnFQODBGYlpsc3JwV1Q1Y3ZvZ1ZzT1l1Znl6RnVtdkNVdjUzOGE5clhLcw?oc=5",
       "queries": [
-        "act-general"
+        "act-general",
+        "act-registered"
       ],
       "indexes": [
         "google"
@@ -27815,6 +27817,38 @@
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQzR2XzBicHAzSVFXa1BRQlM0WFZRU2RMMVFsM0RwUnRqS2FtVjFDQWZGUnRENzAxUHFxQ01EeG9QZWtLd2Rfa3Azcks5c0pqamx3RUVLMkJNbDIxMzNQZnZGMlJ6dHVPT2RPYmxUNDd4SHh0UnVidW15cTJIeHM1SUFnZ3NGZ0o3MURFMmh3QnJrMFhSX0JLcHNBeDFWRGRtaGd3NGFoekoxdzgySkg1TG1uT0dDM1ZCNW9PdkF6SnhOUdIBxwFBVV95cUxPeXlDWlAwV1ltOHVBUEZKMGFfVDZQQVFxUWVlMGY2S25odW10V0hWRXQ5REdjRW1iODVCdG1TbE1kcnNEMVdxZFVlMG9yQXNmNWxZS2Joc3hBMWJiLXFxMEVoZTVZaWg1OU1uRnA2QkxoQWhiUk1YR3Vtemc5eWJuQ1hyRFYzY2FZMnYtUXF6TU5QY0V0NlFXSjNzRF9WM3pfek84c3R3WGJabHdKVHFEd2dYeGg5VVVMM0pFZE5iZldmZDVNRDFZ?oc=5",
       "queries": [
         "act-atrocity"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "id": "sc shields journalists in sc st act case filed by acp vivek bhagat",
+      "headline": "SC shields journalists in SC/ST Act case filed by ACP Vivek Bhagat",
+      "subject": "scst",
+      "facet": "unclassified",
+      "outlet": null,
+      "published": "2026-12-16",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24769e4ddd4057bd2ab2a3d4f3b6c0&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2fsc-shields-journalists-in-scst-act-case-filed-by-acp-vivek-bhagat%2far-AA2jKqZY&c=14495412595215270517&mkt=en-us",
+      "queries": [
+        "act-registered"
+      ],
+      "indexes": [
+        "bing"
+      ],
+      "firstSeen": "2026-12-17"
+    },
+    {
+      "id": "kerala minister p k kunhalikutty contradicts udf convener adoor prakash s claims on pm shr",
+      "headline": "Kerala Minister P K Kunhalikutty contradicts UDF Convener Adoor Prakash's claims on PM SHRI",
+      "subject": "pmshri",
+      "facet": "unclassified",
+      "outlet": "Mathrubhumi English",
+      "published": "2026-07-31",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTERfVUdiMEJsZ0JNZGFBcjd6QW12Q0lkZDA2dG56aEFacDdjU0wwbDRxME84cFpLYS1RSjFYcUpKSWl2UW55SGk3UXU1dzFpQS1vNVd5M2pzazByTGV0ODQzRWRuc0xVSjRYUGRBSmZleUtwR2JBekExS29JOHdCYVZCV3N2SUh1TDJCaWlxQzJ2TW9yd2FEU3gwaDJHQlR0RWZLTTlYUEdTTFkzRU0wUXQ2Sno5ZVJVVkYxZ1pQTkNDcmRS0gHKAUFVX3lxTE5iY1I1V1pOT3FYNUZld3RDLTRwejJwYk1JaUd3bXRXWlNZZzVrSmdGMjVaWnE0eFpfM2JJaTNybF9jZGJiWjZKRTJleFc4UkVia3c2QWdLUVZKMEt1ZzhrdVhKb2xKdkVHV1UxLVhYYWJZdkRGMzdoUXNQd0UtMFlkeTVqcl9qY0pqQXpWSVJPY1RxUmVpbFNWODBpeWpMcnRGRDJaY183OXhoUzMtVVcxYjNwMkJGeTF4VU02OUxKLV91SGI1U1NFY0E?oc=5",
+      "queries": [
+        "shri-general"
       ],
       "indexes": [
         "google"
