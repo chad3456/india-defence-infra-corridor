@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-18T05:21:42.884Z",
-  "previousBuild": "2026-12-17T20:34:26.697Z",
+  "builtAt": "2026-12-18T15:00:38.527Z",
+  "previousBuild": "2026-12-18T05:21:42.884Z",
   "source": "14 defence and security publishers, read as RSS. Each was probed before being added; outlets whose feeds did not answer are absent rather than listed and broken.",
   "method": "Every item is tested twice — once against a military vocabulary and once against five theme vocabularies — and kept only when both match, because 'AI' and 'drone' appear constantly in civil reporting. Items whose headlines are near-duplicates are folded into one story and the outlets behind it are counted, so a story's grade is the number of independent newsrooms carrying it. The register accumulates across scheduled runs and drops stories not seen for two years.",
   "refusal": "Nothing here is written by this project. A story is a headline someone else published, the outlets that published it, and what a keyword classifier made of it. No prose is generated, no claim is verified, and a high corroboration count means many newsrooms carried something — not that it is true.",
@@ -12,14 +12,14 @@
     "Which stories matter. Ordering is by corroboration and recency, both mechanical. Neither is a judgement about significance."
   ],
   "counts": {
-    "stories": 503,
-    "createdThisRun": 0,
+    "stories": 505,
+    "createdThisRun": 2,
     "corroboratedThisRun": 0,
     "feedsAnswered": 14,
     "feedsTried": 14,
-    "itemsSeen": 206,
+    "itemsSeen": 226,
     "corroboration": {
-      "one": 435,
+      "one": 437,
       "two": 35,
       "threePlus": 33
     }
@@ -28,7 +28,7 @@
     {
       "id": "drone",
       "label": "Drones and loitering munitions",
-      "n": 269
+      "n": 271
     },
     {
       "id": "autonomy",
@@ -65,7 +65,7 @@
     {
       "iso": "UKR",
       "name": "Ukraine",
-      "n": 23
+      "n": 24
     },
     {
       "iso": "GBR",
@@ -184,7 +184,7 @@
       "outlet": "Defence Industry Europe",
       "ok": true,
       "items": 10,
-      "kept": 0
+      "kept": 1
     },
     {
       "outlet": "Defense News",
@@ -225,7 +225,7 @@
     {
       "outlet": "Press Information Bureau (India)",
       "ok": true,
-      "items": 0,
+      "items": 20,
       "kept": 0
     }
   ],
@@ -2171,6 +2171,45 @@
           "outlet": "Defense News",
           "url": "https://www.defensenews.com/news/your-military/2026/09/16/us-military-must-adapt-as-formations-will-be-hunted-by-autonomous-systems-caine-says/",
           "published": "2026-09-16"
+        }
+      ]
+    },
+    {
+      "id": "https://defence-industry.eu/eu-and-ukraine-sign-defence-industrial-partnership-to-scale-up-production-of-battle-proven-counter-drone-systems/",
+      "headline": "EU and Ukraine sign defence industrial partnership to scale up production of battle-proven counter-drone systems",
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "themes": [
+        "drone"
+      ],
+      "countries": [
+        {
+          "iso": "UKR",
+          "name": "Ukraine"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "Defence Industry Europe",
+          "url": "https://defence-industry.eu/eu-and-ukraine-sign-defence-industrial-partnership-to-scale-up-production-of-battle-proven-counter-drone-systems/",
+          "published": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "https://defence-blog.com/u-s-army-hands-dronebuster-maker-dzyne-500m-counter-drone-deal/",
+      "headline": "U.S. Army hands Dronebuster maker DZYNE $500M counter-drone deal",
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "themes": [
+        "drone"
+      ],
+      "countries": [],
+      "sources": [
+        {
+          "outlet": "Defence Blog",
+          "url": "https://defence-blog.com/u-s-army-hands-dronebuster-maker-dzyne-500m-counter-drone-deal/",
+          "published": "2026-12-18"
         }
       ]
     },
