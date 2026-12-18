@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-18T05:58:07.509Z",
+  "builtAt": "2026-12-18T15:23:50.173Z",
   "source": "Google News and Bing News keyless RSS, queried separately per tier, three seconds apart, merged across runs. Each item carries the outlet the index names as its source.",
   "method": "Queries are asked separately rather than as one broad search, so the rarest tier — a court finding a complaint false — is reached instead of being buried under the commonest. Every item is classified from its own headline, not from the query that returned it, and an item whose headline is not on subject is dropped and counted.",
   "refusal": "An item here is evidence that an outlet published a headline on a date. It is not a verified fact and it is not a sample of coverage. No rate of any kind is computed from these.",
@@ -10,25 +10,25 @@
     "That a headline is accurate. The register records that it was published, by whom, and when. The link is there so a reader goes and reads it."
   ],
   "counts": {
-    "items": 1673,
-    "addedThisRun": 2,
-    "carriedFromEarlierRuns": 1671,
-    "withOutlet": 1532,
+    "items": 1679,
+    "addedThisRun": 6,
+    "carriedFromEarlierRuns": 1673,
+    "withOutlet": 1535,
     "bySubject": {
-      "scst": 1154,
-      "pmshri": 519
+      "scst": 1158,
+      "pmshri": 521
     },
     "queriesAsked": 20,
-    "offSubjectDropped": 306
+    "offSubjectDropped": 315
   },
   "byFacet": [
     {
       "key": "unclassified",
-      "n": 812
+      "n": 815
     },
     {
       "key": "use",
-      "n": 596
+      "n": 598
     },
     {
       "key": "acquittal",
@@ -40,7 +40,7 @@
     },
     {
       "key": "allegation",
-      "n": 69
+      "n": 70
     },
     {
       "key": "false-finding",
@@ -205,11 +205,19 @@
       "n": 9
     },
     {
+      "key": "The South First",
+      "n": 9
+    },
+    {
       "key": "The Mooknayak English",
       "n": 9
     },
     {
       "key": "TheWire.in",
+      "n": 9
+    },
+    {
+      "key": "ETV Bharat",
       "n": 9
     },
     {
@@ -229,19 +237,11 @@
       "n": 8
     },
     {
-      "key": "The South First",
-      "n": 8
-    },
-    {
       "key": "NewsClick",
       "n": 8
     },
     {
       "key": "Law Trend",
-      "n": 8
-    },
-    {
-      "key": "ETV Bharat",
       "n": 8
     },
     {
@@ -326,9 +326,9 @@
       "subject": "scst",
       "expect": "use",
       "google": 54,
-      "bing": 5,
-      "kept": 0,
-      "offSubject": 9
+      "bing": 6,
+      "kept": 1,
+      "offSubject": 7
     },
     {
       "id": "act-compensation",
@@ -336,8 +336,8 @@
       "subject": "scst",
       "expect": "use",
       "google": 47,
-      "bing": 0,
-      "kept": 0,
+      "bing": 1,
+      "kept": 1,
       "offSubject": 12
     },
     {
@@ -345,20 +345,20 @@
       "label": "Pendency and special courts",
       "subject": "scst",
       "expect": "use",
-      "google": 55,
-      "bing": 0,
-      "kept": 0,
-      "offSubject": 19
+      "google": 57,
+      "bing": 3,
+      "kept": 1,
+      "offSubject": 22
     },
     {
       "id": "act-acquittal",
       "label": "Acquittals",
       "subject": "scst",
       "expect": "acquittal",
-      "google": 90,
-      "bing": 5,
+      "google": 92,
+      "bing": 3,
       "kept": 0,
-      "offSubject": 42
+      "offSubject": 44
     },
     {
       "id": "act-hostile",
@@ -368,25 +368,25 @@
       "google": 24,
       "bing": 0,
       "kept": 0,
-      "offSubject": 8
+      "offSubject": 9
     },
     {
       "id": "act-misuse-claim",
       "label": "Misuse alleged",
       "subject": "scst",
       "expect": "allegation",
-      "google": 47,
+      "google": 48,
       "bing": 0,
       "kept": 0,
-      "offSubject": 7
+      "offSubject": 9
     },
     {
       "id": "act-dilution",
       "label": "Dilution and amendment",
       "subject": "scst",
       "expect": "allegation",
-      "google": 25,
-      "bing": 0,
+      "google": 24,
+      "bing": 1,
       "kept": 0,
       "offSubject": 2
     },
@@ -395,7 +395,7 @@
       "label": "Complaints found false",
       "subject": "scst",
       "expect": "false-finding",
-      "google": 48,
+      "google": 49,
       "bing": 2,
       "kept": 0,
       "offSubject": 14
@@ -435,9 +435,9 @@
       "label": "Funds released",
       "subject": "pmshri",
       "expect": "use",
-      "google": 62,
+      "google": 63,
       "bing": 2,
-      "kept": 1,
+      "kept": 0,
       "offSubject": 26
     },
     {
@@ -445,9 +445,9 @@
       "label": "Upgrades and facilities",
       "subject": "pmshri",
       "expect": "use",
-      "google": 58,
+      "google": 60,
       "bing": 0,
-      "kept": 0,
+      "kept": 1,
       "offSubject": 15
     },
     {
@@ -455,10 +455,10 @@
       "label": "States and the memorandum",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 47,
+      "google": 48,
       "bing": 1,
-      "kept": 0,
-      "offSubject": 4
+      "kept": 1,
+      "offSubject": 5
     },
     {
       "id": "shri-withheld",
@@ -475,17 +475,17 @@
       "label": "The policy behind it",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 55,
+      "google": 57,
       "bing": 3,
       "kept": 0,
-      "offSubject": 8
+      "offSubject": 10
     },
     {
       "id": "shri-criticism",
       "label": "Criticism of the scheme",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 38,
+      "google": 39,
       "bing": 0,
       "kept": 0,
       "offSubject": 30
@@ -12721,7 +12721,8 @@
       "queries": [
         "act-general",
         "act-misuse-claim",
-        "act-dilution"
+        "act-dilution",
+        "act-registered"
       ],
       "indexes": [
         "google",
@@ -24121,7 +24122,8 @@
       "published": "2024-09-28",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPVkNnb0pRcGs4ZDFpeldaNy1abTA2d1B1SW1ObzZ6YlYwWHpMclVvRS1ndU0zLUxyOGNXVHRrUHNFVFhrV3lwSm10ZzBoLVk5R1FKWjFpUXFLSzh6X3lRMEd3MEI0d2NhX2NsZjZrU0FmazdFZEhWNGs0RUpPTUpUOUNGdXhyNEd6cGp2UEhwczRkSThOUkNVWU5tWVRRQjhEOTF2SXUtRzJvRkhKdlpGT0VXdHVGTXR5R3NYaE42VlJVaEZiTmNGblFHYXA5cExscUFwVtIB4gFBVV95cUxPQWdEOXNNazRLOS11X0V3QTZiVWFXa09IQVhDaHZWVTVtNzI4bkFackk2V1hSaTN6QXFHZEJTZnNOSkpDVTZHb1BUVFhYSEk2S3lidGdUUW81TXVPZUdsYWhLRmFfXzZ1a2ZYZ1lGb3BWYUlCS1VKN0pCSWItSWpCeDhycU9yZ0xVaXhBM0hFRzVTWUM1MmxwaXh6cWxhRFZ0YnVxWlpQdUprMjNqLVc0QlVkVERHbWl1cG9PQXNBamRXTG9jQzRna2tzN1BuUXo1UnFSSDdhZ2hiVUJycnl5T3B3?oc=5",
       "queries": [
-        "shri-nep"
+        "shri-nep",
+        "shri-criticism"
       ],
       "indexes": [
         "google"
@@ -25416,7 +25418,8 @@
       "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b10961dd91d45dda40b417d52178162&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2fsc-st-act-case-sc-asks-trial-court-to-take-call-on-re-investigation-by-officer-not-below-dsp-rank%2far-AA2iIrJj&c=10037732046966319432&mkt=en-us",
       "queries": [
         "act-registered",
-        "act-false"
+        "act-false",
+        "act-dilution"
       ],
       "indexes": [
         "bing"
@@ -27834,7 +27837,8 @@
       "published": "2026-12-16",
       "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24769e4ddd4057bd2ab2a3d4f3b6c0&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2fsc-shields-journalists-in-scst-act-case-filed-by-acp-vivek-bhagat%2far-AA2jKqZY&c=14495412595215270517&mkt=en-us",
       "queries": [
-        "act-registered"
+        "act-registered",
+        "act-pendency"
       ],
       "indexes": [
         "bing"
@@ -27883,6 +27887,102 @@
       "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNXlKbExVUk9oWHRINEx1VWRNQkwxbTVQSFVaTVpxaUZzUHFDVDJrelVaNUZIdzJCbEZGWHpuM1Q4MkVhaFVmQm90aE8xQnJtR2tWdzRqVEJUclNOT05wR2RoTTh3N3daZFczdHVHa3hCbnZsdXhyeGhmcVZJNHBzMWVIaWFuVVRqSkluSWFMZFM5MEJ4TG8xQVQ0MTdmdVdDZWxab2NFQ1pqNU5ZSkVtYzhYcVhwRlJLelp1RE9ZUGtmWVVPb0c4Ty1JMXBqWTNxaVJsZFdLMEZJYTRwQmNQNdIB5gFBVV95cUxNdFBVWWpfTE8tSDZDR1lTY2xBTnBHc2l4dDNya203UlpQY2hsdHRaY2o4RlRRSWdyekl6bV9tM3ZKRU80N1dqcWZWbzdUTmNuT2JxVm1XdnhZOUljaWx0QkM5cXl4Y1FxYzNoN3Y4R3hvLWJOeW9YQVY1YTN0VXdxQkJ1OFNENFJFdExPMWtzWHd1LXlOS0wxdlZobG5uZnFlVjhIbEVzc2hKT1pEclcyUUc0bmoxV20xR2cwZ0NNcno1SVNsUmNSOXVMVmRwZ0tTWXdIUlZCdV95M1pvZ3JfNzNnLTNVUQ?oc=5",
       "queries": [
         "shri-funds"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "madras hc imposes rs 1 lakh penalty on puducherry tvk mla for misuse of sc st act",
+      "headline": "Madras HC Imposes Rs 1 Lakh Penalty On Puducherry TVK MLA For Misuse Of SC/ST Act",
+      "subject": "scst",
+      "facet": "allegation",
+      "outlet": "ETV Bharat",
+      "published": "2026-12-18",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQLUJZRGdIN0lUVXRYcjhiNndma24teEh2QnNCVW1zb3gtQWNLWHhRMjBPQjNnam1zRVZDZlE0VjRhUWotWEpwYXJtRFF2NFJhbzBtTklCMVdNOVpBTlpLTlBTNUxiNnBiRVE1bFFmOTZuUlFTVmx6UFcyNk1mdmlkWlZUMFdUcXhiRi1oUUVCREVqdHpqRk05TGhwX3llRW5zMHZxTHNKMEZLM3J5Z3QxRWlKWmcycDROc2xmcTF5eUI1SzJxNEFadnBfUEJlTVV3SGxaLVJfTmdWSVXSAeABQVVfeXFMTjFKWjk2RGJib1FvazBIWWR0N29qNmc4Rk1HUFg0OEVLU1lURG9GM2trZFFEZE5zbmJ6UTd2bFRfNFNEY05wUjQ3ZEx3SzJiaTFBWkR5WTJYdWhfZi1CUUlVbF9JVHFVQVJzZFhIMkF2cWIySnFHUnFtdi13YWNpUTFWY1dPa2s5MFhnTmhhTXJzQk44UmZKMHZSdnVFRWJ6T0VOQVpaTXp1am96UmhMelFKYlpLZkc4ZWEzU3FPdHVZTnFFd2JmVWhKczZDY012dHJSZmlkZC1NWGRUSTMtYjM?oc=5",
+      "queries": [
+        "act-registered"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "dalit man attacked for using public pathway in uttar pradesh",
+      "headline": "Dalit Man Attacked For Using Public Pathway In Uttar Pradesh",
+      "subject": "scst",
+      "facet": "unclassified",
+      "outlet": null,
+      "published": "2026-12-18",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b254fa5216a4e09ba609d84d89aec57&url=https%3a%2f%2fwww.rediff.com%2fnews%2freport%2fdalit-man-assaulted-by-upper-caste-men-in-up-over-path%2f20261218.htm&c=11835201441192451246&mkt=en-us",
+      "queries": [
+        "act-atrocity"
+      ],
+      "indexes": [
+        "bing"
+      ],
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "senator durbin introduces justice for victims of atrocities act",
+      "headline": "Senator Durbin Introduces Justice for Victims of Atrocities Act",
+      "subject": "scst",
+      "facet": "use",
+      "outlet": null,
+      "published": "2026-12-15",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b254fab55a54cac8e93af6cd355d06a&url=https%3a%2f%2fwww.justsecurity.org%2f178772%2fsenator-durbin-justice-victims-atrocities-act%2f&c=11326350175042599847&mkt=en-us",
+      "queries": [
+        "act-compensation"
+      ],
+      "indexes": [
+        "bing"
+      ],
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "financial constraints can t justify neglect of judicial infrastructure rajasthan high cour",
+      "headline": "Financial Constraints Can't Justify Neglect Of Judicial Infrastructure: Rajasthan High Court Directs State To Ensure Adequate SC/ST Courts",
+      "subject": "scst",
+      "facet": "unclassified",
+      "outlet": null,
+      "published": "2026-12-10",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b254fb174ef4eb789be64b210087a9f&url=https%3a%2f%2fwww.livelaw.in%2fhigh-court%2frajasthan-high-court%2frajasthan-high-court-directs-state-ensure-adequate-special-courts-sc-st-act-562066&c=16829469494511219166&mkt=en-us",
+      "queries": [
+        "act-pendency"
+      ],
+      "indexes": [
+        "bing"
+      ],
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "govt launches 928 pm shri schools in uttar pradesh",
+      "headline": "Govt launches 928 PM-SHRI schools in Uttar Pradesh",
+      "subject": "pmshri",
+      "facet": "use",
+      "outlet": "Manorama Yearbook",
+      "published": "2024-01-05",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNQU0wejd0YWxnREpjaVFVRHZVSmxZaGFpcFJkWDdWLU1Ua2tEcmJyeG5JdTFCY29lMmY0VnVSZTZBNW14eHotT3FyZ3BhWnJkTWVHVnJ6YTdNWmpTeHNTelNKMDF4b0hpOGtZZ2NYdWg1ejhKaXo5NEVrVl91dzN2MzhHMEhnQk92NFZFYQ?oc=5",
+      "queries": [
+        "shri-upgrade"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "kerala gave full consent to join the pm shri union education minister",
+      "headline": "‘Kerala gave full consent to join the PM SHRI’: Union Education Minister",
+      "subject": "pmshri",
+      "facet": "unclassified",
+      "outlet": "The South First",
+      "published": "2025-12-03",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNT1BJUVRsaXN2QXFEaXR3X0pjaVR0UDZQdWRna0xfM29wZHB1aXBOZHR3amhYS3lxYUkyb1RYOU5Cb0FONmNaMG41a3pSMXpMY1BTWF9FWS1scjBxQ1M0UXVLVnhfRDVXeksyeUUweVpTdTktSnpfTXhWZnBjenpLckY3TUdici1sZkNKc0puSENDdF9PUTRSMHVwcXlDbUlYZ3FxdUJTZw?oc=5",
+      "queries": [
+        "shri-mou"
       ],
       "indexes": [
         "google"
