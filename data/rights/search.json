@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-17T23:58:03.216Z",
+  "builtAt": "2026-12-18T05:58:07.509Z",
   "source": "Google News and Bing News keyless RSS, queried separately per tier, three seconds apart, merged across runs. Each item carries the outlet the index names as its source.",
   "method": "Queries are asked separately rather than as one broad search, so the rarest tier — a court finding a complaint false — is reached instead of being buried under the commonest. Every item is classified from its own headline, not from the query that returned it, and an item whose headline is not on subject is dropped and counted.",
   "refusal": "An item here is evidence that an outlet published a headline on a date. It is not a verified fact and it is not a sample of coverage. No rate of any kind is computed from these.",
@@ -10,21 +10,21 @@
     "That a headline is accurate. The register records that it was published, by whom, and when. The link is there so a reader goes and reads it."
   ],
   "counts": {
-    "items": 1671,
+    "items": 1673,
     "addedThisRun": 2,
-    "carriedFromEarlierRuns": 1669,
-    "withOutlet": 1531,
+    "carriedFromEarlierRuns": 1671,
+    "withOutlet": 1532,
     "bySubject": {
-      "scst": 1153,
-      "pmshri": 518
+      "scst": 1154,
+      "pmshri": 519
     },
     "queriesAsked": 20,
-    "offSubjectDropped": 309
+    "offSubjectDropped": 306
   },
   "byFacet": [
     {
       "key": "unclassified",
-      "n": 811
+      "n": 812
     },
     {
       "key": "use",
@@ -36,7 +36,7 @@
     },
     {
       "key": "dispute",
-      "n": 78
+      "n": 79
     },
     {
       "key": "allegation",
@@ -241,15 +241,15 @@
       "n": 8
     },
     {
+      "key": "ETV Bharat",
+      "n": 8
+    },
+    {
       "key": "Bhaskar English",
       "n": 7
     },
     {
       "key": "Bar and Bench",
-      "n": 7
-    },
-    {
-      "key": "ETV Bharat",
       "n": 7
     },
     {
@@ -298,7 +298,7 @@
       "google": 100,
       "bing": 0,
       "kept": 0,
-      "offSubject": 5
+      "offSubject": 4
     },
     {
       "id": "act-registered",
@@ -308,7 +308,7 @@
       "google": 100,
       "bing": 3,
       "kept": 1,
-      "offSubject": 15
+      "offSubject": 16
     },
     {
       "id": "act-convicted",
@@ -318,17 +318,17 @@
       "google": 100,
       "bing": 1,
       "kept": 0,
-      "offSubject": 45
+      "offSubject": 44
     },
     {
       "id": "act-atrocity",
       "label": "Atrocities reported",
       "subject": "scst",
       "expect": "use",
-      "google": 53,
-      "bing": 6,
+      "google": 54,
+      "bing": 5,
       "kept": 0,
-      "offSubject": 8
+      "offSubject": 9
     },
     {
       "id": "act-compensation",
@@ -338,14 +338,14 @@
       "google": 47,
       "bing": 0,
       "kept": 0,
-      "offSubject": 13
+      "offSubject": 12
     },
     {
       "id": "act-pendency",
       "label": "Pendency and special courts",
       "subject": "scst",
       "expect": "use",
-      "google": 53,
+      "google": 55,
       "bing": 0,
       "kept": 0,
       "offSubject": 19
@@ -355,10 +355,10 @@
       "label": "Acquittals",
       "subject": "scst",
       "expect": "acquittal",
-      "google": 91,
+      "google": 90,
       "bing": 5,
       "kept": 0,
-      "offSubject": 43
+      "offSubject": 42
     },
     {
       "id": "act-hostile",
@@ -375,10 +375,10 @@
       "label": "Misuse alleged",
       "subject": "scst",
       "expect": "allegation",
-      "google": 46,
+      "google": 47,
       "bing": 0,
       "kept": 0,
-      "offSubject": 8
+      "offSubject": 7
     },
     {
       "id": "act-dilution",
@@ -405,10 +405,10 @@
       "label": "Fabricated complaints",
       "subject": "scst",
       "expect": "false-finding",
-      "google": 29,
+      "google": 30,
       "bing": 0,
       "kept": 0,
-      "offSubject": 18
+      "offSubject": 20
     },
     {
       "id": "shri-general",
@@ -416,9 +416,9 @@
       "subject": "pmshri",
       "expect": "use",
       "google": 100,
-      "bing": 7,
-      "kept": 1,
-      "offSubject": 12
+      "bing": 5,
+      "kept": 0,
+      "offSubject": 9
     },
     {
       "id": "shri-sanctioned",
@@ -435,10 +435,10 @@
       "label": "Funds released",
       "subject": "pmshri",
       "expect": "use",
-      "google": 61,
+      "google": 62,
       "bing": 2,
-      "kept": 0,
-      "offSubject": 24
+      "kept": 1,
+      "offSubject": 26
     },
     {
       "id": "shri-upgrade",
@@ -458,7 +458,7 @@
       "google": 47,
       "bing": 1,
       "kept": 0,
-      "offSubject": 5
+      "offSubject": 4
     },
     {
       "id": "shri-withheld",
@@ -475,20 +475,20 @@
       "label": "The policy behind it",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 56,
+      "google": 55,
       "bing": 3,
       "kept": 0,
-      "offSubject": 9
+      "offSubject": 8
     },
     {
       "id": "shri-criticism",
       "label": "Criticism of the scheme",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 37,
+      "google": 38,
       "bing": 0,
       "kept": 0,
-      "offSubject": 29
+      "offSubject": 30
     }
   ],
   "items": [
@@ -24896,7 +24896,8 @@
       "published": "2025-11-02",
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMGZoR3QyUXRvem9kZjdTYlBNUWNjTjVUZ3VYVmMxQXlWeDM4UDhGaUppN0luaVpVblNhN19XUXh5ZGJfemc5ZkZTenNuc1V5RTJVRVBUSms1M0xodkI5eGNscmQ4Vzh1VTdyUTJET0IwRkdWbmo0TGhROUpyODVNdVdlRDREcU1uN04tUEJoLTh4LTdRY1RNWHpESzV1RU5ib3VveS1EZFhYUWZPc092dXRqM3M2LUV3V3FoWVdjTHVqS2Q1azBDNWtDdHI2MFlwWHJOckt6YjQ3UFBGd19ScFg4dTllY03SAewBQVVfeXFMUHRlbHBvME5wM3hZU05QbWZBUHFKbGlhdFdpX28xeVpVUURmamZzdk9sM1o4aFA3cnlkZzhvTHFTZzZrTEUyRW5QNjFaOGs1SUI3WFBzd2ZveXFvZjRMeVdBbkFxM0F0WDhrdHptVjRFc0I1RGE1RFczV2hXa0lfVGhHWTJBNkxBaWt3TENrUW5LNEN5ZkktX2ZqY3lOa25fWGthQVFTVXF2X3hHRDdLX2pLWU5SVHJFRU85YUJYZzlndVZaWGJnNTFUcExxSVJpcWxmM254bW5rSC1Fa01ac2ozdXVrLWJGRFNHRGM?oc=5",
       "queries": [
-        "shri-mou"
+        "shri-mou",
+        "shri-nep"
       ],
       "indexes": [
         "google"
@@ -26639,7 +26640,8 @@
       "published": "2026-12-10",
       "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOT1JjVUtQSFgtOXI5WTFJQ0NXNHlMU0ZYMXJYZ0M4eXdxdkRxVUgwdjQ1emRoakowTEFiSGt6aFAwc2dqNEdUQ21ZTVBDd19HcFNPT3JLTHJRZW41SUkzSlg0RkFTTnlnRUxBWFZUMEdjSEwzdWx1UDRkZm5vU05YbVVRcHJzOW5PMmdqbHJkSU9xakFYUnl0ei16bTZ5SGJyRVRJdm40Z3JJWWFrMDNFOWkzQUhJbGtQQ1JESDJ6ckhLNmhHY0Vvei00RDY3U0p1bzFqVGpvLVlyWWRGeTY1WjBPMl91U1hmeXlMdUZvZ1JjSmk3LU5BZUFmWQ?oc=5",
       "queries": [
-        "act-registered"
+        "act-registered",
+        "act-pendency"
       ],
       "indexes": [
         "google"
@@ -27854,6 +27856,38 @@
         "google"
       ],
       "firstSeen": "2026-12-17"
+    },
+    {
+      "id": "sc grants interim relief to journalists in delhi police s sc st act case",
+      "headline": "SC Grants Interim Relief to Journalists in Delhi Police’s SC/ST Act Case",
+      "subject": "scst",
+      "facet": "unclassified",
+      "outlet": null,
+      "published": "2026-12-17",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b24cb0324e340da996c633bc56b3a6a&url=https%3a%2f%2fwww.deccanchronicle.com%2flegalnews%2fsc-grants-interim-relief-to-journalists-in-delhi-polices-scst-act-case-2014838&c=1614666482762370652&mkt=en-us",
+      "queries": [
+        "act-registered"
+      ],
+      "indexes": [
+        "bing"
+      ],
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "pm shri funding row no compromise on two language policy says tn education minister rajmoh",
+      "headline": "PM-SHRI Funding Row: No Compromise On Two-Language Policy, Says TN Education Minister Rajmohan",
+      "subject": "pmshri",
+      "facet": "dispute",
+      "outlet": "ETV Bharat",
+      "published": "2026-05-19",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNNXlKbExVUk9oWHRINEx1VWRNQkwxbTVQSFVaTVpxaUZzUHFDVDJrelVaNUZIdzJCbEZGWHpuM1Q4MkVhaFVmQm90aE8xQnJtR2tWdzRqVEJUclNOT05wR2RoTTh3N3daZFczdHVHa3hCbnZsdXhyeGhmcVZJNHBzMWVIaWFuVVRqSkluSWFMZFM5MEJ4TG8xQVQ0MTdmdVdDZWxab2NFQ1pqNU5ZSkVtYzhYcVhwRlJLelp1RE9ZUGtmWVVPb0c4Ty1JMXBqWTNxaVJsZFdLMEZJYTRwQmNQNdIB5gFBVV95cUxNdFBVWWpfTE8tSDZDR1lTY2xBTnBHc2l4dDNya203UlpQY2hsdHRaY2o4RlRRSWdyekl6bV9tM3ZKRU80N1dqcWZWbzdUTmNuT2JxVm1XdnhZOUljaWx0QkM5cXl4Y1FxYzNoN3Y4R3hvLWJOeW9YQVY1YTN0VXdxQkJ1OFNENFJFdExPMWtzWHd1LXlOS0wxdlZobG5uZnFlVjhIbEVzc2hKT1pEclcyUUc0bmoxV20xR2cwZ0NNcno1SVNsUmNSOXVMVmRwZ0tTWXdIUlZCdV95M1pvZ3JfNzNnLTNVUQ?oc=5",
+      "queries": [
+        "shri-funds"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-18"
     }
   ]
 }
