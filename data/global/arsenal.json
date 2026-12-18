@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-18T11:37:30.705Z",
+ "builtAt": "2026-12-18T21:18:31.943Z",
  "egress": "Direct fetch only. No unblocker is configured, so hosts that refuse a direct fetch are simply absent.",
  "note": "Publicly announced procurement and publicly catalogued inventories. Not an order of battle: nobody publishes how many of each system a country holds, and no count is estimated here.",
  "gap": "SIPRI arms-transfer values (TIV) are not reachable — fourteen candidate slugs were probed across two rounds and all returned 404, and SIPRI's own database sits behind a query form. Deal values come from the news layer with a corroboration grade rather than from SIPRI.",
@@ -206553,7 +206553,7 @@
   {
    "outlet": "Press Information Bureau (India)",
    "ok": true,
-   "items": 0,
+   "items": 20,
    "kept": 0,
    "via": "direct"
   },
@@ -206561,7 +206561,7 @@
    "outlet": "Defense News",
    "ok": true,
    "items": 10,
-   "kept": 0,
+   "kept": 1,
    "via": "direct"
   },
   {
@@ -206574,16 +206574,16 @@
   {
    "outlet": "Defense One",
    "ok": true,
-   "items": 24,
+   "items": 22,
    "kept": 1,
    "via": "direct"
   },
   {
    "outlet": "Naval News",
-   "ok": false,
-   "items": 0,
-   "kept": 0,
-   "via": "unconfigured"
+   "ok": true,
+   "items": 10,
+   "kept": 4,
+   "via": "direct"
   },
   {
    "outlet": "Defence Blog",
@@ -206594,6 +206594,74 @@
   }
  ],
  "events": [
+  {
+   "id": "ev-nr13oz",
+   "kind": "order",
+   "systems": [],
+   "countries": [
+    "Germany"
+   ],
+   "value": {
+    "amount": 1900000000,
+    "currency": "USD",
+    "asWritten": "$1.9 billion"
+   },
+   "date": "2026-12-18",
+   "outlet": "Defense News",
+   "url": "https://www.defensenews.com/industry/techwatch/2026/12/18/germany-rtxs-raytheon-ink-1-9-billion-deal-for-patriot-fire-units/",
+   "headline": "Germany, RTX’s Raytheon ink $1.9 billion deal for Patriot fire units",
+   "primary": false
+  },
+  {
+   "id": "ev-tf15o",
+   "kind": "order",
+   "systems": [],
+   "countries": [
+    "Brazil"
+   ],
+   "value": {
+    "amount": 2100000000,
+    "currency": "USD",
+    "asWritten": "$2.1B"
+   },
+   "date": "2026-12-18",
+   "outlet": "Breaking Defense",
+   "url": "https://breakingdefense.com/2026/12/brazil-to-buy-16-more-gripens-in-2-1b-deal/",
+   "headline": "Brazil to buy 16 more Gripens in $2.1B deal",
+   "primary": false
+  },
+  {
+   "id": "ev-1udlomo",
+   "kind": "order",
+   "systems": [],
+   "countries": [
+    "United States"
+   ],
+   "value": {
+    "amount": 1200000000,
+    "currency": "USD",
+    "asWritten": "$1.2 Billion"
+   },
+   "date": "2026-12-18",
+   "outlet": "Naval News",
+   "url": "https://www.navalnews.com/naval-news/2026/12/fincantieri-us-navy-mcclung-class-landing-ships/",
+   "headline": "Fincantieri Wins $1.2 Billion Contract for U.S. Navy Landing Ships",
+   "primary": false
+  },
+  {
+   "id": "ev-1rsygna",
+   "kind": "order",
+   "systems": [],
+   "countries": [
+    "United States"
+   ],
+   "value": null,
+   "date": "2026-12-18",
+   "outlet": "Naval News",
+   "url": "https://www.navalnews.com/naval-news/2026/12/american-rheinmetall-port-tampa-bay-gmf140-frigate-shipyard/",
+   "headline": "American Rheinmetall and Port Tampa Bay Sign MOU for GMF140 Frigate Shipyard",
+   "primary": false
+  },
   {
    "id": "ev-1jbnmh7",
    "kind": "order",
@@ -206645,25 +206713,6 @@
    "primary": true
   },
   {
-   "id": "ev-15hzevk",
-   "kind": "order",
-   "systems": [],
-   "countries": [
-    "Germany",
-    "Israel"
-   ],
-   "value": {
-    "amount": 5000000000,
-    "currency": "USD",
-    "asWritten": "$5 billion"
-   },
-   "date": "2026-12-17",
-   "outlet": "Breaking Defense",
-   "url": "https://breakingdefense.com/2026/12/israels-elbit-germanys-diehl-to-set-up-missile-shop-as-part-of-5-billion-deal/",
-   "headline": "Israel’s Elbit, Germany&#8217;s Diehl to set up missile shop as part of $5 billion deal",
-   "primary": false
-  },
-  {
    "id": "ev-191d1qs",
    "kind": "delivery",
    "systems": [],
@@ -206689,6 +206738,25 @@
    "outlet": "Naval News",
    "url": "https://www.navalnews.com/naval-news/2026/12/bae-systems-naval-guns-sweden-lulea-class-frigates/",
    "headline": "BAE Systems secures naval gun systems contract for Sweden&#8217;s new Luleå-class frigates",
+   "primary": false
+  },
+  {
+   "id": "ev-15hzevk",
+   "kind": "order",
+   "systems": [],
+   "countries": [
+    "Germany",
+    "Israel"
+   ],
+   "value": {
+    "amount": 5000000000,
+    "currency": "USD",
+    "asWritten": "$5 billion"
+   },
+   "date": "2026-12-17",
+   "outlet": "Breaking Defense",
+   "url": "https://breakingdefense.com/2026/12/israels-elbit-germanys-diehl-to-set-up-missile-shop-as-part-of-5-billion-deal/",
+   "headline": "Israel’s Elbit, Germany&#8217;s Diehl to set up missile shop as part of $5 billion deal",
    "primary": false
   },
   {
@@ -209367,6 +209435,123 @@
  ],
  "groups": [
   {
+   "key": "order||germany",
+   "systems": [],
+   "countries": [
+    "Germany"
+   ],
+   "kind": "order",
+   "events": [
+    {
+     "id": "ev-nr13oz",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "Germany"
+     ],
+     "value": {
+      "amount": 1900000000,
+      "currency": "USD",
+      "asWritten": "$1.9 billion"
+     },
+     "date": "2026-12-18",
+     "outlet": "Defense News",
+     "url": "https://www.defensenews.com/industry/techwatch/2026/12/18/germany-rtxs-raytheon-ink-1-9-billion-deal-for-patriot-fire-units/",
+     "headline": "Germany, RTX’s Raytheon ink $1.9 billion deal for Patriot fire units",
+     "primary": false
+    },
+    {
+     "id": "ev-1ytut1j",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "Germany"
+     ],
+     "value": {
+      "amount": 3000000000,
+      "currency": "EUR",
+      "asWritten": "€3 billion"
+     },
+     "date": "2026-12-11",
+     "outlet": "Defense News",
+     "url": "https://www.defensenews.com/global/europe/2026/12/11/german-parliament-approves-e3-billion-in-military-purchases-mostly-patriot-missiles/",
+     "headline": "German parliament approves €3 billion in military purchases, mostly Patriot missiles",
+     "primary": false
+    },
+    {
+     "id": "ev-mn8k8k",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "Germany"
+     ],
+     "value": null,
+     "date": "2026-10-08",
+     "outlet": "Naval News",
+     "url": "https://www.navalnews.com/naval-news/2026/10/german-budget-committee-approves-procurement-of-four-additional-meko-a-200-deu-class-frigates/",
+     "headline": "German Budget Committee approves procurement of four additional MEKO A-200 DEU-class frigates",
+     "primary": false
+    },
+    {
+     "id": "ev-1kngocc",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "Germany"
+     ],
+     "value": null,
+     "date": "2026-09-16",
+     "outlet": "Naval News",
+     "url": "https://www.navalnews.com/naval-news/2026/09/german-ministry-of-defense-to-procure-an-additional-type-424-sigint-vessel/",
+     "headline": "German Ministry of Defense to Procure an Additional Type 424 SIGINT Vessel",
+     "primary": false
+    }
+   ],
+   "outlets": [
+    "Defense News",
+    "Naval News"
+   ],
+   "value": null,
+   "verdict": "outlets disagree on the value"
+  },
+  {
+   "key": "order||brazil",
+   "systems": [],
+   "countries": [
+    "Brazil"
+   ],
+   "kind": "order",
+   "events": [
+    {
+     "id": "ev-tf15o",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "Brazil"
+     ],
+     "value": {
+      "amount": 2100000000,
+      "currency": "USD",
+      "asWritten": "$2.1B"
+     },
+     "date": "2026-12-18",
+     "outlet": "Breaking Defense",
+     "url": "https://breakingdefense.com/2026/12/brazil-to-buy-16-more-gripens-in-2-1b-deal/",
+     "headline": "Brazil to buy 16 more Gripens in $2.1B deal",
+     "primary": false
+    }
+   ],
+   "outlets": [
+    "Breaking Defense"
+   ],
+   "value": {
+    "amount": 2100000000,
+    "currency": "USD",
+    "asWritten": "$2.1B"
+   },
+   "verdict": "a single report, uncorroborated"
+  },
+  {
    "key": "order||united states",
    "systems": [],
    "countries": [
@@ -209374,6 +209559,38 @@
    ],
    "kind": "order",
    "events": [
+    {
+     "id": "ev-1udlomo",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "United States"
+     ],
+     "value": {
+      "amount": 1200000000,
+      "currency": "USD",
+      "asWritten": "$1.2 Billion"
+     },
+     "date": "2026-12-18",
+     "outlet": "Naval News",
+     "url": "https://www.navalnews.com/naval-news/2026/12/fincantieri-us-navy-mcclung-class-landing-ships/",
+     "headline": "Fincantieri Wins $1.2 Billion Contract for U.S. Navy Landing Ships",
+     "primary": false
+    },
+    {
+     "id": "ev-1rsygna",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "United States"
+     ],
+     "value": null,
+     "date": "2026-12-18",
+     "outlet": "Naval News",
+     "url": "https://www.navalnews.com/naval-news/2026/12/american-rheinmetall-port-tampa-bay-gmf140-frigate-shipyard/",
+     "headline": "American Rheinmetall and Port Tampa Bay Sign MOU for GMF140 Frigate Shipyard",
+     "primary": false
+    },
     {
      "id": "ev-1jbnmh7",
      "kind": "order",
@@ -210346,8 +210563,8 @@
     }
    ],
    "outlets": [
-    "Defence Blog",
     "Naval News",
+    "Defence Blog",
     "Defense One",
     "Defense News",
     "Breaking Defense"
@@ -210587,65 +210804,6 @@
    "verdict": "outlets disagree on the value"
   },
   {
-   "key": "order||germany+israel",
-   "systems": [],
-   "countries": [
-    "Germany",
-    "Israel"
-   ],
-   "kind": "order",
-   "events": [
-    {
-     "id": "ev-15hzevk",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "Germany",
-      "Israel"
-     ],
-     "value": {
-      "amount": 5000000000,
-      "currency": "USD",
-      "asWritten": "$5 billion"
-     },
-     "date": "2026-12-17",
-     "outlet": "Breaking Defense",
-     "url": "https://breakingdefense.com/2026/12/israels-elbit-germanys-diehl-to-set-up-missile-shop-as-part-of-5-billion-deal/",
-     "headline": "Israel’s Elbit, Germany&#8217;s Diehl to set up missile shop as part of $5 billion deal",
-     "primary": false
-    },
-    {
-     "id": "ev-19xwlj8",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "Germany",
-      "Israel"
-     ],
-     "value": {
-      "amount": 4900000000,
-      "currency": "USD",
-      "asWritten": "$4.9 billion"
-     },
-     "date": "2026-12-17",
-     "outlet": "Defence Blog",
-     "url": "https://defence-blog.com/germany-signs-4-9-billion-deal-for-israeli-extra-missiles/",
-     "headline": "Germany signs $4.9 billion deal for Israeli EXTRA missiles",
-     "primary": false
-    }
-   ],
-   "outlets": [
-    "Breaking Defense",
-    "Defence Blog"
-   ],
-   "value": {
-    "amount": 5000000000,
-    "currency": "USD",
-    "asWritten": "$5 billion"
-   },
-   "verdict": "corroborated by independent outlets"
-  },
-  {
    "key": "delivery||greece",
    "systems": [],
    "countries": [
@@ -210730,6 +210888,65 @@
    ],
    "value": null,
    "verdict": "a single report, uncorroborated"
+  },
+  {
+   "key": "order||germany+israel",
+   "systems": [],
+   "countries": [
+    "Germany",
+    "Israel"
+   ],
+   "kind": "order",
+   "events": [
+    {
+     "id": "ev-15hzevk",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "Germany",
+      "Israel"
+     ],
+     "value": {
+      "amount": 5000000000,
+      "currency": "USD",
+      "asWritten": "$5 billion"
+     },
+     "date": "2026-12-17",
+     "outlet": "Breaking Defense",
+     "url": "https://breakingdefense.com/2026/12/israels-elbit-germanys-diehl-to-set-up-missile-shop-as-part-of-5-billion-deal/",
+     "headline": "Israel’s Elbit, Germany&#8217;s Diehl to set up missile shop as part of $5 billion deal",
+     "primary": false
+    },
+    {
+     "id": "ev-19xwlj8",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "Germany",
+      "Israel"
+     ],
+     "value": {
+      "amount": 4900000000,
+      "currency": "USD",
+      "asWritten": "$4.9 billion"
+     },
+     "date": "2026-12-17",
+     "outlet": "Defence Blog",
+     "url": "https://defence-blog.com/germany-signs-4-9-billion-deal-for-israeli-extra-missiles/",
+     "headline": "Germany signs $4.9 billion deal for Israeli EXTRA missiles",
+     "primary": false
+    }
+   ],
+   "outlets": [
+    "Breaking Defense",
+    "Defence Blog"
+   ],
+   "value": {
+    "amount": 5000000000,
+    "currency": "USD",
+    "asWritten": "$5 billion"
+   },
+   "verdict": "corroborated by independent outlets"
   },
   {
    "key": "order||norway",
@@ -210957,72 +211174,6 @@
    ],
    "value": null,
    "verdict": "a single report, uncorroborated"
-  },
-  {
-   "key": "order||germany",
-   "systems": [],
-   "countries": [
-    "Germany"
-   ],
-   "kind": "order",
-   "events": [
-    {
-     "id": "ev-1ytut1j",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "Germany"
-     ],
-     "value": {
-      "amount": 3000000000,
-      "currency": "EUR",
-      "asWritten": "€3 billion"
-     },
-     "date": "2026-12-11",
-     "outlet": "Defense News",
-     "url": "https://www.defensenews.com/global/europe/2026/12/11/german-parliament-approves-e3-billion-in-military-purchases-mostly-patriot-missiles/",
-     "headline": "German parliament approves €3 billion in military purchases, mostly Patriot missiles",
-     "primary": false
-    },
-    {
-     "id": "ev-mn8k8k",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "Germany"
-     ],
-     "value": null,
-     "date": "2026-10-08",
-     "outlet": "Naval News",
-     "url": "https://www.navalnews.com/naval-news/2026/10/german-budget-committee-approves-procurement-of-four-additional-meko-a-200-deu-class-frigates/",
-     "headline": "German Budget Committee approves procurement of four additional MEKO A-200 DEU-class frigates",
-     "primary": false
-    },
-    {
-     "id": "ev-1kngocc",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "Germany"
-     ],
-     "value": null,
-     "date": "2026-09-16",
-     "outlet": "Naval News",
-     "url": "https://www.navalnews.com/naval-news/2026/09/german-ministry-of-defense-to-procure-an-additional-type-424-sigint-vessel/",
-     "headline": "German Ministry of Defense to Procure an Additional Type 424 SIGINT Vessel",
-     "primary": false
-    }
-   ],
-   "outlets": [
-    "Defense News",
-    "Naval News"
-   ],
-   "value": {
-    "amount": 3000000000,
-    "currency": "EUR",
-    "asWritten": "€3 billion"
-   },
-   "verdict": "corroborated by independent outlets"
   },
   {
    "key": "order|apache|united kingdom",
