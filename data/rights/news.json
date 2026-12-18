@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-17T22:15:23.409Z",
+  "builtAt": "2026-12-18T05:37:21.132Z",
   "source": "5 Indian newsrooms, read as RSS. Each was probed before being added.",
   "method": "Headlines are matched to a subject and then to one of four things: the law or scheme operating, a court acquitting, somebody alleging misuse, or a court finding a specific complaint false. Near-duplicate headlines are folded together and the independent newsrooms behind each are counted. The register accumulates across scheduled runs.",
   "refusal": "An acquittal is not recorded as misuse. An acquittal under this Act can follow from a false complaint and can equally follow from a hostile witness, from intimidation of the complainant, from an investigation that never gathered the evidence the statute requires, or from a compromise outside court — and no public dataset separates them. Only a court or agency finding a specific complaint false is filed as evidence of misuse, and somebody saying the law is misused is filed as somebody saying so.",
@@ -12,7 +12,7 @@
   "counts": {
     "items": 54,
     "createdThisRun": 0,
-    "corroboratedThisRun": 0,
+    "corroboratedThisRun": 1,
     "feedsAnswered": 5,
     "feedsTried": 5,
     "itemsSeen": 195,
@@ -44,7 +44,7 @@
       "outlet": "The Hindu",
       "ok": true,
       "items": 60,
-      "kept": 0
+      "kept": 1
     },
     {
       "outlet": "Hindustan Times",
@@ -73,6 +73,26 @@
   ],
   "items": [
     {
+      "id": "https://www.newslaundry.com/2026/12/17/sc-offers-interim-protection-to-journalists-booked-under-scst-act-on-delhi-police-acps-complaint",
+      "headline": "SC offers interim protection to journalists booked under SC/ST Act on Delhi Police ACP’s complaint",
+      "subject": "scst",
+      "facet": "use",
+      "firstSeen": "2026-12-17",
+      "lastSeen": "2026-12-18",
+      "sources": [
+        {
+          "outlet": "Newslaundry",
+          "url": "https://www.newslaundry.com/2026/12/17/sc-offers-interim-protection-to-journalists-booked-under-scst-act-on-delhi-police-acps-complaint",
+          "published": "2026-12-17"
+        },
+        {
+          "outlet": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/sc-grants-interim-protection-to-journalists-in-scst-act-case-lodged-by-delhi-police/article71828501.ece",
+          "published": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "https://www.hindustantimes.com/india-news/bjp-seeks-to-shore-up-dalit-support-ahead-of-uttar-pradesh-assembly-elections-101790054101372.html",
       "headline": "BJP seeks to shore up Dalit support ahead of Uttar Pradesh assembly elections",
       "subject": "scst",
@@ -89,21 +109,6 @@
           "outlet": "The Hindu",
           "url": "https://www.thehindu.com/data/the-influence-of-dalit-voters-in-uttar-pradesh/article71496795.ece",
           "published": "2026-09-23"
-        }
-      ]
-    },
-    {
-      "id": "https://www.newslaundry.com/2026/12/17/sc-offers-interim-protection-to-journalists-booked-under-scst-act-on-delhi-police-acps-complaint",
-      "headline": "SC offers interim protection to journalists booked under SC/ST Act on Delhi Police ACP’s complaint",
-      "subject": "scst",
-      "facet": "use",
-      "firstSeen": "2026-12-17",
-      "lastSeen": "2026-12-17",
-      "sources": [
-        {
-          "outlet": "Newslaundry",
-          "url": "https://www.newslaundry.com/2026/12/17/sc-offers-interim-protection-to-journalists-booked-under-scst-act-on-delhi-police-acps-complaint",
-          "published": "2026-12-17"
         }
       ]
     },
