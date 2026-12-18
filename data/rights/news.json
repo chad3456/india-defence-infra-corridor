@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-18T13:00:07.897Z",
+  "builtAt": "2026-12-18T22:11:10.000Z",
   "source": "5 Indian newsrooms, read as RSS. Each was probed before being added.",
   "method": "Headlines are matched to a subject and then to one of four things: the law or scheme operating, a court acquitting, somebody alleging misuse, or a court finding a specific complaint false. Near-duplicate headlines are folded together and the independent newsrooms behind each are counted. The register accumulates across scheduled runs.",
   "refusal": "An acquittal is not recorded as misuse. An acquittal under this Act can follow from a false complaint and can equally follow from a hostile witness, from intimidation of the complainant, from an investigation that never gathered the evidence the statute requires, or from a compromise outside court — and no public dataset separates them. Only a court or agency finding a specific complaint false is filed as evidence of misuse, and somebody saying the law is misused is filed as somebody saying so.",
@@ -10,20 +10,20 @@
     "Anything from before this register started. It accumulates forward from its first run."
   ],
   "counts": {
-    "items": 55,
+    "items": 56,
     "createdThisRun": 1,
     "corroboratedThisRun": 0,
     "feedsAnswered": 5,
     "feedsTried": 5,
-    "itemsSeen": 199,
+    "itemsSeen": 195,
     "bySubject": {
-      "scst": 54,
+      "scst": 55,
       "pmshri": 1
     }
   },
   "facets": {
     "scst": {
-      "use": 13,
+      "use": 14,
       "acquittal": 0,
       "allegation": 0,
       "false-finding": 0,
@@ -44,13 +44,13 @@
       "outlet": "The Hindu",
       "ok": true,
       "items": 60,
-      "kept": 1
+      "kept": 0
     },
     {
       "outlet": "Hindustan Times",
       "ok": true,
       "items": 100,
-      "kept": 0
+      "kept": 1
     },
     {
       "outlet": "Mint",
@@ -61,13 +61,13 @@
     {
       "outlet": "The Quint",
       "ok": true,
-      "items": 1,
+      "items": 0,
       "kept": 0
     },
     {
       "outlet": "Newslaundry",
       "ok": true,
-      "items": 3,
+      "items": 0,
       "kept": 0
     }
   ],
@@ -123,6 +123,21 @@
         {
           "outlet": "The Hindu",
           "url": "https://www.thehindu.com/news/national/as-abvap-manipur-unit-backs-kuki-zo-groups-ut-demand-chief-faggan-kulaste-distances-adivasi-outfit-from-remarks/article71830511.ece",
+          "published": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "https://www.hindustantimes.com/india-news/dalit-man-assaulted-for-using-public-pathway-in-up-village-4-booked-101797607692058.html",
+      "headline": "Dalit man assaulted for using public pathway in UP village; 4 booked",
+      "subject": "scst",
+      "facet": "use",
+      "firstSeen": "2026-12-18",
+      "lastSeen": "2026-12-18",
+      "sources": [
+        {
+          "outlet": "Hindustan Times",
+          "url": "https://www.hindustantimes.com/india-news/dalit-man-assaulted-for-using-public-pathway-in-up-village-4-booked-101797607692058.html",
           "published": "2026-12-18"
         }
       ]
