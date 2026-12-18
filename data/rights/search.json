@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-18T15:23:50.173Z",
+  "builtAt": "2026-12-18T20:51:50.291Z",
   "source": "Google News and Bing News keyless RSS, queried separately per tier, three seconds apart, merged across runs. Each item carries the outlet the index names as its source.",
   "method": "Queries are asked separately rather than as one broad search, so the rarest tier — a court finding a complaint false — is reached instead of being buried under the commonest. Every item is classified from its own headline, not from the query that returned it, and an item whose headline is not on subject is dropped and counted.",
   "refusal": "An item here is evidence that an outlet published a headline on a date. It is not a verified fact and it is not a sample of coverage. No rate of any kind is computed from these.",
@@ -10,25 +10,25 @@
     "That a headline is accurate. The register records that it was published, by whom, and when. The link is there so a reader goes and reads it."
   ],
   "counts": {
-    "items": 1679,
-    "addedThisRun": 6,
-    "carriedFromEarlierRuns": 1673,
-    "withOutlet": 1535,
+    "items": 1687,
+    "addedThisRun": 8,
+    "carriedFromEarlierRuns": 1679,
+    "withOutlet": 1539,
     "bySubject": {
-      "scst": 1158,
-      "pmshri": 521
+      "scst": 1165,
+      "pmshri": 522
     },
     "queriesAsked": 20,
-    "offSubjectDropped": 315
+    "offSubjectDropped": 322
   },
   "byFacet": [
     {
       "key": "unclassified",
-      "n": 815
+      "n": 816
     },
     {
       "key": "use",
-      "n": 598
+      "n": 605
     },
     {
       "key": "acquittal",
@@ -77,16 +77,16 @@
       "n": 36
     },
     {
-      "key": "Verdictum",
-      "n": 35
-    },
-    {
       "key": "LawChakra",
-      "n": 35
+      "n": 36
     },
     {
       "key": "Hindustan Times",
-      "n": 34
+      "n": 35
+    },
+    {
+      "key": "Verdictum",
+      "n": 35
     },
     {
       "key": "ThePrint",
@@ -153,11 +153,11 @@
       "n": 13
     },
     {
-      "key": "Outlook India",
-      "n": 12
+      "key": "The News Minute",
+      "n": 13
     },
     {
-      "key": "The News Minute",
+      "key": "Outlook India",
       "n": 12
     },
     {
@@ -296,9 +296,9 @@
       "subject": "scst",
       "expect": "use",
       "google": 100,
-      "bing": 0,
-      "kept": 0,
-      "offSubject": 4
+      "bing": 7,
+      "kept": 4,
+      "offSubject": 7
     },
     {
       "id": "act-registered",
@@ -318,7 +318,7 @@
       "google": 100,
       "bing": 1,
       "kept": 0,
-      "offSubject": 44
+      "offSubject": 43
     },
     {
       "id": "act-atrocity",
@@ -327,7 +327,7 @@
       "expect": "use",
       "google": 54,
       "bing": 6,
-      "kept": 1,
+      "kept": 2,
       "offSubject": 7
     },
     {
@@ -337,7 +337,7 @@
       "expect": "use",
       "google": 47,
       "bing": 1,
-      "kept": 1,
+      "kept": 0,
       "offSubject": 12
     },
     {
@@ -346,16 +346,16 @@
       "subject": "scst",
       "expect": "use",
       "google": 57,
-      "bing": 3,
-      "kept": 1,
-      "offSubject": 22
+      "bing": 0,
+      "kept": 0,
+      "offSubject": 20
     },
     {
       "id": "act-acquittal",
       "label": "Acquittals",
       "subject": "scst",
       "expect": "acquittal",
-      "google": 92,
+      "google": 93,
       "bing": 3,
       "kept": 0,
       "offSubject": 44
@@ -365,10 +365,10 @@
       "label": "Hostile witnesses",
       "subject": "scst",
       "expect": "acquittal",
-      "google": 24,
+      "google": 25,
       "bing": 0,
       "kept": 0,
-      "offSubject": 9
+      "offSubject": 11
     },
     {
       "id": "act-misuse-claim",
@@ -386,7 +386,7 @@
       "subject": "scst",
       "expect": "allegation",
       "google": 24,
-      "bing": 1,
+      "bing": 0,
       "kept": 0,
       "offSubject": 2
     },
@@ -395,10 +395,10 @@
       "label": "Complaints found false",
       "subject": "scst",
       "expect": "false-finding",
-      "google": 49,
+      "google": 50,
       "bing": 2,
       "kept": 0,
-      "offSubject": 14
+      "offSubject": 15
     },
     {
       "id": "act-fabricated",
@@ -416,16 +416,16 @@
       "subject": "pmshri",
       "expect": "use",
       "google": 100,
-      "bing": 5,
+      "bing": 6,
       "kept": 0,
-      "offSubject": 9
+      "offSubject": 10
     },
     {
       "id": "shri-sanctioned",
       "label": "Schools sanctioned",
       "subject": "pmshri",
       "expect": "use",
-      "google": 35,
+      "google": 34,
       "bing": 1,
       "kept": 0,
       "offSubject": 7
@@ -438,7 +438,7 @@
       "google": 63,
       "bing": 2,
       "kept": 0,
-      "offSubject": 26
+      "offSubject": 27
     },
     {
       "id": "shri-upgrade",
@@ -446,8 +446,8 @@
       "subject": "pmshri",
       "expect": "use",
       "google": 60,
-      "bing": 0,
-      "kept": 1,
+      "bing": 1,
+      "kept": 0,
       "offSubject": 15
     },
     {
@@ -455,10 +455,10 @@
       "label": "States and the memorandum",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 48,
+      "google": 49,
       "bing": 1,
-      "kept": 1,
-      "offSubject": 5
+      "kept": 0,
+      "offSubject": 6
     },
     {
       "id": "shri-withheld",
@@ -475,9 +475,9 @@
       "label": "The policy behind it",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 57,
+      "google": 59,
       "bing": 3,
-      "kept": 0,
+      "kept": 1,
       "offSubject": 10
     },
     {
@@ -485,10 +485,10 @@
       "label": "Criticism of the scheme",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 39,
+      "google": 40,
       "bing": 0,
       "kept": 0,
-      "offSubject": 30
+      "offSubject": 31
     }
   ],
   "items": [
@@ -19063,7 +19063,8 @@
       "published": "2026-10-15",
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOQU94RlNDTkZCLXNnVWhmUlk5V1p1X3FZVGVwcEVJcDhDVjRpeTFZaTRMOURTWUZfa3p4ajBDRFktWlRUYVNxZUxESE9fYW41MXl6UExpeUpvTlN0STloc2tIS3VGLTljVTdLQkR3QXpHc1dWdWVsMDFXVl9LYy12bmktT2pDUFBZZGlGWElqWmZ0RmpxWXFDYzJnNzVtVlV5TTd2dkFtR09JNmNQdEp3TENJZ1doNzBLNTlXaXE2cDViODFkcVJmRjJwalo3YU5UQ2p2blVTenZxLTVKV0ZIODNWOXh4QdIB6wFBVV95cUxQM05VaGNqT3ZCeWpWRkVITlpVNjVxNFpsMDNPdXhoWGpXOHFuZGNXNlpHWHJLcGlvZUxSSHlzQ0R1ZENFa2xhZUZwMmZ5NzhYQjc4OThxT0VTR2R4QXhLaW5kcGZsdWFFdTc4ckV4bzNtNkVCMjZDX19xZmhoRTlfQWd2OUIzTjh0SVBIRDRGU0N1ZnZTanYxN1VSR2FfN1NIQ3gwWnhVOGNhV3ZyR1NBQXpCV2tsR0kxeFNoRlJsR0o1dGF1VXNibkVOTm1wUHlhekt5ZFppdjE5ejdNeXppbmM2TnprdEh2TUtV?oc=5",
       "queries": [
-        "act-general"
+        "act-general",
+        "act-registered"
       ],
       "indexes": [
         "google"
@@ -27918,7 +27919,8 @@
       "published": "2026-12-18",
       "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b254fa5216a4e09ba609d84d89aec57&url=https%3a%2f%2fwww.rediff.com%2fnews%2freport%2fdalit-man-assaulted-by-upper-caste-men-in-up-over-path%2f20261218.htm&c=11835201441192451246&mkt=en-us",
       "queries": [
-        "act-atrocity"
+        "act-atrocity",
+        "act-general"
       ],
       "indexes": [
         "bing"
@@ -27983,6 +27985,134 @@
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNT1BJUVRsaXN2QXFEaXR3X0pjaVR0UDZQdWRna0xfM29wZHB1aXBOZHR3amhYS3lxYUkyb1RYOU5Cb0FONmNaMG41a3pSMXpMY1BTWF9FWS1scjBxQ1M0UXVLVnhfRDVXeksyeUUweVpTdTktSnpfTXhWZnBjenpLckY3TUdici1sZkNKc0puSENDdF9PUTRSMHVwcXlDbUlYZ3FxdUJTZw?oc=5",
       "queries": [
         "shri-mou"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "dalit man assaulted for using public pathway in up village 4 booked",
+      "headline": "Dalit man assaulted for using public pathway in UP village; 4 booked",
+      "subject": "scst",
+      "facet": "use",
+      "outlet": null,
+      "published": "2026-12-18",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b259c74fee74730adf49b24ca4ef6b0&url=https%3a%2f%2fwww.hindustantimes.com%2findia-news%2fdalit-man-assaulted-for-using-public-pathway-in-up-village-4-booked-101797607692058.html&c=10660391971743018766&mkt=en-us",
+      "queries": [
+        "act-general"
+      ],
+      "indexes": [
+        "bing"
+      ],
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "hc summons ig dsps on sc st atrocities appeals plea",
+      "headline": "HC summons IG, DSPs on SC/ST atrocities appeals plea",
+      "subject": "scst",
+      "facet": "use",
+      "outlet": null,
+      "published": "2026-12-18",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b259c74fee74730adf49b24ca4ef6b0&url=https%3a%2f%2ftimesofindia.indiatimes.com%2fcity%2fmadurai%2fhc-summons-ig-dsps-on-sc%2fst-atrocities-appeals-plea%2farticleshow%2f136862002.cms&c=12762994083646444930&mkt=en-us",
+      "queries": [
+        "act-general"
+      ],
+      "indexes": [
+        "bing"
+      ],
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "nhrc seeks report on rape of dalit woman at kullu hospital",
+      "headline": "NHRC seeks report on ‘rape’ of Dalit woman at Kullu hospital",
+      "subject": "scst",
+      "facet": "use",
+      "outlet": null,
+      "published": "2026-12-16",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b259c74fee74730adf49b24ca4ef6b0&url=https%3a%2f%2fwww.hindustantimes.com%2fcities%2fchandigarh-news%2fnhrc-seeks-report-on-rape-of-dalit-woman-at-kullu-hospital-101797450825570.html&c=2961463795527983954&mkt=en-us",
+      "queries": [
+        "act-general"
+      ],
+      "indexes": [
+        "bing"
+      ],
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "bigg boss 20 fir against scout op under sc st act over remark on yung dsa will police summ",
+      "headline": "Bigg Boss 20: FIR Against Scout OP Under SC/ST Act Over Remark On Yung DSA; Will Police Summon Him From The House?",
+      "subject": "scst",
+      "facet": "use",
+      "outlet": null,
+      "published": "2026-12-17",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b259c74fee74730adf49b24ca4ef6b0&url=https%3a%2f%2fwww.newsx.com%2fentertainment%2fbigg-boss-20-fir-against-scout-op-under-scst-act-over-remark-on-yung-dsa-will-police-summon-him-from-the-house-299761%2f&c=13459709863159443075&mkt=en-us",
+      "queries": [
+        "act-general"
+      ],
+      "indexes": [
+        "bing"
+      ],
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "madras hc fines tvk mla rs 1 lakh quashes sc st fir against whirlpool managers",
+      "headline": "Madras HC Fines TVK MLA Rs 1 Lakh, Quashes SC/ST FIR Against Whirlpool Managers",
+      "subject": "scst",
+      "facet": "use",
+      "outlet": "LawChakra",
+      "published": "2026-12-18",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1CaVdIQUNaVlVqbXh3TWNsYy01TGZVejZGZ2xja1NzckFXU2tzTEpEQzhJUFFFN3JVR252S21VWTEzeFhmek0yaXRpeWRMUWVXSnZ0OHZwWEtGUDJSNExyakFvRTE0cnpHQWNzU01hc0lxVERSN05zaFZfaHlNdw?oc=5",
+      "queries": [
+        "act-registered"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "dalit man assaulted for using public pathway in up village 4 booked india news",
+      "headline": "Dalit man assaulted for using public pathway in UP village; 4 booked | India News",
+      "subject": "scst",
+      "facet": "use",
+      "outlet": "Hindustan Times",
+      "published": "2026-12-18",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQ2tHSVlUT2dJbkZobmJtOExFMGNYSVhxc1BYQ0NZTlZURFlLUVNSVzJMRGRBZU13SUt0aWhMR1Vub19vbFFqRVA5MGxjMFRDU1o2eVN5WnNJQ1J0cENfRzd4WVVJclpRNjhuMjE1M3Z2Y0JmdUV2cmhrbkVaR2RVWEVRS3ZOYmdtRUJKUWh0bEdxY19UUEREcUk5cFJCOE13NU8tYmR2bHpLb2xSeF9tX0w2WDFiY25BT3lQUklxdXZ5XzFCT2V0c2tB0gHPAUFVX3lxTFB4NXNIbDZBYUM0WTU2TWR1aDRObWk3T09aN1Nka3phT25RU0hjcEtUMTkwRS1aVGNNZXhHZFBMaGw1bU5rZkxCaE5BZTV6azZ0TmE5Mmg3Tk5pSi1icU1UQjVOVDVGRGc3anh2YTlIZHpMSXQ3SUl1SmN5Rm1TckpXUkljTFlVNTE4OVN3Wl9nd0I4aGhlRnpTc0FSRkJNcGhtNUMwYWJ2aVhtWmRfMU1Wa3FMLTFRUzJxZUZnODlRQXhQTDZESU5meVFGcU1nOA?oc=5",
+      "queries": [
+        "act-atrocity"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "kerala dalit woman in india alleges rape by 64 men over five years",
+      "headline": "Kerala: Dalit woman in India alleges rape by 64 men over five years",
+      "subject": "scst",
+      "facet": "use",
+      "outlet": "BBC",
+      "published": "2025-01-13",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1OZFRvNmw0MkNQQVA5SFQ1RFBjS0dweWdxbE13T3ZpbFNLZ0E5Tl9rQlo2MUNtMDZFRzQtZVl0VDhIbmxzemJSMFg2RHRhelVYd29BTDNLTEJiUQ?oc=5",
+      "queries": [
+        "act-atrocity"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-18"
+    },
+    {
+      "id": "kerala agreed to sign pm shri as early as 2024 says union education secretary",
+      "headline": "Kerala agreed to sign PM SHRI as early as 2024, says Union Education Secretary",
+      "subject": "pmshri",
+      "facet": "unclassified",
+      "outlet": "The News Minute",
+      "published": "2025-10-27",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPdFVpY016R1lRVVZaT291ZmliVEVDUGI4Ulp4OUxVQ0Q3ME1zaEVlSEVEWjcxRS1LTHlBQmFXX3JmU3kxUTd1eXBGRkM5LWJzR0ViMWdfTllvLW9VdTNCbnFZWnZ2THY0MmtRaDdaSVdob0RWM3ZlVVJpWjU4ZFo4aXhDTm1kYUg1NFRUdzVOcnlHYk4wdXZBcTFaeUpCZVNGd0pMaXdMdFB0SGszYjhPaktuN2I?oc=5",
+      "queries": [
+        "shri-nep"
       ],
       "indexes": [
         "google"
