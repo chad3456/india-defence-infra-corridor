@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-19T14:43:22.233Z",
+  "builtAt": "2026-12-19T19:59:58.879Z",
   "source": "Google News and Bing News keyless RSS, queried separately per tier, three seconds apart, merged across runs. Each item carries the outlet the index names as its source.",
   "method": "Queries are asked separately rather than as one broad search, so the rarest tier — a court finding a complaint false — is reached instead of being buried under the commonest. Every item is classified from its own headline, not from the query that returned it, and an item whose headline is not on subject is dropped and counted.",
   "refusal": "An item here is evidence that an outlet published a headline on a date. It is not a verified fact and it is not a sample of coverage. No rate of any kind is computed from these.",
@@ -10,25 +10,25 @@
     "That a headline is accurate. The register records that it was published, by whom, and when. The link is there so a reader goes and reads it."
   ],
   "counts": {
-    "items": 1696,
-    "addedThisRun": 4,
-    "carriedFromEarlierRuns": 1692,
-    "withOutlet": 1547,
+    "items": 1699,
+    "addedThisRun": 3,
+    "carriedFromEarlierRuns": 1696,
+    "withOutlet": 1550,
     "bySubject": {
-      "scst": 1171,
-      "pmshri": 525
+      "scst": 1172,
+      "pmshri": 527
     },
     "queriesAsked": 20,
-    "offSubjectDropped": 326
+    "offSubjectDropped": 320
   },
   "byFacet": [
     {
       "key": "unclassified",
-      "n": 821
+      "n": 822
     },
     {
       "key": "use",
-      "n": 607
+      "n": 608
     },
     {
       "key": "acquittal",
@@ -40,7 +40,7 @@
     },
     {
       "key": "allegation",
-      "n": 70
+      "n": 71
     },
     {
       "key": "false-finding",
@@ -197,6 +197,10 @@
       "n": 10
     },
     {
+      "key": "EdexLive",
+      "n": 10
+    },
+    {
       "key": "NDTV",
       "n": 10
     },
@@ -222,10 +226,6 @@
     },
     {
       "key": "ETV Bharat",
-      "n": 9
-    },
-    {
-      "key": "EdexLive",
       "n": 9
     },
     {
@@ -306,9 +306,9 @@
       "subject": "scst",
       "expect": "use",
       "google": 100,
-      "bing": 2,
+      "bing": 3,
       "kept": 1,
-      "offSubject": 14
+      "offSubject": 13
     },
     {
       "id": "act-convicted",
@@ -325,9 +325,9 @@
       "label": "Atrocities reported",
       "subject": "scst",
       "expect": "use",
-      "google": 55,
-      "bing": 5,
-      "kept": 1,
+      "google": 54,
+      "bing": 7,
+      "kept": 0,
       "offSubject": 7
     },
     {
@@ -338,26 +338,26 @@
       "google": 47,
       "bing": 0,
       "kept": 0,
-      "offSubject": 13
+      "offSubject": 12
     },
     {
       "id": "act-pendency",
       "label": "Pendency and special courts",
       "subject": "scst",
       "expect": "use",
-      "google": 55,
+      "google": 54,
       "bing": 0,
       "kept": 0,
-      "offSubject": 19
+      "offSubject": 18
     },
     {
       "id": "act-acquittal",
       "label": "Acquittals",
       "subject": "scst",
       "expect": "acquittal",
-      "google": 95,
+      "google": 97,
       "bing": 3,
-      "kept": 1,
+      "kept": 0,
       "offSubject": 43
     },
     {
@@ -375,7 +375,7 @@
       "label": "Misuse alleged",
       "subject": "scst",
       "expect": "allegation",
-      "google": 48,
+      "google": 49,
       "bing": 0,
       "kept": 0,
       "offSubject": 11
@@ -385,7 +385,7 @@
       "label": "Dilution and amendment",
       "subject": "scst",
       "expect": "allegation",
-      "google": 24,
+      "google": 23,
       "bing": 0,
       "kept": 0,
       "offSubject": 2
@@ -406,9 +406,9 @@
       "subject": "scst",
       "expect": "false-finding",
       "google": 30,
-      "bing": 1,
+      "bing": 0,
       "kept": 0,
-      "offSubject": 21
+      "offSubject": 20
     },
     {
       "id": "shri-general",
@@ -416,9 +416,9 @@
       "subject": "pmshri",
       "expect": "use",
       "google": 100,
-      "bing": 4,
+      "bing": 6,
       "kept": 0,
-      "offSubject": 9
+      "offSubject": 10
     },
     {
       "id": "shri-sanctioned",
@@ -427,8 +427,8 @@
       "expect": "use",
       "google": 34,
       "bing": 1,
-      "kept": 0,
-      "offSubject": 7
+      "kept": 1,
+      "offSubject": 6
     },
     {
       "id": "shri-funds",
@@ -438,17 +438,17 @@
       "google": 64,
       "bing": 1,
       "kept": 0,
-      "offSubject": 28
+      "offSubject": 27
     },
     {
       "id": "shri-upgrade",
       "label": "Upgrades and facilities",
       "subject": "pmshri",
       "expect": "use",
-      "google": 61,
+      "google": 60,
       "bing": 3,
       "kept": 0,
-      "offSubject": 20
+      "offSubject": 19
     },
     {
       "id": "shri-mou",
@@ -456,8 +456,8 @@
       "subject": "pmshri",
       "expect": "dispute",
       "google": 50,
-      "bing": 1,
-      "kept": 0,
+      "bing": 2,
+      "kept": 1,
       "offSubject": 6
     },
     {
@@ -468,7 +468,7 @@
       "google": 23,
       "bing": 2,
       "kept": 0,
-      "offSubject": 10
+      "offSubject": 9
     },
     {
       "id": "shri-nep",
@@ -477,8 +477,8 @@
       "expect": "dispute",
       "google": 59,
       "bing": 3,
-      "kept": 1,
-      "offSubject": 11
+      "kept": 0,
+      "offSubject": 12
     },
     {
       "id": "shri-criticism",
@@ -12116,7 +12116,8 @@
       "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6ab229772b6441dcae05cc7888e6b3f7&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2fcentre-presses-kerala-for-quick-decision-on-pm-shri-school-upgrade-scheme%2far-AA2c0fou&c=15216394426355408701&mkt=en-us",
       "queries": [
         "shri-nep",
-        "shri-general"
+        "shri-general",
+        "shri-upgrade"
       ],
       "indexes": [
         "bing",
@@ -28263,6 +28264,54 @@
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQc0pXakM2V01acWdIeFVkb2ZpXzZKY0V4YVFNR3VPclBydTF5TUQ4R1prVXBlenB4N1dsY3VXRkdrdHBIQ2hsZDRDTllTSUJlMzRzQWhOcjg2MV9rTlNUMWVKZlgwS1Z6OHZickxxX19TdllQblo3WGYwekF5X2ZvSkU5Z3ZXREVVd3lmR3FFMjcwYklGQjVJaV9GUXNVRnhteVBZYldzcGpIMC1Tdnl1Y29DeDd3WkcwUW9PUDln?oc=5",
       "queries": [
         "shri-nep"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-19"
+    },
+    {
+      "id": "rs 1 lakh penalty on puducherry tvk mla for misuse of sc st act",
+      "headline": "Rs 1 lakh penalty on Puducherry TVK MLA for misuse of SC/ST Act",
+      "subject": "scst",
+      "facet": "allegation",
+      "outlet": "The Hans India",
+      "published": "2026-12-19",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa3BzR01vMFNPVlJJX1lQbm9oMGN5M1R1SG1JMjIyd19fMjQtTElOMU8zY2I0dGVuQjlQaEM5cTNtQV9jSHJ2akRMRnk2R3lqcVZRUTlxQUwxeGpiam1FZDhBdTkwSDd1N04zbzd0NlV6d3pmSGxnMHNUUzlLak9JVlp4eVJGWkw2U2JTaXdFR3piUl9DWE0zTHY4ZUU2TWVRTGp2RU11Mi1YWS1va2VCUTJFcExQWXNzTnpJ0gHAAUFVX3lxTFBFWTdQVjd3UWk2R01NTTZDSUp1V3Z3MmdKT2NOcUVGZU05c2RNbmQ4M3ctc252c1N6Sk9GN0FSMW1yUllCSUhqYkJGZEJZM0ZVNDVLV2NHNlI2MFNBY2RWaDZCY1BkM3dGMG9icWNFc0tVbk1XSmVSRG1yWHViV3pJWGVVUndvR255R09ZOURNZEpRUVA4MkN4QmNuM0Rabko3S0VMamNBbE1JNVBhTUpKb1NUQnJMcDdjRUwtUXd6NQ?oc=5",
+      "queries": [
+        "act-registered"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-19"
+    },
+    {
+      "id": "no new kendriya vidyalayas approved in maharashtra 860 pm shri schools selected through ch",
+      "headline": "No New Kendriya Vidyalayas Approved in Maharashtra; 860 PM SHRI Schools Selected Through Challenge Mode",
+      "subject": "pmshri",
+      "facet": "use",
+      "outlet": "Punekar News",
+      "published": "2025-07-22",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVDRWcHB2M2prckV2NTkyOTgzVTZtZVd3aFZLeU9WeU1paDVib0RCbThzbzJRS1hUYWxTTzZJbVFtbGtMbmdaVHB6X2tlOXd2WWNmdU9FV3I4R01LckR4VGtqOFRuZUtqNVVkTGxGcDRNb3JMUnZhLXkyc2l1TERhbm5iUU41UGw5RktYMEVycW1GRnotd2JPR3QwRWFDZzBuQ0FSN2x6blItZjE5dXBmTDdyS0w1eGpIWHBEcUtsbFNWZ3F6WFhjZkVB?oc=5",
+      "queries": [
+        "shri-sanctioned"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-19"
+    },
+    {
+      "id": "ldf allies miffed at kerala gov t u turn on pm shri",
+      "headline": "LDF allies miffed at Kerala Gov’t U-turn on PM SHRI",
+      "subject": "pmshri",
+      "facet": "unclassified",
+      "outlet": "EdexLive",
+      "published": "2025-10-25",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUm9uaTB6dzRnTGZrTkxuMlJkU1RTc0NRMlpMelE2dDVjZU4zR0EyZHpleFM3ZlhOMjc3YlpxR1dHdWRFNk9jbTllTll6Zmg5X0UwSkZiaUNoZTNxZUozcG5EcG5TSk9HUDRyV0lDYXRFVkw0QTBWVGs2d2tNWnJvcEFmSzQ3VWPSAZQBQVVfeXFMUDg4TkFfM0RYbXF6d2RCYndSaUplRW9XVDFrUjZ1T1FiVDJCdG9BRk9ud3VvbUM2Q2dYY0V5b1EtUHY4Z2JhMi03LVZmUXhYYWNwak1HdGJUTXUxNEVHWXZfYVdZa1RodG16dWc2TG9WcEc1TXJvOWVhMlVqc0VvZnU5RUtEenFZSzJRNXRQQTVmNHBTZw?oc=5",
+      "queries": [
+        "shri-mou"
       ],
       "indexes": [
         "google"
