@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-19T19:59:58.879Z",
+  "builtAt": "2026-12-19T23:36:01.898Z",
   "source": "Google News and Bing News keyless RSS, queried separately per tier, three seconds apart, merged across runs. Each item carries the outlet the index names as its source.",
   "method": "Queries are asked separately rather than as one broad search, so the rarest tier — a court finding a complaint false — is reached instead of being buried under the commonest. Every item is classified from its own headline, not from the query that returned it, and an item whose headline is not on subject is dropped and counted.",
   "refusal": "An item here is evidence that an outlet published a headline on a date. It is not a verified fact and it is not a sample of coverage. No rate of any kind is computed from these.",
@@ -10,25 +10,25 @@
     "That a headline is accurate. The register records that it was published, by whom, and when. The link is there so a reader goes and reads it."
   ],
   "counts": {
-    "items": 1699,
-    "addedThisRun": 3,
-    "carriedFromEarlierRuns": 1696,
-    "withOutlet": 1550,
+    "items": 1703,
+    "addedThisRun": 4,
+    "carriedFromEarlierRuns": 1699,
+    "withOutlet": 1551,
     "bySubject": {
-      "scst": 1172,
+      "scst": 1176,
       "pmshri": 527
     },
     "queriesAsked": 20,
-    "offSubjectDropped": 320
+    "offSubjectDropped": 319
   },
   "byFacet": [
     {
       "key": "unclassified",
-      "n": 822
+      "n": 823
     },
     {
       "key": "use",
-      "n": 608
+      "n": 609
     },
     {
       "key": "acquittal",
@@ -40,11 +40,11 @@
     },
     {
       "key": "allegation",
-      "n": 71
+      "n": 72
     },
     {
       "key": "false-finding",
-      "n": 18
+      "n": 19
     }
   ],
   "byOutlet": [
@@ -296,9 +296,9 @@
       "subject": "scst",
       "expect": "use",
       "google": 100,
-      "bing": 0,
-      "kept": 0,
-      "offSubject": 5
+      "bing": 10,
+      "kept": 3,
+      "offSubject": 8
     },
     {
       "id": "act-registered",
@@ -306,8 +306,8 @@
       "subject": "scst",
       "expect": "use",
       "google": 100,
-      "bing": 3,
-      "kept": 1,
+      "bing": 2,
+      "kept": 0,
       "offSubject": 13
     },
     {
@@ -318,15 +318,15 @@
       "google": 100,
       "bing": 1,
       "kept": 0,
-      "offSubject": 41
+      "offSubject": 39
     },
     {
       "id": "act-atrocity",
       "label": "Atrocities reported",
       "subject": "scst",
       "expect": "use",
-      "google": 54,
-      "bing": 7,
+      "google": 53,
+      "bing": 5,
       "kept": 0,
       "offSubject": 7
     },
@@ -355,10 +355,10 @@
       "label": "Acquittals",
       "subject": "scst",
       "expect": "acquittal",
-      "google": 97,
+      "google": 96,
       "bing": 3,
       "kept": 0,
-      "offSubject": 43
+      "offSubject": 44
     },
     {
       "id": "act-hostile",
@@ -375,9 +375,9 @@
       "label": "Misuse alleged",
       "subject": "scst",
       "expect": "allegation",
-      "google": 49,
+      "google": 50,
       "bing": 0,
-      "kept": 0,
+      "kept": 1,
       "offSubject": 11
     },
     {
@@ -395,10 +395,10 @@
       "label": "Complaints found false",
       "subject": "scst",
       "expect": "false-finding",
-      "google": 50,
+      "google": 49,
       "bing": 2,
       "kept": 0,
-      "offSubject": 15
+      "offSubject": 14
     },
     {
       "id": "act-fabricated",
@@ -416,9 +416,9 @@
       "subject": "pmshri",
       "expect": "use",
       "google": 100,
-      "bing": 6,
+      "bing": 5,
       "kept": 0,
-      "offSubject": 10
+      "offSubject": 8
     },
     {
       "id": "shri-sanctioned",
@@ -427,7 +427,7 @@
       "expect": "use",
       "google": 34,
       "bing": 1,
-      "kept": 1,
+      "kept": 0,
       "offSubject": 6
     },
     {
@@ -436,9 +436,9 @@
       "subject": "pmshri",
       "expect": "use",
       "google": 64,
-      "bing": 1,
+      "bing": 2,
       "kept": 0,
-      "offSubject": 27
+      "offSubject": 28
     },
     {
       "id": "shri-upgrade",
@@ -446,18 +446,18 @@
       "subject": "pmshri",
       "expect": "use",
       "google": 60,
-      "bing": 3,
+      "bing": 1,
       "kept": 0,
-      "offSubject": 19
+      "offSubject": 18
     },
     {
       "id": "shri-mou",
       "label": "States and the memorandum",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 50,
-      "bing": 2,
-      "kept": 1,
+      "google": 49,
+      "bing": 1,
+      "kept": 0,
       "offSubject": 6
     },
     {
@@ -465,7 +465,7 @@
       "label": "Funds withheld",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 23,
+      "google": 22,
       "bing": 2,
       "kept": 0,
       "offSubject": 9
@@ -485,7 +485,7 @@
       "label": "Criticism of the scheme",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 44,
+      "google": 46,
       "bing": 0,
       "kept": 0,
       "offSubject": 34
@@ -16513,7 +16513,8 @@
       "published": "2026-09-30",
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9EYVB3cU5SSG1PTWVRSTNvQWN4ZHJrblV5M253ZHNNdy0tM3B2T0dZMGZmcm5scUZFT3BZQnFmeDlROFZFSXFnVDlfVTNMdkhsTVUzUjVNcmJVWjZsS0xFMGFhRXF2Qmpx?oc=5",
       "queries": [
-        "act-acquittal"
+        "act-acquittal",
+        "act-convicted"
       ],
       "indexes": [
         "google"
@@ -28279,10 +28280,12 @@
       "published": "2026-12-19",
       "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPa3BzR01vMFNPVlJJX1lQbm9oMGN5M1R1SG1JMjIyd19fMjQtTElOMU8zY2I0dGVuQjlQaEM5cTNtQV9jSHJ2akRMRnk2R3lqcVZRUTlxQUwxeGpiam1FZDhBdTkwSDd1N04zbzd0NlV6d3pmSGxnMHNUUzlLak9JVlp4eVJGWkw2U2JTaXdFR3piUl9DWE0zTHY4ZUU2TWVRTGp2RU11Mi1YWS1va2VCUTJFcExQWXNzTnpJ0gHAAUFVX3lxTFBFWTdQVjd3UWk2R01NTTZDSUp1V3Z3MmdKT2NOcUVGZU05c2RNbmQ4M3ctc252c1N6Sk9GN0FSMW1yUllCSUhqYkJGZEJZM0ZVNDVLV2NHNlI2MFNBY2RWaDZCY1BkM3dGMG9icWNFc0tVbk1XSmVSRG1yWHViV3pJWGVVUndvR255R09ZOURNZEpRUVA4MkN4QmNuM0Rabko3S0VMamNBbE1JNVBhTUpKb1NUQnJMcDdjRUwtUXd6NQ?oc=5",
       "queries": [
-        "act-registered"
+        "act-registered",
+        "act-general"
       ],
       "indexes": [
-        "google"
+        "google",
+        "bing"
       ],
       "firstSeen": "2026-12-19"
     },
@@ -28312,6 +28315,70 @@
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUm9uaTB6dzRnTGZrTkxuMlJkU1RTc0NRMlpMelE2dDVjZU4zR0EyZHpleFM3ZlhOMjc3YlpxR1dHdWRFNk9jbTllTll6Zmg5X0UwSkZiaUNoZTNxZUozcG5EcG5TSk9HUDRyV0lDYXRFVkw0QTBWVGs2d2tNWnJvcEFmSzQ3VWPSAZQBQVVfeXFMUDg4TkFfM0RYbXF6d2RCYndSaUplRW9XVDFrUjZ1T1FiVDJCdG9BRk9ud3VvbUM2Q2dYY0V5b1EtUHY4Z2JhMi03LVZmUXhYYWNwak1HdGJUTXUxNEVHWXZfYVdZa1RodG16dWc2TG9WcEc1TXJvOWVhMlVqc0VvZnU5RUtEenFZSzJRNXRQQTVmNHBTZw?oc=5",
       "queries": [
         "shri-mou"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-19"
+    },
+    {
+      "id": "madras high court orders key police officials to appear in sc st act cases",
+      "headline": "Madras High Court orders key police officials to appear in SC/ST Act cases",
+      "subject": "scst",
+      "facet": "unclassified",
+      "outlet": null,
+      "published": "2026-12-19",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27146fa794499d8a942356f27dd085&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2fmadras-high-court-orders-key-police-officials-to-appear-in-scst-act-cases%2far-AA2jWaYR&c=11783344861776827700&mkt=en-us",
+      "queries": [
+        "act-general"
+      ],
+      "indexes": [
+        "bing"
+      ],
+      "firstSeen": "2026-12-19"
+    },
+    {
+      "id": "madras hc imposes a cost of 1 lakh on tvk mla over false sc st complaint read what happene",
+      "headline": "Madras HC imposes a cost of ₹1 lakh on TVK MLA over false SC/ST complaint: Read what happened",
+      "subject": "scst",
+      "facet": "false-finding",
+      "outlet": null,
+      "published": "2026-12-19",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27146fa794499d8a942356f27dd085&url=https%3a%2f%2fwww.opindia.com%2fnews-updates%2fmadras-hc-imposes-cost-of-%25e2%2582%25b91-lakh-on-tvk-mla%2f&c=1829275591303185096&mkt=en-us",
+      "queries": [
+        "act-general"
+      ],
+      "indexes": [
+        "bing"
+      ],
+      "firstSeen": "2026-12-19"
+    },
+    {
+      "id": "atrocity case registered against acp in suicide case of female constable",
+      "headline": "Atrocity Case Registered Against ACP In Suicide Case Of Female Constable",
+      "subject": "scst",
+      "facet": "use",
+      "outlet": null,
+      "published": "2026-12-19",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27146fa794499d8a942356f27dd085&url=https%3a%2f%2fwww.deccanchronicle.com%2fsouthern-states%2ftelangana%2fatrocity-case-registered-against-acp-in-suicide-case-of-female-constable-2015597&c=8575980486794144266&mkt=en-us",
+      "queries": [
+        "act-general"
+      ],
+      "indexes": [
+        "bing"
+      ],
+      "firstSeen": "2026-12-19"
+    },
+    {
+      "id": "challenges and misuse of the sc st prevention of atrocities act 1989 section 41 crpc notif",
+      "headline": "Challenges and Misuse of the SC/ST (Prevention of Atrocities) Act, 1989 & Section 41 CrPC Notifications",
+      "subject": "scst",
+      "facet": "allegation",
+      "outlet": "Legal Service India",
+      "published": "2023-05-11",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQeGFSbU00Wi1YZ3Jwdzh3aWtKMFB5Sm9hOGM5Q0JBVjY2R1NQVms2OWEzTHBzc0U1MVppakREUjB6ZzVhS21Od3QzNktlUDA5dGstdnctaDZ5ZnM2d2VKamNtN2VpU1kyYVF4RHFMZmdhSDRtdnI3ejRnUTZvdHFXeFlLVzZWbWVVMTJCSndsVHdneUlJTWhvMTQyY1ZBeW1WZ3FTSVp0OFV4M0NZWjdFeFdoaGFaYzBsNVJSam9vRDJzUXZ5ckdCc0tFN2lrUDJPQmE3M2NmY3kwZXJWS0FpY19ZcU9tclEyc2pHcHZR?oc=5",
+      "queries": [
+        "act-misuse-claim"
       ],
       "indexes": [
         "google"
