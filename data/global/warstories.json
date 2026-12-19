@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-19T14:10:12.154Z",
-  "previousBuild": "2026-12-19T05:10:35.349Z",
+  "builtAt": "2026-12-19T19:50:28.870Z",
+  "previousBuild": "2026-12-19T14:10:12.154Z",
   "source": "14 defence and security publishers, read as RSS. Each was probed before being added; outlets whose feeds did not answer are absent rather than listed and broken.",
   "method": "Every item is tested twice — once against a military vocabulary and once against five theme vocabularies — and kept only when both match, because 'AI' and 'drone' appear constantly in civil reporting. Items whose headlines are near-duplicates are folded into one story and the outlets behind it are counted, so a story's grade is the number of independent newsrooms carrying it. The register accumulates across scheduled runs and drops stories not seen for two years.",
   "refusal": "Nothing here is written by this project. A story is a headline someone else published, the outlets that published it, and what a keyword classifier made of it. No prose is generated, no claim is verified, and a high corroboration count means many newsrooms carried something — not that it is true.",
@@ -12,14 +12,14 @@
     "Which stories matter. Ordering is by corroboration and recency, both mechanical. Neither is a judgement about significance."
   ],
   "counts": {
-    "stories": 509,
+    "stories": 510,
     "createdThisRun": 1,
     "corroboratedThisRun": 0,
-    "feedsAnswered": 14,
+    "feedsAnswered": 13,
     "feedsTried": 14,
-    "itemsSeen": 203,
+    "itemsSeen": 181,
     "corroboration": {
-      "one": 441,
+      "one": 442,
       "two": 35,
       "threePlus": 33
     }
@@ -28,7 +28,7 @@
     {
       "id": "drone",
       "label": "Drones and loitering munitions",
-      "n": 272
+      "n": 273
     },
     {
       "id": "autonomy",
@@ -147,13 +147,13 @@
     {
       "outlet": "The War Zone",
       "ok": true,
-      "items": 36,
-      "kept": 3
+      "items": 34,
+      "kept": 2
     },
     {
       "outlet": "Indian Defence Research Wing",
       "ok": true,
-      "items": 30,
+      "items": 0,
       "kept": 0
     },
     {
@@ -184,7 +184,7 @@
       "outlet": "Defence Industry Europe",
       "ok": true,
       "items": 10,
-      "kept": 1
+      "kept": 2
     },
     {
       "outlet": "Defense News",
@@ -206,9 +206,10 @@
     },
     {
       "outlet": "Naval News",
-      "ok": true,
-      "items": 10,
-      "kept": 2
+      "ok": false,
+      "items": 0,
+      "kept": 0,
+      "error": "HTTP 503"
     },
     {
       "outlet": "Defence Blog",
@@ -225,7 +226,7 @@
     {
       "outlet": "Press Information Bureau (India)",
       "ok": true,
-      "items": 0,
+      "items": 20,
       "kept": 0
     }
   ],
@@ -2187,6 +2188,23 @@
         {
           "outlet": "Naval News",
           "url": "https://www.navalnews.com/naval-news/2026/12/fincantieri-leonardo-italian-navy-ags-sigint-ship/",
+          "published": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "https://defence-industry.eu/lockheed-martin-canada-says-eagle-iii-stratospheric-drone-is-being-developed-for-defense-and-civilian-use/",
+      "headline": "Lockheed Martin Canada says Eagle III stratospheric drone is being developed for defense and civilian use",
+      "firstSeen": "2026-12-19",
+      "lastSeen": "2026-12-19",
+      "themes": [
+        "drone"
+      ],
+      "countries": [],
+      "sources": [
+        {
+          "outlet": "Defence Industry Europe",
+          "url": "https://defence-industry.eu/lockheed-martin-canada-says-eagle-iii-stratospheric-drone-is-being-developed-for-defense-and-civilian-use/",
           "published": "2026-12-19"
         }
       ]
