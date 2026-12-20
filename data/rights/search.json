@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-20T20:20:51.180Z",
+  "builtAt": "2026-12-20T23:54:11.508Z",
   "source": "Google News and Bing News keyless RSS, queried separately per tier, three seconds apart, merged across runs. Each item carries the outlet the index names as its source.",
   "method": "Queries are asked separately rather than as one broad search, so the rarest tier — a court finding a complaint false — is reached instead of being buried under the commonest. Every item is classified from its own headline, not from the query that returned it, and an item whose headline is not on subject is dropped and counted.",
   "refusal": "An item here is evidence that an outlet published a headline on a date. It is not a verified fact and it is not a sample of coverage. No rate of any kind is computed from these.",
@@ -10,21 +10,21 @@
     "That a headline is accurate. The register records that it was published, by whom, and when. The link is there so a reader goes and reads it."
   ],
   "counts": {
-    "items": 1706,
+    "items": 1707,
     "addedThisRun": 1,
-    "carriedFromEarlierRuns": 1705,
-    "withOutlet": 1554,
+    "carriedFromEarlierRuns": 1706,
+    "withOutlet": 1555,
     "bySubject": {
-      "scst": 1178,
+      "scst": 1179,
       "pmshri": 528
     },
     "queriesAsked": 20,
-    "offSubjectDropped": 317
+    "offSubjectDropped": 319
   },
   "byFacet": [
     {
       "key": "unclassified",
-      "n": 823
+      "n": 824
     },
     {
       "key": "use",
@@ -161,6 +161,10 @@
       "n": 12
     },
     {
+      "key": "Citizens for Justice and Peace | CJP",
+      "n": 11
+    },
+    {
       "key": "Wansom AI",
       "n": 11
     },
@@ -175,10 +179,6 @@
     {
       "key": "NDTV",
       "n": 11
-    },
-    {
-      "key": "Citizens for Justice and Peace | CJP",
-      "n": 10
     },
     {
       "key": "India Legal",
@@ -326,9 +326,9 @@
       "subject": "scst",
       "expect": "use",
       "google": 54,
-      "bing": 6,
-      "kept": 0,
-      "offSubject": 7
+      "bing": 7,
+      "kept": 1,
+      "offSubject": 8
     },
     {
       "id": "act-compensation",
@@ -355,7 +355,7 @@
       "label": "Acquittals",
       "subject": "scst",
       "expect": "acquittal",
-      "google": 96,
+      "google": 94,
       "bing": 3,
       "kept": 0,
       "offSubject": 43
@@ -368,17 +368,17 @@
       "google": 24,
       "bing": 0,
       "kept": 0,
-      "offSubject": 10
+      "offSubject": 9
     },
     {
       "id": "act-misuse-claim",
       "label": "Misuse alleged",
       "subject": "scst",
       "expect": "allegation",
-      "google": 50,
+      "google": 49,
       "bing": 0,
       "kept": 0,
-      "offSubject": 11
+      "offSubject": 10
     },
     {
       "id": "act-dilution",
@@ -405,10 +405,10 @@
       "label": "Fabricated complaints",
       "subject": "scst",
       "expect": "false-finding",
-      "google": 29,
+      "google": 31,
       "bing": 0,
       "kept": 0,
-      "offSubject": 19
+      "offSubject": 21
     },
     {
       "id": "shri-general",
@@ -418,7 +418,7 @@
       "google": 100,
       "bing": 6,
       "kept": 0,
-      "offSubject": 9
+      "offSubject": 10
     },
     {
       "id": "shri-sanctioned",
@@ -435,19 +435,19 @@
       "label": "Funds released",
       "subject": "pmshri",
       "expect": "use",
-      "google": 62,
+      "google": 61,
       "bing": 2,
       "kept": 0,
-      "offSubject": 25
+      "offSubject": 24
     },
     {
       "id": "shri-upgrade",
       "label": "Upgrades and facilities",
       "subject": "pmshri",
       "expect": "use",
-      "google": 60,
+      "google": 59,
       "bing": 1,
-      "kept": 1,
+      "kept": 0,
       "offSubject": 17
     },
     {
@@ -475,8 +475,8 @@
       "label": "The policy behind it",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 59,
-      "bing": 3,
+      "google": 60,
+      "bing": 1,
       "kept": 0,
       "offSubject": 12
     },
@@ -485,10 +485,10 @@
       "label": "Criticism of the scheme",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 50,
+      "google": 52,
       "bing": 0,
       "kept": 0,
-      "offSubject": 36
+      "offSubject": 37
     }
   ],
   "items": [
@@ -9020,7 +9020,8 @@
       "published": "2026-05-19",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPV2hNNWdOZTN3R1FsTGlOeVZpN3g5WWNrdTU3YkhqcXM2VkxQY0ZtelN6eW90REg1SmVLSEV3cVJGV0FzSFhFaE5CWUliczJmYWdQUHZ3dDdmWEU2VEVXRkVubndrOXFYdGpCUlg4T0FSOGIwQTc3cjZjSDVWanoxcFBtM3BJeFNaQ0VaOHVNMG5zSHRPZEpLbkxubWVDWmdIODh5UE0zTWVDc0JiSVY3dFN0WjZLalU3YUdqVGFjd0dPTTdHazBySVQwaVo1cVNw0gHWAUFVX3lxTFBuSkxvUS0tSkNPeEpsZEdPa0lQWG9RbnY0R0NWdkNlYXNxR1NFenhvZWhzUzIwaGR6N0c1a3VxSEV5U1JWQ3RSbmhmeGNkSzg5aFpJYzFfMVZoYzZHVGsyaHRHV3NRZTFycVVkXy1EbURiQXRLVThnZkZoaV84LXE0Y19GWDhjQy1XZ0hLaXd6OXZwWXR4anFGYk1nTFA3aURpNDNRYVJHODZVa014aVctZG5kd09selg1NXNyVWJwN2hKUjVvX0xPUS02NjJWUXZuYmc1SVE?oc=5",
       "queries": [
-        "shri-general"
+        "shri-general",
+        "shri-criticism"
       ],
       "indexes": [
         "google"
@@ -20826,7 +20827,8 @@
         "act-registered"
       ],
       "indexes": [
-        "bing"
+        "bing",
+        "google"
       ],
       "firstSeen": "2026-10-22"
     },
@@ -28431,6 +28433,22 @@
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE42WTIxZmhpTjg0XzJxN1ppcFZ6MC1XTWZRNXNlSGotMVVXbXdnSkxaeU9WVDZFZWdzSmhab3NnTHhJZXNVVjVvc2RoSXN5V1pBZDhKVGFLWFJlZ2RfUXBUYWNrX2dVaWpU?oc=5",
       "queries": [
         "shri-upgrade"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-20"
+    },
+    {
+      "id": "dalit boy s death in police custody and arson attack on dalit homes a dual crisis of justi",
+      "headline": "Dalit boy’s death in police custody and arson attack on Dalit homes: A dual crisis of justice in BJP-ruled states",
+      "subject": "scst",
+      "facet": "unclassified",
+      "outlet": "Citizens for Justice and Peace | CJP",
+      "published": "2024-09-03",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQ1lmNzZtdFhtVTRQdW0xWmxJT2FrVEZjRUhGSGw0T1lSVWxHUmZZRVpySGhmZ3A3Q3ZXdG5MMWtEUE9FaDJxaVBNNlhTLXhETGpiOVVLYkpQRGFLd3FQeGpxNFJFSzV4SEFXekUzVFBuLWZ2cDczRVVSOWZYTl9qYWJVWWxtZlJYUU5sY3FzS2l6Sy1lRnl3d0NkOXA3VmVUX3hEVmxwZXhMTFlsejAtb2pENXgxb3hDMUh2VDNaZ2tTaE9FbHc3enF2Y9IB0AFBVV95cUxPamUwVXVWYkF0aDZ2VWR1NkV3dWVuSmtMQldXelBwSG5CWm5vNkNVUlFuRndPZ1Z2SWdTbEk0WC1BNWwtUkF1eE52UHM5aUhwNE5PWEw4am8yMVktaGZCWXljM1NqZU40TlFhcFBBYmMzZVRwQXpnOTJhd3VPU05Xd1gtdHRVVWQ1dUhPQnFsUWZ6ankzYzZINk5uTVJwVldzTzdPZ19kdmVHdXA3UUZNU0dtUWI3amx3UE9FN01QRnNMM3NBb3dvelAyZE5jaVJE?oc=5",
+      "queries": [
+        "act-atrocity"
       ],
       "indexes": [
         "google"
