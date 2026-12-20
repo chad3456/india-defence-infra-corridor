@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-19T20:31:19.058Z",
+ "builtAt": "2026-12-20T11:09:35.785Z",
  "egress": "Direct fetch only. No unblocker is configured, so hosts that refuse a direct fetch are simply absent.",
  "note": "Publicly announced procurement and publicly catalogued inventories. Not an order of battle: nobody publishes how many of each system a country holds, and no count is estimated here.",
  "gap": "SIPRI arms-transfer values (TIV) are not reachable — fourteen candidate slugs were probed across two rounds and all returned 404, and SIPRI's own database sits behind a query form. Deal values come from the news layer with a corroboration grade rather than from SIPRI.",
@@ -206589,11 +206589,43 @@
    "outlet": "Defence Blog",
    "ok": true,
    "items": 10,
-   "kept": 1,
+   "kept": 2,
    "via": "direct"
   }
  ],
  "events": [
+  {
+   "id": "ev-a1bq6r",
+   "kind": "order",
+   "systems": [],
+   "countries": [
+    "United States"
+   ],
+   "value": null,
+   "date": "2026-12-20",
+   "outlet": "Defence Blog",
+   "url": "https://defence-blog.com/u-s-army-grows-google-cloud-order-from-47m-to-443m/",
+   "headline": "U.S. Army grows Google cloud order from $47M to $443M",
+   "primary": false
+  },
+  {
+   "id": "ev-beui66",
+   "kind": "order",
+   "systems": [],
+   "countries": [
+    "United States"
+   ],
+   "value": {
+    "amount": 500000000,
+    "currency": "USD",
+    "asWritten": "$500M"
+   },
+   "date": "2026-12-20",
+   "outlet": "Defence Blog",
+   "url": "https://defence-blog.com/u-s-military-adds-six-domestic-chipmakers-in-500m-secure-chip-deal/",
+   "headline": "U.S. military adds six domestic chipmakers in $500M secure chip deal",
+   "primary": false
+  },
   {
    "id": "ev-nr13oz",
    "kind": "order",
@@ -209435,123 +209467,6 @@
  ],
  "groups": [
   {
-   "key": "order||germany",
-   "systems": [],
-   "countries": [
-    "Germany"
-   ],
-   "kind": "order",
-   "events": [
-    {
-     "id": "ev-nr13oz",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "Germany"
-     ],
-     "value": {
-      "amount": 1900000000,
-      "currency": "USD",
-      "asWritten": "$1.9 billion"
-     },
-     "date": "2026-12-18",
-     "outlet": "Defense News",
-     "url": "https://www.defensenews.com/industry/techwatch/2026/12/18/germany-rtxs-raytheon-ink-1-9-billion-deal-for-patriot-fire-units/",
-     "headline": "Germany, RTX’s Raytheon ink $1.9 billion deal for Patriot fire units",
-     "primary": false
-    },
-    {
-     "id": "ev-1ytut1j",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "Germany"
-     ],
-     "value": {
-      "amount": 3000000000,
-      "currency": "EUR",
-      "asWritten": "€3 billion"
-     },
-     "date": "2026-12-11",
-     "outlet": "Defense News",
-     "url": "https://www.defensenews.com/global/europe/2026/12/11/german-parliament-approves-e3-billion-in-military-purchases-mostly-patriot-missiles/",
-     "headline": "German parliament approves €3 billion in military purchases, mostly Patriot missiles",
-     "primary": false
-    },
-    {
-     "id": "ev-mn8k8k",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "Germany"
-     ],
-     "value": null,
-     "date": "2026-10-08",
-     "outlet": "Naval News",
-     "url": "https://www.navalnews.com/naval-news/2026/10/german-budget-committee-approves-procurement-of-four-additional-meko-a-200-deu-class-frigates/",
-     "headline": "German Budget Committee approves procurement of four additional MEKO A-200 DEU-class frigates",
-     "primary": false
-    },
-    {
-     "id": "ev-1kngocc",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "Germany"
-     ],
-     "value": null,
-     "date": "2026-09-16",
-     "outlet": "Naval News",
-     "url": "https://www.navalnews.com/naval-news/2026/09/german-ministry-of-defense-to-procure-an-additional-type-424-sigint-vessel/",
-     "headline": "German Ministry of Defense to Procure an Additional Type 424 SIGINT Vessel",
-     "primary": false
-    }
-   ],
-   "outlets": [
-    "Defense News",
-    "Naval News"
-   ],
-   "value": null,
-   "verdict": "outlets disagree on the value"
-  },
-  {
-   "key": "order||brazil",
-   "systems": [],
-   "countries": [
-    "Brazil"
-   ],
-   "kind": "order",
-   "events": [
-    {
-     "id": "ev-tf15o",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "Brazil"
-     ],
-     "value": {
-      "amount": 2100000000,
-      "currency": "USD",
-      "asWritten": "$2.1B"
-     },
-     "date": "2026-12-18",
-     "outlet": "Breaking Defense",
-     "url": "https://breakingdefense.com/2026/12/brazil-to-buy-16-more-gripens-in-2-1b-deal/",
-     "headline": "Brazil to buy 16 more Gripens in $2.1B deal",
-     "primary": false
-    }
-   ],
-   "outlets": [
-    "Breaking Defense"
-   ],
-   "value": {
-    "amount": 2100000000,
-    "currency": "USD",
-    "asWritten": "$2.1B"
-   },
-   "verdict": "a single report, uncorroborated"
-  },
-  {
    "key": "order||united states",
    "systems": [],
    "countries": [
@@ -209559,6 +209474,38 @@
    ],
    "kind": "order",
    "events": [
+    {
+     "id": "ev-a1bq6r",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "United States"
+     ],
+     "value": null,
+     "date": "2026-12-20",
+     "outlet": "Defence Blog",
+     "url": "https://defence-blog.com/u-s-army-grows-google-cloud-order-from-47m-to-443m/",
+     "headline": "U.S. Army grows Google cloud order from $47M to $443M",
+     "primary": false
+    },
+    {
+     "id": "ev-beui66",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "United States"
+     ],
+     "value": {
+      "amount": 500000000,
+      "currency": "USD",
+      "asWritten": "$500M"
+     },
+     "date": "2026-12-20",
+     "outlet": "Defence Blog",
+     "url": "https://defence-blog.com/u-s-military-adds-six-domestic-chipmakers-in-500m-secure-chip-deal/",
+     "headline": "U.S. military adds six domestic chipmakers in $500M secure chip deal",
+     "primary": false
+    },
     {
      "id": "ev-1udlomo",
      "kind": "order",
@@ -210563,14 +210510,131 @@
     }
    ],
    "outlets": [
-    "Naval News",
     "Defence Blog",
+    "Naval News",
     "Defense One",
     "Defense News",
     "Breaking Defense"
    ],
    "value": null,
    "verdict": "outlets disagree on the value"
+  },
+  {
+   "key": "order||germany",
+   "systems": [],
+   "countries": [
+    "Germany"
+   ],
+   "kind": "order",
+   "events": [
+    {
+     "id": "ev-nr13oz",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "Germany"
+     ],
+     "value": {
+      "amount": 1900000000,
+      "currency": "USD",
+      "asWritten": "$1.9 billion"
+     },
+     "date": "2026-12-18",
+     "outlet": "Defense News",
+     "url": "https://www.defensenews.com/industry/techwatch/2026/12/18/germany-rtxs-raytheon-ink-1-9-billion-deal-for-patriot-fire-units/",
+     "headline": "Germany, RTX’s Raytheon ink $1.9 billion deal for Patriot fire units",
+     "primary": false
+    },
+    {
+     "id": "ev-1ytut1j",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "Germany"
+     ],
+     "value": {
+      "amount": 3000000000,
+      "currency": "EUR",
+      "asWritten": "€3 billion"
+     },
+     "date": "2026-12-11",
+     "outlet": "Defense News",
+     "url": "https://www.defensenews.com/global/europe/2026/12/11/german-parliament-approves-e3-billion-in-military-purchases-mostly-patriot-missiles/",
+     "headline": "German parliament approves €3 billion in military purchases, mostly Patriot missiles",
+     "primary": false
+    },
+    {
+     "id": "ev-mn8k8k",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "Germany"
+     ],
+     "value": null,
+     "date": "2026-10-08",
+     "outlet": "Naval News",
+     "url": "https://www.navalnews.com/naval-news/2026/10/german-budget-committee-approves-procurement-of-four-additional-meko-a-200-deu-class-frigates/",
+     "headline": "German Budget Committee approves procurement of four additional MEKO A-200 DEU-class frigates",
+     "primary": false
+    },
+    {
+     "id": "ev-1kngocc",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "Germany"
+     ],
+     "value": null,
+     "date": "2026-09-16",
+     "outlet": "Naval News",
+     "url": "https://www.navalnews.com/naval-news/2026/09/german-ministry-of-defense-to-procure-an-additional-type-424-sigint-vessel/",
+     "headline": "German Ministry of Defense to Procure an Additional Type 424 SIGINT Vessel",
+     "primary": false
+    }
+   ],
+   "outlets": [
+    "Defense News",
+    "Naval News"
+   ],
+   "value": null,
+   "verdict": "outlets disagree on the value"
+  },
+  {
+   "key": "order||brazil",
+   "systems": [],
+   "countries": [
+    "Brazil"
+   ],
+   "kind": "order",
+   "events": [
+    {
+     "id": "ev-tf15o",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "Brazil"
+     ],
+     "value": {
+      "amount": 2100000000,
+      "currency": "USD",
+      "asWritten": "$2.1B"
+     },
+     "date": "2026-12-18",
+     "outlet": "Breaking Defense",
+     "url": "https://breakingdefense.com/2026/12/brazil-to-buy-16-more-gripens-in-2-1b-deal/",
+     "headline": "Brazil to buy 16 more Gripens in $2.1B deal",
+     "primary": false
+    }
+   ],
+   "outlets": [
+    "Breaking Defense"
+   ],
+   "value": {
+    "amount": 2100000000,
+    "currency": "USD",
+    "asWritten": "$2.1B"
+   },
+   "verdict": "a single report, uncorroborated"
   },
   {
    "key": "order||united kingdom",
