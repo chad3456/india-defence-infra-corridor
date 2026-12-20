@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-19T23:36:01.898Z",
+  "builtAt": "2026-12-20T05:42:43.408Z",
   "source": "Google News and Bing News keyless RSS, queried separately per tier, three seconds apart, merged across runs. Each item carries the outlet the index names as its source.",
   "method": "Queries are asked separately rather than as one broad search, so the rarest tier — a court finding a complaint false — is reached instead of being buried under the commonest. Every item is classified from its own headline, not from the query that returned it, and an item whose headline is not on subject is dropped and counted.",
   "refusal": "An item here is evidence that an outlet published a headline on a date. It is not a verified fact and it is not a sample of coverage. No rate of any kind is computed from these.",
@@ -10,16 +10,16 @@
     "That a headline is accurate. The register records that it was published, by whom, and when. The link is there so a reader goes and reads it."
   ],
   "counts": {
-    "items": 1703,
-    "addedThisRun": 4,
-    "carriedFromEarlierRuns": 1699,
-    "withOutlet": 1551,
+    "items": 1704,
+    "addedThisRun": 1,
+    "carriedFromEarlierRuns": 1703,
+    "withOutlet": 1552,
     "bySubject": {
-      "scst": 1176,
+      "scst": 1177,
       "pmshri": 527
     },
     "queriesAsked": 20,
-    "offSubjectDropped": 319
+    "offSubjectDropped": 315
   },
   "byFacet": [
     {
@@ -40,7 +40,7 @@
     },
     {
       "key": "allegation",
-      "n": 72
+      "n": 73
     },
     {
       "key": "false-finding",
@@ -173,6 +173,10 @@
       "n": 11
     },
     {
+      "key": "NDTV",
+      "n": 11
+    },
+    {
       "key": "Citizens for Justice and Peace | CJP",
       "n": 10
     },
@@ -198,10 +202,6 @@
     },
     {
       "key": "EdexLive",
-      "n": 10
-    },
-    {
-      "key": "NDTV",
       "n": 10
     },
     {
@@ -296,9 +296,9 @@
       "subject": "scst",
       "expect": "use",
       "google": 100,
-      "bing": 10,
-      "kept": 3,
-      "offSubject": 8
+      "bing": 0,
+      "kept": 1,
+      "offSubject": 5
     },
     {
       "id": "act-registered",
@@ -306,7 +306,7 @@
       "subject": "scst",
       "expect": "use",
       "google": 100,
-      "bing": 2,
+      "bing": 3,
       "kept": 0,
       "offSubject": 13
     },
@@ -325,8 +325,8 @@
       "label": "Atrocities reported",
       "subject": "scst",
       "expect": "use",
-      "google": 53,
-      "bing": 5,
+      "google": 54,
+      "bing": 6,
       "kept": 0,
       "offSubject": 7
     },
@@ -355,10 +355,10 @@
       "label": "Acquittals",
       "subject": "scst",
       "expect": "acquittal",
-      "google": 96,
-      "bing": 3,
+      "google": 97,
+      "bing": 2,
       "kept": 0,
-      "offSubject": 44
+      "offSubject": 42
     },
     {
       "id": "act-hostile",
@@ -377,7 +377,7 @@
       "expect": "allegation",
       "google": 50,
       "bing": 0,
-      "kept": 1,
+      "kept": 0,
       "offSubject": 11
     },
     {
@@ -398,7 +398,7 @@
       "google": 49,
       "bing": 2,
       "kept": 0,
-      "offSubject": 14
+      "offSubject": 15
     },
     {
       "id": "act-fabricated",
@@ -416,9 +416,9 @@
       "subject": "pmshri",
       "expect": "use",
       "google": 100,
-      "bing": 5,
+      "bing": 6,
       "kept": 0,
-      "offSubject": 8
+      "offSubject": 9
     },
     {
       "id": "shri-sanctioned",
@@ -445,7 +445,7 @@
       "label": "Upgrades and facilities",
       "subject": "pmshri",
       "expect": "use",
-      "google": 60,
+      "google": 61,
       "bing": 1,
       "kept": 0,
       "offSubject": 18
@@ -455,7 +455,7 @@
       "label": "States and the memorandum",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 49,
+      "google": 50,
       "bing": 1,
       "kept": 0,
       "offSubject": 6
@@ -478,7 +478,7 @@
       "google": 59,
       "bing": 3,
       "kept": 0,
-      "offSubject": 12
+      "offSubject": 11
     },
     {
       "id": "shri-criticism",
@@ -8538,7 +8538,8 @@
       "published": "2026-05-06",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOaThudVJ4RmNPcHpSZEI1bzJlYmJvM3Q5V2ZFLVBoeVZadFJrLXRYVVFFclhGREYwRkpsN2pTbkoxZGNjWGRXTUlfdGZxWGR0WEFrRDc2OXlMNnQwZGMxWXlUVUt5VEtLWXJUWnFnOUVXVTUwOEhMalhUbWZjWlozLWk5QWV4aXVSb1VScWRLc2I5dHhQbXRkWVRBN3lzWkJqdkljX0RWNGJuem9CejhCdzU2MNIBugFBVV95cUxPbmhpM1pGTndIazlEZGNZa2V2U2YyaUR5T0hpdWVfZjktQkpFZkY2dWc5NjE3aFYzNXF6alU3Ul84VTF3UzNqV2w1VkF5Rm5kaGVYOEFJbUhVR0RVUDVHQ3V1dzQ0clNybWE1YnJUTHh0eUotRzFtNjVSR0hLc3VkX2FjS3ZoTnZnaHd1bDA1NGtGUjYyRjFuUUNVWVgxVzVNcEF6aFJma1BiTmZXa1h3RmRXTG9xck5yOXc?oc=5",
       "queries": [
-        "shri-general"
+        "shri-general",
+        "shri-nep"
       ],
       "indexes": [
         "google"
@@ -28346,7 +28347,8 @@
       "published": "2026-12-19",
       "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b27146fa794499d8a942356f27dd085&url=https%3a%2f%2fwww.opindia.com%2fnews-updates%2fmadras-hc-imposes-cost-of-%25e2%2582%25b91-lakh-on-tvk-mla%2f&c=1829275591303185096&mkt=en-us",
       "queries": [
-        "act-general"
+        "act-general",
+        "act-false"
       ],
       "indexes": [
         "bing"
@@ -28384,6 +28386,22 @@
         "google"
       ],
       "firstSeen": "2026-12-19"
+    },
+    {
+      "id": "video sahil wakode death caste discrimination or misuse of sc st act",
+      "headline": "Video | Sahil Wakode Death: Caste Discrimination Or Misuse Of SC/ST Act?",
+      "subject": "scst",
+      "facet": "allegation",
+      "outlet": "NDTV",
+      "published": "2026-09-22",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSUE0WGJ1Uk1wWFlwYUJxMC1yb2JkemZTWjdnUW1TUFc3TThpWEJtSzkzdzVKTHF5RU9YbmJtSVJWQ2UyS25pRDdYSjJWSE1tVGpJeHRuY2c2d19yeWVDNUtsZmYxNTlodjFhYW5idGdxcEJwLXlNZlZWX2ZFdjRMN3pVUVhsMTNzblRGRllCcjdBTGJlYUNORzA1RHpBZw?oc=5",
+      "queries": [
+        "act-general"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-20"
     }
   ]
 }
