@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-20T05:42:43.408Z",
+  "builtAt": "2026-12-20T14:54:17.182Z",
   "source": "Google News and Bing News keyless RSS, queried separately per tier, three seconds apart, merged across runs. Each item carries the outlet the index names as its source.",
   "method": "Queries are asked separately rather than as one broad search, so the rarest tier — a court finding a complaint false — is reached instead of being buried under the commonest. Every item is classified from its own headline, not from the query that returned it, and an item whose headline is not on subject is dropped and counted.",
   "refusal": "An item here is evidence that an outlet published a headline on a date. It is not a verified fact and it is not a sample of coverage. No rate of any kind is computed from these.",
@@ -10,16 +10,16 @@
     "That a headline is accurate. The register records that it was published, by whom, and when. The link is there so a reader goes and reads it."
   ],
   "counts": {
-    "items": 1704,
+    "items": 1705,
     "addedThisRun": 1,
-    "carriedFromEarlierRuns": 1703,
-    "withOutlet": 1552,
+    "carriedFromEarlierRuns": 1704,
+    "withOutlet": 1553,
     "bySubject": {
-      "scst": 1177,
+      "scst": 1178,
       "pmshri": 527
     },
     "queriesAsked": 20,
-    "offSubjectDropped": 315
+    "offSubjectDropped": 316
   },
   "byFacet": [
     {
@@ -28,7 +28,7 @@
     },
     {
       "key": "use",
-      "n": 609
+      "n": 610
     },
     {
       "key": "acquittal",
@@ -296,9 +296,9 @@
       "subject": "scst",
       "expect": "use",
       "google": 100,
-      "bing": 0,
-      "kept": 1,
-      "offSubject": 5
+      "bing": 5,
+      "kept": 0,
+      "offSubject": 6
     },
     {
       "id": "act-registered",
@@ -316,9 +316,9 @@
       "subject": "scst",
       "expect": "use",
       "google": 100,
-      "bing": 1,
+      "bing": 0,
       "kept": 0,
-      "offSubject": 39
+      "offSubject": 40
     },
     {
       "id": "act-atrocity",
@@ -337,7 +337,7 @@
       "expect": "use",
       "google": 47,
       "bing": 0,
-      "kept": 0,
+      "kept": 1,
       "offSubject": 12
     },
     {
@@ -345,7 +345,7 @@
       "label": "Pendency and special courts",
       "subject": "scst",
       "expect": "use",
-      "google": 54,
+      "google": 53,
       "bing": 0,
       "kept": 0,
       "offSubject": 18
@@ -355,8 +355,8 @@
       "label": "Acquittals",
       "subject": "scst",
       "expect": "acquittal",
-      "google": 97,
-      "bing": 2,
+      "google": 95,
+      "bing": 3,
       "kept": 0,
       "offSubject": 42
     },
@@ -385,7 +385,7 @@
       "label": "Dilution and amendment",
       "subject": "scst",
       "expect": "allegation",
-      "google": 23,
+      "google": 24,
       "bing": 0,
       "kept": 0,
       "offSubject": 2
@@ -396,7 +396,7 @@
       "subject": "scst",
       "expect": "false-finding",
       "google": 49,
-      "bing": 2,
+      "bing": 1,
       "kept": 0,
       "offSubject": 15
     },
@@ -405,10 +405,10 @@
       "label": "Fabricated complaints",
       "subject": "scst",
       "expect": "false-finding",
-      "google": 30,
+      "google": 29,
       "bing": 0,
       "kept": 0,
-      "offSubject": 20
+      "offSubject": 19
     },
     {
       "id": "shri-general",
@@ -418,35 +418,35 @@
       "google": 100,
       "bing": 6,
       "kept": 0,
-      "offSubject": 9
+      "offSubject": 10
     },
     {
       "id": "shri-sanctioned",
       "label": "Schools sanctioned",
       "subject": "pmshri",
       "expect": "use",
-      "google": 34,
+      "google": 33,
       "bing": 1,
       "kept": 0,
-      "offSubject": 6
+      "offSubject": 7
     },
     {
       "id": "shri-funds",
       "label": "Funds released",
       "subject": "pmshri",
       "expect": "use",
-      "google": 64,
+      "google": 62,
       "bing": 2,
       "kept": 0,
-      "offSubject": 28
+      "offSubject": 26
     },
     {
       "id": "shri-upgrade",
       "label": "Upgrades and facilities",
       "subject": "pmshri",
       "expect": "use",
-      "google": 61,
-      "bing": 1,
+      "google": 60,
+      "bing": 0,
       "kept": 0,
       "offSubject": 18
     },
@@ -458,14 +458,14 @@
       "google": 50,
       "bing": 1,
       "kept": 0,
-      "offSubject": 6
+      "offSubject": 5
     },
     {
       "id": "shri-withheld",
       "label": "Funds withheld",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 22,
+      "google": 23,
       "bing": 2,
       "kept": 0,
       "offSubject": 9
@@ -478,14 +478,14 @@
       "google": 59,
       "bing": 3,
       "kept": 0,
-      "offSubject": 11
+      "offSubject": 12
     },
     {
       "id": "shri-criticism",
       "label": "Criticism of the scheme",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 46,
+      "google": 48,
       "bing": 0,
       "kept": 0,
       "offSubject": 34
@@ -10063,7 +10063,8 @@
         "shri-funds",
         "shri-mou",
         "shri-withheld",
-        "shri-nep"
+        "shri-nep",
+        "shri-criticism"
       ],
       "indexes": [
         "google"
@@ -19313,7 +19314,8 @@
       "published": "2026-10-15",
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOa3I0UDZYcWhXX0otY0JIZEFOLWt1MzZGczhZa01TX3UzZjdlVWZ4VGl3bTFaZnkzdVJncUtKbllpRzRHWGxOcGRaMFdXbVVhckNTSWRVRC1BbENEb09IaWZsTDBxN1JncVFDZk13WHd3NHVqVU0tN1hscTIxVy1LdGhLSzJtaDZxbHVDei1XbDFlZnQ3aWlsVnYxaUZwZ1dXWmJTdW1iSmNyTVRRN1EwWURiTWxNLUtJNHdPdmJjWEROSjVMSVhKOU5yOTJXWUhDVFluV2M2ZHNuc0Y4SlZCVURhY3fSAegBQVVfeXFMTzFrOFRDc3M3VEozTDlKdnl2ZlZaakpKZWdIU1Jwc0hBTFdHRzBpRnNSXzNmVUFWVDhZSHJQc2F5dlY2aWM1SU5OY0FON19lZUVybjhLa21meS0yYUp4RlBMTkJZMmVJd0pSR1FFNnpud3ExSTRlWFVjRjFlcnlUTEJjblNHd2syYWlrcWZOSzR5LUxpNHNNNDNkVWJOcVV2R2xGYWpIN3FtdFdIRGg5VWtWWGpaX1o5d0tzTHZwbncwM09XbTJIY2NiY3BnSDJrYXNyUEFIOXJHaGdfOWtqdUw0U0JxUEZtUg?oc=5",
       "queries": [
-        "act-general"
+        "act-general",
+        "act-registered"
       ],
       "indexes": [
         "google"
@@ -28397,6 +28399,22 @@
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOSUE0WGJ1Uk1wWFlwYUJxMC1yb2JkemZTWjdnUW1TUFc3TThpWEJtSzkzdzVKTHF5RU9YbmJtSVJWQ2UyS25pRDdYSjJWSE1tVGpJeHRuY2c2d19yeWVDNUtsZmYxNTlodjFhYW5idGdxcEJwLXlNZlZWX2ZFdjRMN3pVUVhsMTNzblRGRllCcjdBTGJlYUNORzA1RHpBZw?oc=5",
       "queries": [
         "act-general"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-20"
+    },
+    {
+      "id": "dc stresses timely relief and prosecution in atrocities cases",
+      "headline": "DC stresses timely relief and prosecution in atrocities cases",
+      "subject": "scst",
+      "facet": "use",
+      "outlet": "The Hans India",
+      "published": "2025-09-24",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQLWNvQTJ2MUVwRDdHNEFiaGE1eG5KQkhfR3dmblQ5STZCU0ZGVnlCazVBU3FWYjdmZHZjQkFUOU9ndXN5RkxLZHBWSDdhYnZCRW9OMngtRkJVYnVVNmdmM2M3TkhKM01rOHMzM19JTlJlTmxkdkpiZTdxR2FzckZ1ZFdlNlRKZ1BuLWtvdDRsUDdmVnZLcGlUQ3hnSnQ4ZlJSX1NUYjY3MHJKaDM00gGyAUFVX3lxTE5rMzV0a2N4RlBUTUV3bUM2alMxVnJjYThuNmpJQTZTWnRrMHpVeGFyMEprR0dLb0hDQjdjWjZOOFVLRVFXeFg1NU5LdkVSbUJVcEo0eS1uNjUzXzVFWEIyY2MxLUZNeTllT3ZHQnNTMDVQV29ZRjdfZUJfU0ladmZuYTFLYjVmd0dSMUJUSkJyRTM2X3FjSmtQT0I0dk1nOWVzc1NnbHhPaXhvcWFXclVPR1E?oc=5",
+      "queries": [
+        "act-compensation"
       ],
       "indexes": [
         "google"
