@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-14T22:52:34.977Z",
+  "builtAt": "2026-12-21T13:08:54.566Z",
   "source": "English Wikipedia, the Operators section of each type's article.",
   "note": "Which countries are publicly recorded as operating each type. Not an inventory — no airframe counts, and no statement of whether a given operator arms them. Not a record of combat use, which is a separate and harder claim.",
   "gap": "Incomplete by construction. Classified and small-batch transfers do not reach an encyclopaedia, and an article's Operators section is edited unevenly, so an absent country means nobody wrote it down rather than that nobody flies it.",
@@ -9,7 +9,7 @@
   "provisionalRows": 7,
   "viaNote": "An operator row carries `via` when it was read from a named subsection. Rows under a Former or Potential heading are counted in provisionalRows and are not a claim that the state operates the type today.",
   "typeCount": 18,
-  "countryCount": 72,
+  "countryCount": 73,
   "types": [
     {
       "page": "Bayraktar_TB2",
@@ -295,6 +295,10 @@
           "asWritten": ";{{Flagu|France}}"
         },
         {
+          "country": "Germany",
+          "asWritten": ";{{Flagu|Germany}}"
+        },
+        {
           "country": "India",
           "asWritten": ";{{Flagu|India}}"
         },
@@ -361,6 +365,7 @@
       "read": true,
       "method": "list",
       "unresolved": [
+        "Marineflieger",
         "INS Rajali",
         "Amendola Air Base",
         "Naval Air Station Sigonella",
@@ -404,7 +409,6 @@
       "method": "list",
       "unresolved": [
         "Naval Air Warfare Center",
-        "Key Publishing",
         "Central Intelligence Agency",
         "Special Operations Group (CIA)"
       ]
@@ -1693,6 +1697,15 @@
       ]
     },
     {
+      "country": "Germany",
+      "types": [
+        "MQ-9 Reaper"
+      ],
+      "origins": [
+        "United States"
+      ]
+    },
+    {
       "country": "Taiwan",
       "types": [
         "MQ-9 Reaper"
@@ -1877,6 +1890,34 @@
       ]
     },
     {
+      "origin": "United States",
+      "originCountry": "United States of America",
+      "operators": 21,
+      "countries": [
+        "Australia",
+        "Belgium",
+        "Canada",
+        "Colombia",
+        "Denmark",
+        "Finland",
+        "France",
+        "Germany",
+        "Greece",
+        "India",
+        "Italy",
+        "Japan",
+        "Morocco",
+        "Netherlands",
+        "Poland",
+        "Spain",
+        "Taiwan",
+        "Turkey",
+        "United Arab Emirates",
+        "United Kingdom",
+        "United States of America"
+      ]
+    },
+    {
       "origin": "Israel",
       "originCountry": "Israel",
       "operators": 21,
@@ -1901,33 +1942,6 @@
         "Spain",
         "Thailand",
         "Turkey",
-        "United States of America"
-      ]
-    },
-    {
-      "origin": "United States",
-      "originCountry": "United States of America",
-      "operators": 20,
-      "countries": [
-        "Australia",
-        "Belgium",
-        "Canada",
-        "Colombia",
-        "Denmark",
-        "Finland",
-        "France",
-        "Greece",
-        "India",
-        "Italy",
-        "Japan",
-        "Morocco",
-        "Netherlands",
-        "Poland",
-        "Spain",
-        "Taiwan",
-        "Turkey",
-        "United Arab Emirates",
-        "United Kingdom",
         "United States of America"
       ]
     },
