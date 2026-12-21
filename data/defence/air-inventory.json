@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-14T20:57:52.162Z",
+  "builtAt": "2026-12-21T11:53:21.928Z",
   "source": "English Wikipedia's per-force 'List of active … aircraft' articles, read header-first. Those articles compile mostly from IISS's Military Balance and FlightGlobal's World Air Forces, and carry those publications' lag and their disagreements.",
   "method": "Tables are matched on their headers, never on column position. A table without both an aircraft column and a quantity column is skipped and counted rather than read by guessing. A quantity cell yields a number only when it carries one unambiguously; a range, a dash or prose yields null, which is counted separately and never treated as zero. A force whose quantity cells parsed less than sixty per cent of the time has its fleet total withheld while its list of types is kept.",
   "refusal": "No fleet total is reconciled against another catalogue, and no aircraft is resolved to a base. Every number here says 'a public catalogue lists this many', which is a weaker claim than 'this country has this many' and is the only one the source supports.",
@@ -12,8 +12,8 @@
   "counts": {
     "forces": 13,
     "types": 787,
-    "counted": 640,
-    "unreadable": 147,
+    "counted": 642,
+    "unreadable": 145,
     "totalsWithheld": 1,
     "failed": 1
   },
@@ -157,7 +157,7 @@
       "types": 61,
       "counted": 58,
       "unreadable": 3,
-      "total": 3652,
+      "total": 3900,
       "tablesRead": 1,
       "tablesSkipped": 0
     },
@@ -399,7 +399,7 @@
       "types": 180,
       "counted": 131,
       "unreadable": 49,
-      "total": 11414,
+      "total": 11536,
       "tablesRead": 6,
       "tablesSkipped": 0
     },
@@ -711,7 +711,7 @@
           "typeAt": 0,
           "serviceAt": 4,
           "used": true,
-          "filled": 29
+          "filled": 30
         },
         {
           "headers": [
@@ -761,9 +761,9 @@
         }
       ],
       "types": 32,
-      "counted": 27,
-      "unreadable": 5,
-      "total": 602,
+      "counted": 28,
+      "unreadable": 4,
+      "total": 603,
       "tablesRead": 1,
       "tablesSkipped": 4
     },
@@ -811,11 +811,11 @@
             "In service",
             "Notes"
           ],
-          "rows": 36,
+          "rows": 37,
           "typeAt": 0,
           "serviceAt": 4,
           "used": true,
-          "filled": 29
+          "filled": 30
         },
         {
           "headers": [
@@ -841,17 +841,17 @@
             "In service",
             "Notes"
           ],
-          "rows": 10,
+          "rows": 9,
           "typeAt": 0,
           "serviceAt": 4,
           "used": true,
-          "filled": 8
+          "filled": 7
         }
       ],
       "types": 42,
-      "counted": 39,
-      "unreadable": 3,
-      "total": 667,
+      "counted": 40,
+      "unreadable": 2,
+      "total": 669,
       "tablesRead": 3,
       "tablesSkipped": 0
     },
@@ -2902,8 +2902,8 @@
       "origin": "China",
       "role": "",
       "variant": "J-11/B/BS/BG",
-      "inService": 245,
-      "inServiceRaw": "245"
+      "inService": 440,
+      "inServiceRaw": "440 - 450"
     },
     {
       "iso": "CHN",
@@ -2924,8 +2924,8 @@
       "origin": "China",
       "role": "",
       "variant": "J-35A",
-      "inService": 4,
-      "inServiceRaw": "4"
+      "inService": 57,
+      "inServiceRaw": "57+"
     },
     {
       "iso": "CHN",
@@ -4321,8 +4321,8 @@
       "origin": "General Atomics",
       "role": "Multi-mission",
       "variant": "",
-      "inService": 55,
-      "inServiceRaw": "55"
+      "inService": 135,
+      "inServiceRaw": "135"
     },
     {
       "iso": "USA",
@@ -5179,8 +5179,8 @@
       "origin": "Grumman",
       "role": "Carrier Onboard Delivery (COD)",
       "variant": "",
-      "inService": 26,
-      "inServiceRaw": "26"
+      "inService": 0,
+      "inServiceRaw": "0"
     },
     {
       "iso": "USA",
@@ -5399,8 +5399,8 @@
       "origin": "Lockheed Martin",
       "role": "Carrier-based Strike Fighter",
       "variant": "",
-      "inService": 45,
-      "inServiceRaw": "45"
+      "inService": 91,
+      "inServiceRaw": "91"
     },
     {
       "iso": "USA",
@@ -5685,8 +5685,8 @@
       "origin": "Bell Boeing",
       "role": "Carrier Onboard Delivery (COD)",
       "variant": "",
-      "inService": 19,
-      "inServiceRaw": "19"
+      "inService": 41,
+      "inServiceRaw": "41+6"
     },
     {
       "iso": "USA",
@@ -8446,8 +8446,8 @@
       "origin": "Brazil",
       "role": "",
       "variant": "",
-      "inService": null,
-      "inServiceRaw": ""
+      "inService": 1,
+      "inServiceRaw": "1"
     },
     {
       "iso": "KOR",
@@ -9069,6 +9069,17 @@
       "iso": "BRA",
       "country": "Brazil",
       "force": "Brazil (all services)",
+      "type": "Airbus A319ACJ",
+      "origin": "Europe",
+      "role": "",
+      "variant": "VC-1A",
+      "inService": 1,
+      "inServiceRaw": "1"
+    },
+    {
+      "iso": "BRA",
+      "country": "Brazil",
+      "force": "Brazil (all services)",
       "type": "Embraer C-390",
       "origin": "Brazil",
       "role": "",
@@ -9249,8 +9260,8 @@
       "origin": "Israel",
       "role": "",
       "variant": "",
-      "inService": 1,
-      "inServiceRaw": "1"
+      "inService": 2,
+      "inServiceRaw": "2"
     },
     {
       "iso": "BRA",
@@ -9394,17 +9405,6 @@
       "variant": "IH-6",
       "inService": 5,
       "inServiceRaw": "5"
-    },
-    {
-      "iso": "BRA",
-      "country": "Brazil",
-      "force": "Brazil (all services)",
-      "type": "A-4 Skyhawk",
-      "origin": "United States",
-      "role": "",
-      "variant": "TA-4KU",
-      "inService": null,
-      "inServiceRaw": "last1=International Institute for Strategic Studies |author1-link=International Institute for Strategic Studies |title=The Military Balance 2024 |date=13 February 2024 |publisher=Routledge |isbn=978-1032780047 |edition=1st |pages=416-420}}"
     },
     {
       "iso": "BGD",
