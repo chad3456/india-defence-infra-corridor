@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-21T13:32:05.431Z",
+ "builtAt": "2026-12-21T23:49:01.256Z",
  "egress": "Direct fetch only. No unblocker is configured, so hosts that refuse a direct fetch are simply absent.",
  "note": "Publicly announced procurement and publicly catalogued inventories. Not an order of battle: nobody publishes how many of each system a country holds, and no count is estimated here.",
  "gap": "SIPRI arms-transfer values (TIV) are not reachable — fourteen candidate slugs were probed across two rounds and all returned 404, and SIPRI's own database sits behind a query form. Deal values come from the news layer with a corroboration grade rather than from SIPRI.",
@@ -206561,7 +206561,7 @@
    "outlet": "Defense News",
    "ok": true,
    "items": 10,
-   "kept": 1,
+   "kept": 0,
    "via": "direct"
   },
   {
@@ -206574,22 +206574,22 @@
   {
    "outlet": "Defense One",
    "ok": true,
-   "items": 22,
+   "items": 23,
    "kept": 1,
    "via": "direct"
   },
   {
    "outlet": "Naval News",
-   "ok": false,
-   "items": 0,
+   "ok": true,
+   "items": 10,
    "kept": 0,
-   "via": "unconfigured"
+   "via": "direct"
   },
   {
    "outlet": "Defence Blog",
    "ok": true,
    "items": 10,
-   "kept": 2,
+   "kept": 1,
    "via": "direct"
   }
  ],
@@ -206627,24 +206627,6 @@
    "primary": false
   },
   {
-   "id": "ev-nr13oz",
-   "kind": "order",
-   "systems": [],
-   "countries": [
-    "Germany"
-   ],
-   "value": {
-    "amount": 1900000000,
-    "currency": "USD",
-    "asWritten": "$1.9 billion"
-   },
-   "date": "2026-12-18",
-   "outlet": "Defense News",
-   "url": "https://www.defensenews.com/industry/techwatch/2026/12/18/germany-rtxs-raytheon-ink-1-9-billion-deal-for-patriot-fire-units/",
-   "headline": "Germany, RTX’s Raytheon ink $1.9 billion deal for Patriot fire units",
-   "primary": false
-  },
-  {
    "id": "ev-tf15o",
    "kind": "order",
    "systems": [],
@@ -206660,6 +206642,24 @@
    "outlet": "Breaking Defense",
    "url": "https://breakingdefense.com/2026/12/brazil-to-buy-16-more-gripens-in-2-1b-deal/",
    "headline": "Brazil to buy 16 more Gripens in $2.1B deal",
+   "primary": false
+  },
+  {
+   "id": "ev-nr13oz",
+   "kind": "order",
+   "systems": [],
+   "countries": [
+    "Germany"
+   ],
+   "value": {
+    "amount": 1900000000,
+    "currency": "USD",
+    "asWritten": "$1.9 billion"
+   },
+   "date": "2026-12-18",
+   "outlet": "Defense News",
+   "url": "https://www.defensenews.com/industry/techwatch/2026/12/18/germany-rtxs-raytheon-ink-1-9-billion-deal-for-patriot-fire-units/",
+   "headline": "Germany, RTX’s Raytheon ink $1.9 billion deal for Patriot fire units",
    "primary": false
   },
   {
@@ -210520,6 +210520,43 @@
    "verdict": "outlets disagree on the value"
   },
   {
+   "key": "order||brazil",
+   "systems": [],
+   "countries": [
+    "Brazil"
+   ],
+   "kind": "order",
+   "events": [
+    {
+     "id": "ev-tf15o",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "Brazil"
+     ],
+     "value": {
+      "amount": 2100000000,
+      "currency": "USD",
+      "asWritten": "$2.1B"
+     },
+     "date": "2026-12-18",
+     "outlet": "Breaking Defense",
+     "url": "https://breakingdefense.com/2026/12/brazil-to-buy-16-more-gripens-in-2-1b-deal/",
+     "headline": "Brazil to buy 16 more Gripens in $2.1B deal",
+     "primary": false
+    }
+   ],
+   "outlets": [
+    "Breaking Defense"
+   ],
+   "value": {
+    "amount": 2100000000,
+    "currency": "USD",
+    "asWritten": "$2.1B"
+   },
+   "verdict": "a single report, uncorroborated"
+  },
+  {
    "key": "order||germany",
    "systems": [],
    "countries": [
@@ -210598,43 +210635,6 @@
    ],
    "value": null,
    "verdict": "outlets disagree on the value"
-  },
-  {
-   "key": "order||brazil",
-   "systems": [],
-   "countries": [
-    "Brazil"
-   ],
-   "kind": "order",
-   "events": [
-    {
-     "id": "ev-tf15o",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "Brazil"
-     ],
-     "value": {
-      "amount": 2100000000,
-      "currency": "USD",
-      "asWritten": "$2.1B"
-     },
-     "date": "2026-12-18",
-     "outlet": "Breaking Defense",
-     "url": "https://breakingdefense.com/2026/12/brazil-to-buy-16-more-gripens-in-2-1b-deal/",
-     "headline": "Brazil to buy 16 more Gripens in $2.1B deal",
-     "primary": false
-    }
-   ],
-   "outlets": [
-    "Breaking Defense"
-   ],
-   "value": {
-    "amount": 2100000000,
-    "currency": "USD",
-    "asWritten": "$2.1B"
-   },
-   "verdict": "a single report, uncorroborated"
   },
   {
    "key": "order||united kingdom",
