@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-20T23:54:11.508Z",
+  "builtAt": "2026-12-21T06:24:31.070Z",
   "source": "Google News and Bing News keyless RSS, queried separately per tier, three seconds apart, merged across runs. Each item carries the outlet the index names as its source.",
   "method": "Queries are asked separately rather than as one broad search, so the rarest tier — a court finding a complaint false — is reached instead of being buried under the commonest. Every item is classified from its own headline, not from the query that returned it, and an item whose headline is not on subject is dropped and counted.",
   "refusal": "An item here is evidence that an outlet published a headline on a date. It is not a verified fact and it is not a sample of coverage. No rate of any kind is computed from these.",
@@ -10,29 +10,29 @@
     "That a headline is accurate. The register records that it was published, by whom, and when. The link is there so a reader goes and reads it."
   ],
   "counts": {
-    "items": 1707,
-    "addedThisRun": 1,
-    "carriedFromEarlierRuns": 1706,
-    "withOutlet": 1555,
+    "items": 1711,
+    "addedThisRun": 4,
+    "carriedFromEarlierRuns": 1707,
+    "withOutlet": 1559,
     "bySubject": {
-      "scst": 1179,
-      "pmshri": 528
+      "scst": 1182,
+      "pmshri": 529
     },
     "queriesAsked": 20,
-    "offSubjectDropped": 319
+    "offSubjectDropped": 311
   },
   "byFacet": [
     {
       "key": "unclassified",
-      "n": 824
+      "n": 826
     },
     {
       "key": "use",
-      "n": 611
+      "n": 612
     },
     {
       "key": "acquittal",
-      "n": 101
+      "n": 102
     },
     {
       "key": "dispute",
@@ -50,11 +50,11 @@
   "byOutlet": [
     {
       "key": "Lawtext",
-      "n": 156
+      "n": 157
     },
     {
       "key": "The Times of India",
-      "n": 128
+      "n": 129
     },
     {
       "key": "The Indian Express",
@@ -307,8 +307,8 @@
       "expect": "use",
       "google": 100,
       "bing": 3,
-      "kept": 0,
-      "offSubject": 14
+      "kept": 1,
+      "offSubject": 13
     },
     {
       "id": "act-convicted",
@@ -318,17 +318,17 @@
       "google": 100,
       "bing": 1,
       "kept": 0,
-      "offSubject": 40
+      "offSubject": 41
     },
     {
       "id": "act-atrocity",
       "label": "Atrocities reported",
       "subject": "scst",
       "expect": "use",
-      "google": 54,
+      "google": 53,
       "bing": 7,
       "kept": 1,
-      "offSubject": 8
+      "offSubject": 7
     },
     {
       "id": "act-compensation",
@@ -345,10 +345,10 @@
       "label": "Pendency and special courts",
       "subject": "scst",
       "expect": "use",
-      "google": 53,
+      "google": 52,
       "bing": 0,
       "kept": 0,
-      "offSubject": 18
+      "offSubject": 17
     },
     {
       "id": "act-acquittal",
@@ -356,16 +356,16 @@
       "subject": "scst",
       "expect": "acquittal",
       "google": 94,
-      "bing": 3,
-      "kept": 0,
-      "offSubject": 43
+      "bing": 2,
+      "kept": 1,
+      "offSubject": 41
     },
     {
       "id": "act-hostile",
       "label": "Hostile witnesses",
       "subject": "scst",
       "expect": "acquittal",
-      "google": 24,
+      "google": 23,
       "bing": 0,
       "kept": 0,
       "offSubject": 9
@@ -375,7 +375,7 @@
       "label": "Misuse alleged",
       "subject": "scst",
       "expect": "allegation",
-      "google": 49,
+      "google": 48,
       "bing": 0,
       "kept": 0,
       "offSubject": 10
@@ -385,7 +385,7 @@
       "label": "Dilution and amendment",
       "subject": "scst",
       "expect": "allegation",
-      "google": 24,
+      "google": 23,
       "bing": 0,
       "kept": 0,
       "offSubject": 2
@@ -416,9 +416,9 @@
       "subject": "pmshri",
       "expect": "use",
       "google": 100,
-      "bing": 6,
+      "bing": 7,
       "kept": 0,
-      "offSubject": 10
+      "offSubject": 11
     },
     {
       "id": "shri-sanctioned",
@@ -427,35 +427,35 @@
       "expect": "use",
       "google": 33,
       "bing": 1,
-      "kept": 0,
-      "offSubject": 7
+      "kept": 1,
+      "offSubject": 6
     },
     {
       "id": "shri-funds",
       "label": "Funds released",
       "subject": "pmshri",
       "expect": "use",
-      "google": 61,
+      "google": 58,
       "bing": 2,
       "kept": 0,
-      "offSubject": 24
+      "offSubject": 21
     },
     {
       "id": "shri-upgrade",
       "label": "Upgrades and facilities",
       "subject": "pmshri",
       "expect": "use",
-      "google": 59,
-      "bing": 1,
+      "google": 58,
+      "bing": 0,
       "kept": 0,
-      "offSubject": 17
+      "offSubject": 16
     },
     {
       "id": "shri-mou",
       "label": "States and the memorandum",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 50,
+      "google": 49,
       "bing": 2,
       "kept": 0,
       "offSubject": 5
@@ -475,8 +475,8 @@
       "label": "The policy behind it",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 60,
-      "bing": 1,
+      "google": 58,
+      "bing": 3,
       "kept": 0,
       "offSubject": 12
     },
@@ -28454,6 +28454,70 @@
         "google"
       ],
       "firstSeen": "2026-12-20"
+    },
+    {
+      "id": "delhi court rejects ajeet bharti s anticipatory bail plea in sc st act case",
+      "headline": "Delhi Court Rejects Ajeet Bharti’s Anticipatory Bail Plea In SC/ST Act Case",
+      "subject": "scst",
+      "facet": "unclassified",
+      "outlet": "The Bar Bulletin",
+      "published": "2026-09-07",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVmlkVk05Z2F0SnVqQjdsMDRFR2FPZkVMa0ozNEEtMGRlZ2VVYjdaSWZoYW9qVEsxZUo0VkVMc0JGSjhpWkRyVjA2STVHZlZsMWdxeHlOSE4xXzBGYktQb250d0FyOVJ1VU1zbG9pcVRHWjRJQlZTNlVUZlpya1N5Q0w2TQ?oc=5",
+      "queries": [
+        "act-registered"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "dalit atrocity case witness slashed with blade",
+      "headline": "Dalit atrocity case witness slashed with blade",
+      "subject": "scst",
+      "facet": "use",
+      "outlet": "The Times of India",
+      "published": "2017-10-04",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYkVRZWJqQ1hETEw2anBwWjJqSDQ1Qnd4VzdsOEpVYWtBT1JWTW81OFRXM3ZieFIzZ3NXa0ZRWnhRclF5ZEtjN19fZFBsVmtuVmN3ZUdPamtOVFhEa1VYVWVjUjVkMEY2ZTFhQ2Q4Z1V4V3BKdDgwdl9FYnk5MWRlcVo4MG1OM2dfVnM0X0FOOFRoZk00NmlzSHJERzJkcklwdFZFOEhXMFlfN3ZWYkVZTkMxNDhPYTBMbC11MmJOWdIBxAFBVV95cUxNb2tPLWt0T01UR3ptbG5uOGRUdWVQSC1GUm1RZW9aUVo0V2pDTm5ZMHN6blpmaENaMnRFbDFBd1RMRTdJMlJNYkZOTmtQQjB5NHpvdGxmWG1FMHE0b3ZNN29CdW1KZEVqWDFreXQzLUFCZ1NCdnZsUDhOX01saGc2QlJYUXpSZUlkUW5EWXBURG1BWmZsSHN1MlhRZzJCTFVjc1RlTWIycFNpNFl5VnhLdUxzOTFHUG16aVktbDN6M3EtNXgx?oc=5",
+      "queries": [
+        "act-atrocity"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "bombay high court acquits appellant in sc st atrocity case due to lack of caste based inte",
+      "headline": "Bombay High Court Acquits Appellant in SC/ST Atrocity Case Due to Lack of Caste-Based Intent and Allows Compounding of IPC Offences. Conviction under Section 3(1)(xi) of SC & ST (Prevention of Atrocities) Act, 1989 set aside as no evidence that offence",
+      "subject": "scst",
+      "facet": "acquittal",
+      "outlet": "Lawtext",
+      "published": "2026-12-11",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE81QWUwZkFqNWxlaENyV0g5Nm80czZaeDRJQkNfNDVhREN6MW1UNWlfM0NRTkljYkRtU241ZGJwRFNNeGh4a1MyQy1mNDhSSllVd29VZ3Jmc0l5Nzk0Z2xrcm1aYjIwRTdP?oc=5",
+      "queries": [
+        "act-acquittal"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "kerala signed pm shri mou but skipped follow upsteps centre",
+      "headline": "Kerala signed PM SHRI MoU, but skipped follow-upsteps: Centre",
+      "subject": "pmshri",
+      "facet": "unclassified",
+      "outlet": "Kerala Kaumudi",
+      "published": "2026-07-30",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPa3RHZjFnOWJ2dXdOY0Q5MndsRmhCRVdYUmFPY2RVZjlEYkZqb1VLOUpYaUZxOFZTVEhYR0tBTXdTX3lpUERaM1hXY042RGlpSGZBRjVSSmxSNWl3eDRTaXUzVVpuTDRPWGoxZjFqczdudnBQRTVRaDlCSWZLUEZMbFo4eFBMaDhFYlRoMEJtLUlBcUFDcFZPZmNHbVpidWZpdHpFelpTaUk?oc=5",
+      "queries": [
+        "shri-sanctioned"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-21"
     }
   ]
 }
