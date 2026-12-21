@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-21T05:39:44.409Z",
-  "previousBuild": "2026-12-20T23:34:11.539Z",
+  "builtAt": "2026-12-21T17:55:39.461Z",
+  "previousBuild": "2026-12-21T05:39:44.409Z",
   "source": "14 defence and security publishers, read as RSS. Each was probed before being added; outlets whose feeds did not answer are absent rather than listed and broken.",
   "method": "Every item is tested twice — once against a military vocabulary and once against five theme vocabularies — and kept only when both match, because 'AI' and 'drone' appear constantly in civil reporting. Items whose headlines are near-duplicates are folded into one story and the outlets behind it are counted, so a story's grade is the number of independent newsrooms carrying it. The register accumulates across scheduled runs and drops stories not seen for two years.",
   "refusal": "Nothing here is written by this project. A story is a headline someone else published, the outlets that published it, and what a keyword classifier made of it. No prose is generated, no claim is verified, and a high corroboration count means many newsrooms carried something — not that it is true.",
@@ -12,14 +12,14 @@
     "Which stories matter. Ordering is by corroboration and recency, both mechanical. Neither is a judgement about significance."
   ],
   "counts": {
-    "stories": 512,
-    "createdThisRun": 0,
+    "stories": 515,
+    "createdThisRun": 3,
     "corroboratedThisRun": 0,
-    "feedsAnswered": 14,
+    "feedsAnswered": 13,
     "feedsTried": 14,
-    "itemsSeen": 216,
+    "itemsSeen": 175,
     "corroboration": {
-      "one": 444,
+      "one": 447,
       "two": 35,
       "threePlus": 33
     }
@@ -28,12 +28,12 @@
     {
       "id": "drone",
       "label": "Drones and loitering munitions",
-      "n": 274
+      "n": 275
     },
     {
       "id": "autonomy",
       "label": "Autonomous and unmanned systems",
-      "n": 151
+      "n": 153
     },
     {
       "id": "cyber-ew",
@@ -43,7 +43,7 @@
     {
       "id": "targeting",
       "label": "Targeting, ISR and decision systems",
-      "n": 42
+      "n": 43
     },
     {
       "id": "military-ai",
@@ -147,14 +147,14 @@
     {
       "outlet": "The War Zone",
       "ok": true,
-      "items": 29,
+      "items": 28,
       "kept": 2
     },
     {
       "outlet": "Indian Defence Research Wing",
       "ok": true,
-      "items": 30,
-      "kept": 1
+      "items": 0,
+      "kept": 0
     },
     {
       "outlet": "Military Times",
@@ -172,7 +172,7 @@
       "outlet": "C4ISRNET",
       "ok": true,
       "items": 10,
-      "kept": 2
+      "kept": 1
     },
     {
       "outlet": "DefenseScoop",
@@ -184,7 +184,7 @@
       "outlet": "Defence Industry Europe",
       "ok": true,
       "items": 10,
-      "kept": 0
+      "kept": 3
     },
     {
       "outlet": "Defense News",
@@ -206,9 +206,10 @@
     },
     {
       "outlet": "Naval News",
-      "ok": true,
-      "items": 10,
-      "kept": 1
+      "ok": false,
+      "items": 0,
+      "kept": 0,
+      "error": "HTTP 503"
     },
     {
       "outlet": "Defence Blog",
@@ -2171,6 +2172,58 @@
           "outlet": "Defense News",
           "url": "https://www.defensenews.com/news/your-military/2026/09/16/us-military-must-adapt-as-formations-will-be-hunted-by-autonomous-systems-caine-says/",
           "published": "2026-09-16"
+        }
+      ]
+    },
+    {
+      "id": "https://defence-industry.eu/kongsberg-says-it-will-supply-sonar-for-canadian-navys-first-operational-autonomous-surface-vessel/",
+      "headline": "Kongsberg says it will supply sonar for Canadian navy’s first operational autonomous surface vessel",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "themes": [
+        "autonomy"
+      ],
+      "countries": [],
+      "sources": [
+        {
+          "outlet": "Defence Industry Europe",
+          "url": "https://defence-industry.eu/kongsberg-says-it-will-supply-sonar-for-canadian-navys-first-operational-autonomous-surface-vessel/",
+          "published": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "https://defence-industry.eu/thales-signs-contract-with-peruvian-air-force-for-ground-master-400-alpha-long-range-surveillance-radar/",
+      "headline": "Thales signs contract with Peruvian Air Force for Ground Master 400 Alpha long-range surveillance radar",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "themes": [
+        "targeting"
+      ],
+      "countries": [],
+      "sources": [
+        {
+          "outlet": "Defence Industry Europe",
+          "url": "https://defence-industry.eu/thales-signs-contract-with-peruvian-air-force-for-ground-master-400-alpha-long-range-surveillance-radar/",
+          "published": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "https://defence-industry.eu/u-s-air-force-tests-future-of-aerial-warfare-at-emerald-flag-as-cca-drone-capabilities-mature/",
+      "headline": "U.S. Air Force tests future of aerial warfare at Emerald Flag as CCA drone capabilities mature",
+      "firstSeen": "2026-12-21",
+      "lastSeen": "2026-12-21",
+      "themes": [
+        "autonomy",
+        "drone"
+      ],
+      "countries": [],
+      "sources": [
+        {
+          "outlet": "Defence Industry Europe",
+          "url": "https://defence-industry.eu/u-s-air-force-tests-future-of-aerial-warfare-at-emerald-flag-as-cca-drone-capabilities-mature/",
+          "published": "2026-12-21"
         }
       ]
     },
