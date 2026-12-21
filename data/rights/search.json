@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-21T06:24:31.070Z",
+  "builtAt": "2026-12-21T18:16:07.636Z",
   "source": "Google News and Bing News keyless RSS, queried separately per tier, three seconds apart, merged across runs. Each item carries the outlet the index names as its source.",
   "method": "Queries are asked separately rather than as one broad search, so the rarest tier — a court finding a complaint false — is reached instead of being buried under the commonest. Every item is classified from its own headline, not from the query that returned it, and an item whose headline is not on subject is dropped and counted.",
   "refusal": "An item here is evidence that an outlet published a headline on a date. It is not a verified fact and it is not a sample of coverage. No rate of any kind is computed from these.",
@@ -10,25 +10,25 @@
     "That a headline is accurate. The register records that it was published, by whom, and when. The link is there so a reader goes and reads it."
   ],
   "counts": {
-    "items": 1711,
+    "items": 1715,
     "addedThisRun": 4,
-    "carriedFromEarlierRuns": 1707,
-    "withOutlet": 1559,
+    "carriedFromEarlierRuns": 1711,
+    "withOutlet": 1561,
     "bySubject": {
-      "scst": 1182,
+      "scst": 1186,
       "pmshri": 529
     },
     "queriesAsked": 20,
-    "offSubjectDropped": 311
+    "offSubjectDropped": 315
   },
   "byFacet": [
     {
       "key": "unclassified",
-      "n": 826
+      "n": 829
     },
     {
       "key": "use",
-      "n": 612
+      "n": 613
     },
     {
       "key": "acquittal",
@@ -129,12 +129,12 @@
       "n": 16
     },
     {
-      "key": "Onmanorama",
+      "key": "Court Book",
       "n": 15
     },
     {
-      "key": "Court Book",
-      "n": 14
+      "key": "Onmanorama",
+      "n": 15
     },
     {
       "key": "Mathrubhumi English",
@@ -306,9 +306,9 @@
       "subject": "scst",
       "expect": "use",
       "google": 100,
-      "bing": 3,
-      "kept": 1,
-      "offSubject": 13
+      "bing": 11,
+      "kept": 4,
+      "offSubject": 15
     },
     {
       "id": "act-convicted",
@@ -316,18 +316,18 @@
       "subject": "scst",
       "expect": "use",
       "google": 100,
-      "bing": 1,
+      "bing": 0,
       "kept": 0,
-      "offSubject": 41
+      "offSubject": 40
     },
     {
       "id": "act-atrocity",
       "label": "Atrocities reported",
       "subject": "scst",
       "expect": "use",
-      "google": 53,
-      "bing": 7,
-      "kept": 1,
+      "google": 54,
+      "bing": 6,
+      "kept": 0,
       "offSubject": 7
     },
     {
@@ -335,7 +335,7 @@
       "label": "Compensation and relief",
       "subject": "scst",
       "expect": "use",
-      "google": 47,
+      "google": 46,
       "bing": 0,
       "kept": 0,
       "offSubject": 12
@@ -345,8 +345,8 @@
       "label": "Pendency and special courts",
       "subject": "scst",
       "expect": "use",
-      "google": 52,
-      "bing": 0,
+      "google": 50,
+      "bing": 5,
       "kept": 0,
       "offSubject": 17
     },
@@ -355,17 +355,17 @@
       "label": "Acquittals",
       "subject": "scst",
       "expect": "acquittal",
-      "google": 94,
+      "google": 90,
       "bing": 2,
-      "kept": 1,
-      "offSubject": 41
+      "kept": 0,
+      "offSubject": 40
     },
     {
       "id": "act-hostile",
       "label": "Hostile witnesses",
       "subject": "scst",
       "expect": "acquittal",
-      "google": 23,
+      "google": 22,
       "bing": 0,
       "kept": 0,
       "offSubject": 9
@@ -375,10 +375,10 @@
       "label": "Misuse alleged",
       "subject": "scst",
       "expect": "allegation",
-      "google": 48,
+      "google": 47,
       "bing": 0,
       "kept": 0,
-      "offSubject": 10
+      "offSubject": 9
     },
     {
       "id": "act-dilution",
@@ -398,7 +398,7 @@
       "google": 49,
       "bing": 2,
       "kept": 0,
-      "offSubject": 15
+      "offSubject": 16
     },
     {
       "id": "act-fabricated",
@@ -416,18 +416,18 @@
       "subject": "pmshri",
       "expect": "use",
       "google": 100,
-      "bing": 7,
+      "bing": 6,
       "kept": 0,
-      "offSubject": 11
+      "offSubject": 10
     },
     {
       "id": "shri-sanctioned",
       "label": "Schools sanctioned",
       "subject": "pmshri",
       "expect": "use",
-      "google": 33,
+      "google": 32,
       "bing": 1,
-      "kept": 1,
+      "kept": 0,
       "offSubject": 6
     },
     {
@@ -435,20 +435,20 @@
       "label": "Funds released",
       "subject": "pmshri",
       "expect": "use",
-      "google": 58,
-      "bing": 2,
+      "google": 59,
+      "bing": 1,
       "kept": 0,
-      "offSubject": 21
+      "offSubject": 23
     },
     {
       "id": "shri-upgrade",
       "label": "Upgrades and facilities",
       "subject": "pmshri",
       "expect": "use",
-      "google": 58,
+      "google": 57,
       "bing": 0,
       "kept": 0,
-      "offSubject": 16
+      "offSubject": 18
     },
     {
       "id": "shri-mou",
@@ -456,7 +456,7 @@
       "subject": "pmshri",
       "expect": "dispute",
       "google": 49,
-      "bing": 2,
+      "bing": 1,
       "kept": 0,
       "offSubject": 5
     },
@@ -468,7 +468,7 @@
       "google": 22,
       "bing": 2,
       "kept": 0,
-      "offSubject": 9
+      "offSubject": 10
     },
     {
       "id": "shri-nep",
@@ -485,7 +485,7 @@
       "label": "Criticism of the scheme",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 52,
+      "google": 51,
       "bing": 0,
       "kept": 0,
       "offSubject": 37
@@ -27643,7 +27643,8 @@
         "act-registered"
       ],
       "indexes": [
-        "google"
+        "google",
+        "bing"
       ],
       "firstSeen": "2026-12-17"
     },
@@ -28013,7 +28014,8 @@
       "published": "2026-12-18",
       "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b259c74fee74730adf49b24ca4ef6b0&url=https%3a%2f%2fwww.hindustantimes.com%2findia-news%2fdalit-man-assaulted-for-using-public-pathway-in-up-village-4-booked-101797607692058.html&c=10660391971743018766&mkt=en-us",
       "queries": [
-        "act-general"
+        "act-general",
+        "act-registered"
       ],
       "indexes": [
         "bing"
@@ -28061,7 +28063,8 @@
       "published": "2026-12-17",
       "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b259c74fee74730adf49b24ca4ef6b0&url=https%3a%2f%2fwww.newsx.com%2fentertainment%2fbigg-boss-20-fir-against-scout-op-under-scst-act-over-remark-on-yung-dsa-will-police-summon-him-from-the-house-299761%2f&c=13459709863159443075&mkt=en-us",
       "queries": [
-        "act-general"
+        "act-general",
+        "act-registered"
       ],
       "indexes": [
         "bing"
@@ -28224,7 +28227,8 @@
         "act-registered"
       ],
       "indexes": [
-        "google"
+        "google",
+        "bing"
       ],
       "firstSeen": "2026-12-19"
     },
@@ -28516,6 +28520,70 @@
       ],
       "indexes": [
         "google"
+      ],
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "supreme court to hear journalist s plea against delhi hc order on sc st act probe",
+      "headline": "Supreme Court to Hear Journalist's Plea Against Delhi HC Order on SC/ST Act Probe",
+      "subject": "scst",
+      "facet": "unclassified",
+      "outlet": "The Bar Bulletin",
+      "published": "2026-12-16",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdFQ5TjFLUXpGOGMwTWlvZndmdXZacy14cjNjcWQySS1rbGh0X1d2MlctVHQ2RWlHNkhvTUNQdnF1c0lIakVjekFqZXllWFRWMGNYMTRuS3llNkpuOHNxYTJpOU0tQm9NdVJhTzVaUFBva01Tb0NuVTZ4VjNDejR3RjFzQWdjTUxVX3BwSlB6am8?oc=5",
+      "queries": [
+        "act-registered"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "no independent witness to caste abuse in public view bombay high court quashes sc st act c",
+      "headline": "No Independent Witness to Caste Abuse in Public View: Bombay High Court Quashes SC/ST Act Charges",
+      "subject": "scst",
+      "facet": "unclassified",
+      "outlet": "Court Book",
+      "published": "2026-10-28",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPc0xMa2xVZ3NUUVlNSGRnckdOdXdzeHZvbXl3di1tblQxTjlUZzhza2taS0pHdTZQTWRQbEJGX0hqdWktRFllOHh6MjZWdTVEdEVnZ3drU205dlFlRkhfTjVUUDVMUV94dXhnellQaHl3TUJNdW5IR3k4TEgzNkJNTFpReDdiTXR6X2ZLcnpCaW9hWHJXMjFyZzViREYtUFc3MnlhN0RHMmQ5VGl3T1Fra2pNT0lHS3MxdVVpNEljcw?oc=5",
+      "queries": [
+        "act-registered"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "cec protest supreme court asks delhi hc to consider woman journalist s plea to stay invest",
+      "headline": "CEC Protest: Supreme Court Asks Delhi HC To Consider Woman Journalist's Plea To Stay Investigation In SC/ST FIR By ACP Vivek Bhagat",
+      "subject": "scst",
+      "facet": "use",
+      "outlet": null,
+      "published": "2026-12-16",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b296c7b2b324ae2ae23f4ef6b91271b&url=https%3a%2f%2fwww.livelaw.in%2ftop-stories%2fsupreme-court-cec-protest-woman-journalist-plea-against-delhi-hc-refusal-to-stay-investigation-in-delhi-police-acp-vivek-bhagat-sc-st-fir-563008&c=10721653671406545810&mkt=en-us",
+      "queries": [
+        "act-registered"
+      ],
+      "indexes": [
+        "bing"
+      ],
+      "firstSeen": "2026-12-21"
+    },
+    {
+      "id": "sc st act cases hc summons igp and dsps",
+      "headline": "SC/ST Act cases: HC summons IGP, and DSPs",
+      "subject": "scst",
+      "facet": "unclassified",
+      "outlet": null,
+      "published": "2026-12-18",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b296c7b2b324ae2ae23f4ef6b91271b&url=https%3a%2f%2fwww.thehindu.com%2fnews%2fcities%2fMadurai%2fscst-act-cases-hc-summons-igp-and-dsps%2farticle71832305.ece&c=15410326136504114976&mkt=en-us",
+      "queries": [
+        "act-registered"
+      ],
+      "indexes": [
+        "bing"
       ],
       "firstSeen": "2026-12-21"
     }
