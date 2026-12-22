@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-22T12:58:21.632Z",
+ "builtAt": "2026-12-22T22:27:03.435Z",
  "egress": "Direct fetch only. No unblocker is configured, so hosts that refuse a direct fetch are simply absent.",
  "note": "Publicly announced procurement and publicly catalogued inventories. Not an order of battle: nobody publishes how many of each system a country holds, and no count is estimated here.",
  "gap": "SIPRI arms-transfer values (TIV) are not reachable — fourteen candidate slugs were probed across two rounds and all returned 404, and SIPRI's own database sits behind a query form. Deal values come from the news layer with a corroboration grade rather than from SIPRI.",
@@ -206561,7 +206561,7 @@
    "outlet": "Defense News",
    "ok": true,
    "items": 10,
-   "kept": 0,
+   "kept": 1,
    "via": "direct"
   },
   {
@@ -206589,11 +206589,41 @@
    "outlet": "Defence Blog",
    "ok": true,
    "items": 10,
-   "kept": 3,
+   "kept": 1,
    "via": "direct"
   }
  ],
  "events": [
+  {
+   "id": "ev-1shfbi7",
+   "kind": "order",
+   "systems": [],
+   "countries": [
+    "Germany"
+   ],
+   "value": null,
+   "date": "2026-12-22",
+   "outlet": "Defense News",
+   "url": "https://www.defensenews.com/global/europe/2026/12/22/germany-places-order-for-75-leopard-2-a8-tanks-bringing-total-to-nearly-200/",
+   "headline": "Germany places order for 75 Leopard 2 A8 tanks, bringing total to nearly 200",
+   "primary": false
+  },
+  {
+   "id": "ev-a03eka",
+   "kind": "order",
+   "systems": [],
+   "countries": [
+    "United Kingdom",
+    "Saudi Arabia",
+    "Canada"
+   ],
+   "value": null,
+   "date": "2026-12-22",
+   "outlet": "Breaking Defense",
+   "url": "https://breakingdefense.com/2026/12/state-clears-potential-arms-sales-for-saudi-arabia-canada-uk/",
+   "headline": "State clears potential arms sales for Saudi Arabia, Canada, UK",
+   "primary": false
+  },
   {
    "id": "ev-1xq1og0",
    "kind": "order",
@@ -209516,6 +209546,133 @@
  ],
  "groups": [
   {
+   "key": "order||germany",
+   "systems": [],
+   "countries": [
+    "Germany"
+   ],
+   "kind": "order",
+   "events": [
+    {
+     "id": "ev-1shfbi7",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "Germany"
+     ],
+     "value": null,
+     "date": "2026-12-22",
+     "outlet": "Defense News",
+     "url": "https://www.defensenews.com/global/europe/2026/12/22/germany-places-order-for-75-leopard-2-a8-tanks-bringing-total-to-nearly-200/",
+     "headline": "Germany places order for 75 Leopard 2 A8 tanks, bringing total to nearly 200",
+     "primary": false
+    },
+    {
+     "id": "ev-nr13oz",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "Germany"
+     ],
+     "value": {
+      "amount": 1900000000,
+      "currency": "USD",
+      "asWritten": "$1.9 billion"
+     },
+     "date": "2026-12-18",
+     "outlet": "Defense News",
+     "url": "https://www.defensenews.com/industry/techwatch/2026/12/18/germany-rtxs-raytheon-ink-1-9-billion-deal-for-patriot-fire-units/",
+     "headline": "Germany, RTX’s Raytheon ink $1.9 billion deal for Patriot fire units",
+     "primary": false
+    },
+    {
+     "id": "ev-1ytut1j",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "Germany"
+     ],
+     "value": {
+      "amount": 3000000000,
+      "currency": "EUR",
+      "asWritten": "€3 billion"
+     },
+     "date": "2026-12-11",
+     "outlet": "Defense News",
+     "url": "https://www.defensenews.com/global/europe/2026/12/11/german-parliament-approves-e3-billion-in-military-purchases-mostly-patriot-missiles/",
+     "headline": "German parliament approves €3 billion in military purchases, mostly Patriot missiles",
+     "primary": false
+    },
+    {
+     "id": "ev-mn8k8k",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "Germany"
+     ],
+     "value": null,
+     "date": "2026-10-08",
+     "outlet": "Naval News",
+     "url": "https://www.navalnews.com/naval-news/2026/10/german-budget-committee-approves-procurement-of-four-additional-meko-a-200-deu-class-frigates/",
+     "headline": "German Budget Committee approves procurement of four additional MEKO A-200 DEU-class frigates",
+     "primary": false
+    },
+    {
+     "id": "ev-1kngocc",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "Germany"
+     ],
+     "value": null,
+     "date": "2026-09-16",
+     "outlet": "Naval News",
+     "url": "https://www.navalnews.com/naval-news/2026/09/german-ministry-of-defense-to-procure-an-additional-type-424-sigint-vessel/",
+     "headline": "German Ministry of Defense to Procure an Additional Type 424 SIGINT Vessel",
+     "primary": false
+    }
+   ],
+   "outlets": [
+    "Defense News",
+    "Naval News"
+   ],
+   "value": null,
+   "verdict": "outlets disagree on the value"
+  },
+  {
+   "key": "order||canada+saudi arabia+united kingdom",
+   "systems": [],
+   "countries": [
+    "United Kingdom",
+    "Saudi Arabia",
+    "Canada"
+   ],
+   "kind": "order",
+   "events": [
+    {
+     "id": "ev-a03eka",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "United Kingdom",
+      "Saudi Arabia",
+      "Canada"
+     ],
+     "value": null,
+     "date": "2026-12-22",
+     "outlet": "Breaking Defense",
+     "url": "https://breakingdefense.com/2026/12/state-clears-potential-arms-sales-for-saudi-arabia-canada-uk/",
+     "headline": "State clears potential arms sales for Saudi Arabia, Canada, UK",
+     "primary": false
+    }
+   ],
+   "outlets": [
+    "Breaking Defense"
+   ],
+   "value": null,
+   "verdict": "a single report, uncorroborated"
+  },
+  {
    "key": "order||switzerland",
    "systems": [],
    "countries": [
@@ -210705,86 +210862,6 @@
     "asWritten": "$2.1B"
    },
    "verdict": "a single report, uncorroborated"
-  },
-  {
-   "key": "order||germany",
-   "systems": [],
-   "countries": [
-    "Germany"
-   ],
-   "kind": "order",
-   "events": [
-    {
-     "id": "ev-nr13oz",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "Germany"
-     ],
-     "value": {
-      "amount": 1900000000,
-      "currency": "USD",
-      "asWritten": "$1.9 billion"
-     },
-     "date": "2026-12-18",
-     "outlet": "Defense News",
-     "url": "https://www.defensenews.com/industry/techwatch/2026/12/18/germany-rtxs-raytheon-ink-1-9-billion-deal-for-patriot-fire-units/",
-     "headline": "Germany, RTX’s Raytheon ink $1.9 billion deal for Patriot fire units",
-     "primary": false
-    },
-    {
-     "id": "ev-1ytut1j",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "Germany"
-     ],
-     "value": {
-      "amount": 3000000000,
-      "currency": "EUR",
-      "asWritten": "€3 billion"
-     },
-     "date": "2026-12-11",
-     "outlet": "Defense News",
-     "url": "https://www.defensenews.com/global/europe/2026/12/11/german-parliament-approves-e3-billion-in-military-purchases-mostly-patriot-missiles/",
-     "headline": "German parliament approves €3 billion in military purchases, mostly Patriot missiles",
-     "primary": false
-    },
-    {
-     "id": "ev-mn8k8k",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "Germany"
-     ],
-     "value": null,
-     "date": "2026-10-08",
-     "outlet": "Naval News",
-     "url": "https://www.navalnews.com/naval-news/2026/10/german-budget-committee-approves-procurement-of-four-additional-meko-a-200-deu-class-frigates/",
-     "headline": "German Budget Committee approves procurement of four additional MEKO A-200 DEU-class frigates",
-     "primary": false
-    },
-    {
-     "id": "ev-1kngocc",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "Germany"
-     ],
-     "value": null,
-     "date": "2026-09-16",
-     "outlet": "Naval News",
-     "url": "https://www.navalnews.com/naval-news/2026/09/german-ministry-of-defense-to-procure-an-additional-type-424-sigint-vessel/",
-     "headline": "German Ministry of Defense to Procure an Additional Type 424 SIGINT Vessel",
-     "primary": false
-    }
-   ],
-   "outlets": [
-    "Defense News",
-    "Naval News"
-   ],
-   "value": null,
-   "verdict": "outlets disagree on the value"
   },
   {
    "key": "order||united kingdom",
