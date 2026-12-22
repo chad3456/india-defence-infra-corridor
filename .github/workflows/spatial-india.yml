@@ -45,7 +45,7 @@ jobs:
         run: npm run spatial:india
       - name: Commit
         run: |
-          files="probe districts values"
+          files="probe districts values values.next"
           [ "${{ matrix.part }}" = "outlines" ] && files="outlines"
           for f in $files; do
             if [ -f "data/spatial-india/$f.json" ] && [ -n "$(git status --porcelain data/spatial-india/$f.json)" ]; then

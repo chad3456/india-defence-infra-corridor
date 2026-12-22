@@ -111,15 +111,27 @@ export async function run(): Promise<void> {
   // The OpenAPI document names the query parameters /v1/districts accepts; one that selects indicators
   // ("indicators", "fields", "include"…) lets 100 districts arrive per request. Failing that, each
   // district's own record (/v1/districts/{objectid}) carries every indicator, at one request each.
-  const vfile = join(DIR, "values.json");
-  const prev: SpatialValues | null = existsSync(vfile) ? (JSON.parse(await readFile(vfile, "utf8")) as SpatialValues) : null;
+  //
+  // When Spatial India publishes a new dataset version, its values are read afresh, and that takes many
+  // runs. They are read into values.next.json and replace values.json only once they cover as many
+  // districts: on 6 December 2026 a version change replaced 650+ districts with 18, and the map ran on
+  // partial data for two weeks. A run with no indicator catalogue touches neither file. Once promoted,
+  // values.next.json is left as a marker naming what was promoted (no version, so never read back):
+  // the workflow's committer replays files, it does not delete them.
+  const vfile = join(DIR, "values.json"), sfile = join(DIR, "values.next.json");
+  const load = async (f: string) => (existsSync(f) ? (JSON.parse(await readFile(f, "utf8")) as SpatialValues) : null);
+  const prev = await load(vfile), staged = await load(sfile);
   const want = new Set(indicators.map((i) => i.id));
-  const values: SpatialValues["values"] = prev && prev.version === VALUES_VERSION && prev.meta?.dataset_version === meta.dataset_version ? { ...prev.values } : {};
+  const current = (d: SpatialValues | null): d is SpatialValues => !!d && d.version === VALUES_VERSION && d.meta?.dataset_version === meta.dataset_version;
+  const base = current(prev) ? prev : current(staged) ? staged : null;
+  const values: SpatialValues["values"] = base ? { ...base.values } : {};
+  const canRead = PART !== "outlines" && ind.ok && want.size > 0;
+  if (PART !== "outlines" && !canRead) console.log("values: no indicator catalogue this run; values.json left as it is");
   let method = prev?.method ?? "";
   const params = (((openapi?.paths as Record<string, Record<string, { parameters?: Array<{ name?: string }> }>>)?.["/v1/districts"]?.get?.parameters) ?? []).map((p) => p.name ?? "").filter(Boolean);
   console.log(`openapi /v1/districts parameters: ${params.join(", ") || "(none found)"}`);
   const selector = params.find((p) => /^(indicators?|fields|include|columns|select)$/i.test(p));
-  if (PART !== "outlines" && selector && want.size) {
+  if (canRead && selector) {
     const list = [...want];
     for (let i = 0; i < list.length && left() > 0; i += 20) {
       const chunk = list.slice(i, i + 20);
@@ -133,10 +145,11 @@ export async function run(): Promise<void> {
     }
     method = `GET /v1/districts?${selector}=…, 100 districts a request`;
   }
-  const filled = () => Object.values(values).filter((v) => Object.keys(v).length >= want.size * 0.5).length;
+  const filledIn = (vals: SpatialValues["values"], n: number) => Object.values(vals).filter((v) => Object.keys(v).length >= n * 0.5).length;
+  const filled = () => filledIn(values, want.size);
   // A district already read is not read again until the dataset version changes: a new district with
   // few indicators is complete, not unfinished.
-  if (PART !== "outlines" && ids.some((id) => !values[id]) && detailSample) {
+  if (canRead && ids.some((id) => !values[id]) && detailSample) {
     method = "GET /v1/districts/{objectid}, one district a request";
     const todo = ids.filter((id) => !values[id]);
     console.log(`values by district record: ${todo.length} to fetch`);
@@ -147,7 +160,17 @@ export async function run(): Promise<void> {
     }
   }
   console.log(`values: ${filled()} of ${ids.length} districts carry most indicators (${method})`);
-  if (PART !== "outlines" && Object.keys(values).length) await writeIfChanged(vfile, { version: VALUES_VERSION, fetchedAt: new Date().toISOString(), method, meta, indicators, values } satisfies SpatialValues);
+  if (canRead && Object.keys(values).length) {
+    const doc = { version: VALUES_VERSION, fetchedAt: new Date().toISOString(), method, meta, indicators, values } satisfies SpatialValues;
+    const published = prev ? filledIn(prev.values, prev.indicators?.length || want.size) : 0;
+    if (current(prev) || filled() >= published || ids.every((id) => values[id])) {
+      await writeIfChanged(vfile, doc);
+      if (current(staged)) await writeIfChanged(sfile, { promoted: meta.dataset_version ?? null, fetchedAt: doc.fetchedAt });
+    } else {
+      console.log(`values: dataset ${String(meta.dataset_version)} staged at ${filled()} districts; the published ${published} stay until it catches up`);
+      await writeIfChanged(sfile, doc);
+    }
+  }
 
   // ── Outlines: fetched once, resumed across runs ──
   const ofile = join(DIR, "outlines.json");
