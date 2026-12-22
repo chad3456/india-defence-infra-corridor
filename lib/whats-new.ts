@@ -42,6 +42,15 @@ export const NEW_FOR_DAYS = 30;
  */
 export const WHATS_NEW: NewFeature[] = [
   {
+    id: "entertainment-2026-12",
+    title: "Marvel in India, comics and board games",
+    blurb:
+      "A new Entertainment tab: how much India loves the Marvel films, measured at the ticket window — Doomsday's record opening, Spider-Man's ₹503 crore, The Marvels' ₹12 crore — " +
+      "the 40+ brand tie-ins and who earns what, Comic Con's growth, India's board-game scene, and live reporting on box office, merchandise drops, comics and tabletop.",
+    href: "/entertainment",
+    since: "2026-12-22",
+  },
+  {
     id: "protest-watch-2026-10",
     title: "Protest Watch: protests worldwide, live",
     blurb:

@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 
 /**
  * What is being reported now, by theme: polled every three minutes from
- * /api/progress-live. Headlines are pointers to reports, good and bad alike,
+ * /api/progress-live, or another route of the same shape. Headlines are pointers to reports, good and bad alike,
  * never figures for the charts above.
  */
 
@@ -19,7 +19,7 @@ function ago(iso: string | null, now: number): string {
   return m < 1 ? "just now" : m < 60 ? `${m} min ago` : m < 48 * 60 ? `${Math.round(m / 60)} h ago` : `${Math.round(m / 1440)} d ago`;
 }
 
-export function LiveFeed({ topics }: { topics: string[] }) {
+export function LiveFeed({ topics, endpoint = "/api/progress-live" }: { topics: string[]; endpoint?: string }) {
   const [data, setData] = useState<Payload | null>(null);
   const [err, setErr] = useState(false);
   const [topic, setTopic] = useState<string>("All");
@@ -29,7 +29,7 @@ export function LiveFeed({ topics }: { topics: string[] }) {
     let stop = false;
     const load = async () => {
       try {
-        const r = await fetch("/api/progress-live", { cache: "no-store" });
+        const r = await fetch(endpoint, { cache: "no-store" });
         if (!r.ok) throw new Error(String(r.status));
         const j = (await r.json()) as Payload;
         if (!stop) { setData(j); setErr(false); }
@@ -39,7 +39,7 @@ export function LiveFeed({ topics }: { topics: string[] }) {
     const poll = setInterval(load, POLL);
     const tick = setInterval(() => setNow(Date.now()), 30_000);
     return () => { stop = true; clearInterval(poll); clearInterval(tick); };
-  }, []);
+  }, [endpoint]);
 
   const all = data ? Object.values(data.topics).flat() : [];
   const seen = new Set<string>();

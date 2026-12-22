@@ -436,6 +436,19 @@ listed. Statement 30 (c) is headed 2020-21 but sourced to PLFS 2019-20, as is th
 page; it is labelled 2019–20. `npm run test:youth` re-reads the PDF and fails if the committed file
 differs, and checks figures read by eye against the printed pages.
 
+### Marvel in India, comics and board games (`/entertainment`)
+
+`data/entertainment/marvel-india.json` holds the Indian box office of the Marvel films, Ormax's yearly
+totals and Hollywood's share, takings by language, the brand collaborations announced for *Avengers:
+Doomsday*, the filed revenue of licensed pop-culture retailers, Comic Con India footfall, the Indian
+comic publishers' own claims, Indian board-game crowdfunding, and market-research estimates for comics,
+manga and board games. Box office figures are trade-tracker estimates (Sacnilk, Koimoi, Bollywood
+Hungama); a figure appears only when two agree, is kept as a range where they differ, and is marked when
+one tracker alone reports it. Merchandise sales are not published by anyone, so none appears: the page
+shows partnerships as announced and revenue as filed. Market-research estimates are shown only to show
+how far apart they are. The live panel (`/api/entertainment-live`) reads Google News searches and never
+feeds a chart. `npm run test:entertainment` checks that every figure is sourced and the prose still holds.
+
 ### Economic corridors and the economy since 2014 (`/corridors`)
 
 `data/corridors/corridors.json` indexes the corridors India is party to — international (IMEC, the

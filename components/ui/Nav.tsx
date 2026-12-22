@@ -6,7 +6,7 @@ import { useEffect, useRef, useState } from "react";
 import NewBadge from "./NewBadge";
 
 /**
- * The destinations, grouped into five.
+ * The destinations, grouped into six.
  *
  * The bar carried all fifteen in one row. It fit — just — after the body face
  * changed to a narrower grotesque, but fitting was never the problem: a flat
@@ -117,6 +117,14 @@ const GROUPS: Group[] = [
       { href: "/military-ai", label: "Military AI", blurb: "A live register of AI, autonomy and drone reporting — and its English-language bias" },
       { href: "/sindoor", label: "Operation Sindoor", blurb: "Two incompatible accounts of one week, kept apart rather than merged" },
       { href: "/benchmark", label: "Benchmark", blurb: "The honest global assessment" },
+    ],
+  },
+  {
+    id: "entertainment",
+    label: "Entertainment",
+    items: [
+      { href: "/entertainment", label: "Marvel in India, comics and board games", blurb: "How much India loves the Marvel films, at the ticket window; the 40+ Doomsday tie-ins and who earns what; comics and board games growing beside them; live reporting", dashboard: {} },
+      { href: "/bollywood-villains", label: "What Hindi films show", blurb: "Thirty years of Hindi film plots, counted: villains, crime and the rest, 1995–2025" },
     ],
   },
   {
