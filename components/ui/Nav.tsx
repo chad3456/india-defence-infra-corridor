@@ -124,6 +124,7 @@ const GROUPS: Group[] = [
     label: "Entertainment",
     items: [
       { href: "/entertainment", label: "Marvel in India, comics and board games", blurb: "How much India loves the Marvel films, at the ticket window; the 40+ Doomsday tie-ins and who earns what; comics and board games growing beside them; live reporting", dashboard: {} },
+      { href: "/entertainment/game", label: "Release Window: a strategy game", blurb: "Bring eight films to Indian screens, on the market the record describes: what each kind of film earns, what a dub is worth, what cinemas pay week by week" },
       { href: "/bollywood-villains", label: "What Hindi films show", blurb: "Thirty years of Hindi film plots, counted: villains, crime and the rest, 1995–2025" },
     ],
   },

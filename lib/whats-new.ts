@@ -42,6 +42,15 @@ export const NEW_FOR_DAYS = 30;
  */
 export const WHATS_NEW: NewFeature[] = [
   {
+    id: "release-window-2026-12",
+    title: "Release Window: a strategy game built on India's box office",
+    blurb:
+      "Bring eight superhero films to Indian screens and beat a studio playbook dealt the same deck. The films are invented; the market is the record's — " +
+      "what each kind of film earns here, what a Hindi dub is worth, what cinemas pay week by week, what a merchandise drop clears. Every invented rule is labelled.",
+    href: "/entertainment/game",
+    since: "2026-12-22",
+  },
+  {
     id: "entertainment-2026-12",
     title: "Marvel in India, comics and board games",
     blurb:

@@ -199,6 +199,10 @@ export default function EntertainmentPage() {
             </article>
           ))}
         </div>
+        <p className="ent-note ent-g-cta">
+          <a href="/entertainment/game"><b>Play Release Window →</b></a> A strategy game built on this page&apos;s numbers: bring eight
+          films to Indian screens, choose their dubs and tie-ins, grow the conventions and crowdfund a board game, against a studio playbook dealt the same deck.
+        </p>
         <h3 className="ent-h3">What the market-research firms say — and why not to quote them</h3>
         <EstimateSpread groups={dv.estimateSpread} />
         <p className="ent-note">
