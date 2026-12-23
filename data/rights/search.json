@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-22T19:41:24.619Z",
+  "builtAt": "2026-12-23T00:49:15.335Z",
   "source": "Google News and Bing News keyless RSS, queried separately per tier, three seconds apart, merged across runs. Each item carries the outlet the index names as its source.",
   "method": "Queries are asked separately rather than as one broad search, so the rarest tier — a court finding a complaint false — is reached instead of being buried under the commonest. Every item is classified from its own headline, not from the query that returned it, and an item whose headline is not on subject is dropped and counted.",
   "refusal": "An item here is evidence that an outlet published a headline on a date. It is not a verified fact and it is not a sample of coverage. No rate of any kind is computed from these.",
@@ -10,16 +10,16 @@
     "That a headline is accurate. The register records that it was published, by whom, and when. The link is there so a reader goes and reads it."
   ],
   "counts": {
-    "items": 1721,
+    "items": 1722,
     "addedThisRun": 1,
-    "carriedFromEarlierRuns": 1720,
-    "withOutlet": 1567,
+    "carriedFromEarlierRuns": 1721,
+    "withOutlet": 1568,
     "bySubject": {
-      "scst": 1190,
+      "scst": 1191,
       "pmshri": 531
     },
     "queriesAsked": 20,
-    "offSubjectDropped": 310
+    "offSubjectDropped": 308
   },
   "byFacet": [
     {
@@ -44,7 +44,7 @@
     },
     {
       "key": "false-finding",
-      "n": 19
+      "n": 20
     }
   ],
   "byOutlet": [
@@ -197,6 +197,10 @@
       "n": 10
     },
     {
+      "key": "The Mooknayak English",
+      "n": 10
+    },
+    {
       "key": "Jagran Josh",
       "n": 10
     },
@@ -214,10 +218,6 @@
     },
     {
       "key": "The South First",
-      "n": 9
-    },
-    {
-      "key": "The Mooknayak English",
       "n": 9
     },
     {
@@ -355,9 +355,9 @@
       "label": "Acquittals",
       "subject": "scst",
       "expect": "acquittal",
-      "google": 96,
+      "google": 97,
       "bing": 2,
-      "kept": 1,
+      "kept": 0,
       "offSubject": 42
     },
     {
@@ -365,7 +365,7 @@
       "label": "Hostile witnesses",
       "subject": "scst",
       "expect": "acquittal",
-      "google": 22,
+      "google": 23,
       "bing": 0,
       "kept": 0,
       "offSubject": 10
@@ -386,7 +386,7 @@
       "subject": "scst",
       "expect": "allegation",
       "google": 23,
-      "bing": 0,
+      "bing": 1,
       "kept": 0,
       "offSubject": 3
     },
@@ -395,10 +395,10 @@
       "label": "Complaints found false",
       "subject": "scst",
       "expect": "false-finding",
-      "google": 49,
+      "google": 48,
       "bing": 2,
-      "kept": 0,
-      "offSubject": 15
+      "kept": 1,
+      "offSubject": 17
     },
     {
       "id": "act-fabricated",
@@ -445,7 +445,7 @@
       "label": "Upgrades and facilities",
       "subject": "pmshri",
       "expect": "use",
-      "google": 57,
+      "google": 56,
       "bing": 0,
       "kept": 0,
       "offSubject": 15
@@ -455,10 +455,10 @@
       "label": "States and the memorandum",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 49,
+      "google": 48,
       "bing": 1,
       "kept": 0,
-      "offSubject": 6
+      "offSubject": 5
     },
     {
       "id": "shri-withheld",
@@ -475,20 +475,20 @@
       "label": "The policy behind it",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 57,
+      "google": 55,
       "bing": 3,
       "kept": 0,
-      "offSubject": 12
+      "offSubject": 10
     },
     {
       "id": "shri-criticism",
       "label": "Criticism of the scheme",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 51,
+      "google": 50,
       "bing": 0,
       "kept": 0,
-      "offSubject": 38
+      "offSubject": 37
     }
   ],
   "items": [
@@ -21049,7 +21049,8 @@
       "published": "2026-04-06",
       "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxOX0xyYXRjbXRvTmgxX3Q5RmN1eWZrdmRnb3RCUmJnWEFtTlprZFZIbUczQzNOVmlMUzh1SlBJZDdnNk54c1lGVmlabHlZdmlSU3NlZ2dtQVdDWUU5NDl3Nm9RZnpJblFaU29PdjVQcmxDZzQtemZ5VWhqZF85RlNfVE1XVkZaSGFiS2pIdVcwUDRybzJaNDRmc2dXTnV1YXpraXo0dXh4Y3VYQWJYR2MwbWZ2UF8xNUxTal9LemV1bjk3bWJuOExrOGdjc195ZTlGdUNYZFVDUWZYanE2SzA3eTV3bEEtNGQ5NUdfQnNfQ2xKUFFMLUxTUFV2X2Z4amZxbUEzZ0pDRmhtSENWa1FN0gGUAkFVX3lxTE9ZWW9CZXR2NTVDQUduNjBRaDU5elNxRHlRWGZYZlN1UDk2TVBjWGwyZ0RlRFpUMjQycTdyVnZjWjdHdVc4emg3Q3ZKUEV0bVQ4LUlBUzl0ZUFKUTJzMW9jbS0yMER6VDM4N3V0NERLQXJnaHBQeUVCX25WdDF4R3NNcGxfSGNNbmJGOE1pSHdUSHVDb0dTU2EzaUVxWGlTb3ktRTMzS2JZM0FqZVQ2cEctUUVoVXVMR2tHM3AxOHozaTBKbGRlcGw0YjVUc1p2cHl1bjQwODZ5MVk4eDFFYTljX0RkSWhhYjNyWHpNNzRWazVKbm5pUWdET3JxcTVHWTBqQ0xmemprNVVmUXZaRVlVc0dHUA?oc=5",
       "queries": [
-        "act-fabricated"
+        "act-fabricated",
+        "act-false"
       ],
       "indexes": [
         "google"
@@ -28683,6 +28684,22 @@
         "google"
       ],
       "firstSeen": "2026-12-22"
+    },
+    {
+      "id": "allahabad hc grants bail in 9 year old gang rape case under sc st act false marriage promi",
+      "headline": "Allahabad HC Grants Bail in 9-Year-Old Gang Rape Case Under SC/ST Act: False Marriage Promises Behind Victim's Delay Exposed",
+      "subject": "scst",
+      "facet": "false-finding",
+      "outlet": "The Mooknayak English",
+      "published": "2025-12-11",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPb2JYOGZ3ck1JNEVib0tRSmpDRTZDSzM4OW1MLThMcFZTRUVHTUdvaFh5ay11WmpEZkU3WkZCWVVsNDRVOU5wUTdwbWt1Rmg0MjZZUjVNMHJNWFhHclE0X0FpdEdzOHNTZ1RFUm42MzJXSlJnb3ZHS2JGUEZhWlFQSWxnZ09OVmY5MFdtNFVDTzNtaVFRb0VjdGdxdmJXcGtibzBZOEJ1Q1BGOFBTSEk5YjNBZkg4a2FvSGg3ZHJvWExuR0liWmhaOE5ab0o2elVndE8yRGptQkZ4QdIB5wFBVV95cUxORnpsUEZDUU4wVzZVakpqMERmM09BS3pXbzJnZ0stSUJCY2pLSjFTd0Nvc01IVk4yMW1TOUNwVzV5MWwzeUpub011LVljZTJ0ZjMxOExGMUFmS1VGYXNpaDlMd080cWQzY3JkRVRLN0VQVWprMjBjR3BKX1JhZGpJRGVha3p5aTJZd2cxRFNBSEhDaUR2MktkMUxqeXlNbW85TVJuTE9OY01laGhGalh0RzYwYlEtX2w5MXQwYTBmNnBuOW9HTmQxYzUtX3p4QnAyNlhOUXdsZ3ZyWGpTd21BM0VMSkRmUHM?oc=5",
+      "queries": [
+        "act-false"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-23"
     }
   ]
 }
