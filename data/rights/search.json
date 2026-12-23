@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-23T00:49:15.335Z",
+  "builtAt": "2026-12-23T06:37:24.311Z",
   "source": "Google News and Bing News keyless RSS, queried separately per tier, three seconds apart, merged across runs. Each item carries the outlet the index names as its source.",
   "method": "Queries are asked separately rather than as one broad search, so the rarest tier — a court finding a complaint false — is reached instead of being buried under the commonest. Every item is classified from its own headline, not from the query that returned it, and an item whose headline is not on subject is dropped and counted.",
   "refusal": "An item here is evidence that an outlet published a headline on a date. It is not a verified fact and it is not a sample of coverage. No rate of any kind is computed from these.",
@@ -10,25 +10,25 @@
     "That a headline is accurate. The register records that it was published, by whom, and when. The link is there so a reader goes and reads it."
   ],
   "counts": {
-    "items": 1722,
-    "addedThisRun": 1,
-    "carriedFromEarlierRuns": 1721,
-    "withOutlet": 1568,
+    "items": 1732,
+    "addedThisRun": 10,
+    "carriedFromEarlierRuns": 1722,
+    "withOutlet": 1578,
     "bySubject": {
-      "scst": 1191,
+      "scst": 1201,
       "pmshri": 531
     },
     "queriesAsked": 20,
-    "offSubjectDropped": 308
+    "offSubjectDropped": 304
   },
   "byFacet": [
     {
       "key": "unclassified",
-      "n": 832
+      "n": 836
     },
     {
       "key": "use",
-      "n": 614
+      "n": 619
     },
     {
       "key": "acquittal",
@@ -40,7 +40,7 @@
     },
     {
       "key": "allegation",
-      "n": 74
+      "n": 75
     },
     {
       "key": "false-finding",
@@ -54,7 +54,7 @@
     },
     {
       "key": "The Times of India",
-      "n": 129
+      "n": 131
     },
     {
       "key": "The Indian Express",
@@ -66,7 +66,7 @@
     },
     {
       "key": "The Hindu",
-      "n": 60
+      "n": 61
     },
     {
       "key": "LawBeat",
@@ -94,7 +94,7 @@
     },
     {
       "key": "Live Law",
-      "n": 24
+      "n": 25
     },
     {
       "key": "SCC Online",
@@ -217,6 +217,10 @@
       "n": 9
     },
     {
+      "key": "LawStreet Journal",
+      "n": 9
+    },
+    {
       "key": "The South First",
       "n": 9
     },
@@ -227,10 +231,6 @@
     {
       "key": "ETV Bharat",
       "n": 9
-    },
-    {
-      "key": "LawStreet Journal",
-      "n": 8
     },
     {
       "key": "Daily Pioneer",
@@ -253,11 +253,11 @@
       "n": 7
     },
     {
-      "key": "organiser.org",
-      "n": 6
+      "key": "HinduPost",
+      "n": 7
     },
     {
-      "key": "HinduPost",
+      "key": "organiser.org",
       "n": 6
     },
     {
@@ -306,9 +306,9 @@
       "subject": "scst",
       "expect": "use",
       "google": 100,
-      "bing": 3,
+      "bing": 2,
       "kept": 0,
-      "offSubject": 13
+      "offSubject": 14
     },
     {
       "id": "act-convicted",
@@ -318,7 +318,7 @@
       "google": 100,
       "bing": 0,
       "kept": 0,
-      "offSubject": 39
+      "offSubject": 40
     },
     {
       "id": "act-atrocity",
@@ -326,7 +326,7 @@
       "subject": "scst",
       "expect": "use",
       "google": 53,
-      "bing": 7,
+      "bing": 4,
       "kept": 0,
       "offSubject": 7
     },
@@ -348,14 +348,14 @@
       "google": 50,
       "bing": 0,
       "kept": 0,
-      "offSubject": 17
+      "offSubject": 16
     },
     {
       "id": "act-acquittal",
       "label": "Acquittals",
       "subject": "scst",
       "expect": "acquittal",
-      "google": 97,
+      "google": 95,
       "bing": 2,
       "kept": 0,
       "offSubject": 42
@@ -368,7 +368,7 @@
       "google": 23,
       "bing": 0,
       "kept": 0,
-      "offSubject": 10
+      "offSubject": 11
     },
     {
       "id": "act-misuse-claim",
@@ -386,7 +386,7 @@
       "subject": "scst",
       "expect": "allegation",
       "google": 23,
-      "bing": 1,
+      "bing": 0,
       "kept": 0,
       "offSubject": 3
     },
@@ -397,18 +397,18 @@
       "expect": "false-finding",
       "google": 48,
       "bing": 2,
-      "kept": 1,
-      "offSubject": 17
+      "kept": 0,
+      "offSubject": 14
     },
     {
       "id": "act-fabricated",
       "label": "Fabricated complaints",
       "subject": "scst",
       "expect": "false-finding",
-      "google": 30,
+      "google": 49,
       "bing": 0,
-      "kept": 0,
-      "offSubject": 21
+      "kept": 10,
+      "offSubject": 22
     },
     {
       "id": "shri-general",
@@ -416,7 +416,7 @@
       "subject": "pmshri",
       "expect": "use",
       "google": 100,
-      "bing": 7,
+      "bing": 6,
       "kept": 0,
       "offSubject": 10
     },
@@ -425,17 +425,17 @@
       "label": "Schools sanctioned",
       "subject": "pmshri",
       "expect": "use",
-      "google": 32,
+      "google": 31,
       "bing": 1,
       "kept": 0,
-      "offSubject": 7
+      "offSubject": 6
     },
     {
       "id": "shri-funds",
       "label": "Funds released",
       "subject": "pmshri",
       "expect": "use",
-      "google": 57,
+      "google": 56,
       "bing": 2,
       "kept": 0,
       "offSubject": 20
@@ -448,14 +448,14 @@
       "google": 56,
       "bing": 0,
       "kept": 0,
-      "offSubject": 15
+      "offSubject": 14
     },
     {
       "id": "shri-mou",
       "label": "States and the memorandum",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 48,
+      "google": 47,
       "bing": 1,
       "kept": 0,
       "offSubject": 5
@@ -465,10 +465,10 @@
       "label": "Funds withheld",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 23,
+      "google": 22,
       "bing": 2,
       "kept": 0,
-      "offSubject": 10
+      "offSubject": 9
     },
     {
       "id": "shri-nep",
@@ -485,10 +485,10 @@
       "label": "Criticism of the scheme",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 50,
+      "google": 49,
       "bing": 0,
       "kept": 0,
-      "offSubject": 37
+      "offSubject": 36
     }
   ],
   "items": [
@@ -1081,7 +1081,8 @@
         "act-pendency",
         "act-acquittal",
         "act-misuse-claim",
-        "act-false"
+        "act-false",
+        "act-fabricated"
       ],
       "indexes": [
         "google"
@@ -3632,7 +3633,8 @@
       "published": "2025-05-17",
       "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQmFBZkR6OEpHQXpNTEhaTGMya1FXUVBGWlhJSkxoYWZCaVNPQ291TFVtbTdfZlRreUtkeWdkYnRrZk1TaDJHSTZORW5Vb19PUWp4TTZsTEI2NDJGVWdtWXpuRzJTdjJTR1lONXNzbkRCazIwSHdubGpNQnNTY3VHV0t1dUwxUm8xYzJ6dkltQ1NkRWRGVEZlZjNQQkJ4ajYxOEYtdW93ellsbjBCMW9lb25PY2tsamEzMWd2dmpYREo0LTFhNC1EQjlRdEFiMi1UeWYzetIB2gFBVV95cUxNSlNsaHhhZ1Z1Z0lZdldhdlRoYXVydmN5ZkhhTXBGb0t1eV83bEFpQ29OWGZ1NHBuWHpvNHE0T1BiN2hBdGJUZ19kTzRQUnJ0eEVjbmt3a2wtTW1VT0V1U0NucTFaSTg1OHNOcHZOZHVZM25IYW5uRjhoQV9HV25GRmNXMFNhcWoyVlN2cGw5OEJtM05BaDRVYUFKeUM4QU9ac2VwbDU5VHctZ1ZlMXZWaG1VU001c2hZaFN5aTlHY2NZUXdDZUt0T0lsam5paW8wZmR0bnMzS0hqdw?oc=5",
       "queries": [
-        "act-convicted"
+        "act-convicted",
+        "act-fabricated"
       ],
       "indexes": [
         "google"
@@ -7389,7 +7391,8 @@
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPR0d6d2N2cDdDVEl5RnZ0aTZiRE1yNHhDNUg0NUxPQURoZHJYbXN3anBEajNfOVM3QnBYNUxZOWRaVEhfWVM2eGRlbUVpR0NLVFBHaUFXVm5wYUpwYkFUTjJ2aVZ5bmN3cWFhYWR4bTZlcDFYVk5DTF9LTzJaYzQwajBtbHE1cFJ4ald6U1VpYVdBQkM3Skh0ZmNuX2Q3emdJb1ZTbzQycWhybkprb2xuaS1FLTgtQdIBuwFBVV95cUxOck15NmdTakRibGNUbDZpTU82Y1pTcE1sZ0hINUVIVFF6VjFzQjJ5NHFyRmR5X3JFY3ROTFB0YXdZT2pJNnpEUWEtNDhWalFrQ2s5NW1vNm9RVnZVUkFpaXR0ZVd3UlByY19EVVdEaTRKRTNncXZKX3hFTUprOFd4VGZ3bXdOWDJHbUxac0lwTjlEeXZ6Q3pGQmZFbjRaXzZEVFpKdjBxQmJ0VFhKLVZJcm1NanZPdXFLcnBB?oc=5",
       "queries": [
         "act-false",
-        "act-general"
+        "act-general",
+        "act-fabricated"
       ],
       "indexes": [
         "google"
@@ -7437,7 +7440,8 @@
       "published": "2025-07-24",
       "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOa3hrZnh4aHlPM2VxeFhjT3FoUVhZT0E3ZDBwcnZwYk9HeWZHdktHNmFYeGQxdWxITXltTjhDa3JHdEJuMlU4a2J5RGQ4eFI1QlNDSGVRUGp2OU0tQ1cybjI1X19WOTAtaTNPWDQydFlxYTVHcUlidlpMV2RTM3VFaF8tNWprNHhMTFZiLS1JbFh0dXpka2ltLVZ5dVpfSUIyMGZMbGJiaGZGTVVqamdBUWdBakNBS3pHUUx6a1Fhb1lpRG51TlpJWFQxeVNPa3k0and1clV2WVlzLVJxdHB4YVkzQ0FKb204X3MxLURudGJnZlB5eFA0cTJRNEdiM1VxdXRSMi1qaUpneTdqRFlhbkVYOWs2akpkUTVnaGRxOXpvYlBmbVdrdTZGcXluRWFFRlVLR192Z9IBvAJBVV95cUxNMnpoWHpHYWlrNW5BNWcyTVRWYjRPbWFlVFF0aUhFcVdvMTdlWnNLUC1SV0M3SnA4TlNCaFlGei1XalJRd2ViaWlmVnpvT0habjNNNkNsWG4tdTZLZTZSak9jUThzZDU1Z1ZtbGN3VUtIWjNMdnd6ZFR3YUVIelBMUEsxandtWGFFRWtUeW9TSEswSjE3YWtwbnRmeEpiZkN5cUFKeWtqU2phdG9MbE5WS3RELWpIazc0X1V6LUFPX3oxZG1CRWNxb2M0NjNEY1lqX1phYjFmSi13Q2xOTnVlR0hiaFhmZmhJdVdlTHZ1ZlZUSG85LUo5WjJRVEcyNW83YXZPOS14cnZ5c2EybjFwQzJSdW8zTWVTYXJNcTNfcXFKV1hDRktjLXpseFlyVHFCVy1YOGZYbzFIWTZ4?oc=5",
       "queries": [
-        "act-false"
+        "act-false",
+        "act-fabricated"
       ],
       "indexes": [
         "google"
@@ -7453,7 +7457,8 @@
       "published": "2024-09-23",
       "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNMFEwS1FadUJxTXlOekZYVDJsTjhYSDUzazJ2ZzVFbDVnQVFDVUU1dHEzdElOUmJyLVhadHc5TGY4M3lTWVc1OW1BOUlWR21QR05nOGJVQ0xTcXFRbFlxV3lrdWN6Q0NkM3YzalBxc1ZaUmFKcVBHNTVuMkd1d0xIV2xUdEV4dHBoN29VMlk4RE4wNjQ2Z0hlaXgzeS12b2VITTNFWFZVRWRGQXAxS193THg5T3pSLXfSAbwBQVVfeXFMTTdsT1YyQmlkTUNVUTQyX2xibkFpS2RLZkhZM2NGOFA2VWVwelI5M2RMdEc2RXA0X18yWWpOTXNjRWJ3ZktVZEU1bVgzeDdSS3JKSHdfVzFhRmplemVhX2dtb2laZVBVOENJMWZsZm9uOEZkME45YVRUNEhHeVV2dTdaZVE2V3Uza2tVNWl5czBkWGV0dEdrX0ZneWhsMFpoclkzdXROZDc0WnZqR1VpMG1aUkZuU1pHeU1BSUg?oc=5",
       "queries": [
-        "act-false"
+        "act-false",
+        "act-fabricated"
       ],
       "indexes": [
         "google"
@@ -15931,7 +15936,8 @@
         "act-registered",
         "act-false",
         "act-misuse-claim",
-        "act-general"
+        "act-general",
+        "act-fabricated"
       ],
       "indexes": [
         "google"
@@ -21680,7 +21686,8 @@
       "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOa2hkU0xsdXFBVUVmVm1LMVVZdjRkOHI0N2owdnNlV2N1cE9UOWdrV1ptaXNBY0JXaEVXdGRZelQzWko1ZWJHOXBmOFlCOFNPWDUxMkN3YndyeFBpMG1JVmxwSDRFcXU5TTBIOWtoOTU1TFJrSmpVZnlYQmttZlBkeEljVklIMlpQUHJUclFxeGFRV1ZndmxmZC1JWGdZV1JkWWdDWmtUeHBTRU9VUlBlUmtNWGw3LWpsWFJfWkpzTXp0N3daSDRtcW1SbDJLTGVOd0lnaHdn0gHbAUFVX3lxTE45ZHVkdzM4d0RuYmQyMUVUcUdnTkdHbFFMWVo5OWo5ZHBEaGhpNDdjS1V1Y1U4UWN4aDZHMExWdW5DMXB4eUFiTkFBbEZieWxMS0M5Q3pDVkk2NWJyS3JhRjQ3XzJLcm14cFhHaDB4X3lqV1k1VGxYVnNybGluNjBDd2ZvOTIxbWQ2MUpYQ1hjLVpuUUpFSEJYcG80QVptOU91UGFtRHdZN2lCQ2Z5WFFmdzRzWC1BSkdicWNLVDB4eHNCY1A3T0FQOEpSRFhlY21qYUxWbGNZYUhRNA?oc=5",
       "queries": [
         "act-registered",
-        "act-general"
+        "act-general",
+        "act-fabricated"
       ],
       "indexes": [
         "google",
@@ -24087,7 +24094,8 @@
       "published": "2024-02-25",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQ0swZ2hTTGRBdVNhcjI5RU55RGV4NFhPbEtIU0o5bGdRVjJUSmdoVnJ5VHRVU1VCbGdkdEZHUUNwOHVHU0M3UGtLd05EbjBPZm1Kb2xzVXFhei1xYlMzZkx3aWhES2g0UV80LXZGc1JQdEVYYzNxMkVkNGwyU20yUmxHTzQxRXVfWTdDQ2U5NUdrN3hPb0l3VzRBVWJ4aFRUQzdRcHRFU1Z4QQ?oc=5",
       "queries": [
-        "act-pendency"
+        "act-pendency",
+        "act-fabricated"
       ],
       "indexes": [
         "google"
@@ -27270,7 +27278,8 @@
       "published": "2026-12-10",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1rVEZ0SjZ3bkRvNEhvOHMwZUNlelNTNDd4eV9HblQ1ZVJCMTNPMUNoM0x0MWpDVHFvalEwSk5CaUFVMEhIcEFWN1VGenNPeWwzZW1mRk1jclNYVjFFNmtFZGVJaXAwQQ?oc=5",
       "queries": [
-        "act-false"
+        "act-false",
+        "act-fabricated"
       ],
       "indexes": [
         "google"
@@ -28695,6 +28704,166 @@
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPb2JYOGZ3ck1JNEVib0tRSmpDRTZDSzM4OW1MLThMcFZTRUVHTUdvaFh5ay11WmpEZkU3WkZCWVVsNDRVOU5wUTdwbWt1Rmg0MjZZUjVNMHJNWFhHclE0X0FpdEdzOHNTZ1RFUm42MzJXSlJnb3ZHS2JGUEZhWlFQSWxnZ09OVmY5MFdtNFVDTzNtaVFRb0VjdGdxdmJXcGtibzBZOEJ1Q1BGOFBTSEk5YjNBZkg4a2FvSGg3ZHJvWExuR0liWmhaOE5ab0o2elVndE8yRGptQkZ4QdIB5wFBVV95cUxORnpsUEZDUU4wVzZVakpqMERmM09BS3pXbzJnZ0stSUJCY2pLSjFTd0Nvc01IVk4yMW1TOUNwVzV5MWwzeUpub011LVljZTJ0ZjMxOExGMUFmS1VGYXNpaDlMd080cWQzY3JkRVRLN0VQVWprMjBjR3BKX1JhZGpJRGVha3p5aTJZd2cxRFNBSEhDaUR2MktkMUxqeXlNbW85TVJuTE9OY01laGhGalh0RzYwYlEtX2w5MXQwYTBmNnBuOW9HTmQxYzUtX3p4QnAyNlhOUXdsZ3ZyWGpTd21BM0VMSkRmUHM?oc=5",
       "queries": [
         "act-false"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-23"
+    },
+    {
+      "id": "misconstruing misuse of the scst prevention of atrocities act 1989",
+      "headline": "Misconstruing misuse of the SCST (Prevention of Atrocities) Act, 1989",
+      "subject": "scst",
+      "facet": "allegation",
+      "outlet": "Supreme Court Observer",
+      "published": "2018-04-16",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQRDI0VWdETGh1YmtqLWl6NDFPNlhmZTIyYjZQWkdZd0VNcmtoTFp1Y3k1c3RUVjJYSVdLNDlybjhEcVdMaGh3REw4T2E3aWJvWWtfeGFMU0IwN01yZTBwSk53UERRVVlOekRPLXQ5RDlfVVRDUV82N2IxQUN6S2lPQ3QtUEFrSXJVTG0xT0VqLUI0YVhfU1VxQ2h6QUlWTGRLZjMw?oc=5",
+      "queries": [
+        "act-fabricated"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-23"
+    },
+    {
+      "id": "sahil wakode s suicide as caste atrocities rise so does resentment against the law meant t",
+      "headline": "Sahil Wakode’s Suicide: As Caste Atrocities Rise, So Does Resentment Against The Law Meant To Stop Them",
+      "subject": "scst",
+      "facet": "use",
+      "outlet": "Article 14",
+      "published": "2026-09-28",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWVEzckdYd09kcGhYdDc0ajFwYXB3dWxLTUlXQjYzeGREMUd4VXM1X0hrQ0ttbU5nZEFUQmNJTXVIeW93cy1WWF9mdFZ4QVVkMlRRb1NjempRbXY5VnhmZS1kTGdJSmxCanhkRUg0SGpxR3R0RWNLZXdVb3VTbUdOcEFxQllBMmJldXBva0swM09hTnNqdGs4RDVYbDEwMkx5dWl0OHhTYmVIUEs2aU9Lek1GQXFwWnVQdTEwakozaENQMWJSY1BCeFRuU016d0NuRWR6Uzlyd3FzZFU?oc=5",
+      "queries": [
+        "act-fabricated"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-23"
+    },
+    {
+      "id": "karnataka high court stays fir registered against kris gopalakrishnan and others under sc ",
+      "headline": "Karnataka High Court stays FIR registered against Kris Gopalakrishnan and others under SC/ST Atrocities Act",
+      "subject": "scst",
+      "facet": "use",
+      "outlet": "The Hindu",
+      "published": "2025-01-30",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQdWM4cGt3bWhieGN1aEFZeUVUVDA1QS01MkZ1a1FKaVRlYTh6WE4yQU5fN0NKSVRMQkRORU5CNWFvNXcwV2pSTzBsQklwSkUtcnJWSUJGS2p4Z0hXcjJ5LUtfMTNsa1cyTWhVazY5VWowVGY3enFDU0xxd2pvaUViZVA1VGR3RThleEpWM2dMTmlWWnFmeENuUmRmUXphendGUW1nY2xtbGQta0NiUkVyZ0c2QTRtdElYLU1VTWFVY3Q3TjlNZHFVWi1Wd1BzVmxQNWp0Tmt6ZnM3ZUl6V2xSa2t5TkhPVnRaOF8xZ0RsR3drQ1F1bTItTzc2RFNDcS1jZlRiS3pB0gGMAkFVX3lxTFAwa2kzS2pLalNpeVE2UERBOTJyTEdGZ053eVJseHdBZVpMNmM3dDQ2a2pGamxkTVJ2Q3R5Z3VTcGZRYmE4TkpDVmsyNU1Oa28zQnptYWU3VzJoT3ZMb0dWT2EwVVN2ejhINHJzZGRSSjJnVHNlckJxbE4tTU5pQzBoZnFtQXpyemUxUGdvUENfVTc4R3RhdS1xQnBweDlMenB1bjVFeFlHVWNxMjNSQk1SWGJJTFFTalFicC1lbGw2SWF6bVhiaXVPSGd2eUpSUzdGRk40UDZhOWFubWxRbFdUd1dnX3phSkdhdk92a2lIQlYzblpwRWN6OTV0emx3UmttX0NXeFRaS1pNTTk?oc=5",
+      "queries": [
+        "act-fabricated"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-23"
+    },
+    {
+      "id": "false sc st atrocity cases clogging judicial system hc",
+      "headline": "False SC/ST atrocity cases clogging judicial system: HC",
+      "subject": "scst",
+      "facet": "use",
+      "outlet": "The Times of India",
+      "published": "2023-08-07",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNUXF6aXNINFR5dFYza0x0ZmR0MUdTXzNJSEI4eU1PQklXYXVPckFYZm5qVGZGSGtzY1N3bWpBOGpQVEJ4RjMxV0dWN3p0bllFT016VUNSSVFWYlNha1JzdkFKX2ozSWVabVRhNGZkdVg0X0J1MjNZTUhkUEY5SDk2RnVfaEFFcW1ld29zNU1CbVB4VV93R0ZKLUFYWFNNM1RLVXlGblRCcGx5U2R5THNHclJFSTZ5a1RhZy1MRVRGQ2NUR2JkRG9IMHo5c9IB0AFBVV95cUxQaUdpN0YxeVM2cEtXdXQzUGYyclhFWlJyZGZkTDZKQ2FWOENibjNtLTFkc3VoWFhENjRUeWVKR0Jwa1dEb01zQnZWaklndllvVkVFdzFsdFhrU3N1dDRhUjZBQmVNNVFlWkVMR1FUa2g3M1luTjFLVklqR1V2aURmRWQzd3NFRy1pN2prQk13dDlJVzVOTDZsd1hGUXRDMlZSSERoenFpY1NQX0tTVjVMbEU3aFZPa0RlQ0NLZzkxU3JDV3VsMi04SGhlRjlTT3NF?oc=5",
+      "queries": [
+        "act-fabricated"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-23"
+    },
+    {
+      "id": "complainant s status solely can t be ground for prosecution under sc st act sc read judgme",
+      "headline": "Complainant's status solely can't be ground for prosecution under SC/ST Act: SC [Read Judgment]",
+      "subject": "scst",
+      "facet": "unclassified",
+      "outlet": "LawStreet Journal",
+      "published": "2025-07-25",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVW1qTUpmYmVyVkVia0pscTJ1OFl2SUV5RlJtSXlNTHdDN0loQTRWeXNnMUF5YkJDWm0wemFqUVc2TzlLX3Mxd1dMd1B1Vk9oakpNa212Q01pTVhFcTlRQktGUFJ6Z3FKWDZabjZ3QVdNQWJfSUhtSXlYekhCVGxDRnlFX2l4OTNldnhjNzVndk5kdDlkRXJfWUd3dGYtSUh2b2Y0M0VFaFhtWUU?oc=5",
+      "queries": [
+        "act-fabricated"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-23"
+    },
+    {
+      "id": "inherited slavery pattern of re institutionalising oppression evident in supreme court s s",
+      "headline": "Inherited Slavery: Pattern of re-institutionalising oppression evident in Supreme Court’s subversion of the SC/ST Act",
+      "subject": "scst",
+      "facet": "unclassified",
+      "outlet": "The Leaflet",
+      "published": "2018-05-25",
+      "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPbFV6bi1kRTNnanR3QVJvR2ZqYzRtRUhTcnNDX3o5V19LVXhndF8yeGlxZlRNR0pPM0ZVTjNGN0ZuQzlJd3NCeDA2NTVCeC1Td09aY1JPNS1KMHp3ZDBaSExoQjROeGR2V0VQOVpMV2M3MUk0SEJLOVdGNGptbXlWVzg4RTk2SDVpTDIwSDgyczZJM0U5MGRIWm9fQm1sSGRyNlBaYnFlbWdod044WDdtY0NLTW51elhYakEwRW5La01SU0dCcVBLb0VzNENRcUthRi1iR3J4V0I4RVJKeWZrc2xKOUh1dTdoUjU3bA?oc=5",
+      "queries": [
+        "act-fabricated"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-23"
+    },
+    {
+      "id": "shocking that many innocent persons are victims of false cases under sc st prevention of a",
+      "headline": "Shocking That Many Innocent Persons Are Victims Of False Cases Under SC/ST Prevention Of Atrocities Act : ...",
+      "subject": "scst",
+      "facet": "use",
+      "outlet": "Live Law",
+      "published": "2022-12-14",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQSjNXb0ZGUnZ5dFczNHh4UDFaYWNqZEFiZnlfVjlZVUluaXZNRzVrLVBEUGZxdmJRQlN3VTlpcDBHYUc3ZFlJd2lBNi10SXUyTl9rY3RqMGgteHJDQmVnbFd3amZCRTY2WTVRdktLaVoxbkhucl9hbHVkekJsX01JbFphNkRBRng5MV9uNzlFa0h6SGFSY1pMV3h1RE9aRlVmandxMFAwT0RvajQyRWdnN1l1dU9CLXlGRUg4WG1qSnE1U05hNUNES1BPVVNPcmY3UURuanNxWG5uRUh3SVBuUmk4LWQyMnNfNDN0UjBhSVJjVmozMFHSAfsBQVVfeXFMTTRvQjhuS0pLQkJIUUx3ejBOTFBUT0xXYWtVczF4Z3JqZ3FDVEx4VzNHeDVlNlJlLTZ1UnhWcmd4U2VOUm9KUGdnMlpUcTBUMVFzV3J1d3NlN0trYkZ6RFdqU0Jadk9DeTRBYUNzM2hVX3NhN3ZVQ292SExCSWZEN1I1ZDM3bkdqZnNpWXhGQ3dOUkJMMFZTaW5kN0dQbWhhYjR1bWFKUG1xVEJ2SlZFcUZUNGRTbkQtR0Z3VEVvRTdvLUZRRkduN0tPUmNWaXpoRGVnQUdheWNKeDJIMWh0ZDRzaE5lQU9leGpHcWlLNXktLVNtSmxTZkhBUEE?oc=5",
+      "queries": [
+        "act-fabricated"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-23"
+    },
+    {
+      "id": "cbi busts gang that lodged false sc st act complaints to extort money up",
+      "headline": "CBI busts gang that lodged false SC/ST Act complaints to extort money: UP",
+      "subject": "scst",
+      "facet": "unclassified",
+      "outlet": "HinduPost",
+      "published": "2022-09-15",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSmpTTUZKdjVTYnNfbjdrOVY5Z3NZcnRPdXRoR0VpbkNkRzkzeWVMVTFTdlVkNzZ1YVJQaW5DWVAzWG8yaDMydnpNVE02dWdRWkFYbl8zc3BSNVhYbXdZcXVESG13SU5jMEJtbUJQQ0VMaDNvVVZyRWFZTUVaUVhkdHFXdnJxNmtMbU1GZVlrdjk0VWNZaF9qaWdJNW9qT2hM?oc=5",
+      "queries": [
+        "act-fabricated"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-23"
+    },
+    {
+      "id": "complaints filed against du prof over dalit remarks during tv debate",
+      "headline": "Complaints filed against DU prof over ‘Dalit remarks’ during TV debate",
+      "subject": "scst",
+      "facet": "unclassified",
+      "outlet": "The Times of India",
+      "published": "2026-08-20",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNSmVZZGNYT2ItdkNHZXg4WkxLMmwzdEZOU0R1MDd3THV5amJLaFAxMThuUFR0UzdJVnhicVNGQUx3SFdoSVdncGFaTUZIU2J3a1VTQW8tRHpWREJrUjFmUTNqTFh3N1pVZEhaUkEyemRKQWdOZXR1STdtNUgxZy1PeFVtY2pTeGUwa1d2SGdMSEQ4OTVLOWZ4SHlvQzRZTGw4bVRseVZuSnA1UnRwUXNnbjFITWVXeE4tYzkyRGxpUWYzdDRNdVlrUExubkY2aUQwYml4azMzV3rSAd4BQVVfeXFMTnNyZjZWbHVYTEJZU0pEYzV4MFVIOG03RTdnTWxBWkxfV0gtVm8zc2dSbGZfc28xS1VDSTUyeEYwaHItSnBDbjdxRTJOZjM0b1VnWG5sNzJ4Y2hfeklHXzNia20yRmo5NTM5LXh5N1JNZ2d2MUlfWnQwdUxXTFBYWmMyUzdaZUk3WW1KYThuMUJidXkzX1ViX2hPY2phdGVDRVNrcWhNc1dCSEstamlwRmhzaC1hdEtRbWUyNHBqSUdtd0l2aUpfWkQxSlhFRjJfN0kzMUEwRUIyakVodzhB?oc=5",
+      "queries": [
+        "act-fabricated"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-23"
+    },
+    {
+      "id": "complainant demands rs 1 crore extortion from pune man to settle atrocity case registered ",
+      "headline": "Complainant Demands Rs 1 Crore Extortion from Pune Man to Settle Atrocity Case Registered at Hinjawadi Police Station, FIR Registered",
+      "subject": "scst",
+      "facet": "use",
+      "outlet": "Punekar News",
+      "published": "2025-07-22",
+      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQLXlfdjdlcTZBUmFycGNFTUpnUUJ3OE12ZjdIakdHYkJQMzllcTJ4bkVsUUFyMFptQnpENGpfT1ZzQkZSZ2IyY1NqUndXeVVqTWdLbHBRZzJZNi10bTBmZVI2VGtKd25paGs1VGUydUlQeXVvdHVGaS1OSmRHbW12YW45cElzU3VRaGl5WlViLXg2WlR1Wk85OGNYLXJRLVg4X19CdG5QZnZYSG9iRXAxUmg4NTFrek9OTVZLZFZldDltUFo4S3dkV0NDWVlPZWhoV0tQRUFlMjFPOE8zYVN0azItTFNjZnN0aTlZb2l1Q3ZkZw?oc=5",
+      "queries": [
+        "act-fabricated"
       ],
       "indexes": [
         "google"
