@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-23T16:02:07.644Z",
+  "builtAt": "2026-12-23T21:38:34.433Z",
   "source": "Google News and Bing News keyless RSS, queried separately per tier, three seconds apart, merged across runs. Each item carries the outlet the index names as its source.",
   "method": "Queries are asked separately rather than as one broad search, so the rarest tier — a court finding a complaint false — is reached instead of being buried under the commonest. Every item is classified from its own headline, not from the query that returned it, and an item whose headline is not on subject is dropped and counted.",
   "refusal": "An item here is evidence that an outlet published a headline on a date. It is not a verified fact and it is not a sample of coverage. No rate of any kind is computed from these.",
@@ -10,16 +10,16 @@
     "That a headline is accurate. The register records that it was published, by whom, and when. The link is there so a reader goes and reads it."
   ],
   "counts": {
-    "items": 1735,
-    "addedThisRun": 3,
-    "carriedFromEarlierRuns": 1732,
-    "withOutlet": 1579,
+    "items": 1737,
+    "addedThisRun": 2,
+    "carriedFromEarlierRuns": 1735,
+    "withOutlet": 1581,
     "bySubject": {
-      "scst": 1202,
+      "scst": 1204,
       "pmshri": 533
     },
     "queriesAsked": 20,
-    "offSubjectDropped": 282
+    "offSubjectDropped": 298
   },
   "byFacet": [
     {
@@ -28,7 +28,7 @@
     },
     {
       "key": "use",
-      "n": 620
+      "n": 622
     },
     {
       "key": "acquittal",
@@ -138,7 +138,7 @@
     },
     {
       "key": "Mathrubhumi English",
-      "n": 14
+      "n": 15
     },
     {
       "key": "Telegraph India",
@@ -265,6 +265,10 @@
       "n": 6
     },
     {
+      "key": "The Siasat Daily",
+      "n": 6
+    },
+    {
       "key": "The Legal Affair",
       "n": 6
     },
@@ -283,10 +287,6 @@
     {
       "key": "Moneycontrol.com",
       "n": 6
-    },
-    {
-      "key": "Rediff",
-      "n": 5
     }
   ],
   "perQuery": [
@@ -317,8 +317,8 @@
       "expect": "use",
       "google": 100,
       "bing": 1,
-      "kept": 0,
-      "offSubject": 40
+      "kept": 1,
+      "offSubject": 41
     },
     {
       "id": "act-atrocity",
@@ -326,8 +326,8 @@
       "subject": "scst",
       "expect": "use",
       "google": 53,
-      "bing": 7,
-      "kept": 0,
+      "bing": 6,
+      "kept": 1,
       "offSubject": 7
     },
     {
@@ -336,7 +336,7 @@
       "subject": "scst",
       "expect": "use",
       "google": 46,
-      "bing": 0,
+      "bing": 1,
       "kept": 0,
       "offSubject": 12
     },
@@ -346,9 +346,9 @@
       "subject": "scst",
       "expect": "use",
       "google": 50,
-      "bing": 5,
+      "bing": 0,
       "kept": 0,
-      "offSubject": 17
+      "offSubject": 15
     },
     {
       "id": "act-acquittal",
@@ -375,7 +375,7 @@
       "label": "Misuse alleged",
       "subject": "scst",
       "expect": "allegation",
-      "google": 44,
+      "google": 45,
       "bing": 0,
       "kept": 0,
       "offSubject": 8
@@ -386,9 +386,9 @@
       "subject": "scst",
       "expect": "allegation",
       "google": 23,
-      "bing": 1,
+      "bing": 0,
       "kept": 0,
-      "offSubject": 3
+      "offSubject": 2
     },
     {
       "id": "act-false",
@@ -396,7 +396,7 @@
       "subject": "scst",
       "expect": "false-finding",
       "google": 48,
-      "bing": 1,
+      "bing": 2,
       "kept": 0,
       "offSubject": 14
     },
@@ -407,7 +407,7 @@
       "expect": "false-finding",
       "google": 31,
       "bing": 0,
-      "kept": 1,
+      "kept": 0,
       "offSubject": 21
     },
     {
@@ -415,27 +415,27 @@
       "label": "The scheme generally",
       "subject": "pmshri",
       "expect": "use",
-      "google": 0,
-      "bing": 6,
-      "kept": 2,
-      "offSubject": 1
+      "google": 100,
+      "bing": 5,
+      "kept": 0,
+      "offSubject": 7
     },
     {
       "id": "shri-sanctioned",
       "label": "Schools sanctioned",
       "subject": "pmshri",
       "expect": "use",
-      "google": 32,
+      "google": 31,
       "bing": 3,
       "kept": 0,
-      "offSubject": 6
+      "offSubject": 5
     },
     {
       "id": "shri-funds",
       "label": "Funds released",
       "subject": "pmshri",
       "expect": "use",
-      "google": 59,
+      "google": 60,
       "bing": 4,
       "kept": 0,
       "offSubject": 22
@@ -445,30 +445,30 @@
       "label": "Upgrades and facilities",
       "subject": "pmshri",
       "expect": "use",
-      "google": 0,
+      "google": 55,
       "bing": 0,
       "kept": 0,
-      "offSubject": 0
+      "offSubject": 14
     },
     {
       "id": "shri-mou",
       "label": "States and the memorandum",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 48,
-      "bing": 2,
+      "google": 47,
+      "bing": 1,
       "kept": 0,
-      "offSubject": 6
+      "offSubject": 5
     },
     {
       "id": "shri-withheld",
       "label": "Funds withheld",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 22,
+      "google": 23,
       "bing": 2,
       "kept": 0,
-      "offSubject": 9
+      "offSubject": 10
     },
     {
       "id": "shri-nep",
@@ -488,7 +488,7 @@
       "google": 49,
       "bing": 0,
       "kept": 0,
-      "offSubject": 36
+      "offSubject": 35
     }
   ],
   "items": [
@@ -28900,7 +28900,8 @@
         "shri-sanctioned"
       ],
       "indexes": [
-        "bing"
+        "bing",
+        "google"
       ],
       "firstSeen": "2026-12-23"
     },
@@ -28919,6 +28920,38 @@
       ],
       "indexes": [
         "bing",
+        "google"
+      ],
+      "firstSeen": "2026-12-23"
+    },
+    {
+      "id": "rape threat suicide attempt of dalit girl in kozhikode prison for all 4 in janakikad case",
+      "headline": "Rape, threat, suicide attempt of Dalit girl in Kozhikode: Prison for all 4 in Janakikad case",
+      "subject": "scst",
+      "facet": "use",
+      "outlet": "Mathrubhumi English",
+      "published": "2023-10-31",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWnV3a1pQSHo0dE1lVkVjX1pHbkNzSjgySWFKZTNHMTBMaU96SV9oVDByeTZGd1o0VDNPVExObE5CdVV1VmprdEN4a0ZqcWgteXdVT01PNFN2MllYYzVtVzlkaHkzbXpqRnNiOGszcnpMLTVTTVJqZTNSOEI2SG81ZlNvM3pBOW1tbUtETGhTNkVZYktsODhZRnJIWmw5YjgyS2VzN1FFWmFzaUNRQ0ZPRGZkYWc2Y0FIQnlubDJmZFptaVJ5MUdpVE1TNUd3OVhFMmJGTUt1NTR3UjjSAeABQVVfeXFMTldpdmpXNVNZTGxzckJWOUdyY2VNamF6MkQ5eHNrVmlIOTBacjBnSmtiQndReXNETldBRVJGNUFjY3VHbFgzSjhLcWFtSW9DaV83SnpKUDFNQjBYZzduWUpTTHlUbF92aTNvQURaYnM1YzFJSWRxX0VtcFdkS3ZFYXB5MEhjZmp2Z0FneGZ0TWpYZmpIcEpCNmdVb0tBLWpuMkU4eDNnWjRjUkZnaHJaQmN3WnB4MGpJcnYzRG90NElSNlpuel9IQjdNbFRLcHRVZVhHOVlvMGl4Ym80bzBPU2M?oc=5",
+      "queries": [
+        "act-convicted"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-23"
+    },
+    {
+      "id": "dalit youth assaulted forced to strip at gunpoint in up",
+      "headline": "Dalit youth assaulted, forced to strip at gunpoint in UP",
+      "subject": "scst",
+      "facet": "use",
+      "outlet": "The Siasat Daily",
+      "published": "2025-12-05",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNS0x6STcwOW1QOFc5dVZYekt4aFE1cU5RTUpSazZGUEY3dF9SN2ViN2FhQzJoYUQ0ZzZCcTduR3ZQek9PNU5aWnRZNWc1d244eHVISk9xNy1EakgyeGEtUHFVcEJkYWo3R1BaWVRwVXRBRmJ5ZjJURjVobmxSdURwZ3BkaVBvdnd0YzRvM3dJdG_SAZYBQVVfeXFMT3dWU0ZadWZUNkZCVF9CZjR1TjlUNGhvZC1oWUU3X1dSTjNyOTBfSVlsX1N0WVBaSWZMNjdEWnhHM1dwLU5HUDhYMl9EdGRYT2JiVk5QcEVXcnREN2YydkVqaDV6UlNTQ184LXdTTHMwUVZ1aUJDUFhUYUxTNVlqc05Ca0hxMU1RaXJiQ3dFOTlTakFpZ2Rn?oc=5",
+      "queries": [
+        "act-atrocity"
+      ],
+      "indexes": [
         "google"
       ],
       "firstSeen": "2026-12-23"
