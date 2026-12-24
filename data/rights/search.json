@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-23T21:38:34.433Z",
+  "builtAt": "2026-12-24T06:47:54.043Z",
   "source": "Google News and Bing News keyless RSS, queried separately per tier, three seconds apart, merged across runs. Each item carries the outlet the index names as its source.",
   "method": "Queries are asked separately rather than as one broad search, so the rarest tier — a court finding a complaint false — is reached instead of being buried under the commonest. Every item is classified from its own headline, not from the query that returned it, and an item whose headline is not on subject is dropped and counted.",
   "refusal": "An item here is evidence that an outlet published a headline on a date. It is not a verified fact and it is not a sample of coverage. No rate of any kind is computed from these.",
@@ -10,21 +10,21 @@
     "That a headline is accurate. The register records that it was published, by whom, and when. The link is there so a reader goes and reads it."
   ],
   "counts": {
-    "items": 1737,
-    "addedThisRun": 2,
-    "carriedFromEarlierRuns": 1735,
-    "withOutlet": 1581,
+    "items": 1740,
+    "addedThisRun": 3,
+    "carriedFromEarlierRuns": 1737,
+    "withOutlet": 1584,
     "bySubject": {
       "scst": 1204,
-      "pmshri": 533
+      "pmshri": 536
     },
     "queriesAsked": 20,
-    "offSubjectDropped": 298
+    "offSubjectDropped": 271
   },
   "byFacet": [
     {
       "key": "unclassified",
-      "n": 838
+      "n": 841
     },
     {
       "key": "use",
@@ -54,7 +54,7 @@
     },
     {
       "key": "The Times of India",
-      "n": 131
+      "n": 132
     },
     {
       "key": "The Indian Express",
@@ -66,7 +66,7 @@
     },
     {
       "key": "The Hindu",
-      "n": 61
+      "n": 62
     },
     {
       "key": "LawBeat",
@@ -113,12 +113,12 @@
       "n": 19
     },
     {
-      "key": "livelaw.in",
+      "key": "Deccan Herald",
       "n": 18
     },
     {
-      "key": "Deccan Herald",
-      "n": 17
+      "key": "livelaw.in",
+      "n": 18
     },
     {
       "key": "ANI News",
@@ -306,7 +306,7 @@
       "subject": "scst",
       "expect": "use",
       "google": 100,
-      "bing": 2,
+      "bing": 3,
       "kept": 0,
       "offSubject": 13
     },
@@ -315,10 +315,10 @@
       "label": "Convictions",
       "subject": "scst",
       "expect": "use",
-      "google": 100,
-      "bing": 1,
-      "kept": 1,
-      "offSubject": 41
+      "google": 99,
+      "bing": 0,
+      "kept": 0,
+      "offSubject": 39
     },
     {
       "id": "act-atrocity",
@@ -326,8 +326,8 @@
       "subject": "scst",
       "expect": "use",
       "google": 53,
-      "bing": 6,
-      "kept": 1,
+      "bing": 7,
+      "kept": 0,
       "offSubject": 7
     },
     {
@@ -336,7 +336,7 @@
       "subject": "scst",
       "expect": "use",
       "google": 46,
-      "bing": 1,
+      "bing": 0,
       "kept": 0,
       "offSubject": 12
     },
@@ -355,8 +355,8 @@
       "label": "Acquittals",
       "subject": "scst",
       "expect": "acquittal",
-      "google": 97,
-      "bing": 1,
+      "google": 95,
+      "bing": 2,
       "kept": 0,
       "offSubject": 41
     },
@@ -375,7 +375,7 @@
       "label": "Misuse alleged",
       "subject": "scst",
       "expect": "allegation",
-      "google": 45,
+      "google": 44,
       "bing": 0,
       "kept": 0,
       "offSubject": 8
@@ -388,27 +388,27 @@
       "google": 23,
       "bing": 0,
       "kept": 0,
-      "offSubject": 2
+      "offSubject": 1
     },
     {
       "id": "act-false",
       "label": "Complaints found false",
       "subject": "scst",
       "expect": "false-finding",
-      "google": 48,
+      "google": 49,
       "bing": 2,
       "kept": 0,
-      "offSubject": 14
+      "offSubject": 15
     },
     {
       "id": "act-fabricated",
       "label": "Fabricated complaints",
       "subject": "scst",
       "expect": "false-finding",
-      "google": 31,
+      "google": 0,
       "bing": 0,
       "kept": 0,
-      "offSubject": 21
+      "offSubject": 0
     },
     {
       "id": "shri-general",
@@ -416,7 +416,7 @@
       "subject": "pmshri",
       "expect": "use",
       "google": 100,
-      "bing": 5,
+      "bing": 3,
       "kept": 0,
       "offSubject": 7
     },
@@ -426,7 +426,7 @@
       "subject": "pmshri",
       "expect": "use",
       "google": 31,
-      "bing": 3,
+      "bing": 2,
       "kept": 0,
       "offSubject": 5
     },
@@ -435,28 +435,28 @@
       "label": "Funds released",
       "subject": "pmshri",
       "expect": "use",
-      "google": 60,
+      "google": 59,
       "bing": 4,
       "kept": 0,
-      "offSubject": 22
+      "offSubject": 21
     },
     {
       "id": "shri-upgrade",
       "label": "Upgrades and facilities",
       "subject": "pmshri",
       "expect": "use",
-      "google": 55,
+      "google": 54,
       "bing": 0,
       "kept": 0,
-      "offSubject": 14
+      "offSubject": 13
     },
     {
       "id": "shri-mou",
       "label": "States and the memorandum",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 47,
-      "bing": 1,
+      "google": 46,
+      "bing": 2,
       "kept": 0,
       "offSubject": 5
     },
@@ -465,19 +465,19 @@
       "label": "Funds withheld",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 23,
+      "google": 22,
       "bing": 2,
       "kept": 0,
-      "offSubject": 10
+      "offSubject": 9
     },
     {
       "id": "shri-nep",
       "label": "The policy behind it",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 54,
+      "google": 57,
       "bing": 3,
-      "kept": 0,
+      "kept": 3,
       "offSubject": 10
     },
     {
@@ -485,10 +485,10 @@
       "label": "Criticism of the scheme",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 49,
+      "google": 47,
       "bing": 0,
       "kept": 0,
-      "offSubject": 35
+      "offSubject": 34
     }
   ],
   "items": [
@@ -9323,7 +9323,8 @@
       "queries": [
         "shri-general",
         "shri-criticism",
-        "shri-upgrade"
+        "shri-upgrade",
+        "shri-nep"
       ],
       "indexes": [
         "google"
@@ -10330,7 +10331,8 @@
       "published": "2025-05-02",
       "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPTzBzOGRXc19sR1NGN2dhZ1F2M2lGQ2o0dHdBdnp1dDJxanZ4MkQwRnBqM3hSXzJ2a3I3aS0zWDN5eWllNHB5TGM4NzhzSTcxZnRQTWRIVi14VGllQjN4NnNYVjJ0eHZKTVZrT0ZOekVIc0s4MkZnOVF1RGRVLVRBcUptM3ZlOXZ3c2YxN1AweVdENnA3bnY3TjJZUnJjczFaX25zQkRaOVVaWGl5ME5KdVM1Sy13b1BvMV9jU1ctaWNDRzRkTlU00gHUAUFVX3lxTFBTcmktaGVuWFJSY0MxYkJoS1htMHVXeFh0X1FYdlU0Um52Uy1lOHlRWjU1R2N3X1pNM2dBbjdLdXJXeWxRLVdjQjFoMnZMbVVPYTJXNFZJN0plWmZyT2NWS3ZNc253YS1GNVd4X1pKU25zR0d1ZVVMOWZfb1VEZWdXR1Y3UXoxNGRuam9DWlh0NUc2S0Ziak1sWEhjSGlfZTFndUJNTVp1NWpVNWVmRm14OHFLNmRQVHJ3Vzl3ak9mQk1LVEFGWVlFVjFrZ1lCaG93OF80?oc=5",
       "queries": [
-        "shri-funds"
+        "shri-funds",
+        "shri-nep"
       ],
       "indexes": [
         "google"
@@ -11017,7 +11019,8 @@
       "published": "2025-10-29",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOd1plbkNjd3djSF9fdjJjSXFWTnh3RGFUcWo5U1p3RWk5bUdrNzNPZVNEbFZuUWhfRm50blotVDdBMWwxUWFuUzE0dl8yb0VCRlZ3WjJTOHBZeWVpQ0VlMjdXbUt3dHAyeFRpUWtHOFJ4Xy1wTTMxNWhEVjdrZ25XbmNGWXpjV0FKZEFsUWw3QW1QVm1kWXV0Z3hpMThRSXhHUFhF0gGjAUFVX3lxTE53WmVuQ2N3d2NIX192MmNJcVZOeHdEYVRxajlTWndFaTltR2s3M09lU0RsVm5RaF9GbnRuWi1UN0ExbDFRYW5TMTR2XzJvRUJGVndaMlM4cFl5ZWlDRWUyN1dtS3d0cDJ4VGlRa0c4UnhfLXBNMzE1aERWN2tnblduY0ZZemNXQUpkQWxRbDdBbVBWbWRZdXRneGkxOFFJeEdQWEU?oc=5",
       "queries": [
-        "shri-upgrade"
+        "shri-upgrade",
+        "shri-nep"
       ],
       "indexes": [
         "google"
@@ -27800,7 +27803,8 @@
       "published": "2025-10-26",
       "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQRE5UYXdmY3YzNnNOS1E5eF9iV041YVFpZ2dibXN1TmE0bmlfd3VVZjRjRWRRZXp6dnVSUmtFaHJ4bEI1MlpleUtNemUwbnRyTXJ2ZkpST01YRDVBNHJyVkxYa2JKRDBmMHpET0s5MHlJNzFpcHdjalRiSUJLMWhWZFA1TFo4LThTZk5hbTdBQWdINDVyeHRhQ3RQcktpdXNEX2lDOHA0UUtaNFhfTGx2em5hZnZ4ZjFvZWpsTHNLb0wyUdIBzwFBVV95cUxPRFNMVkVXT2NXdlFEZ3BaMHFFOGhiTFRxRlZBNDVLM2p0WUhKYU96Tkw0cFdneFJCdGwzdkNRSzg3LWVibEVhLW5TUENJalpINUZoNl85d0s0QlN6dFZuQzE5SzA2ZF91ZHlGdGl6SjdjOXhnRjUwc3I3c0lvMTdKaXZvdF9ZcnFZREZReHhqQTc1SmFZTHFfR0VicG5mRDg4MmhsMnp2QXhybm5ZMGVrZFRkMXlpOERYNWFjTXZSem42ekhvd3hsZDdhZ2lBbVk?oc=5",
       "queries": [
-        "shri-mou"
+        "shri-mou",
+        "shri-nep"
       ],
       "indexes": [
         "google"
@@ -28955,6 +28959,54 @@
         "google"
       ],
       "firstSeen": "2026-12-23"
+    },
+    {
+      "id": "congress govt in kerala makes u turn on pm shri resistance against nep unlikely to work",
+      "headline": "Congress govt in Kerala makes U-turn on PM-SHRI; resistance against NEP unlikely to work",
+      "subject": "pmshri",
+      "facet": "unclassified",
+      "outlet": "Deccan Herald",
+      "published": "2026-06-17",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWmIzNFp6VVpiTHNkbjA0c2R2X0wyVklQOEoyTWdRbm5FOVh4M2x5ZW1wd21CMGlfbFN6TUVMNW5aMzlCYy1sNmRwTy1JRzI2bDhGYVRxWVJlcDdyZFFsa2FBUkpKTV9oWnhJaldINnVJVC1EajJyd1BwZndvS1dRRUZ0V2h1RWNMaFAtUHFkZjBicU4ySnNnRjNxZi03WHMtdU5XQkVtRzZvTzdxQ2dTRDBfSzlPaDc3T3JsNkE1TjByckpHbHctMnBBeFIyempOVkZCdQ?oc=5",
+      "queries": [
+        "shri-nep"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "id": "pm shri nep should be implemented in kerala vellappally natesan",
+      "headline": "PM SHRI, NEP should be implemented in Kerala: Vellappally Natesan",
+      "subject": "pmshri",
+      "facet": "unclassified",
+      "outlet": "The Hindu",
+      "published": "2025-10-22",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNZUtlU2NDY05oMDEtM09uTFBEZlczZW9KcWcwd09GbE1pM2lhUE8temk3Y0NWZmFvcS1WR3NGLXZLU3dLRFRYaGtzM09IQWxXTjRTWjlxR0hJVTJFZ0ZsSDNzRFdBOEJSVndGQkxybDRhSlpwX1J6QTIyelhiU1BDZ0czNld2aXpSNUVna2x3YXQzZXI2Q3dCTlJEN1YxZHFTMHZWMTdyTks0Z25Xd2pVdU9rRXc5VEFhcGVvaFBqMUJsUFJNSWtaaNIBzwFBVV95cUxNdjJNYWtvTUtNbWJ4VFB2YjV3LTRMM2RVU3FhX0pLWXNNMlplOWtpZFBHb1FSS2Rfb1hGamFEUnAxdzQ0THJONkRZcWhPTmRBTTFYYzhkSkFIcE93MjVxMmJZQ3loWU5Wc0w0d09DMTAzb0s4czBSX1lKcnZhSkU5ckhyUTZLR2VTM0FhU1RWdEM4Tmt1Z2ZTVzg1S0ZaOUtIdkF4NU9UMVU4OVZOX2tVbnhrVEdYLXRwTmt4LXR2bkZocHlyVTVMOTRpR2J1ekk?oc=5",
+      "queries": [
+        "shri-nep"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "id": "karnataka implements pm shri scheme in 585 schools with plans for expansion",
+      "headline": "Karnataka implements PM Shri scheme in 585 schools with plans for expansion",
+      "subject": "pmshri",
+      "facet": "unclassified",
+      "outlet": "The Times of India",
+      "published": "2025-10-31",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZmcwU3hTRUIxN2JqZ0k4Q0ZNS1hib0FEcEYyb2xIVkk0SjBEUEFKYVM0VG1NUHlIU3laUlpqTjlVU0E1ZnRvUEEySVdGVXQ1Nk9IclB3cXlLZWwwZ2RQaGF6S3NEZG8yUDlkZnJuR3dBamVHNk5GbFVBV0ZRY3FodE5CR1phWmhMaFpSX0JvUGJ3bGJ5NDlyaXpCb1FmR240MmNya19zZmh6YWZ5LWZDellwNUdSdzh6REtyZXZEblVLQTRiZWhOdXMwNDRLbF9HUno1SkpZV1hJRnRBU1hEQXg0OVFOckHSAewBQVVfeXFMT29zN3ZtRDRQcXZzY3o2dHJUNVl0RGhFYkhlYzlzZFZBZ1czYlN4bHcxX0g3eF9ILW1tRzlEMVg2TURUUHdOUUY1Q05QNE9fazVkdl9OWTlVVjlmYzhldW14RnhpSDB6NDZsWW9MQktNVWM2MHVDNElqckVkLWV3T1o2ZGNscGo3bklReGhHT2hidmViLW9pcHNrWjcwN0NOMU1UVkV6MEJoM2lOTmowVGxkZDRpeHZWS0F6OUVZbkstRVpWWTUtd2VUZXFsbDdZai1XaW4wcEtmZEdlRWJfaF84MWt2YThvdV82U1c?oc=5",
+      "queries": [
+        "shri-nep"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-24"
     }
   ]
 }
