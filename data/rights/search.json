@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-24T06:47:54.043Z",
+  "builtAt": "2026-12-24T15:58:20.909Z",
   "source": "Google News and Bing News keyless RSS, queried separately per tier, three seconds apart, merged across runs. Each item carries the outlet the index names as its source.",
   "method": "Queries are asked separately rather than as one broad search, so the rarest tier — a court finding a complaint false — is reached instead of being buried under the commonest. Every item is classified from its own headline, not from the query that returned it, and an item whose headline is not on subject is dropped and counted.",
   "refusal": "An item here is evidence that an outlet published a headline on a date. It is not a verified fact and it is not a sample of coverage. No rate of any kind is computed from these.",
@@ -10,21 +10,21 @@
     "That a headline is accurate. The register records that it was published, by whom, and when. The link is there so a reader goes and reads it."
   ],
   "counts": {
-    "items": 1740,
-    "addedThisRun": 3,
-    "carriedFromEarlierRuns": 1737,
-    "withOutlet": 1584,
+    "items": 1742,
+    "addedThisRun": 2,
+    "carriedFromEarlierRuns": 1740,
+    "withOutlet": 1585,
     "bySubject": {
-      "scst": 1204,
-      "pmshri": 536
+      "scst": 1205,
+      "pmshri": 537
     },
     "queriesAsked": 20,
-    "offSubjectDropped": 271
+    "offSubjectDropped": 277
   },
   "byFacet": [
     {
       "key": "unclassified",
-      "n": 841
+      "n": 843
     },
     {
       "key": "use",
@@ -102,7 +102,7 @@
     },
     {
       "key": "Careers360",
-      "n": 21
+      "n": 22
     },
     {
       "key": "opindia.com",
@@ -306,7 +306,7 @@
       "subject": "scst",
       "expect": "use",
       "google": 100,
-      "bing": 3,
+      "bing": 2,
       "kept": 0,
       "offSubject": 13
     },
@@ -315,10 +315,10 @@
       "label": "Convictions",
       "subject": "scst",
       "expect": "use",
-      "google": 99,
-      "bing": 0,
-      "kept": 0,
-      "offSubject": 39
+      "google": 100,
+      "bing": 1,
+      "kept": 1,
+      "offSubject": 40
     },
     {
       "id": "act-atrocity",
@@ -355,10 +355,10 @@
       "label": "Acquittals",
       "subject": "scst",
       "expect": "acquittal",
-      "google": 95,
-      "bing": 2,
+      "google": 94,
+      "bing": 1,
       "kept": 0,
-      "offSubject": 41
+      "offSubject": 40
     },
     {
       "id": "act-hostile",
@@ -375,7 +375,7 @@
       "label": "Misuse alleged",
       "subject": "scst",
       "expect": "allegation",
-      "google": 44,
+      "google": 45,
       "bing": 0,
       "kept": 0,
       "offSubject": 8
@@ -395,20 +395,20 @@
       "label": "Complaints found false",
       "subject": "scst",
       "expect": "false-finding",
-      "google": 49,
+      "google": 0,
       "bing": 2,
       "kept": 0,
-      "offSubject": 15
+      "offSubject": 0
     },
     {
       "id": "act-fabricated",
       "label": "Fabricated complaints",
       "subject": "scst",
       "expect": "false-finding",
-      "google": 0,
+      "google": 32,
       "bing": 0,
       "kept": 0,
-      "offSubject": 0
+      "offSubject": 22
     },
     {
       "id": "shri-general",
@@ -416,9 +416,9 @@
       "subject": "pmshri",
       "expect": "use",
       "google": 100,
-      "bing": 3,
-      "kept": 0,
-      "offSubject": 7
+      "bing": 6,
+      "kept": 1,
+      "offSubject": 4
     },
     {
       "id": "shri-sanctioned",
@@ -435,20 +435,20 @@
       "label": "Funds released",
       "subject": "pmshri",
       "expect": "use",
-      "google": 59,
+      "google": 61,
       "bing": 4,
       "kept": 0,
-      "offSubject": 21
+      "offSubject": 22
     },
     {
       "id": "shri-upgrade",
       "label": "Upgrades and facilities",
       "subject": "pmshri",
       "expect": "use",
-      "google": 54,
+      "google": 53,
       "bing": 0,
       "kept": 0,
-      "offSubject": 13
+      "offSubject": 12
     },
     {
       "id": "shri-mou",
@@ -456,7 +456,7 @@
       "subject": "pmshri",
       "expect": "dispute",
       "google": 46,
-      "bing": 2,
+      "bing": 1,
       "kept": 0,
       "offSubject": 5
     },
@@ -468,16 +468,16 @@
       "google": 22,
       "bing": 2,
       "kept": 0,
-      "offSubject": 9
+      "offSubject": 10
     },
     {
       "id": "shri-nep",
       "label": "The policy behind it",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 57,
+      "google": 52,
       "bing": 3,
-      "kept": 3,
+      "kept": 0,
       "offSubject": 10
     },
     {
@@ -488,7 +488,7 @@
       "google": 47,
       "bing": 0,
       "kept": 0,
-      "offSubject": 34
+      "offSubject": 35
     }
   ],
   "items": [
@@ -26524,7 +26524,8 @@
       "published": "2026-12-07",
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPZk0yTjl2aWVack1SUGxqVTN0a1o3TmhmZXRkVThJX09FdUlfSUY2MlVvQjllNDlMM2ZTX3Y3QTFSZk1aM0J1cnJic3FEQVpCQ2RoRTlaZVMzUnRYdXE5aTFPUEVuLTRIU2pwLXBSLUFlREF2NWswSlJUZUtpcWpuYXdHSFZ2dE5WTk5VejBBTXhNbGtKNWpDbndjUkQ1Y0pNRUo4RjVIbjdWWE52Y01wc3Bmc3prUUE2NW5TWDJVZ1JmNWJwMzJrdS1rM2VXemQza054cEQ2MDQxLUhDeGlZOGRqTXFEcW_SAewBQVVfeXFMUEEtZFIwQ3M0R1h3MXpJM1RoTU83S0IxUmh0Vk1ST1ZWdGhMSlVNckl5LUMyU0FZVUZBeHpUc2ZOZDZEQnQ2djFXaVhkWHNieGlIR01XblpPSzc2NXVsSDFuY2pia3plREVNOWhwcE9sbU5PdlNfVWFIaFpGVGt2R3N0ejdDc2lRYnlpcU5UbllKUkt2cXZFZG5ZZUJuU0J5Z2E5YzBtNnlOaERFODBTemNucXcyRF93VXBlVkJTc3k3ckpoWGdxVFBUTG1wWHFuWGxTdEQ2WUJVcWVsQUlhWnppUF9QdkpDYkNnRHI?oc=5",
       "queries": [
-        "act-pendency"
+        "act-pendency",
+        "act-general"
       ],
       "indexes": [
         "google"
@@ -29002,6 +29003,39 @@
       "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNZmcwU3hTRUIxN2JqZ0k4Q0ZNS1hib0FEcEYyb2xIVkk0SjBEUEFKYVM0VG1NUHlIU3laUlpqTjlVU0E1ZnRvUEEySVdGVXQ1Nk9IclB3cXlLZWwwZ2RQaGF6S3NEZG8yUDlkZnJuR3dBamVHNk5GbFVBV0ZRY3FodE5CR1phWmhMaFpSX0JvUGJ3bGJ5NDlyaXpCb1FmR240MmNya19zZmh6YWZ5LWZDellwNUdSdzh6REtyZXZEblVLQTRiZWhOdXMwNDRLbF9HUno1SkpZV1hJRnRBU1hEQXg0OVFOckHSAewBQVVfeXFMT29zN3ZtRDRQcXZzY3o2dHJUNVl0RGhFYkhlYzlzZFZBZ1czYlN4bHcxX0g3eF9ILW1tRzlEMVg2TURUUHdOUUY1Q05QNE9fazVkdl9OWTlVVjlmYzhldW14RnhpSDB6NDZsWW9MQktNVWM2MHVDNElqckVkLWV3T1o2ZGNscGo3bklReGhHT2hidmViLW9pcHNrWjcwN0NOMU1UVkV6MEJoM2lOTmowVGxkZDRpeHZWS0F6OUVZbkstRVpWWTUtd2VUZXFsbDdZai1XaW4wcEtmZEdlRWJfaF84MWt2YThvdV82U1c?oc=5",
       "queries": [
         "shri-nep"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "id": "former village head 20 others get life imprisonment in 2004 up dalit women killings case",
+      "headline": "Former village head, 20 others get life imprisonment in 2004 UP Dalit women killings case",
+      "subject": "scst",
+      "facet": "unclassified",
+      "outlet": null,
+      "published": "2026-12-23",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2d40b69f0544deaac756ffb2d0eae2&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2fformer-village-head-20-others-get-life-imprisonment-in-2004-up-dalit-women-killings-case%2far-AA2kgslV&c=2699460274170020536&mkt=en-us",
+      "queries": [
+        "act-convicted"
+      ],
+      "indexes": [
+        "bing"
+      ],
+      "firstSeen": "2026-12-24"
+    },
+    {
+      "id": "tamil nadu yet to sign pm shri scheme centre releases rs 713 99 cr under samagra shiksha e",
+      "headline": "Tamil Nadu yet to sign PM SHRI scheme; Centre releases Rs 713.99 cr under Samagra Shiksha: Education ministry",
+      "subject": "pmshri",
+      "facet": "unclassified",
+      "outlet": "Careers360",
+      "published": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOY0Z3SDloQW5mOHBIa1k5TTJYOFR1V2Nha1Q3RzF4M2hiam1tMTYyTUVUaktHQ0pMdUthZUlWSmZzU1RfTWlKak5PSTdSQ25iandXNnNNYUNYc1g4RnpzZG9PVEdicGlpM2lyYzY3T2Z2cTFVSGRrc29Yd281aHdFTC1HcEZJRHZ2RTVEM0l3S21XZDB6dmFoNEUzSmtuU0lMSEY5T1BNakd5eFZfQS12bTVueXlDbTRJRG1tLWlBQW1XOGFQbk1XUFhFWS1ZendPNEZGZDAzbFlSaVBMbThDMF9nX3FuXy12VGo5dW5xONIB9AFBVV95cUxOWkpyRmtIMS13ZTNkdU5jc2V5STBDTE82M3U2elZwcHcwOHkwWjFMbGVUNjlCUzJ4Y2ZFdlBjT2JQd3RUYi1zVDBkMWVZZnBUZ2pjcVBzZGRFdnI0UFVnWXhfaElmY0hPX25ielRRNWZFZWFHb1lBbVRUVWpOSmtFZmlJcjdFcW9zR3Q1U2Q3UWl4YW1QQW1GaVNJNFpPYmd3V2tyVkFYNy1HV0s1RnBIYnZZY010Q2dQTUMzckZFZndpVnJIdkxSbEFBQXNwS0lvZ2k4U1lGLUdvR0ZVTHVoV25NU3Q5MGZCT3RPSjFXWDlXSmd5?oc=5",
+      "queries": [
+        "shri-general",
+        "shri-funds"
       ],
       "indexes": [
         "google"
