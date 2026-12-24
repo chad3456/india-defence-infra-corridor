@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-24T12:47:47.495Z",
+ "builtAt": "2026-12-24T22:11:34.206Z",
  "egress": "Direct fetch only. No unblocker is configured, so hosts that refuse a direct fetch are simply absent.",
  "note": "Publicly announced procurement and publicly catalogued inventories. Not an order of battle: nobody publishes how many of each system a country holds, and no count is estimated here.",
  "gap": "SIPRI arms-transfer values (TIV) are not reachable — fourteen candidate slugs were probed across two rounds and all returned 404, and SIPRI's own database sits behind a query form. Deal values come from the news layer with a corroboration grade rather than from SIPRI.",
@@ -206561,7 +206561,7 @@
    "outlet": "Defense News",
    "ok": true,
    "items": 10,
-   "kept": 1,
+   "kept": 0,
    "via": "direct"
   },
   {
@@ -206610,7 +206610,7 @@
    "primary": false
   },
   {
-   "id": "ev-gyor3s",
+   "id": "ev-1odyd50",
    "kind": "order",
    "systems": [],
    "countries": [
@@ -206620,7 +206620,7 @@
    "date": "2026-12-23",
    "outlet": "Breaking Defense",
    "url": "https://breakingdefense.com/2026/12/spacex-admits-to-slowing-ukrainian-starshield-speeds-citing-contract-violations/",
-   "headline": "SpaceX acknowledges slowing Ukrainian Starshield speeds, citing contract violations",
+   "headline": "SpaceX acknowledges slowing Ukrainian satellite services, citing contract violations",
    "primary": false
   },
   {
@@ -206651,6 +206651,20 @@
    "outlet": "Naval News",
    "url": "https://www.navalnews.com/naval-news/2026/12/italy-sixth-next-generation-coastal-minehunter/",
    "headline": "Italy Signs Contract Addendum for Sixth Next-Generation Coastal Minehunter",
+   "primary": false
+  },
+  {
+   "id": "ev-gyor3s",
+   "kind": "order",
+   "systems": [],
+   "countries": [
+    "Ukraine"
+   ],
+   "value": null,
+   "date": "2026-12-23",
+   "outlet": "Breaking Defense",
+   "url": "https://breakingdefense.com/2026/12/spacex-admits-to-slowing-ukrainian-starshield-speeds-citing-contract-violations/",
+   "headline": "SpaceX acknowledges slowing Ukrainian Starshield speeds, citing contract violations",
    "primary": false
   },
   {
@@ -206696,20 +206710,6 @@
    "primary": false
   },
   {
-   "id": "ev-1shfbi7",
-   "kind": "order",
-   "systems": [],
-   "countries": [
-    "Germany"
-   ],
-   "value": null,
-   "date": "2026-12-22",
-   "outlet": "Defense News",
-   "url": "https://www.defensenews.com/global/europe/2026/12/22/germany-places-order-for-75-leopard-2-a8-tanks-bringing-total-to-nearly-200/",
-   "headline": "Germany places order for 75 Leopard 2 A8 tanks, bringing total to nearly 200",
-   "primary": false
-  },
-  {
    "id": "ev-a03eka",
    "kind": "order",
    "systems": [],
@@ -206723,6 +206723,20 @@
    "outlet": "Breaking Defense",
    "url": "https://breakingdefense.com/2026/12/state-clears-potential-arms-sales-for-saudi-arabia-canada-uk/",
    "headline": "State clears potential arms sales for Saudi Arabia, Canada, UK",
+   "primary": false
+  },
+  {
+   "id": "ev-1shfbi7",
+   "kind": "order",
+   "systems": [],
+   "countries": [
+    "Germany"
+   ],
+   "value": null,
+   "date": "2026-12-22",
+   "outlet": "Defense News",
+   "url": "https://www.defensenews.com/global/europe/2026/12/22/germany-places-order-for-75-leopard-2-a8-tanks-bringing-total-to-nearly-200/",
+   "headline": "Germany places order for 75 Leopard 2 A8 tanks, bringing total to nearly 200",
    "primary": false
   },
   {
@@ -209686,6 +209700,20 @@
    "kind": "order",
    "events": [
     {
+     "id": "ev-1odyd50",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "Ukraine"
+     ],
+     "value": null,
+     "date": "2026-12-23",
+     "outlet": "Breaking Defense",
+     "url": "https://breakingdefense.com/2026/12/spacex-admits-to-slowing-ukrainian-starshield-speeds-citing-contract-violations/",
+     "headline": "SpaceX acknowledges slowing Ukrainian satellite services, citing contract violations",
+     "primary": false
+    },
+    {
      "id": "ev-gyor3s",
      "kind": "order",
      "systems": [],
@@ -211067,6 +211095,39 @@
    "verdict": "outlets disagree on the value"
   },
   {
+   "key": "order||canada+saudi arabia+united kingdom",
+   "systems": [],
+   "countries": [
+    "United Kingdom",
+    "Saudi Arabia",
+    "Canada"
+   ],
+   "kind": "order",
+   "events": [
+    {
+     "id": "ev-a03eka",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "United Kingdom",
+      "Saudi Arabia",
+      "Canada"
+     ],
+     "value": null,
+     "date": "2026-12-22",
+     "outlet": "Breaking Defense",
+     "url": "https://breakingdefense.com/2026/12/state-clears-potential-arms-sales-for-saudi-arabia-canada-uk/",
+     "headline": "State clears potential arms sales for Saudi Arabia, Canada, UK",
+     "primary": false
+    }
+   ],
+   "outlets": [
+    "Breaking Defense"
+   ],
+   "value": null,
+   "verdict": "a single report, uncorroborated"
+  },
+  {
    "key": "order||germany",
    "systems": [],
    "countries": [
@@ -211159,39 +211220,6 @@
    ],
    "value": null,
    "verdict": "outlets disagree on the value"
-  },
-  {
-   "key": "order||canada+saudi arabia+united kingdom",
-   "systems": [],
-   "countries": [
-    "United Kingdom",
-    "Saudi Arabia",
-    "Canada"
-   ],
-   "kind": "order",
-   "events": [
-    {
-     "id": "ev-a03eka",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "United Kingdom",
-      "Saudi Arabia",
-      "Canada"
-     ],
-     "value": null,
-     "date": "2026-12-22",
-     "outlet": "Breaking Defense",
-     "url": "https://breakingdefense.com/2026/12/state-clears-potential-arms-sales-for-saudi-arabia-canada-uk/",
-     "headline": "State clears potential arms sales for Saudi Arabia, Canada, UK",
-     "primary": false
-    }
-   ],
-   "outlets": [
-    "Breaking Defense"
-   ],
-   "value": null,
-   "verdict": "a single report, uncorroborated"
   },
   {
    "key": "order||switzerland",
