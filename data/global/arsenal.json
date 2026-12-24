@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-23T22:12:12.337Z",
+ "builtAt": "2026-12-24T12:47:47.495Z",
  "egress": "Direct fetch only. No unblocker is configured, so hosts that refuse a direct fetch are simply absent.",
  "note": "Publicly announced procurement and publicly catalogued inventories. Not an order of battle: nobody publishes how many of each system a country holds, and no count is estimated here.",
  "gap": "SIPRI arms-transfer values (TIV) are not reachable — fourteen candidate slugs were probed across two rounds and all returned 404, and SIPRI's own database sits behind a query form. Deal values come from the news layer with a corroboration grade rather than from SIPRI.",
@@ -206589,13 +206589,28 @@
    "outlet": "Defence Blog",
    "ok": true,
    "items": 10,
-   "kept": 0,
+   "kept": 1,
    "via": "direct"
   }
  ],
  "events": [
   {
-   "id": "ev-1kkzogw",
+   "id": "ev-1caxp3k",
+   "kind": "order",
+   "systems": [],
+   "countries": [
+    "China",
+    "Bangladesh"
+   ],
+   "value": null,
+   "date": "2026-12-24",
+   "outlet": "Defence Blog",
+   "url": "https://defence-blog.com/bangladesh-signs-deal-to-buy-20-chinese-j-10ce-fighter-jets/",
+   "headline": "Bangladesh signs deal to buy 20 Chinese J-10CE fighter jets",
+   "primary": false
+  },
+  {
+   "id": "ev-gyor3s",
    "kind": "order",
    "systems": [],
    "countries": [
@@ -206605,7 +206620,7 @@
    "date": "2026-12-23",
    "outlet": "Breaking Defense",
    "url": "https://breakingdefense.com/2026/12/spacex-admits-to-slowing-ukrainian-starshield-speeds-citing-contract-violations/",
-   "headline": "SpaceX admits to slowing Ukrainian Starshield speeds, citing contract violations",
+   "headline": "SpaceX acknowledges slowing Ukrainian Starshield speeds, citing contract violations",
    "primary": false
   },
   {
@@ -206636,6 +206651,20 @@
    "outlet": "Naval News",
    "url": "https://www.navalnews.com/naval-news/2026/12/italy-sixth-next-generation-coastal-minehunter/",
    "headline": "Italy Signs Contract Addendum for Sixth Next-Generation Coastal Minehunter",
+   "primary": false
+  },
+  {
+   "id": "ev-1kkzogw",
+   "kind": "order",
+   "systems": [],
+   "countries": [
+    "Ukraine"
+   ],
+   "value": null,
+   "date": "2026-12-23",
+   "outlet": "Breaking Defense",
+   "url": "https://breakingdefense.com/2026/12/spacex-admits-to-slowing-ukrainian-starshield-speeds-citing-contract-violations/",
+   "headline": "SpaceX admits to slowing Ukrainian Starshield speeds, citing contract violations",
    "primary": false
   },
   {
@@ -209618,6 +209647,37 @@
  ],
  "groups": [
   {
+   "key": "order||bangladesh+china",
+   "systems": [],
+   "countries": [
+    "China",
+    "Bangladesh"
+   ],
+   "kind": "order",
+   "events": [
+    {
+     "id": "ev-1caxp3k",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "China",
+      "Bangladesh"
+     ],
+     "value": null,
+     "date": "2026-12-24",
+     "outlet": "Defence Blog",
+     "url": "https://defence-blog.com/bangladesh-signs-deal-to-buy-20-chinese-j-10ce-fighter-jets/",
+     "headline": "Bangladesh signs deal to buy 20 Chinese J-10CE fighter jets",
+     "primary": false
+    }
+   ],
+   "outlets": [
+    "Defence Blog"
+   ],
+   "value": null,
+   "verdict": "a single report, uncorroborated"
+  },
+  {
    "key": "order||ukraine",
    "systems": [],
    "countries": [
@@ -209625,6 +209685,20 @@
    ],
    "kind": "order",
    "events": [
+    {
+     "id": "ev-gyor3s",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "Ukraine"
+     ],
+     "value": null,
+     "date": "2026-12-23",
+     "outlet": "Breaking Defense",
+     "url": "https://breakingdefense.com/2026/12/spacex-admits-to-slowing-ukrainian-starshield-speeds-citing-contract-violations/",
+     "headline": "SpaceX acknowledges slowing Ukrainian Starshield speeds, citing contract violations",
+     "primary": false
+    },
     {
      "id": "ev-1kkzogw",
      "kind": "order",
