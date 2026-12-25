@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-24T21:37:17.409Z",
+  "builtAt": "2026-12-25T07:03:11.742Z",
   "source": "Google News and Bing News keyless RSS, queried separately per tier, three seconds apart, merged across runs. Each item carries the outlet the index names as its source.",
   "method": "Queries are asked separately rather than as one broad search, so the rarest tier — a court finding a complaint false — is reached instead of being buried under the commonest. Every item is classified from its own headline, not from the query that returned it, and an item whose headline is not on subject is dropped and counted.",
   "refusal": "An item here is evidence that an outlet published a headline on a date. It is not a verified fact and it is not a sample of coverage. No rate of any kind is computed from these.",
@@ -10,16 +10,16 @@
     "That a headline is accurate. The register records that it was published, by whom, and when. The link is there so a reader goes and reads it."
   ],
   "counts": {
-    "items": 1744,
-    "addedThisRun": 2,
-    "carriedFromEarlierRuns": 1742,
+    "items": 1745,
+    "addedThisRun": 1,
+    "carriedFromEarlierRuns": 1744,
     "withOutlet": 1586,
     "bySubject": {
-      "scst": 1207,
+      "scst": 1208,
       "pmshri": 537
     },
     "queriesAsked": 20,
-    "offSubjectDropped": 289
+    "offSubjectDropped": 290
   },
   "byFacet": [
     {
@@ -28,7 +28,7 @@
     },
     {
       "key": "use",
-      "n": 623
+      "n": 624
     },
     {
       "key": "acquittal",
@@ -315,19 +315,19 @@
       "label": "Convictions",
       "subject": "scst",
       "expect": "use",
-      "google": 99,
-      "bing": 1,
-      "kept": 0,
-      "offSubject": 39
+      "google": 97,
+      "bing": 2,
+      "kept": 1,
+      "offSubject": 38
     },
     {
       "id": "act-atrocity",
       "label": "Atrocities reported",
       "subject": "scst",
       "expect": "use",
-      "google": 53,
-      "bing": 6,
-      "kept": 1,
+      "google": 54,
+      "bing": 7,
+      "kept": 0,
       "offSubject": 7
     },
     {
@@ -346,7 +346,7 @@
       "subject": "scst",
       "expect": "use",
       "google": 49,
-      "bing": 0,
+      "bing": 2,
       "kept": 0,
       "offSubject": 14
     },
@@ -355,10 +355,10 @@
       "label": "Acquittals",
       "subject": "scst",
       "expect": "acquittal",
-      "google": 93,
+      "google": 94,
       "bing": 2,
       "kept": 0,
-      "offSubject": 41
+      "offSubject": 42
     },
     {
       "id": "act-hostile",
@@ -375,17 +375,17 @@
       "label": "Misuse alleged",
       "subject": "scst",
       "expect": "allegation",
-      "google": 44,
-      "bing": 2,
-      "kept": 1,
-      "offSubject": 7
+      "google": 45,
+      "bing": 0,
+      "kept": 0,
+      "offSubject": 8
     },
     {
       "id": "act-dilution",
       "label": "Dilution and amendment",
       "subject": "scst",
       "expect": "allegation",
-      "google": 23,
+      "google": 22,
       "bing": 0,
       "kept": 0,
       "offSubject": 1
@@ -396,7 +396,7 @@
       "subject": "scst",
       "expect": "false-finding",
       "google": 49,
-      "bing": 2,
+      "bing": 1,
       "kept": 0,
       "offSubject": 15
     },
@@ -405,10 +405,10 @@
       "label": "Fabricated complaints",
       "subject": "scst",
       "expect": "false-finding",
-      "google": 48,
+      "google": 32,
       "bing": 0,
       "kept": 0,
-      "offSubject": 20
+      "offSubject": 22
     },
     {
       "id": "shri-general",
@@ -445,17 +445,17 @@
       "label": "Upgrades and facilities",
       "subject": "pmshri",
       "expect": "use",
-      "google": 53,
+      "google": 49,
       "bing": 1,
       "kept": 0,
-      "offSubject": 12
+      "offSubject": 11
     },
     {
       "id": "shri-mou",
       "label": "States and the memorandum",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 45,
+      "google": 44,
       "bing": 1,
       "kept": 0,
       "offSubject": 5
@@ -466,7 +466,7 @@
       "subject": "pmshri",
       "expect": "dispute",
       "google": 22,
-      "bing": 3,
+      "bing": 2,
       "kept": 0,
       "offSubject": 10
     },
@@ -475,7 +475,7 @@
       "label": "The policy behind it",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 52,
+      "google": 51,
       "bing": 3,
       "kept": 0,
       "offSubject": 10
@@ -485,10 +485,10 @@
       "label": "Criticism of the scheme",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 47,
+      "google": 46,
       "bing": 0,
       "kept": 0,
-      "offSubject": 36
+      "offSubject": 35
     }
   ],
   "items": [
@@ -27990,7 +27990,8 @@
         "act-pendency"
       ],
       "indexes": [
-        "bing"
+        "bing",
+        "google"
       ],
       "firstSeen": "2026-12-18"
     },
@@ -29077,6 +29078,22 @@
         "bing"
       ],
       "firstSeen": "2026-12-24"
+    },
+    {
+      "id": "two dalit women killed in 2004 21 including ex village head sentenced to life after 22 yea",
+      "headline": "Two Dalit women killed in 2004, 21 including ex-village head sentenced to life after 22 years in Muzaffarnagar",
+      "subject": "scst",
+      "facet": "use",
+      "outlet": null,
+      "published": "2026-12-24",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2e14c95fc4424881d6aa2f29af6b80&url=https%3a%2f%2fwww.indiatvnews.com%2futtar-pradesh%2ftwo-dalit-women-killed-in-2004-a-total-of-21-including-former-village-head-sentenced-to-life-after-22-years-in-muzaffarnagar-2026-12-24-1062766&c=17622463049261215888&mkt=en-us",
+      "queries": [
+        "act-convicted"
+      ],
+      "indexes": [
+        "bing"
+      ],
+      "firstSeen": "2026-12-25"
     }
   ]
 }
