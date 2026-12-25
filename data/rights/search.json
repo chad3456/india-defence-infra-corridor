@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-25T16:01:29.006Z",
+  "builtAt": "2026-12-25T21:39:34.941Z",
   "source": "Google News and Bing News keyless RSS, queried separately per tier, three seconds apart, merged across runs. Each item carries the outlet the index names as its source.",
   "method": "Queries are asked separately rather than as one broad search, so the rarest tier — a court finding a complaint false — is reached instead of being buried under the commonest. Every item is classified from its own headline, not from the query that returned it, and an item whose headline is not on subject is dropped and counted.",
   "refusal": "An item here is evidence that an outlet published a headline on a date. It is not a verified fact and it is not a sample of coverage. No rate of any kind is computed from these.",
@@ -10,25 +10,25 @@
     "That a headline is accurate. The register records that it was published, by whom, and when. The link is there so a reader goes and reads it."
   ],
   "counts": {
-    "items": 1755,
-    "addedThisRun": 10,
-    "carriedFromEarlierRuns": 1745,
-    "withOutlet": 1596,
+    "items": 1757,
+    "addedThisRun": 2,
+    "carriedFromEarlierRuns": 1755,
+    "withOutlet": 1597,
     "bySubject": {
-      "scst": 1211,
+      "scst": 1213,
       "pmshri": 544
     },
     "queriesAsked": 20,
-    "offSubjectDropped": 299
+    "offSubjectDropped": 295
   },
   "byFacet": [
     {
       "key": "unclassified",
-      "n": 846
+      "n": 847
     },
     {
       "key": "use",
-      "n": 632
+      "n": 633
     },
     {
       "key": "acquittal",
@@ -82,7 +82,7 @@
     },
     {
       "key": "Hindustan Times",
-      "n": 35
+      "n": 36
     },
     {
       "key": "Verdictum",
@@ -307,7 +307,7 @@
       "expect": "use",
       "google": 100,
       "bing": 3,
-      "kept": 3,
+      "kept": 2,
       "offSubject": 14
     },
     {
@@ -325,7 +325,7 @@
       "label": "Atrocities reported",
       "subject": "scst",
       "expect": "use",
-      "google": 53,
+      "google": 54,
       "bing": 7,
       "kept": 0,
       "offSubject": 7
@@ -346,7 +346,7 @@
       "subject": "scst",
       "expect": "use",
       "google": 49,
-      "bing": 1,
+      "bing": 0,
       "kept": 0,
       "offSubject": 13
     },
@@ -355,10 +355,10 @@
       "label": "Acquittals",
       "subject": "scst",
       "expect": "acquittal",
-      "google": 92,
+      "google": 93,
       "bing": 2,
       "kept": 0,
-      "offSubject": 41
+      "offSubject": 42
     },
     {
       "id": "act-hostile",
@@ -378,7 +378,7 @@
       "google": 44,
       "bing": 0,
       "kept": 0,
-      "offSubject": 10
+      "offSubject": 9
     },
     {
       "id": "act-dilution",
@@ -386,7 +386,7 @@
       "subject": "scst",
       "expect": "allegation",
       "google": 23,
-      "bing": 0,
+      "bing": 1,
       "kept": 0,
       "offSubject": 1
     },
@@ -396,7 +396,7 @@
       "subject": "scst",
       "expect": "false-finding",
       "google": 49,
-      "bing": 1,
+      "bing": 2,
       "kept": 0,
       "offSubject": 15
     },
@@ -416,26 +416,26 @@
       "subject": "pmshri",
       "expect": "use",
       "google": 100,
-      "bing": 6,
+      "bing": 4,
       "kept": 0,
-      "offSubject": 9
+      "offSubject": 8
     },
     {
       "id": "shri-sanctioned",
       "label": "Schools sanctioned",
       "subject": "pmshri",
       "expect": "use",
-      "google": 40,
+      "google": 30,
       "bing": 2,
-      "kept": 7,
-      "offSubject": 8
+      "kept": 0,
+      "offSubject": 5
     },
     {
       "id": "shri-funds",
       "label": "Funds released",
       "subject": "pmshri",
       "expect": "use",
-      "google": 59,
+      "google": 60,
       "bing": 4,
       "kept": 0,
       "offSubject": 21
@@ -446,9 +446,9 @@
       "subject": "pmshri",
       "expect": "use",
       "google": 50,
-      "bing": 1,
+      "bing": 0,
       "kept": 0,
-      "offSubject": 12
+      "offSubject": 11
     },
     {
       "id": "shri-mou",
@@ -456,7 +456,7 @@
       "subject": "pmshri",
       "expect": "dispute",
       "google": 44,
-      "bing": 1,
+      "bing": 2,
       "kept": 0,
       "offSubject": 5
     },
@@ -488,7 +488,7 @@
       "google": 45,
       "bing": 0,
       "kept": 0,
-      "offSubject": 34
+      "offSubject": 35
     }
   ],
   "items": [
@@ -2663,7 +2663,8 @@
       "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNOEFGVEhUb2xZMmpSZERQaC1fbWNRZ2ZhQ1NITm1SVTI3MnFCRXNvZ0pqRUhodHM5aHFoV0JxSWoycTg5TFF4ZjMxZDBHV1FTNHRNY2x0SlJ3QVZsbFZDdng2a2VRTFZ1bHh6T0FBYTYtY0VXckVWWThXMXNaZEJSckxaaDQzSC10T3paLWx5WlRMVDhjVTlXSkt2WUVQSE1nZzdCYzEwRkRWcUdGRmxDS19fUjJJemg0?oc=5",
       "queries": [
         "act-registered",
-        "act-general"
+        "act-general",
+        "act-misuse-claim"
       ],
       "indexes": [
         "google"
@@ -29258,6 +29259,38 @@
       ],
       "indexes": [
         "google"
+      ],
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "id": "woman journalist who accused delhi acp of sexual harassment booked under sc st act latest ",
+      "headline": "Woman journalist who accused Delhi ACP of sexual harassment booked under SC/ST Act | Latest News Delhi",
+      "subject": "scst",
+      "facet": "use",
+      "outlet": "Hindustan Times",
+      "published": "2026-10-15",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQRktKS1pGVlBsY1l4R3g2NFlSTDhyOTRWZ3VUMGtBZGE5MjJRUXdsV1R5cXdoczBGaXNPaHZBcGdiUjBKdENmQmJ6VlZKdzc4YnJaZDV3eEtwZmpJRlpKZzdDdkdfTDZXZ2drbWtlZmZ4RnE4TlRUR0Z2RktESk4yY1Y2eVNzOHdYSm1vakkteUVhMW9ZOFlyMGhldnREUnpYUnE3ZVhqYXJuUWRIU2hOSWlTYWZUb3pCTDNhemVQX3NnOTBkSktQZENmZjFINlpydmRrb3JLb3lZTnZMN00yRE95eEhGcVdWMHlSQkJWZ0htWUtPSnQtNlN3LXVoSU9LSEs1aEd1bkFpY29DRnfSAZMCQVVfeXFMTl9DR01UT05FMXVrV2s4NGctcEFFdGZza0traGxjRXhkV1lOeHZSaGxFZHRaLUZXTDN5MDBVV2N4bzgtVjZBbmpDeWZudVQ1MVIyWXdvaEd5bHBqUTNjZDc4SG84NTJyLVkxYlNBZ2w4WF9XZjNBZlY0OHNYT0lkS1pfWEtYeWQ3dUhBcVdzNmQwYzdpRmZMdzBSWmNpRkJXbW1GZU9nbmtHdkZMZWoydHdYZFJVajBDYUhrN1p1WEIzdzFsVkFucnFLNml0N1lCbmZFdEdNOHJTYk5nUFJySXBNbnN6a2ptZUtvZDhOVVZ0OXdvcDkxU3diVnVDYUpndTQ2N0VzSjE0RXREY196eGNsUUE?oc=5",
+      "queries": [
+        "act-registered"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "id": "bigg boss 20 scoutop gets court relief in sc st case asked to appear before police next we",
+      "headline": "Bigg Boss 20: ScoutOP Gets Court Relief In SC/ST Case, Asked To Appear Before Police Next Week",
+      "subject": "scst",
+      "facet": "unclassified",
+      "outlet": null,
+      "published": "2026-12-25",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2ee22af8eb40bf8c2f482b34e406df&url=https%3a%2f%2fnews.abplive.com%2fentertainment%2fcelebrities%2fbigg-boss-20-scoutop-gets-court-relief-in-sc-st-case-asked-to-appear-before-police-next-week-1881719&c=3393874918562023595&mkt=en-us",
+      "queries": [
+        "act-registered"
+      ],
+      "indexes": [
+        "bing"
       ],
       "firstSeen": "2026-12-25"
     }
