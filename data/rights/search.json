@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-25T07:03:11.742Z",
+  "builtAt": "2026-12-25T16:01:29.006Z",
   "source": "Google News and Bing News keyless RSS, queried separately per tier, three seconds apart, merged across runs. Each item carries the outlet the index names as its source.",
   "method": "Queries are asked separately rather than as one broad search, so the rarest tier — a court finding a complaint false — is reached instead of being buried under the commonest. Every item is classified from its own headline, not from the query that returned it, and an item whose headline is not on subject is dropped and counted.",
   "refusal": "An item here is evidence that an outlet published a headline on a date. It is not a verified fact and it is not a sample of coverage. No rate of any kind is computed from these.",
@@ -10,25 +10,25 @@
     "That a headline is accurate. The register records that it was published, by whom, and when. The link is there so a reader goes and reads it."
   ],
   "counts": {
-    "items": 1745,
-    "addedThisRun": 1,
-    "carriedFromEarlierRuns": 1744,
-    "withOutlet": 1586,
+    "items": 1755,
+    "addedThisRun": 10,
+    "carriedFromEarlierRuns": 1745,
+    "withOutlet": 1596,
     "bySubject": {
-      "scst": 1208,
-      "pmshri": 537
+      "scst": 1211,
+      "pmshri": 544
     },
     "queriesAsked": 20,
-    "offSubjectDropped": 290
+    "offSubjectDropped": 299
   },
   "byFacet": [
     {
       "key": "unclassified",
-      "n": 844
+      "n": 846
     },
     {
       "key": "use",
-      "n": 624
+      "n": 632
     },
     {
       "key": "acquittal",
@@ -54,7 +54,7 @@
     },
     {
       "key": "The Times of India",
-      "n": 132
+      "n": 135
     },
     {
       "key": "The Indian Express",
@@ -78,7 +78,7 @@
     },
     {
       "key": "LawChakra",
-      "n": 36
+      "n": 37
     },
     {
       "key": "Hindustan Times",
@@ -102,7 +102,7 @@
     },
     {
       "key": "Careers360",
-      "n": 22
+      "n": 23
     },
     {
       "key": "opindia.com",
@@ -237,16 +237,16 @@
       "n": 8
     },
     {
+      "key": "Bhaskar English",
+      "n": 8
+    },
+    {
       "key": "NewsClick",
       "n": 8
     },
     {
       "key": "Law Trend",
       "n": 8
-    },
-    {
-      "key": "Bhaskar English",
-      "n": 7
     },
     {
       "key": "Bar and Bench",
@@ -298,7 +298,7 @@
       "google": 100,
       "bing": 0,
       "kept": 0,
-      "offSubject": 6
+      "offSubject": 5
     },
     {
       "id": "act-registered",
@@ -307,8 +307,8 @@
       "expect": "use",
       "google": 100,
       "bing": 3,
-      "kept": 0,
-      "offSubject": 13
+      "kept": 3,
+      "offSubject": 14
     },
     {
       "id": "act-convicted",
@@ -317,7 +317,7 @@
       "expect": "use",
       "google": 97,
       "bing": 2,
-      "kept": 1,
+      "kept": 0,
       "offSubject": 38
     },
     {
@@ -325,7 +325,7 @@
       "label": "Atrocities reported",
       "subject": "scst",
       "expect": "use",
-      "google": 54,
+      "google": 53,
       "bing": 7,
       "kept": 0,
       "offSubject": 7
@@ -346,26 +346,26 @@
       "subject": "scst",
       "expect": "use",
       "google": 49,
-      "bing": 2,
+      "bing": 1,
       "kept": 0,
-      "offSubject": 14
+      "offSubject": 13
     },
     {
       "id": "act-acquittal",
       "label": "Acquittals",
       "subject": "scst",
       "expect": "acquittal",
-      "google": 94,
+      "google": 92,
       "bing": 2,
       "kept": 0,
-      "offSubject": 42
+      "offSubject": 41
     },
     {
       "id": "act-hostile",
       "label": "Hostile witnesses",
       "subject": "scst",
       "expect": "acquittal",
-      "google": 24,
+      "google": 23,
       "bing": 0,
       "kept": 0,
       "offSubject": 10
@@ -375,17 +375,17 @@
       "label": "Misuse alleged",
       "subject": "scst",
       "expect": "allegation",
-      "google": 45,
+      "google": 44,
       "bing": 0,
       "kept": 0,
-      "offSubject": 8
+      "offSubject": 10
     },
     {
       "id": "act-dilution",
       "label": "Dilution and amendment",
       "subject": "scst",
       "expect": "allegation",
-      "google": 22,
+      "google": 23,
       "bing": 0,
       "kept": 0,
       "offSubject": 1
@@ -405,10 +405,10 @@
       "label": "Fabricated complaints",
       "subject": "scst",
       "expect": "false-finding",
-      "google": 32,
+      "google": 34,
       "bing": 0,
       "kept": 0,
-      "offSubject": 22
+      "offSubject": 24
     },
     {
       "id": "shri-general",
@@ -416,26 +416,26 @@
       "subject": "pmshri",
       "expect": "use",
       "google": 100,
-      "bing": 7,
+      "bing": 6,
       "kept": 0,
-      "offSubject": 5
+      "offSubject": 9
     },
     {
       "id": "shri-sanctioned",
       "label": "Schools sanctioned",
       "subject": "pmshri",
       "expect": "use",
-      "google": 31,
+      "google": 40,
       "bing": 2,
-      "kept": 0,
-      "offSubject": 5
+      "kept": 7,
+      "offSubject": 8
     },
     {
       "id": "shri-funds",
       "label": "Funds released",
       "subject": "pmshri",
       "expect": "use",
-      "google": 60,
+      "google": 59,
       "bing": 4,
       "kept": 0,
       "offSubject": 21
@@ -445,10 +445,10 @@
       "label": "Upgrades and facilities",
       "subject": "pmshri",
       "expect": "use",
-      "google": 49,
+      "google": 50,
       "bing": 1,
       "kept": 0,
-      "offSubject": 11
+      "offSubject": 12
     },
     {
       "id": "shri-mou",
@@ -485,10 +485,10 @@
       "label": "Criticism of the scheme",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 46,
+      "google": 45,
       "bing": 0,
       "kept": 0,
-      "offSubject": 35
+      "offSubject": 34
     }
   ],
   "items": [
@@ -9357,7 +9357,8 @@
       "published": "2026-09-09",
       "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6ab22953a93d4c65a0a1085e0af247b5&url=https%3a%2f%2fwww.jagranjosh.com%2fnews%2fpm-shri-scheme-hits-90-percent-target-13092-exemplar-schools-selected-to-showcase-nep-2020-vision-187272&c=4538626385685256505&mkt=en-us",
       "queries": [
-        "shri-general"
+        "shri-general",
+        "shri-sanctioned"
       ],
       "indexes": [
         "bing",
@@ -11191,7 +11192,8 @@
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNWk0tWG9RNFFfM05kVExwTE1GNUNfbTFwdlhmOVdnWlBOM3JhbTFTNXl6V0ZmMEVOZTlzZ2ltcWc1SmhKRzVIRmNGSW11WW0zM2RkeWpYLWJRbkR0NVNiZlBOY29JNnp3T1RFejVaTEtDejhZeUZFbzQ5c3lwQXdSSXpXQmE4RHNFN3llOFVYYlR4WnJOZWUwTGFaTk1zR3VlUU8xSkdYQ0pPV1N5ZDNsMmU0amxOdw?oc=5",
       "queries": [
         "shri-mou",
-        "shri-general"
+        "shri-general",
+        "shri-sanctioned"
       ],
       "indexes": [
         "google"
@@ -11207,7 +11209,8 @@
       "published": "2024-02-29",
       "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRGlmNG92MEIweDJoX2RaM0s0U0RhWjZsamdjMElFdzVhcjIxSUY2ZHdmdGZsTEN4WVFSVWx0Ym9JaFBZT2lpX1JQaDZOOHg3MWQxOXBiaFdsS0Nzd0lNUmJ3V0hiU1hZQzVndkxHUGgxNzdQYjlZTUt0VHRydkdBYldXUlhkcFBGeHNfTHZUazlvQmRLWlhqX2liVURVaGFaX0RvZFBGNXdxU3ZPcTJrOUFaOW9PRm5nRTBFdDFfbi1FNnYxOG9xdkVHWDDSAdIBQVVfeXFMUFBtb3JDUFVIVU8waHNmYU9SeVBWaXA2LWlYOHlGMkpnUlNZMDVLcVFVVzBFZENNRW9zc1l1UHpmb1ZIeHJjcEJzcy14ZjY1RU1RVWVoUnpOXzU1QWNuelA5YlMzNzVHR3JfQWpYVXdrLXRKU0ZXZFYzRmZPTExXM2J4TG1QaFVxZUx1UE5hVFdQcFRodUt6MktBaWxxT2hxQlVmZTlrWF9SQ3hCVElZNWszM095bVJYcG9SaXBYekllV05DM2VhTzgyd1FhRDlaeFdB?oc=5",
       "queries": [
-        "shri-mou"
+        "shri-mou",
+        "shri-sanctioned"
       ],
       "indexes": [
         "google"
@@ -17581,7 +17584,8 @@
       "published": "2026-08-24",
       "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPY1FmVENWM2U5VW5IdEFycWswdm9HM0xFV3pIY2FobENmQ1FNWkpKWEd2VUk2bVR5d1d2dFlqQnRRT2NIWmUxMkdpTXd5aTFOUGZmS1REWmJncUJYUFBYbmJGQnJ0eG1OVjhONy1wZDZtdzNENlNQMFpQcU9hVHRsOVdiNjgxbURhU0t2ZlF1NTcxYjVmbGc5Q3FrR052SG50UVpfMFFLdkMxUkRJa0o3cUJTdjFCd19YLVJqRXd4Nks3NXJJeDJ0bzd0UlR0bWtWU1RiRUxvdHBpSzIyVlHSAeIBQVVfeXFMT0lPRi0zNlBsdUdaZVUwQlRURkxsVVpZQW5SaGdLQkNFempfQ19NWXpBdTdueHBUdkFxdmVVX3E4LTdXM2lUdWREMjN3WjNsYWtPNHF4UEhmaV8zaGFMUE91LWloRW9TdTAyaUc4V1h1WDFvZlZNVDhVQWc2WFd5LTUyd0dlMkxnWnZibDVpMTZQakZ2UTNta1BiaERhZUhTWU9lWHU2SmRTVTRoekE3cWwzdWpnSENxYkt6dW9TaFNOcFV5cU5TVDFHRzBCa25HMWU3Zks5bWt3SDBheXNwc2ktZw?oc=5",
       "queries": [
-        "shri-general"
+        "shri-general",
+        "shri-sanctioned"
       ],
       "indexes": [
         "google"
@@ -21288,7 +21292,8 @@
       "published": "2025-01-04",
       "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOaTk4cW9pcUJlTnQ0cENtNzczcjRSUHV3ay1HSUlSaU9XZWttTXZiY3R4QjdRaS1FT2JoR2JuRWVfWmZhN2cwdWdsTzNQa01NNzdBV2h6ZVFIMG9JU1h5SDlTenlQU3JneWNUc3M2NFhkNUhQc1Q2QnhFSmN2Znd5MzdIalpzMFlPT0pQc05udjdjZFFEbTdLalhVTFJkS3diTlNzTExBYnhHRGhQcTcxMTVmdEpjQmo4ekdyRlZwVUZmRmN3VkV5QXBFQ1hvQVluMEdxdF9UUHZoS2ZlajBiejJqcGc0VzJFa1FuRVJRaGZNVEQ1VmgyN3hDdlI5SzV3aHZiWGJUcUd6bTE4?oc=5",
       "queries": [
-        "shri-general"
+        "shri-general",
+        "shri-sanctioned"
       ],
       "indexes": [
         "google"
@@ -27481,7 +27486,8 @@
       "published": "2026-01-23",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1TOFUyY1JaTGdSUktGampkOElXZ1UwbjNEYjA5XzBZRGJmR2FpVHlUaWREa29OLTBURURXQkxGN1JpZzFnMGM4blNvbWpXaXBOdkktTjkyQ2N1bWR1TmFHSm03aVhJT2R1LWFmZkRhcGhwdEZtSVpFLWxMQXpfUQ?oc=5",
       "queries": [
-        "shri-upgrade"
+        "shri-upgrade",
+        "shri-sanctioned"
       ],
       "indexes": [
         "google"
@@ -29092,6 +29098,166 @@
       ],
       "indexes": [
         "bing"
+      ],
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "id": "scoutop gets interim relief from bombay hc in sc st act fir over bigg boss remark",
+      "headline": "ScoutOP gets interim relief from Bombay HC in SC/ST Act FIR over Bigg Boss remark",
+      "subject": "scst",
+      "facet": "use",
+      "outlet": "The Pioneer",
+      "published": "2026-12-25",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZklIWXM1Nk51NkhyRmx1OWdUbXRFZFliLTFJc1VBVVJiMU90UGNpN3Nxckd3eHNPdl8tcGtLekpId21YNmxQTmp1bDJLU21sN2otb1I1WWx5Qmo5WHFaWDF3STVCRUJDc1E1dU5IXzgwRXhlb3p1MnluRGxNTklzQXhucDVlVGdDR0Znbkg4S2EzQUZ4aWJPUExFYWNVU0xTblR0TEJIYWtiM0lPMnNnUjRfbXdsSWhjUHA40gHIAUFVX3lxTE9rSFBfT2RSbENtMG43QlRLVkdfVlN2SXEzdFo5c1BaWkxTeVhvZHJXYXo3WmlIS0s3NzJtamZnQndBNXdncU5CeTRNZXdWelV4X0VBUTkxNnJmNUtCYmJpc0xZQWpKek1ndzg0emI1cU1uMmRiOXhPMVl6Y2xzalZjeTg2TDhUQU93RVp5U0NIdl83TFBVTzdlN2VPSkhCRl8xdVNDRWo3ODYxWTFkSC16dWZuLWlYQ25YdEVzQ3NOM1ZVVTdSZGlq?oc=5",
+      "queries": [
+        "act-registered"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "id": "bombay hc shields bigg boss 20 scoutop from arrest in sc st act fir",
+      "headline": "Bombay HC Shields Bigg Boss 20 ScoutOP From Arrest In SC/ST Act FIR",
+      "subject": "scst",
+      "facet": "use",
+      "outlet": "LawChakra",
+      "published": "2026-12-25",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1nNENIMEp4aVNXOV8yTUhqMWZRa0VsOXcwQkZmc3dCVHBGdVcyakM2bzgtSnpReFpUalFpaVE1OEc4S2h4RS1WcXo4UHozSGNXQWdRNHhmTG9nclBPcEhHS3ZQZ1RjMTNISEV2Q0lpVnhWUEROMENiWXE5RnY?oc=5",
+      "queries": [
+        "act-registered"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "id": "high court stays scout op s arrest case registered under sc st act over alleged casteist r",
+      "headline": "High Court stays Scout OP's arrest: Case registered under SC/ST act over alleged casteist remarks against Y...",
+      "subject": "scst",
+      "facet": "use",
+      "outlet": "Bhaskar English",
+      "published": "2026-12-25",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOazdWTENkTkExUkdGZDJWREdfQnlGOC00bVRmZVlzMlA5Si1fZ041VE9GZnNrdlBEaFJTSk01WXVTYVN1MDVtUFFHWGVzb2ZhSzlCRjQ3Z0VZZjFaY3dCblNkWThlYk56dVoyQ3NGaVAtUFFya0ZyOXItUnZMeGlaRW93TWR0TnRWZ1R5dU04OWNDMlBxYnN3ck9FTkJzTk1MOE4zU3AweW5GMXV3d0tKZHhlaE1kRUotVXJEeFBVaTZqUVh3ajVfQtIBzgFBVV95cUxNbks1YjFuTENQRWlmTm5RVkp6VTNxd2FyRWptZlBmWEtFVmNETmloWHlJazE2YUlRNkhCLWpLVVFPamtCUDdJLWYxWS1Zdl9PSDJZT2RfWXk0R0hscFNjRmRBQXBzdld0ZnBwSGlyTjRidFFwLWpkRGdrX21qOE5vZ2VNcTNyQTZFQURDMHducVhPcHMxUUdVM2steS16VENhdFZSMVEwV3A1YzFqOUNnY2ZmTkNLSG1kMk9VbElkUy02TmJEcmtnZ0J0YzJEQQ?oc=5",
+      "queries": [
+        "act-registered"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "id": "225 schools selected for pm shri scheme in u khand",
+      "headline": "225 schools selected for PM-Shri scheme in U’khand",
+      "subject": "pmshri",
+      "facet": "use",
+      "outlet": "Garhwal Post",
+      "published": "2024-07-07",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBvOFRfSnA0a0dod0owVHhhVlVPekVFSHY1dk5GZ1c5Vl82cnVXRzl6WUhScFR4ZngtTU0zeVEzckhncEVTNXB6UHI4NWR0OHI0Y1UzRF85R3dSeVhTazZ6RVNXZDlUVHZIRGVoazZJZnh3WE41bEhlZERXS0JWZw?oc=5",
+      "queries": [
+        "shri-sanctioned"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "id": "662 schools selected for pm shri scheme in andhra pradesh",
+      "headline": "662 schools selected for PM SHRI scheme in Andhra Pradesh",
+      "subject": "pmshri",
+      "facet": "use",
+      "outlet": "The Times of India",
+      "published": "2023-05-07",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQc1A4TEcxeUxNenl2UWRQYUlaNVZlNmtOVElITXFmaW9DaU12Q0JMUm5WbXZjYTJTMW1ueXl4XzdrUWt1RnVseW02Qk9Mb3ByZ0VBYVlKem4tR29RUTgtWnZkbkRKam9MbTJjTUVhU0RLTkxDVEZ5UHNGSk5UbUFaQXZjOEhLMEtmd3pCVW1qa3RKWHFrQWJNV1ZFRjBJRlVRTkludG0xeEhsWlBvQkFoMnJMdVdoZlpvYWlPZFMwWElKNnAzb2wtLTI0d3N5bFNLOEhWb9IB2gFBVV95cUxQMXgzMllBcmJZa1lHSTAtT1VoZlY0QWVSaTMyTEZ5bFhLdENoLWRIeG8wNWpyWHdoM0FiNlMwNTFzUWYwNWp6VTZIcFdVamZIbnFicmlsZ0xWQ01hM2xJeUNzdDZtZVJkYVBURVNScE5zemloVHZlZGtxdWdJcXB4UlJoem9oMEJ4MUVxd2N1SkFsYTVlZW9rZTd4WmFqV3k2QXRmMzdyT3dmYll5dzh2aUJ1dG16MFlRWHFobFp2ZGRaRGtCNkhocTZGb0h2ZjNoLWZXV0JUQUllZw?oc=5",
+      "queries": [
+        "shri-sanctioned"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "id": "pm shri adarsh exemplar school initiative 144 jharkhand schools selected for quality educa",
+      "headline": "PM SHRI Adarsh Exemplar School Initiative: 144 Jharkhand Schools Selected for Quality Education Enhanceme",
+      "subject": "pmshri",
+      "facet": "use",
+      "outlet": "The Times of India",
+      "published": "2026-01-25",
+      "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPZ2l0aVZsQUlBcnBEaFU3Tjh3X0l5aTY2TjhmUVlJVV9vcFlnNF83QTdyZmVMaFBIUU5XeTRMMXdzdDhiR1JyR1lmeUYyd1VtdTVWVDEtMjBQa2dKNm9XVDZQVl93MGpIQnRVWmxFd05sQlNwclVuQkhCMTlMYm15dmo3TnhXYW44TUl1dUEtZ3FXTVI0R3g5OVJ4U1BhZzFxeDhuXzJHRTM1Y2tBSjZrbmcwaC1NODZJM25XVzFQZWxuVXlsSzhPSEJNckw1djRBbmZ6QlZVYjlQZUI1d0RRRXZjdVVGZVVzenZLRER2eVNEN1Vfa0JVaXJWajRWSkM3cGlUQmIxSzJLdld50gGSAkFVX3lxTFBQZTdFNzhyRTRWRDlkU0sycXRsWWF1c19jT2pwMnZkMnF1anVFTzZpLU5RQnhJaU1hVGhyV0xnVGZpRnJBUkZQVDB5bTBwMVZkcUdUOXlRTnRhWmhzcGl1QldlRlBaVEV5eGhnUXNvR1Qyd3dVM25fbkphSFVHb1RMb1VTSEt6MktQRGlkYlozTE5WRDJlZExNUDB4LTVFeGdjTTZKcjVCSjBqMUY1dk5UMVFTZXhBZ2FLTEtHa2picXB2b0E3TkQxaW1DWG1nR2NKQzZzbmQzNGMwcEdnY0phaW90ckhyd19XalBENnpNdVF5VlpPYUR0Y0RYRUJVem04ZzFGSnJmVUdzbkZPTDI0X3c?oc=5",
+      "queries": [
+        "shri-sanctioned"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "id": "national teachers awards 2025 see 5 from pm shri schools among 45 recipients",
+      "headline": "National Teachers’ Awards 2025 see 5 from PM SHRI schools among 45 recipients",
+      "subject": "pmshri",
+      "facet": "unclassified",
+      "outlet": "Careers360",
+      "published": "2025-08-25",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNbU5MejJUd1NZUmNkLUxMVEJyRnkzN3dMZnNnUk5wX1dKVUg1SkpKcVVaRXdSQWZYdVo2bm5oX3JTZWxQWTlXa2FWYkE0bjVHTUl1UEd4cl80cE11bkFNNnVpc3o4YWM1WFVZdWRSMVUwcDhXYXJBcHhMRDdJUHl4cTU5cUs5ZEtpc19Va21ibU13cXVTcERNYWtzMVFUYzhDak5WRlBJSDIxWkl2b2dhYWxCaGVKUmpqZTh3NnkzSUFxckNyNWVHMjljd1lYMXhCREJrclREZ9IB3AFBVV95cUxNRnBXdXA2RlRwd3RMdkp2OG5sbTVralhncktzaW5iWXBvUmtvNEpyb0FOY3YwQmFyS0NFN2hwUUVtTmk3NW80OWcwMGdKM0pGUG83VkNIRFlzZ0UybzVILUJXLXliMmc3WWRqNHl5Tm9uMkpDS21MbFlUeXg0Q0l5cmxRRXZtWUR0dktSQmZZTjM3ZDRuVTJ3TVFvakNIS2sxd0VFNzZUdlFUYVpmckNjZmsyckhRbjFxeFRHb0twSXQ2ZkRZc0F6OWt2LXVtRC03RXZsXzN4aUdIbFJN?oc=5",
+      "queries": [
+        "shri-sanctioned"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "id": "rajasthan tops pm shri school selection",
+      "headline": "Rajasthan tops PM SHRI school selection",
+      "subject": "pmshri",
+      "facet": "use",
+      "outlet": "The Times of India",
+      "published": "2023-04-13",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNW5Ya2hMOXBYMElobzNrRXVMaHlTWm9pa3kwOUN1RkQtNFI4SnBmUi1FbVMxWV9EN08tY0ZLQk9MZXIyMXpnNUp1TnUtWXNreGoyX0hEdk4tZms5SzVGdms4eEVDanotc25YWmV1TFhLRFNoV0M1VUlfRmRQTXVPRHlFeU9Yb2NtRGdOU3llZzhwY3NfcENKNzF3VDVNWmhCejNESW52Q0Jfd9IBrwFBVV95cUxPWXZZZlhXMnE2WHMxblh4NTQ1Vndia1MyaDhkTkpBNnNzX2RUS3VjNWFwckpMNTFaNmY5QkdYOUtmUVpkeVBXZklJUmlQSVNycEdHOFRPbXN5b0JPUTJUSG9UZkQwNG9CaG5WV0lpcmpqQTFMSmNPaExUUDhYc3ZEYW9jcmhZTURkYlZHMXdRRk9CRjVaQmNzd2tzTVh5SE4xc29kYjVhLVEyVDhIdV93?oc=5",
+      "queries": [
+        "shri-sanctioned"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "id": "tn to inks central govt pm shri scheme aims 14 500 schools",
+      "headline": "TN To Inks Central Govt. PM SHRI Scheme, Aims 14,500 Schools",
+      "subject": "pmshri",
+      "facet": "unclassified",
+      "outlet": "Utkarsh Classes",
+      "published": "2024-03-17",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcGVUM2I5TTJDWW1lOFpVdS1fZ0dZZUZ6bGJ1blQ4LTd2Q2x6bDVnRXlacnJoNjVKUFdqZzRXMURiZ3hLZnp6dEUwQnVwbkFHM2dWcWhLWTdNejJBS29oMDlmYjZlU3RianZCZHNpSDZsQkNSWnIzdUtCbjRiNHlwcmRsdVVqb3I1c2d5RGRiaVpWZHpfTHlmX3RpMm5kYVlkXzhYNDBGdW9vc0lmZlZxZ2FWTVAyVVdjSUV6MzBJUQ?oc=5",
+      "queries": [
+        "shri-sanctioned"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-25"
+    },
+    {
+      "id": "explained how will schools be selected under pm shri scheme what will be the benefits",
+      "headline": "Explained: How Will Schools Be Selected Under PM SHRI Scheme? What Will Be The Benefits?",
+      "subject": "pmshri",
+      "facet": "use",
+      "outlet": "ABP Live English",
+      "published": "2022-09-07",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTGVFYTdtYUV2TkFqN3dhZmNMZWo1YkdnRzRHTWk2RVZ2QlF0UG96ZUFZakFDc3B2MWZkMUF2TUNPWWZyTnZXMzBVQXlZeUY0OE9EYlEySnB3OGJkQmNQTXRMR1d5S0ZOTGtJV25hamNPZXp0LW42Zm9EcGlBT0U2a0MxMl9qTXJDdm1lQnFPd1hWYkNLU0JhMlQwV1I2UDJINlV0SWI5Z0NwZ0o4UHVRRzh2Nmp2RVZSOHhjLTFGMGgyTWQ3ZjNsdi1EUmlOSFJF0gHWAUFVX3lxTE51OHFYVmRUOTljUWRqRHV2RXh2M2xHaTJncVM5a3BzOEt6QkdRLWY4TzAwVy00eFdEVTNxWVRoSGdnd2lSZEhSRC0xdUtnZVdVbGg5QlJ2Z2hPTGx3UExBME43TWxEVUJvcTBoVUxyenI4VElKVTNGVFJ2UGlzYUF4ZFZUYUJMUWVIbk1jZGhDTFp6aTZXTXdfbDJ5MkQtN0dTcVVRd3hweDlidlk3OWNKY3hGZGlfdHVxWFFsSmJRUVRTSFcxZTJQWEJHdzJCNkdaTEk5MEE?oc=5",
+      "queries": [
+        "shri-sanctioned"
+      ],
+      "indexes": [
+        "google"
       ],
       "firstSeen": "2026-12-25"
     }
