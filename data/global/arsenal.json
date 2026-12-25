@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-24T22:11:34.206Z",
+ "builtAt": "2026-12-25T12:37:20.240Z",
  "egress": "Direct fetch only. No unblocker is configured, so hosts that refuse a direct fetch are simply absent.",
  "note": "Publicly announced procurement and publicly catalogued inventories. Not an order of battle: nobody publishes how many of each system a country holds, and no count is estimated here.",
  "gap": "SIPRI arms-transfer values (TIV) are not reachable — fourteen candidate slugs were probed across two rounds and all returned 404, and SIPRI's own database sits behind a query form. Deal values come from the news layer with a corroboration grade rather than from SIPRI.",
@@ -206582,18 +206582,34 @@
    "outlet": "Naval News",
    "ok": true,
    "items": 10,
-   "kept": 2,
+   "kept": 3,
    "via": "direct"
   },
   {
    "outlet": "Defence Blog",
    "ok": true,
    "items": 10,
-   "kept": 1,
+   "kept": 0,
    "via": "direct"
   }
  ],
  "events": [
+  {
+   "id": "ev-12610ma",
+   "kind": "order",
+   "systems": [
+    "Submarine"
+   ],
+   "countries": [
+    "Japan"
+   ],
+   "value": null,
+   "date": "2026-12-25",
+   "outlet": "Naval News",
+   "url": "https://www.navalnews.com/naval-news/2026/12/japan-fy2027-draft-defense-budget-vls-submarine/",
+   "headline": "Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
+   "primary": false
+  },
   {
    "id": "ev-1caxp3k",
    "kind": "order",
@@ -209660,6 +209676,39 @@
   }
  ],
  "groups": [
+  {
+   "key": "order|submarine|japan",
+   "systems": [
+    "Submarine"
+   ],
+   "countries": [
+    "Japan"
+   ],
+   "kind": "order",
+   "events": [
+    {
+     "id": "ev-12610ma",
+     "kind": "order",
+     "systems": [
+      "Submarine"
+     ],
+     "countries": [
+      "Japan"
+     ],
+     "value": null,
+     "date": "2026-12-25",
+     "outlet": "Naval News",
+     "url": "https://www.navalnews.com/naval-news/2026/12/japan-fy2027-draft-defense-budget-vls-submarine/",
+     "headline": "Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
+     "primary": false
+    }
+   ],
+   "outlets": [
+    "Naval News"
+   ],
+   "value": null,
+   "verdict": "a single report, uncorroborated"
+  },
   {
    "key": "order||bangladesh+china",
    "systems": [],
