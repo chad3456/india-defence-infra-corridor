@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-25T05:59:44.882Z",
-  "previousBuild": "2026-12-25T00:15:12.921Z",
+  "builtAt": "2026-12-25T15:43:35.209Z",
+  "previousBuild": "2026-12-25T05:59:44.882Z",
   "source": "14 defence and security publishers, read as RSS. Each was probed before being added; outlets whose feeds did not answer are absent rather than listed and broken.",
   "method": "Every item is tested twice — once against a military vocabulary and once against five theme vocabularies — and kept only when both match, because 'AI' and 'drone' appear constantly in civil reporting. Items whose headlines are near-duplicates are folded into one story and the outlets behind it are counted, so a story's grade is the number of independent newsrooms carrying it. The register accumulates across scheduled runs and drops stories not seen for two years.",
   "refusal": "Nothing here is written by this project. A story is a headline someone else published, the outlets that published it, and what a keyword classifier made of it. No prose is generated, no claim is verified, and a high corroboration count means many newsrooms carried something — not that it is true.",
@@ -12,14 +12,14 @@
     "Which stories matter. Ordering is by corroboration and recency, both mechanical. Neither is a judgement about significance."
   ],
   "counts": {
-    "stories": 530,
-    "createdThisRun": 0,
+    "stories": 533,
+    "createdThisRun": 3,
     "corroboratedThisRun": 0,
     "feedsAnswered": 14,
     "feedsTried": 14,
     "itemsSeen": 220,
     "corroboration": {
-      "one": 461,
+      "one": 464,
       "two": 35,
       "threePlus": 34
     }
@@ -28,17 +28,17 @@
     {
       "id": "drone",
       "label": "Drones and loitering munitions",
-      "n": 282
+      "n": 283
     },
     {
       "id": "autonomy",
       "label": "Autonomous and unmanned systems",
-      "n": 155
+      "n": 156
     },
     {
       "id": "cyber-ew",
       "label": "Cyber and electronic warfare",
-      "n": 71
+      "n": 72
     },
     {
       "id": "targeting",
@@ -55,12 +55,12 @@
     {
       "iso": "USA",
       "name": "United States",
-      "n": 67
+      "n": 68
     },
     {
       "iso": "IND",
       "name": "India",
-      "n": 58
+      "n": 59
     },
     {
       "iso": "UKR",
@@ -184,7 +184,7 @@
       "outlet": "Defence Industry Europe",
       "ok": true,
       "items": 10,
-      "kept": 2
+      "kept": 1
     },
     {
       "outlet": "Defense News",
@@ -214,7 +214,7 @@
       "outlet": "Defence Blog",
       "ok": true,
       "items": 10,
-      "kept": 0
+      "kept": 1
     },
     {
       "outlet": "UK Ministry of Defence",
@@ -2208,6 +2208,67 @@
           "outlet": "Defense News",
           "url": "https://www.defensenews.com/news/your-military/2026/09/16/us-military-must-adapt-as-formations-will-be-hunted-by-autonomous-systems-caine-says/",
           "published": "2026-09-16"
+        }
+      ]
+    },
+    {
+      "id": "https://idrw.org/india-thailand-army-counter-uas-air-defence-cooperation/",
+      "headline": "Royal Thai Army Studies India’s Counter-Drone Capabilities",
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "themes": [
+        "drone"
+      ],
+      "countries": [
+        {
+          "iso": "IND",
+          "name": "India"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "Indian Defence Research Wing",
+          "url": "https://idrw.org/india-thailand-army-counter-uas-air-defence-cooperation/",
+          "published": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "https://defence-industry.eu/pentagon-says-cyber-warfare-capabilities-will-become-a-strategic-lever-of-national-power-under-new-strategy/",
+      "headline": "Pentagon says cyber warfare capabilities will become a strategic lever of national power under new strategy",
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "themes": [
+        "cyber-ew"
+      ],
+      "countries": [
+        {
+          "iso": "USA",
+          "name": "United States"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "Defence Industry Europe",
+          "url": "https://defence-industry.eu/pentagon-says-cyber-warfare-capabilities-will-become-a-strategic-lever-of-national-power-under-new-strategy/",
+          "published": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "https://defence-blog.com/uk-defense-company-to-get-raptor-6x6-autonomous-vehicle/",
+      "headline": "UK defense company to get RAPTOR 6×6 autonomous vehicle",
+      "firstSeen": "2026-12-25",
+      "lastSeen": "2026-12-25",
+      "themes": [
+        "autonomy"
+      ],
+      "countries": [],
+      "sources": [
+        {
+          "outlet": "Defence Blog",
+          "url": "https://defence-blog.com/uk-defense-company-to-get-raptor-6x6-autonomous-vehicle/",
+          "published": "2026-12-25"
         }
       ]
     },
