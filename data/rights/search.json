@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T15:19:49.820Z",
+  "builtAt": "2026-12-26T20:30:56.518Z",
   "source": "Google News and Bing News keyless RSS, queried separately per tier, three seconds apart, merged across runs. Each item carries the outlet the index names as its source.",
   "method": "Queries are asked separately rather than as one broad search, so the rarest tier — a court finding a complaint false — is reached instead of being buried under the commonest. Every item is classified from its own headline, not from the query that returned it, and an item whose headline is not on subject is dropped and counted.",
   "refusal": "An item here is evidence that an outlet published a headline on a date. It is not a verified fact and it is not a sample of coverage. No rate of any kind is computed from these.",
@@ -10,25 +10,25 @@
     "That a headline is accurate. The register records that it was published, by whom, and when. The link is there so a reader goes and reads it."
   ],
   "counts": {
-    "items": 1762,
-    "addedThisRun": 0,
+    "items": 1764,
+    "addedThisRun": 2,
     "carriedFromEarlierRuns": 1762,
-    "withOutlet": 1597,
+    "withOutlet": 1599,
     "bySubject": {
-      "scst": 1218,
+      "scst": 1220,
       "pmshri": 544
     },
     "queriesAsked": 20,
-    "offSubjectDropped": 298
+    "offSubjectDropped": 293
   },
   "byFacet": [
     {
       "key": "unclassified",
-      "n": 850
+      "n": 851
     },
     {
       "key": "use",
-      "n": 635
+      "n": 636
     },
     {
       "key": "acquittal",
@@ -69,15 +69,15 @@
       "n": 62
     },
     {
+      "key": "LawChakra",
+      "n": 38
+    },
+    {
       "key": "LawBeat",
       "n": 37
     },
     {
       "key": "India Today",
-      "n": 37
-    },
-    {
-      "key": "LawChakra",
       "n": 37
     },
     {
@@ -257,6 +257,10 @@
       "n": 7
     },
     {
+      "key": "News18",
+      "n": 7
+    },
+    {
       "key": "organiser.org",
       "n": 6
     },
@@ -277,10 +281,6 @@
       "n": 6
     },
     {
-      "key": "News18",
-      "n": 6
-    },
-    {
       "key": "Awaz The Voice",
       "n": 6
     },
@@ -298,7 +298,7 @@
       "google": 100,
       "bing": 0,
       "kept": 0,
-      "offSubject": 5
+      "offSubject": 4
     },
     {
       "id": "act-registered",
@@ -306,8 +306,8 @@
       "subject": "scst",
       "expect": "use",
       "google": 100,
-      "bing": 3,
-      "kept": 0,
+      "bing": 4,
+      "kept": 2,
       "offSubject": 13
     },
     {
@@ -316,17 +316,17 @@
       "subject": "scst",
       "expect": "use",
       "google": 96,
-      "bing": 6,
+      "bing": 4,
       "kept": 0,
-      "offSubject": 39
+      "offSubject": 38
     },
     {
       "id": "act-atrocity",
       "label": "Atrocities reported",
       "subject": "scst",
       "expect": "use",
-      "google": 53,
-      "bing": 4,
+      "google": 52,
+      "bing": 3,
       "kept": 0,
       "offSubject": 7
     },
@@ -355,8 +355,8 @@
       "label": "Acquittals",
       "subject": "scst",
       "expect": "acquittal",
-      "google": 95,
-      "bing": 0,
+      "google": 93,
+      "bing": 1,
       "kept": 0,
       "offSubject": 42
     },
@@ -386,7 +386,7 @@
       "subject": "scst",
       "expect": "allegation",
       "google": 22,
-      "bing": 0,
+      "bing": 1,
       "kept": 0,
       "offSubject": 2
     },
@@ -416,7 +416,7 @@
       "subject": "pmshri",
       "expect": "use",
       "google": 100,
-      "bing": 6,
+      "bing": 7,
       "kept": 0,
       "offSubject": 11
     },
@@ -435,7 +435,7 @@
       "label": "Funds released",
       "subject": "pmshri",
       "expect": "use",
-      "google": 59,
+      "google": 60,
       "bing": 4,
       "kept": 0,
       "offSubject": 21
@@ -445,7 +445,7 @@
       "label": "Upgrades and facilities",
       "subject": "pmshri",
       "expect": "use",
-      "google": 48,
+      "google": 49,
       "bing": 0,
       "kept": 0,
       "offSubject": 10
@@ -468,7 +468,7 @@
       "google": 22,
       "bing": 2,
       "kept": 0,
-      "offSubject": 11
+      "offSubject": 10
     },
     {
       "id": "shri-nep",
@@ -478,17 +478,17 @@
       "google": 50,
       "bing": 3,
       "kept": 0,
-      "offSubject": 10
+      "offSubject": 9
     },
     {
       "id": "shri-criticism",
       "label": "Criticism of the scheme",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 45,
+      "google": 44,
       "bing": 0,
       "kept": 0,
-      "offSubject": 34
+      "offSubject": 33
     }
   ],
   "items": [
@@ -29322,7 +29322,8 @@
       "published": "2026-12-25",
       "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f61e5e9af43a2bd2ba49224a831b1&url=https%3a%2f%2fwww.indiaforums.com%2farticle%2fscoutop-gets-temporary-relief-in-sc-st-act-case-court-sets-dates-for-police-appearance_237481&c=7259401840720424613&mkt=en-us",
       "queries": [
-        "act-general"
+        "act-general",
+        "act-registered"
       ],
       "indexes": [
         "bing"
@@ -29374,6 +29375,38 @@
       ],
       "indexes": [
         "bing"
+      ],
+      "firstSeen": "2026-12-26"
+    },
+    {
+      "id": "bigg boss 20 s scoutop gets protection from arrest in sc st act case court sets two condit",
+      "headline": "Bigg Boss 20's ScoutOp Gets Protection From Arrest In SC/ST Act Case, Court Sets Two Conditions",
+      "subject": "scst",
+      "facet": "use",
+      "outlet": "News18",
+      "published": "2026-12-26",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPYVllLTBYc3dEbHMzTzFXY1RHZXVkakdFUWU1U1VCaURXUE91S0tqbGRYTTJuQ0hwdWtOVTB0Y3p2aU1TcGRUZkJXN0g2VGRNSXY4My0tYkFWV3daQmpuYWRSQ1BMMXRoajJxRUxyT3EyeXI3Vmd4NVk0TW1rcE9WYnowRlZqMnJFSlhMVmdOUmd4bGhNb1VEeWhaX1RaWkxYWnB6S2N2NFliUVRiUTh3Y0ZfQzcyVGdUWFIwTmhDSjBrTkRSUzMxa1Z6Z1ZESHlUUkt3QmJvd3J0RWlvSVNVRzhsVENfQ0x40gHuAUFVX3lxTE56ZlNPU2lQOWpTRjNDUElTd25TNTFNMm52amJrWFRRQU9sUjQzbXNtVGVQbXVpYkIxa3BGdUVCSnJDVlpNNW9RT3BWblNpcmxfQ1ZIbGtManhJNnJlUEw1bzJELVRXRWtRN25ScUI4emgydFRPZWdQaDhnZlBjMHBaNkRXcm1OWVhmWVJ2NFBmTkVKclFLcUlCaWZTOEthb0gwTmp0ZVZ4eXBMUzEtaGNadXJ6YTA0anQ4VVN1b2VDVHdFVFFFbEN6REhMU0RUaWNJbXd3X0Q2Y2puc3IzZzdNcTEyNUZhMFhseUF2MkE?oc=5",
+      "queries": [
+        "act-registered"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-26"
+    },
+    {
+      "id": "sc st act case quashed p h high court on harijan quota remark against dc",
+      "headline": "SC/ST Act Case Quashed: P&H High Court On Harijan Quota Remark Against DC",
+      "subject": "scst",
+      "facet": "unclassified",
+      "outlet": "LawChakra",
+      "published": "2026-11-27",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOYTdGR0hLYXlzWXVlc3hwendvSXl6c2JFU0pTVDBpa0NjcVd1YTdQZThVZGNzNTRDWm1BakFpTDd6LTdlVTJzV29kcGFiQjgwQVBhRDRtMVdXc25EXy1CbDRXeUhfYnVLOEJleDRRNkVBVWYzYXE4QnBJX1h0bVRUWUdHYzdMa2xCNzkwSi1B?oc=5",
+      "queries": [
+        "act-registered"
+      ],
+      "indexes": [
+        "google"
       ],
       "firstSeen": "2026-12-26"
     }
