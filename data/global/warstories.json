@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-26T05:52:10.380Z",
-  "previousBuild": "2026-12-25T21:19:30.767Z",
+  "builtAt": "2026-12-26T14:54:32.472Z",
+  "previousBuild": "2026-12-26T05:52:10.380Z",
   "source": "14 defence and security publishers, read as RSS. Each was probed before being added; outlets whose feeds did not answer are absent rather than listed and broken.",
   "method": "Every item is tested twice — once against a military vocabulary and once against five theme vocabularies — and kept only when both match, because 'AI' and 'drone' appear constantly in civil reporting. Items whose headlines are near-duplicates are folded into one story and the outlets behind it are counted, so a story's grade is the number of independent newsrooms carrying it. The register accumulates across scheduled runs and drops stories not seen for two years.",
   "refusal": "Nothing here is written by this project. A story is a headline someone else published, the outlets that published it, and what a keyword classifier made of it. No prose is generated, no claim is verified, and a high corroboration count means many newsrooms carried something — not that it is true.",
@@ -12,14 +12,14 @@
     "Which stories matter. Ordering is by corroboration and recency, both mechanical. Neither is a judgement about significance."
   ],
   "counts": {
-    "stories": 535,
-    "createdThisRun": 1,
+    "stories": 537,
+    "createdThisRun": 2,
     "corroboratedThisRun": 0,
     "feedsAnswered": 14,
     "feedsTried": 14,
-    "itemsSeen": 217,
+    "itemsSeen": 197,
     "corroboration": {
-      "one": 466,
+      "one": 468,
       "two": 35,
       "threePlus": 34
     }
@@ -28,7 +28,7 @@
     {
       "id": "drone",
       "label": "Drones and loitering munitions",
-      "n": 284
+      "n": 286
     },
     {
       "id": "autonomy",
@@ -60,7 +60,7 @@
     {
       "iso": "IND",
       "name": "India",
-      "n": 59
+      "n": 60
     },
     {
       "iso": "UKR",
@@ -202,7 +202,7 @@
       "outlet": "Defense One",
       "ok": true,
       "items": 23,
-      "kept": 2
+      "kept": 1
     },
     {
       "outlet": "Naval News",
@@ -225,7 +225,7 @@
     {
       "outlet": "Press Information Bureau (India)",
       "ok": true,
-      "items": 20,
+      "items": 0,
       "kept": 0
     }
   ],
@@ -2224,6 +2224,45 @@
         {
           "outlet": "Indian Defence Research Wing",
           "url": "https://idrw.org/insidefpv-signs-%e2%82%b950-crore-mou-for-defense-drone-manufacturing-in-gujarat/",
+          "published": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "id": "https://idrw.org/drdo-bhedak-high-power-microwave-weapon/",
+      "headline": "BHEDAK: DRDO’s New Weapon Against Drone Swarms",
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "themes": [
+        "drone"
+      ],
+      "countries": [
+        {
+          "iso": "IND",
+          "name": "India"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "Indian Defence Research Wing",
+          "url": "https://idrw.org/drdo-bhedak-high-power-microwave-weapon/",
+          "published": "2026-12-26"
+        }
+      ]
+    },
+    {
+      "id": "https://defence-blog.com/u-s-army-wants-air-droppable-drone-defense-for-its-light-infantry/",
+      "headline": "U.S. Army wants air-droppable drone defense for its light infantry",
+      "firstSeen": "2026-12-26",
+      "lastSeen": "2026-12-26",
+      "themes": [
+        "drone"
+      ],
+      "countries": [],
+      "sources": [
+        {
+          "outlet": "Defence Blog",
+          "url": "https://defence-blog.com/u-s-army-wants-air-droppable-drone-defense-for-its-light-infantry/",
           "published": "2026-12-26"
         }
       ]
