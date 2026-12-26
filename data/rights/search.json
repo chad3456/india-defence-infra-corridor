@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-25T21:39:34.941Z",
+  "builtAt": "2026-12-26T06:44:40.132Z",
   "source": "Google News and Bing News keyless RSS, queried separately per tier, three seconds apart, merged across runs. Each item carries the outlet the index names as its source.",
   "method": "Queries are asked separately rather than as one broad search, so the rarest tier — a court finding a complaint false — is reached instead of being buried under the commonest. Every item is classified from its own headline, not from the query that returned it, and an item whose headline is not on subject is dropped and counted.",
   "refusal": "An item here is evidence that an outlet published a headline on a date. It is not a verified fact and it is not a sample of coverage. No rate of any kind is computed from these.",
@@ -10,25 +10,25 @@
     "That a headline is accurate. The register records that it was published, by whom, and when. The link is there so a reader goes and reads it."
   ],
   "counts": {
-    "items": 1757,
-    "addedThisRun": 2,
-    "carriedFromEarlierRuns": 1755,
+    "items": 1762,
+    "addedThisRun": 5,
+    "carriedFromEarlierRuns": 1757,
     "withOutlet": 1597,
     "bySubject": {
-      "scst": 1213,
+      "scst": 1218,
       "pmshri": 544
     },
     "queriesAsked": 20,
-    "offSubjectDropped": 295
+    "offSubjectDropped": 297
   },
   "byFacet": [
     {
       "key": "unclassified",
-      "n": 847
+      "n": 850
     },
     {
       "key": "use",
-      "n": 633
+      "n": 635
     },
     {
       "key": "acquittal",
@@ -296,8 +296,8 @@
       "subject": "scst",
       "expect": "use",
       "google": 100,
-      "bing": 0,
-      "kept": 0,
+      "bing": 2,
+      "kept": 2,
       "offSubject": 5
     },
     {
@@ -307,8 +307,8 @@
       "expect": "use",
       "google": 100,
       "bing": 3,
-      "kept": 2,
-      "offSubject": 14
+      "kept": 1,
+      "offSubject": 13
     },
     {
       "id": "act-convicted",
@@ -316,17 +316,17 @@
       "subject": "scst",
       "expect": "use",
       "google": 97,
-      "bing": 2,
-      "kept": 0,
-      "offSubject": 38
+      "bing": 5,
+      "kept": 2,
+      "offSubject": 39
     },
     {
       "id": "act-atrocity",
       "label": "Atrocities reported",
       "subject": "scst",
       "expect": "use",
-      "google": 54,
-      "bing": 7,
+      "google": 53,
+      "bing": 6,
       "kept": 0,
       "offSubject": 7
     },
@@ -338,14 +338,14 @@
       "google": 46,
       "bing": 0,
       "kept": 0,
-      "offSubject": 12
+      "offSubject": 13
     },
     {
       "id": "act-pendency",
       "label": "Pendency and special courts",
       "subject": "scst",
       "expect": "use",
-      "google": 49,
+      "google": 50,
       "bing": 0,
       "kept": 0,
       "offSubject": 13
@@ -355,10 +355,10 @@
       "label": "Acquittals",
       "subject": "scst",
       "expect": "acquittal",
-      "google": 93,
+      "google": 95,
       "bing": 2,
       "kept": 0,
-      "offSubject": 42
+      "offSubject": 43
     },
     {
       "id": "act-hostile",
@@ -386,9 +386,9 @@
       "subject": "scst",
       "expect": "allegation",
       "google": 23,
-      "bing": 1,
+      "bing": 0,
       "kept": 0,
-      "offSubject": 1
+      "offSubject": 2
     },
     {
       "id": "act-false",
@@ -396,7 +396,7 @@
       "subject": "scst",
       "expect": "false-finding",
       "google": 49,
-      "bing": 2,
+      "bing": 1,
       "kept": 0,
       "offSubject": 15
     },
@@ -425,7 +425,7 @@
       "label": "Schools sanctioned",
       "subject": "pmshri",
       "expect": "use",
-      "google": 30,
+      "google": 31,
       "bing": 2,
       "kept": 0,
       "offSubject": 5
@@ -445,20 +445,20 @@
       "label": "Upgrades and facilities",
       "subject": "pmshri",
       "expect": "use",
-      "google": 50,
+      "google": 48,
       "bing": 0,
       "kept": 0,
-      "offSubject": 11
+      "offSubject": 10
     },
     {
       "id": "shri-mou",
       "label": "States and the memorandum",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 44,
-      "bing": 2,
+      "google": 43,
+      "bing": 1,
       "kept": 0,
-      "offSubject": 5
+      "offSubject": 6
     },
     {
       "id": "shri-withheld",
@@ -475,8 +475,8 @@
       "label": "The policy behind it",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 51,
-      "bing": 3,
+      "google": 50,
+      "bing": 0,
       "kept": 0,
       "offSubject": 10
     },
@@ -488,7 +488,7 @@
       "google": 45,
       "bing": 0,
       "kept": 0,
-      "offSubject": 35
+      "offSubject": 34
     }
   ],
   "items": [
@@ -2467,7 +2467,8 @@
         "act-compensation",
         "act-misuse-claim",
         "act-general",
-        "act-pendency"
+        "act-pendency",
+        "act-false"
       ],
       "indexes": [
         "google"
@@ -29293,6 +29294,86 @@
         "bing"
       ],
       "firstSeen": "2026-12-25"
+    },
+    {
+      "id": "sc st act likely in illegal egg donation case",
+      "headline": "SC/ST Act likely In Illegal Egg Donation Case",
+      "subject": "scst",
+      "facet": "unclassified",
+      "outlet": null,
+      "published": "2026-12-25",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f61e5e9af43a2bd2ba49224a831b1&url=https%3a%2f%2fwww.deccanchronicle.com%2fsouthern-states%2ftelangana%2fscst-act-likely-in-illegal-egg-donation-case-2017468&c=18298720114209381826&mkt=en-us",
+      "queries": [
+        "act-general"
+      ],
+      "indexes": [
+        "bing"
+      ],
+      "firstSeen": "2026-12-26"
+    },
+    {
+      "id": "scoutop gets temporary relief in sc st act case court sets dates for police appearance",
+      "headline": "ScoutOp Gets Temporary Relief In SC/ST Act Case, Court Sets Dates For Police Appearance",
+      "subject": "scst",
+      "facet": "unclassified",
+      "outlet": null,
+      "published": "2026-12-25",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f61e5e9af43a2bd2ba49224a831b1&url=https%3a%2f%2fwww.indiaforums.com%2farticle%2fscoutop-gets-temporary-relief-in-sc-st-act-case-court-sets-dates-for-police-appearance_237481&c=7259401840720424613&mkt=en-us",
+      "queries": [
+        "act-general"
+      ],
+      "indexes": [
+        "bing"
+      ],
+      "firstSeen": "2026-12-26"
+    },
+    {
+      "id": "bigg boss 20 fame scout op faces fresh trouble must visit police station in sc st act case",
+      "headline": "Bigg Boss 20 Fame Scout OP Faces Fresh Trouble, Must Visit Police Station in SC/ST Act Case",
+      "subject": "scst",
+      "facet": "unclassified",
+      "outlet": null,
+      "published": "2026-12-25",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f61eb643d43ee901e83a1054f40a8&url=https%3a%2f%2fwww.timesbull.com%2fbigg-boss-20-fame-scout-op-faces-fresh-trouble-must-visit-police-station-in-sc-st-act-case%2f&c=1877392718787367388&mkt=en-us",
+      "queries": [
+        "act-registered"
+      ],
+      "indexes": [
+        "bing"
+      ],
+      "firstSeen": "2026-12-26"
+    },
+    {
+      "id": "life imprisonment for 21 in 2004 muzaffarnagar dalit women murder case",
+      "headline": "Life Imprisonment For 21 In 2004 Muzaffarnagar Dalit Women Murder Case",
+      "subject": "scst",
+      "facet": "use",
+      "outlet": null,
+      "published": "2026-12-24",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f61f12cfe41609c4e4f473793b327&url=https%3a%2f%2fwww.rediff.com%2fnews%2freport%2f21-get-life-imprisonment-in-dalit-women-killings-case%2f20261224.htm&c=16599835188863893272&mkt=en-us",
+      "queries": [
+        "act-convicted"
+      ],
+      "indexes": [
+        "bing"
+      ],
+      "firstSeen": "2026-12-26"
+    },
+    {
+      "id": "21 get lifer for double murder during attack on dalit settlement 22yrs ago",
+      "headline": "21 get lifer for double murder during attack on Dalit settlement 22yrs ago",
+      "subject": "scst",
+      "facet": "use",
+      "outlet": null,
+      "published": "2026-12-25",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b2f61f12cfe41609c4e4f473793b327&url=https%3a%2f%2ftimesofindia.indiatimes.com%2fcity%2fagra%2f21-get-lifer-for-double-murder-during-attack-on-dalit-settlement-22yrs-ago%2farticleshow%2f137036806.cms&c=8280374525016855820&mkt=en-us",
+      "queries": [
+        "act-convicted"
+      ],
+      "indexes": [
+        "bing"
+      ],
+      "firstSeen": "2026-12-26"
     }
   ]
 }
