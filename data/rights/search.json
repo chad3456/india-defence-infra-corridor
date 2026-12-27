@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-27T15:43:02.645Z",
+  "builtAt": "2026-12-27T21:04:57.324Z",
   "source": "Google News and Bing News keyless RSS, queried separately per tier, three seconds apart, merged across runs. Each item carries the outlet the index names as its source.",
   "method": "Queries are asked separately rather than as one broad search, so the rarest tier — a court finding a complaint false — is reached instead of being buried under the commonest. Every item is classified from its own headline, not from the query that returned it, and an item whose headline is not on subject is dropped and counted.",
   "refusal": "An item here is evidence that an outlet published a headline on a date. It is not a verified fact and it is not a sample of coverage. No rate of any kind is computed from these.",
@@ -11,8 +11,8 @@
   ],
   "counts": {
     "items": 1770,
-    "addedThisRun": 2,
-    "carriedFromEarlierRuns": 1768,
+    "addedThisRun": 0,
+    "carriedFromEarlierRuns": 1770,
     "withOutlet": 1603,
     "bySubject": {
       "scst": 1225,
@@ -307,8 +307,8 @@
       "expect": "use",
       "google": 100,
       "bing": 4,
-      "kept": 1,
-      "offSubject": 12
+      "kept": 0,
+      "offSubject": 13
     },
     {
       "id": "act-convicted",
@@ -316,9 +316,9 @@
       "subject": "scst",
       "expect": "use",
       "google": 94,
-      "bing": 6,
+      "bing": 2,
       "kept": 0,
-      "offSubject": 39
+      "offSubject": 37
     },
     {
       "id": "act-atrocity",
@@ -365,10 +365,10 @@
       "label": "Hostile witnesses",
       "subject": "scst",
       "expect": "acquittal",
-      "google": 24,
+      "google": 25,
       "bing": 0,
       "kept": 0,
-      "offSubject": 9
+      "offSubject": 10
     },
     {
       "id": "act-misuse-claim",
@@ -396,7 +396,7 @@
       "subject": "scst",
       "expect": "false-finding",
       "google": 49,
-      "bing": 1,
+      "bing": 0,
       "kept": 0,
       "offSubject": 15
     },
@@ -416,9 +416,9 @@
       "subject": "pmshri",
       "expect": "use",
       "google": 100,
-      "bing": 7,
+      "bing": 8,
       "kept": 0,
-      "offSubject": 11
+      "offSubject": 12
     },
     {
       "id": "shri-sanctioned",
@@ -448,15 +448,15 @@
       "google": 48,
       "bing": 0,
       "kept": 0,
-      "offSubject": 10
+      "offSubject": 9
     },
     {
       "id": "shri-mou",
       "label": "States and the memorandum",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 45,
-      "bing": 1,
+      "google": 44,
+      "bing": 2,
       "kept": 0,
       "offSubject": 5
     },
@@ -467,7 +467,7 @@
       "expect": "dispute",
       "google": 23,
       "bing": 2,
-      "kept": 1,
+      "kept": 0,
       "offSubject": 11
     },
     {
@@ -476,7 +476,7 @@
       "subject": "pmshri",
       "expect": "dispute",
       "google": 49,
-      "bing": 3,
+      "bing": 1,
       "kept": 0,
       "offSubject": 9
     },
@@ -485,7 +485,7 @@
       "label": "Criticism of the scheme",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 39,
+      "google": 37,
       "bing": 0,
       "kept": 0,
       "offSubject": 31
