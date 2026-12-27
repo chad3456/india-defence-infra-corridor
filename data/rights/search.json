@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-26T20:30:56.518Z",
+  "builtAt": "2026-12-27T00:08:59.132Z",
   "source": "Google News and Bing News keyless RSS, queried separately per tier, three seconds apart, merged across runs. Each item carries the outlet the index names as its source.",
   "method": "Queries are asked separately rather than as one broad search, so the rarest tier — a court finding a complaint false — is reached instead of being buried under the commonest. Every item is classified from its own headline, not from the query that returned it, and an item whose headline is not on subject is dropped and counted.",
   "refusal": "An item here is evidence that an outlet published a headline on a date. It is not a verified fact and it is not a sample of coverage. No rate of any kind is computed from these.",
@@ -10,21 +10,21 @@
     "That a headline is accurate. The register records that it was published, by whom, and when. The link is there so a reader goes and reads it."
   ],
   "counts": {
-    "items": 1764,
-    "addedThisRun": 2,
-    "carriedFromEarlierRuns": 1762,
-    "withOutlet": 1599,
+    "items": 1765,
+    "addedThisRun": 1,
+    "carriedFromEarlierRuns": 1764,
+    "withOutlet": 1600,
     "bySubject": {
-      "scst": 1220,
+      "scst": 1221,
       "pmshri": 544
     },
     "queriesAsked": 20,
-    "offSubjectDropped": 293
+    "offSubjectDropped": 297
   },
   "byFacet": [
     {
       "key": "unclassified",
-      "n": 851
+      "n": 852
     },
     {
       "key": "use",
@@ -161,11 +161,11 @@
       "n": 12
     },
     {
-      "key": "Citizens for Justice and Peace | CJP",
-      "n": 11
+      "key": "Wansom AI",
+      "n": 12
     },
     {
-      "key": "Wansom AI",
+      "key": "Citizens for Justice and Peace | CJP",
       "n": 11
     },
     {
@@ -297,7 +297,7 @@
       "expect": "use",
       "google": 100,
       "bing": 0,
-      "kept": 0,
+      "kept": 1,
       "offSubject": 4
     },
     {
@@ -307,7 +307,7 @@
       "expect": "use",
       "google": 100,
       "bing": 4,
-      "kept": 2,
+      "kept": 0,
       "offSubject": 13
     },
     {
@@ -315,20 +315,20 @@
       "label": "Convictions",
       "subject": "scst",
       "expect": "use",
-      "google": 96,
-      "bing": 4,
+      "google": 94,
+      "bing": 6,
       "kept": 0,
-      "offSubject": 38
+      "offSubject": 39
     },
     {
       "id": "act-atrocity",
       "label": "Atrocities reported",
       "subject": "scst",
       "expect": "use",
-      "google": 52,
+      "google": 51,
       "bing": 3,
       "kept": 0,
-      "offSubject": 7
+      "offSubject": 6
     },
     {
       "id": "act-compensation",
@@ -336,9 +336,9 @@
       "subject": "scst",
       "expect": "use",
       "google": 46,
-      "bing": 0,
+      "bing": 1,
       "kept": 0,
-      "offSubject": 12
+      "offSubject": 13
     },
     {
       "id": "act-pendency",
@@ -348,14 +348,14 @@
       "google": 50,
       "bing": 0,
       "kept": 0,
-      "offSubject": 13
+      "offSubject": 14
     },
     {
       "id": "act-acquittal",
       "label": "Acquittals",
       "subject": "scst",
       "expect": "acquittal",
-      "google": 93,
+      "google": 95,
       "bing": 1,
       "kept": 0,
       "offSubject": 42
@@ -385,7 +385,7 @@
       "label": "Dilution and amendment",
       "subject": "scst",
       "expect": "allegation",
-      "google": 22,
+      "google": 23,
       "bing": 1,
       "kept": 0,
       "offSubject": 2
@@ -398,7 +398,7 @@
       "google": 49,
       "bing": 1,
       "kept": 0,
-      "offSubject": 15
+      "offSubject": 16
     },
     {
       "id": "act-fabricated",
@@ -436,7 +436,7 @@
       "subject": "pmshri",
       "expect": "use",
       "google": 60,
-      "bing": 4,
+      "bing": 3,
       "kept": 0,
       "offSubject": 21
     },
@@ -445,7 +445,7 @@
       "label": "Upgrades and facilities",
       "subject": "pmshri",
       "expect": "use",
-      "google": 49,
+      "google": 48,
       "bing": 0,
       "kept": 0,
       "offSubject": 10
@@ -485,10 +485,10 @@
       "label": "Criticism of the scheme",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 44,
+      "google": 45,
       "bing": 0,
       "kept": 0,
-      "offSubject": 33
+      "offSubject": 34
     }
   ],
   "items": [
@@ -29409,6 +29409,22 @@
         "google"
       ],
       "firstSeen": "2026-12-26"
+    },
+    {
+      "id": "delhi hc ajeet bharti anticipatory bail reserved in sc st act case",
+      "headline": "Delhi HC: Ajeet Bharti Anticipatory Bail Reserved in SC/ST Act Case",
+      "subject": "scst",
+      "facet": "unclassified",
+      "outlet": "Wansom AI",
+      "published": "2026-09-16",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQeFptZkM1ODE3bnFOaUFYSjVEcDlZd25DZXJYdVFKSDRDQm5qdmFtWlhVbUZ1WWZ4eUxNc25Fc1NBWDdrMlFoYW1haFk0VEt2ZllOTWpOVnJSZlhRNGZqc1d4UHUyM09uTmNwOFY1alpZUElwUlhXNnhnMnR0RGhFdmtlYlBtd3lseG9haUtYZ1BpRzdZWkEyM0F1MlE0a3ZhWW13YnJZb3FJX2s4WWExaDN3aEd2aXlfM29fTXlNNEttS3l6bUM0Smx3?oc=5",
+      "queries": [
+        "act-general"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-27"
     }
   ]
 }
