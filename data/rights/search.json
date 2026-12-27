@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-27T06:38:59.789Z",
+  "builtAt": "2026-12-27T15:43:02.645Z",
   "source": "Google News and Bing News keyless RSS, queried separately per tier, three seconds apart, merged across runs. Each item carries the outlet the index names as its source.",
   "method": "Queries are asked separately rather than as one broad search, so the rarest tier — a court finding a complaint false — is reached instead of being buried under the commonest. Every item is classified from its own headline, not from the query that returned it, and an item whose headline is not on subject is dropped and counted.",
   "refusal": "An item here is evidence that an outlet published a headline on a date. It is not a verified fact and it is not a sample of coverage. No rate of any kind is computed from these.",
@@ -10,25 +10,25 @@
     "That a headline is accurate. The register records that it was published, by whom, and when. The link is there so a reader goes and reads it."
   ],
   "counts": {
-    "items": 1768,
-    "addedThisRun": 3,
-    "carriedFromEarlierRuns": 1765,
-    "withOutlet": 1601,
+    "items": 1770,
+    "addedThisRun": 2,
+    "carriedFromEarlierRuns": 1768,
+    "withOutlet": 1603,
     "bySubject": {
-      "scst": 1224,
-      "pmshri": 544
+      "scst": 1225,
+      "pmshri": 545
     },
     "queriesAsked": 20,
-    "offSubjectDropped": 296
+    "offSubjectDropped": 294
   },
   "byFacet": [
     {
       "key": "unclassified",
-      "n": 853
+      "n": 854
     },
     {
       "key": "use",
-      "n": 638
+      "n": 639
     },
     {
       "key": "acquittal",
@@ -50,7 +50,7 @@
   "byOutlet": [
     {
       "key": "Lawtext",
-      "n": 159
+      "n": 160
     },
     {
       "key": "The Times of India",
@@ -306,29 +306,29 @@
       "subject": "scst",
       "expect": "use",
       "google": 100,
-      "bing": 8,
-      "kept": 2,
-      "offSubject": 14
+      "bing": 4,
+      "kept": 1,
+      "offSubject": 12
     },
     {
       "id": "act-convicted",
       "label": "Convictions",
       "subject": "scst",
       "expect": "use",
-      "google": 95,
-      "bing": 2,
+      "google": 94,
+      "bing": 6,
       "kept": 0,
-      "offSubject": 37
+      "offSubject": 39
     },
     {
       "id": "act-atrocity",
       "label": "Atrocities reported",
       "subject": "scst",
       "expect": "use",
-      "google": 51,
-      "bing": 8,
+      "google": 50,
+      "bing": 7,
       "kept": 0,
-      "offSubject": 7
+      "offSubject": 6
     },
     {
       "id": "act-compensation",
@@ -345,9 +345,9 @@
       "label": "Pendency and special courts",
       "subject": "scst",
       "expect": "use",
-      "google": 50,
+      "google": 49,
       "bing": 0,
-      "kept": 1,
+      "kept": 0,
       "offSubject": 14
     },
     {
@@ -365,7 +365,7 @@
       "label": "Hostile witnesses",
       "subject": "scst",
       "expect": "acquittal",
-      "google": 23,
+      "google": 24,
       "bing": 0,
       "kept": 0,
       "offSubject": 9
@@ -378,7 +378,7 @@
       "google": 44,
       "bing": 0,
       "kept": 0,
-      "offSubject": 10
+      "offSubject": 11
     },
     {
       "id": "act-dilution",
@@ -396,7 +396,7 @@
       "subject": "scst",
       "expect": "false-finding",
       "google": 49,
-      "bing": 2,
+      "bing": 1,
       "kept": 0,
       "offSubject": 15
     },
@@ -435,7 +435,7 @@
       "label": "Funds released",
       "subject": "pmshri",
       "expect": "use",
-      "google": 59,
+      "google": 57,
       "bing": 4,
       "kept": 0,
       "offSubject": 21
@@ -455,7 +455,7 @@
       "label": "States and the memorandum",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 44,
+      "google": 45,
       "bing": 1,
       "kept": 0,
       "offSubject": 5
@@ -467,7 +467,7 @@
       "expect": "dispute",
       "google": 23,
       "bing": 2,
-      "kept": 0,
+      "kept": 1,
       "offSubject": 11
     },
     {
@@ -475,7 +475,7 @@
       "label": "The policy behind it",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 50,
+      "google": 49,
       "bing": 3,
       "kept": 0,
       "offSubject": 9
@@ -485,10 +485,10 @@
       "label": "Criticism of the scheme",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 42,
+      "google": 39,
       "bing": 0,
       "kept": 0,
-      "offSubject": 33
+      "offSubject": 31
     }
   ],
   "items": [
@@ -29468,6 +29468,38 @@
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBIX0RPZG02bjNsS0ozekRVYml2azlGdmJXVVU4UkZ2anBVbzllZ3d0LWQtc2c2VnpHT3JwOWxTSHNDWXlzS0xrY1dGZjA0RXBmLWJGYm1Ta3dHd1l0cU9aWG5MMGNlOS11SjNkSlZFNHdiYW5oazd1RlBhVWptMVU?oc=5",
       "queries": [
         "act-pendency"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-27"
+    },
+    {
+      "id": "bombay high court grants bail to accused in sc st act and rape case due to consensual rela",
+      "headline": "Bombay High Court Grants Bail to Accused in SC/ST Act and Rape Case Due to Consensual Relationship and Lack of Prima Facie Case. Court finds that the victim's conduct and delay in FIR indicate a consensual relationship, not an offence under Section 37",
+      "subject": "scst",
+      "facet": "use",
+      "outlet": "Lawtext",
+      "published": "2026-12-24",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBhcmNhSFpJeEVyaVpRc0RYRkIzNmxCZTBMd1praU1iWmNFRU9yaGpQdXE2RHJ0ZWs4a3F6QzFXS1pOUFNOLTZNZm5qblk2aHdFZ2dVUg?oc=5",
+      "queries": [
+        "act-registered"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-27"
+    },
+    {
+      "id": "tamil nadu education minister accuses centre of using ssa funds as leverage for pm shri sc",
+      "headline": "Tamil Nadu Education Minister Accuses Centre Of Using SSA Funds As Leverage For PM SHRI Scheme",
+      "subject": "pmshri",
+      "facet": "unclassified",
+      "outlet": "The Hans India",
+      "published": "2025-02-14",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNczVaY25jQnNIdzRhMDhSU1pYOXFQeVc0LUFOZjdfSHNTZkI5bDZESVhtUVQ4NHp5dEFHUEZua3d4MmRkdkpPMERYZmpSZnVudzRtbnFqQ09iTUhITEdIQ2tUcXg5TThxSlBfTGEyTnZONWxSWDlEMHBPdG0yOVBSMEhXMVFyb0sxTXk2QU96anBxalI2a1FwVzlFR1lTSi1keWNFZTh3Wm9zUGFESlJyaDNDTTVScVE3R0l3UWwtTVZTNlV0ZVFObmN4b3NJZjltaEh3dVRsdw?oc=5",
+      "queries": [
+        "shri-withheld"
       ],
       "indexes": [
         "google"
