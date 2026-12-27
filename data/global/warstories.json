@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-27T05:44:03.048Z",
-  "previousBuild": "2026-12-26T23:40:17.181Z",
+  "builtAt": "2026-12-27T15:21:24.714Z",
+  "previousBuild": "2026-12-27T05:44:03.048Z",
   "source": "14 defence and security publishers, read as RSS. Each was probed before being added; outlets whose feeds did not answer are absent rather than listed and broken.",
   "method": "Every item is tested twice — once against a military vocabulary and once against five theme vocabularies — and kept only when both match, because 'AI' and 'drone' appear constantly in civil reporting. Items whose headlines are near-duplicates are folded into one story and the outlets behind it are counted, so a story's grade is the number of independent newsrooms carrying it. The register accumulates across scheduled runs and drops stories not seen for two years.",
   "refusal": "Nothing here is written by this project. A story is a headline someone else published, the outlets that published it, and what a keyword classifier made of it. No prose is generated, no claim is verified, and a high corroboration count means many newsrooms carried something — not that it is true.",
@@ -12,14 +12,14 @@
     "Which stories matter. Ordering is by corroboration and recency, both mechanical. Neither is a judgement about significance."
   ],
   "counts": {
-    "stories": 537,
-    "createdThisRun": 0,
+    "stories": 538,
+    "createdThisRun": 1,
     "corroboratedThisRun": 0,
-    "feedsAnswered": 14,
+    "feedsAnswered": 13,
     "feedsTried": 14,
-    "itemsSeen": 213,
+    "itemsSeen": 172,
     "corroboration": {
-      "one": 468,
+      "one": 469,
       "two": 35,
       "threePlus": 34
     }
@@ -28,7 +28,7 @@
     {
       "id": "drone",
       "label": "Drones and loitering munitions",
-      "n": 286
+      "n": 287
     },
     {
       "id": "autonomy",
@@ -113,6 +113,11 @@
       "n": 2
     },
     {
+      "iso": "TUR",
+      "name": "Türkiye",
+      "n": 2
+    },
+    {
       "iso": "ARE",
       "name": "United Arab Emirates",
       "n": 2
@@ -136,25 +141,20 @@
       "iso": "TWN",
       "name": "Taiwan",
       "n": 1
-    },
-    {
-      "iso": "TUR",
-      "name": "Türkiye",
-      "n": 1
     }
   ],
   "feeds": [
     {
       "outlet": "The War Zone",
       "ok": true,
-      "items": 25,
+      "items": 24,
       "kept": 2
     },
     {
       "outlet": "Indian Defence Research Wing",
       "ok": true,
-      "items": 30,
-      "kept": 1
+      "items": 0,
+      "kept": 0
     },
     {
       "outlet": "Military Times",
@@ -184,7 +184,7 @@
       "outlet": "Defence Industry Europe",
       "ok": true,
       "items": 10,
-      "kept": 0
+      "kept": 1
     },
     {
       "outlet": "Defense News",
@@ -206,15 +206,16 @@
     },
     {
       "outlet": "Naval News",
-      "ok": true,
-      "items": 10,
-      "kept": 0
+      "ok": false,
+      "items": 0,
+      "kept": 0,
+      "error": "HTTP 503"
     },
     {
       "outlet": "Defence Blog",
       "ok": true,
       "items": 10,
-      "kept": 1
+      "kept": 0
     },
     {
       "outlet": "UK Ministry of Defence",
@@ -2208,6 +2209,28 @@
           "outlet": "Defense News",
           "url": "https://www.defensenews.com/news/your-military/2026/09/16/us-military-must-adapt-as-formations-will-be-hunted-by-autonomous-systems-caine-says/",
           "published": "2026-09-16"
+        }
+      ]
+    },
+    {
+      "id": "https://defence-industry.eu/turkiyes-baykar-technologies-says-akinci-drone-hits-target-with-sahin-som-b1-cruise-missile/",
+      "headline": "Turkiye’s Baykar Technologies says Akinci drone hits target with Şahin-SOM-B1 cruise missile",
+      "firstSeen": "2026-12-27",
+      "lastSeen": "2026-12-27",
+      "themes": [
+        "drone"
+      ],
+      "countries": [
+        {
+          "iso": "TUR",
+          "name": "Türkiye"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "Defence Industry Europe",
+          "url": "https://defence-industry.eu/turkiyes-baykar-technologies-says-akinci-drone-hits-target-with-sahin-som-b1-cruise-missile/",
+          "published": "2026-12-27"
         }
       ]
     },
