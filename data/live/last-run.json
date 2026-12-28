@@ -1,7 +1,7 @@
 {
-  "id": "run-1798440782219",
-  "startedAt": "2026-12-28T06:46:39.134Z",
-  "finishedAt": "2026-12-28T06:53:02.219Z",
+  "id": "run-1798497610146",
+  "startedAt": "2026-12-28T22:33:53.496Z",
+  "finishedAt": "2026-12-28T22:40:10.146Z",
   "status": "partial",
   "connectorsRun": 9,
   "connectorsFailed": 0,
@@ -11,6 +11,7 @@
     "worldbank: SL.EMP.OWAC.MA.ZS: no Indian observations",
     "satp: terror: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-jammukashmir -> HTTP 403",
     "satp: terror: no candidate URL yielded a full table; keeping previous data",
+    "ingest: Press Information Bureau: response was not a feed (blocked or interstitial)",
     "ingest: The Tribune: HTTP 403",
     "ingest: Deccan Herald: HTTP 404",
     "ingest: The New Indian Express: HTTP 404",
@@ -27,11 +28,9 @@
     "ingest: FORCE Magazine: response was not a feed (blocked or interstitial)",
     "ingest: Defence Aviation Post: HTTP 502",
     "ingest: Daily Excelsior: HTTP 403",
-    "ingest: Search: defence — inducted into Indian Army: feed had no items",
     "ingest: Search: pipelines — gas pipeline India commissioned: feed had no items",
-    "ingest: Search: energy — transmission line India charged: feed had no items",
     "ingest: Search: psu-msme — MSME India cluster launched: feed had no items",
-    "ingest funnel: 1752 items -> 617 candidates -> 52 events (lost: 294 no sector, 176 not an action, 95 no place)",
+    "ingest funnel: 1744 items -> 652 candidates -> 66 events (lost: 297 no sector, 176 not an action, 113 no place)",
     "x: X_BEARER_TOKEN not set — reading X is paid per post since February 2026, so this connector is inactive. Official announcements still arrive via the PIB, PMO and ministry feeds at no cost."
   ]
 }
