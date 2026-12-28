@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-28T06:29:45.388Z",
-  "previousBuild": "2026-12-27T20:40:10.074Z",
+  "builtAt": "2026-12-28T19:01:00.215Z",
+  "previousBuild": "2026-12-28T06:29:45.388Z",
   "source": "14 defence and security publishers, read as RSS. Each was probed before being added; outlets whose feeds did not answer are absent rather than listed and broken.",
   "method": "Every item is tested twice — once against a military vocabulary and once against five theme vocabularies — and kept only when both match, because 'AI' and 'drone' appear constantly in civil reporting. Items whose headlines are near-duplicates are folded into one story and the outlets behind it are counted, so a story's grade is the number of independent newsrooms carrying it. The register accumulates across scheduled runs and drops stories not seen for two years.",
   "refusal": "Nothing here is written by this project. A story is a headline someone else published, the outlets that published it, and what a keyword classifier made of it. No prose is generated, no claim is verified, and a high corroboration count means many newsrooms carried something — not that it is true.",
@@ -12,14 +12,14 @@
     "Which stories matter. Ordering is by corroboration and recency, both mechanical. Neither is a judgement about significance."
   ],
   "counts": {
-    "stories": 538,
-    "createdThisRun": 0,
+    "stories": 539,
+    "createdThisRun": 1,
     "corroboratedThisRun": 0,
-    "feedsAnswered": 14,
+    "feedsAnswered": 13,
     "feedsTried": 14,
-    "itemsSeen": 208,
+    "itemsSeen": 168,
     "corroboration": {
-      "one": 469,
+      "one": 470,
       "two": 35,
       "threePlus": 34
     }
@@ -33,7 +33,7 @@
     {
       "id": "autonomy",
       "label": "Autonomous and unmanned systems",
-      "n": 157
+      "n": 158
     },
     {
       "id": "cyber-ew",
@@ -153,8 +153,8 @@
     {
       "outlet": "Indian Defence Research Wing",
       "ok": true,
-      "items": 30,
-      "kept": 1
+      "items": 0,
+      "kept": 0
     },
     {
       "outlet": "Military Times",
@@ -178,7 +178,7 @@
       "outlet": "DefenseScoop",
       "ok": true,
       "items": 10,
-      "kept": 4
+      "kept": 3
     },
     {
       "outlet": "Defence Industry Europe",
@@ -190,13 +190,13 @@
       "outlet": "Defense News",
       "ok": true,
       "items": 10,
-      "kept": 1
+      "kept": 0
     },
     {
       "outlet": "Breaking Defense",
       "ok": true,
       "items": 15,
-      "kept": 1
+      "kept": 0
     },
     {
       "outlet": "Defense One",
@@ -206,9 +206,10 @@
     },
     {
       "outlet": "Naval News",
-      "ok": true,
-      "items": 10,
-      "kept": 0
+      "ok": false,
+      "items": 0,
+      "kept": 0,
+      "error": "HTTP 503"
     },
     {
       "outlet": "Defence Blog",
@@ -2225,6 +2226,23 @@
           "outlet": "Indian Defence Research Wing",
           "url": "https://idrw.org/sagar-defence-teases-autonomous-helicopter-for-navy-ships/",
           "published": "2026-10-03"
+        }
+      ]
+    },
+    {
+      "id": "https://defence-industry.eu/u-s-air-force-tests-ground-control-stations-for-cca-drones-and-builds-new-unit-to-operate-them/",
+      "headline": "U.S. Air Force tests ground control stations for CCA drones and builds new unit to operate them",
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "themes": [
+        "autonomy"
+      ],
+      "countries": [],
+      "sources": [
+        {
+          "outlet": "Defence Industry Europe",
+          "url": "https://defence-industry.eu/u-s-air-force-tests-ground-control-stations-for-cca-drones-and-builds-new-unit-to-operate-them/",
+          "published": "2026-12-28"
         }
       ]
     },
