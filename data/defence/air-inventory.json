@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-21T11:53:21.928Z",
+  "builtAt": "2026-12-28T13:13:43.006Z",
   "source": "English Wikipedia's per-force 'List of active … aircraft' articles, read header-first. Those articles compile mostly from IISS's Military Balance and FlightGlobal's World Air Forces, and carry those publications' lag and their disagreements.",
   "method": "Tables are matched on their headers, never on column position. A table without both an aircraft column and a quantity column is skipped and counted rather than read by guessing. A quantity cell yields a number only when it carries one unambiguously; a range, a dash or prose yields null, which is counted separately and never treated as zero. A force whose quantity cells parsed less than sixty per cent of the time has its fleet total withheld while its list of types is kept.",
   "refusal": "No fleet total is reconciled against another catalogue, and no aircraft is resolved to a base. Every number here says 'a public catalogue lists this many', which is a weaker claim than 'this country has this many' and is the only one the source supports.",
@@ -12,8 +12,8 @@
   "counts": {
     "forces": 13,
     "types": 787,
-    "counted": 642,
-    "unreadable": 145,
+    "counted": 641,
+    "unreadable": 146,
     "totalsWithheld": 1,
     "failed": 1
   },
@@ -118,15 +118,15 @@
             "Total (acquired)",
             "Notes"
           ],
-          "rows": 79,
+          "rows": 78,
           "typeAt": 0,
           "serviceAt": 8,
           "used": true,
-          "filled": 54
+          "filled": 53
         }
       ],
-      "types": 72,
-      "counted": 49,
+      "types": 71,
+      "counted": 48,
       "unreadable": 23,
       "total": 1944,
       "tablesRead": 1,
@@ -792,7 +792,7 @@
       "types": 33,
       "counted": 28,
       "unreadable": 5,
-      "total": 788,
+      "total": 790,
       "tablesRead": 1,
       "tablesSkipped": 0
     },
@@ -905,7 +905,7 @@
             "In service",
             "Notes"
           ],
-          "rows": 22,
+          "rows": 23,
           "typeAt": 0,
           "serviceAt": 4,
           "used": true,
@@ -938,9 +938,9 @@
           "filled": 0
         }
       ],
-      "types": 18,
+      "types": 19,
       "counted": 16,
-      "unreadable": 2,
+      "unreadable": 3,
       "total": 175,
       "tablesRead": 1,
       "tablesSkipped": 5
@@ -2035,17 +2035,6 @@
       "variant": "Dhruv Mk III",
       "inService": 19,
       "inServiceRaw": "19"
-    },
-    {
-      "iso": "PAK",
-      "country": "Pakistan",
-      "force": "Pakistan Air Force",
-      "type": "J-35 Cloud Dragon",
-      "origin": "Shenyang Aircraft Corporation",
-      "role": "Jet",
-      "variant": "J-35AE",
-      "inService": 0,
-      "inServiceRaw": "0"
     },
     {
       "iso": "PAK",
@@ -8908,8 +8897,8 @@
       "origin": "",
       "role": "",
       "variant": "A",
-      "inService": 3,
-      "inServiceRaw": "3"
+      "inService": 5,
+      "inServiceRaw": "5"
     },
     {
       "iso": "TUR",
@@ -9410,7 +9399,18 @@
       "iso": "BGD",
       "country": "Bangladesh",
       "force": "Bangladesh Air Force",
-      "type": "Inter| Chengdu F-7",
+      "type": "Chengdu J-10",
+      "origin": "China",
+      "role": "",
+      "variant": "J-10CE",
+      "inService": null,
+      "inServiceRaw": ""
+    },
+    {
+      "iso": "BGD",
+      "country": "Bangladesh",
+      "force": "Bangladesh Air Force",
+      "type": "Chengdu F-7",
       "origin": "China",
       "role": "",
       "variant": "F/FT-7BG/BG1",
