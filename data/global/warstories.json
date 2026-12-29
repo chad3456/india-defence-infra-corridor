@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-29T02:57:53.885Z",
-  "previousBuild": "2026-12-28T19:01:00.215Z",
+  "builtAt": "2026-12-29T12:32:24.445Z",
+  "previousBuild": "2026-12-29T02:57:53.885Z",
   "source": "14 defence and security publishers, read as RSS. Each was probed before being added; outlets whose feeds did not answer are absent rather than listed and broken.",
   "method": "Every item is tested twice — once against a military vocabulary and once against five theme vocabularies — and kept only when both match, because 'AI' and 'drone' appear constantly in civil reporting. Items whose headlines are near-duplicates are folded into one story and the outlets behind it are counted, so a story's grade is the number of independent newsrooms carrying it. The register accumulates across scheduled runs and drops stories not seen for two years.",
   "refusal": "Nothing here is written by this project. A story is a headline someone else published, the outlets that published it, and what a keyword classifier made of it. No prose is generated, no claim is verified, and a high corroboration count means many newsrooms carried something — not that it is true.",
@@ -12,14 +12,14 @@
     "Which stories matter. Ordering is by corroboration and recency, both mechanical. Neither is a judgement about significance."
   ],
   "counts": {
-    "stories": 540,
-    "createdThisRun": 1,
+    "stories": 543,
+    "createdThisRun": 3,
     "corroboratedThisRun": 0,
     "feedsAnswered": 14,
     "feedsTried": 14,
-    "itemsSeen": 176,
+    "itemsSeen": 206,
     "corroboration": {
-      "one": 471,
+      "one": 474,
       "two": 35,
       "threePlus": 34
     }
@@ -28,12 +28,12 @@
     {
       "id": "drone",
       "label": "Drones and loitering munitions",
-      "n": 287
+      "n": 289
     },
     {
       "id": "autonomy",
       "label": "Autonomous and unmanned systems",
-      "n": 159
+      "n": 160
     },
     {
       "id": "cyber-ew",
@@ -60,7 +60,7 @@
     {
       "iso": "IND",
       "name": "India",
-      "n": 60
+      "n": 61
     },
     {
       "iso": "UKR",
@@ -70,7 +70,7 @@
     {
       "iso": "GBR",
       "name": "United Kingdom",
-      "n": 20
+      "n": 21
     },
     {
       "iso": "DEU",
@@ -153,8 +153,8 @@
     {
       "outlet": "Indian Defence Research Wing",
       "ok": true,
-      "items": 0,
-      "kept": 0
+      "items": 30,
+      "kept": 1
     },
     {
       "outlet": "Military Times",
@@ -184,7 +184,7 @@
       "outlet": "Defence Industry Europe",
       "ok": true,
       "items": 10,
-      "kept": 1
+      "kept": 2
     },
     {
       "outlet": "Defense News",
@@ -214,7 +214,7 @@
       "outlet": "Defence Blog",
       "ok": true,
       "items": 10,
-      "kept": 0
+      "kept": 1
     },
     {
       "outlet": "UK Ministry of Defence",
@@ -2208,6 +2208,67 @@
           "outlet": "Defense News",
           "url": "https://www.defensenews.com/news/your-military/2026/09/16/us-military-must-adapt-as-formations-will-be-hunted-by-autonomous-systems-caine-says/",
           "published": "2026-09-16"
+        }
+      ]
+    },
+    {
+      "id": "https://idrw.org/indian-army-catapult-launched-fixed-wing-drone-15km/",
+      "headline": "Indian Army Seeks Catapult-Launched Fixed-Wing Drone",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "themes": [
+        "drone"
+      ],
+      "countries": [
+        {
+          "iso": "IND",
+          "name": "India"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "Indian Defence Research Wing",
+          "url": "https://idrw.org/indian-army-catapult-launched-fixed-wing-drone-15km/",
+          "published": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "id": "https://defence-industry.eu/u-s-company-anduril-wins-race-to-develop-drone-wingmen-for-british-army-apaches-beating-bae-and-thales/",
+      "headline": "U.S. company Anduril wins race to develop drone wingmen for British Army Apaches, beating BAE and Thales",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "themes": [
+        "drone"
+      ],
+      "countries": [
+        {
+          "iso": "GBR",
+          "name": "United Kingdom"
+        }
+      ],
+      "sources": [
+        {
+          "outlet": "Defence Industry Europe",
+          "url": "https://defence-industry.eu/u-s-company-anduril-wins-race-to-develop-drone-wingmen-for-british-army-apaches-beating-bae-and-thales/",
+          "published": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "id": "https://defence-blog.com/aeon-says-its-zeus-missile-was-fired-from-an-uncrewed-boat/",
+      "headline": "Aeon says its Zeus missile was fired from an uncrewed boat",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "themes": [
+        "autonomy"
+      ],
+      "countries": [],
+      "sources": [
+        {
+          "outlet": "Defence Blog",
+          "url": "https://defence-blog.com/aeon-says-its-zeus-missile-was-fired-from-an-uncrewed-boat/",
+          "published": "2026-12-29"
         }
       ]
     },
