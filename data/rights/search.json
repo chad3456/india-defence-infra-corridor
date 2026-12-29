@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-29T03:17:06.841Z",
+  "builtAt": "2026-12-29T13:13:39.195Z",
   "source": "Google News and Bing News keyless RSS, queried separately per tier, three seconds apart, merged across runs. Each item carries the outlet the index names as its source.",
   "method": "Queries are asked separately rather than as one broad search, so the rarest tier — a court finding a complaint false — is reached instead of being buried under the commonest. Every item is classified from its own headline, not from the query that returned it, and an item whose headline is not on subject is dropped and counted.",
   "refusal": "An item here is evidence that an outlet published a headline on a date. It is not a verified fact and it is not a sample of coverage. No rate of any kind is computed from these.",
@@ -10,16 +10,16 @@
     "That a headline is accurate. The register records that it was published, by whom, and when. The link is there so a reader goes and reads it."
   ],
   "counts": {
-    "items": 1779,
-    "addedThisRun": 2,
-    "carriedFromEarlierRuns": 1777,
+    "items": 1782,
+    "addedThisRun": 3,
+    "carriedFromEarlierRuns": 1779,
     "withOutlet": 1610,
     "bySubject": {
       "scst": 1229,
-      "pmshri": 550
+      "pmshri": 553
     },
     "queriesAsked": 20,
-    "offSubjectDropped": 284
+    "offSubjectDropped": 6
   },
   "byFacet": [
     {
@@ -28,7 +28,7 @@
     },
     {
       "key": "use",
-      "n": 644
+      "n": 647
     },
     {
       "key": "acquittal",
@@ -295,200 +295,200 @@
       "label": "The Act generally",
       "subject": "scst",
       "expect": "use",
-      "google": 100,
+      "google": 0,
       "bing": 0,
       "kept": 0,
-      "offSubject": 4
+      "offSubject": 0
     },
     {
       "id": "act-registered",
       "label": "Cases registered",
       "subject": "scst",
       "expect": "use",
-      "google": 100,
-      "bing": 5,
+      "google": 0,
+      "bing": 6,
       "kept": 0,
-      "offSubject": 14
+      "offSubject": 2
     },
     {
       "id": "act-convicted",
       "label": "Convictions",
       "subject": "scst",
       "expect": "use",
-      "google": 91,
-      "bing": 1,
+      "google": 0,
+      "bing": 2,
       "kept": 0,
-      "offSubject": 37
+      "offSubject": 0
     },
     {
       "id": "act-atrocity",
       "label": "Atrocities reported",
       "subject": "scst",
       "expect": "use",
-      "google": 49,
-      "bing": 5,
+      "google": 0,
+      "bing": 6,
       "kept": 0,
-      "offSubject": 6
+      "offSubject": 0
     },
     {
       "id": "act-compensation",
       "label": "Compensation and relief",
       "subject": "scst",
       "expect": "use",
-      "google": 46,
+      "google": 0,
       "bing": 0,
       "kept": 0,
-      "offSubject": 13
+      "offSubject": 0
     },
     {
       "id": "act-pendency",
       "label": "Pendency and special courts",
       "subject": "scst",
       "expect": "use",
-      "google": 49,
-      "bing": 1,
+      "google": 0,
+      "bing": 0,
       "kept": 0,
-      "offSubject": 14
+      "offSubject": 0
     },
     {
       "id": "act-acquittal",
       "label": "Acquittals",
       "subject": "scst",
       "expect": "acquittal",
-      "google": 85,
-      "bing": 1,
+      "google": 0,
+      "bing": 0,
       "kept": 0,
-      "offSubject": 42
+      "offSubject": 0
     },
     {
       "id": "act-hostile",
       "label": "Hostile witnesses",
       "subject": "scst",
       "expect": "acquittal",
-      "google": 25,
+      "google": 0,
       "bing": 0,
       "kept": 0,
-      "offSubject": 9
+      "offSubject": 0
     },
     {
       "id": "act-misuse-claim",
       "label": "Misuse alleged",
       "subject": "scst",
       "expect": "allegation",
-      "google": 44,
+      "google": 0,
       "bing": 0,
       "kept": 0,
-      "offSubject": 11
+      "offSubject": 0
     },
     {
       "id": "act-dilution",
       "label": "Dilution and amendment",
       "subject": "scst",
       "expect": "allegation",
-      "google": 23,
+      "google": 0,
       "bing": 0,
       "kept": 0,
-      "offSubject": 2
+      "offSubject": 0
     },
     {
       "id": "act-false",
       "label": "Complaints found false",
       "subject": "scst",
       "expect": "false-finding",
-      "google": 48,
-      "bing": 0,
+      "google": 0,
+      "bing": 1,
       "kept": 0,
-      "offSubject": 15
+      "offSubject": 0
     },
     {
       "id": "act-fabricated",
       "label": "Fabricated complaints",
       "subject": "scst",
       "expect": "false-finding",
-      "google": 34,
+      "google": 0,
       "bing": 0,
       "kept": 0,
-      "offSubject": 23
+      "offSubject": 0
     },
     {
       "id": "shri-general",
       "label": "The scheme generally",
       "subject": "pmshri",
       "expect": "use",
-      "google": 100,
-      "bing": 7,
+      "google": 0,
+      "bing": 9,
       "kept": 2,
-      "offSubject": 9
+      "offSubject": 2
     },
     {
       "id": "shri-sanctioned",
       "label": "Schools sanctioned",
       "subject": "pmshri",
       "expect": "use",
-      "google": 28,
+      "google": 0,
       "bing": 3,
       "kept": 0,
-      "offSubject": 4
+      "offSubject": 0
     },
     {
       "id": "shri-funds",
       "label": "Funds released",
       "subject": "pmshri",
       "expect": "use",
-      "google": 58,
-      "bing": 4,
-      "kept": 0,
-      "offSubject": 21
+      "google": 0,
+      "bing": 5,
+      "kept": 1,
+      "offSubject": 0
     },
     {
       "id": "shri-upgrade",
       "label": "Upgrades and facilities",
       "subject": "pmshri",
       "expect": "use",
-      "google": 49,
-      "bing": 0,
+      "google": 0,
+      "bing": 1,
       "kept": 0,
-      "offSubject": 10
+      "offSubject": 1
     },
     {
       "id": "shri-mou",
       "label": "States and the memorandum",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 41,
+      "google": 0,
       "bing": 1,
       "kept": 0,
-      "offSubject": 5
+      "offSubject": 0
     },
     {
       "id": "shri-withheld",
       "label": "Funds withheld",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 22,
-      "bing": 1,
+      "google": 0,
+      "bing": 2,
       "kept": 0,
-      "offSubject": 11
+      "offSubject": 1
     },
     {
       "id": "shri-nep",
       "label": "The policy behind it",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 49,
-      "bing": 0,
+      "google": 0,
+      "bing": 3,
       "kept": 0,
-      "offSubject": 8
+      "offSubject": 0
     },
     {
       "id": "shri-criticism",
       "label": "Criticism of the scheme",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 33,
+      "google": 0,
       "bing": 0,
       "kept": 0,
-      "offSubject": 26
+      "offSubject": 0
     }
   ],
   "items": [
@@ -29651,6 +29651,58 @@
       "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b33260897914cfc85677ea773806da0&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2findia%2fpm-shri-yojana-how-are-schools-selected-under-this-government-scheme-know-full-details%2far-AA1IsSQ2&c=2899454475454655144&mkt=en-us",
       "queries": [
         "shri-general"
+      ],
+      "indexes": [
+        "bing"
+      ],
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "id": "pm shri scheme 45 of approved funds yet to be released 8 938 crore gap reported",
+      "headline": "PM SHRI scheme: 45% of approved funds yet to be released, ₹8,938 crore gap reported",
+      "subject": "pmshri",
+      "facet": "use",
+      "outlet": null,
+      "published": "2026-12-29",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b33b182e4cd4906a59d408793371010&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2fpm-shri-scheme-45-of-approved-funds-yet-to-be-released-8-938-crore-gap-reported%2far-AA2kwNun&c=759937571062055932&mkt=en-us",
+      "queries": [
+        "shri-general",
+        "shri-sanctioned",
+        "shri-funds"
+      ],
+      "indexes": [
+        "bing"
+      ],
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "id": "pm shri funds 45 6 of approved central share not released",
+      "headline": "PM SHRI Funds: 45.6% of Approved Central Share Not Released",
+      "subject": "pmshri",
+      "facet": "use",
+      "outlet": null,
+      "published": "2026-12-29",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b33b182e4cd4906a59d408793371010&url=https%3a%2f%2fdigitallearning.eletsonline.com%2f2026%2f12%2fpm-shri-funds-gap%2f&c=8704196599173611858&mkt=en-us",
+      "queries": [
+        "shri-general",
+        "shri-sanctioned",
+        "shri-funds"
+      ],
+      "indexes": [
+        "bing"
+      ],
+      "firstSeen": "2026-12-29"
+    },
+    {
+      "id": "45 6 of approved pm shri funds remained unreleased or unsanctioned over 4 financial years ",
+      "headline": "45.6% of approved PM SHRI funds remained unreleased or unsanctioned over 4 financial years: Govt",
+      "subject": "pmshri",
+      "facet": "use",
+      "outlet": null,
+      "published": "2026-12-28",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b33b1a3a3024905a1045b2561976ded&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2f45-6-of-approved-pm-shri-funds-remained-unreleased-or-unsanctioned-over-4-financial-years-govt%2far-AA2kvHnP&c=9349935240118196825&mkt=en-us",
+      "queries": [
+        "shri-funds"
       ],
       "indexes": [
         "bing"
