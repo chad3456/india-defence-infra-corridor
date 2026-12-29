@@ -42,6 +42,15 @@ export const NEW_FOR_DAYS = 30;
  */
 export const WHATS_NEW: NewFeature[] = [
   {
+    id: "state-console-2026-12",
+    title: "State console: every state on one screen",
+    blurb:
+      "A working map of India's 36 states and Union Territories: health, schooling, money, highways, public order and elections on one selection. " +
+      "Open any state to its districts, compare two, follow what links them, filter by up to three conditions, and see which published figures moved. No overall score.",
+    href: "/state-console",
+    since: "2026-12-29",
+  },
+  {
     id: "release-window-2026-12",
     title: "Release Window: a strategy game built on India's box office",
     blurb:

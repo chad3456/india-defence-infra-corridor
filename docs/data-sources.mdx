@@ -436,6 +436,26 @@ listed. Statement 30 (c) is headed 2020-21 but sourced to PLFS 2019-20, as is th
 page; it is labelled 2019–20. `npm run test:youth` re-reads the PDF and fails if the committed file
 differs, and checks figures read by eye against the printed pages.
 
+### State console (`/state-console`)
+
+One screen over the state-level records this site already holds. It adds no figure of its own:
+`lib/state-console.ts` joins the NFHS-6 fact sheets, Youth in India 2022, the literacy and population
+tables, UDISE+, the highway and railway layers, Udyam registrations, Jan Dhan, NCRB's rioting rate, SATP's
+left-wing-extremism sheets and the general-election tables on one list of 36 states and Union Territories.
+Figures worked out here — pupils per teacher, accounts per 100 people, shares of highway and track — carry
+their arithmetic beside them.
+
+A district total is given for a state only when every one of its districts has a measured value. A state
+with no figure is hatched on the map, named as missing in its profile and counted apart by the filter,
+never treated as zero. Flags are four fixed rules over published figures, printed on the page, and mark
+improvement as well as decline. There is no composite score, because its weights would be an opinion.
+
+Links between states (chief minister's party and alliance, borders, corridors, expressways, episodes) are
+recorded facts, not inferences. Placed news reports appear as pins and a timeline and never as a measure;
+`/api/state-live` reads Google News searches and feeds no chart. Total bank credit by district is left out:
+its sum has not been reconciled with a published Reserve Bank total, so its unit is unconfirmed.
+`npm run test:state-console` checks the joins, the arithmetic, the rules and the gaps.
+
 ### Marvel in India, comics and board games (`/entertainment`)
 
 `data/entertainment/marvel-india.json` holds the Indian box office of the Marvel films, Ormax's yearly

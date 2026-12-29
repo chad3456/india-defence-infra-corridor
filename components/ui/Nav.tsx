@@ -81,6 +81,7 @@ const GROUPS: Group[] = [
       { href: "/defence-tracker", label: "Defence", blurb: "Exports, production, corridors, insurgency" },
       { href: "/deals", label: "Defence deals", blurb: "Contracts, clearances and what each one actually is" },
       { href: "/mobility", label: "Mobility", blurb: "Rail, metro, highways, airports" },
+      { href: "/state-console", label: "State console", blurb: "36 states and UTs on one working screen: who governs, what links them, which figures moved, and a filter to question all of it", dashboard: {} },
       { href: "/statewise", label: "Transport by state", blurb: "What exists where, and what could not be sourced" },
       { href: "/atlas", label: "Atlas", blurb: "The statewise picture" },
       { href: "/sacred", label: "Sacred landscape", blurb: "Temples, deities, heritage and place-names" },
