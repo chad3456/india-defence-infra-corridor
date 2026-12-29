@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-29T01:16:03.237Z",
+ "builtAt": "2026-12-29T13:58:18.894Z",
  "egress": "Direct fetch only. No unblocker is configured, so hosts that refuse a direct fetch are simply absent.",
  "note": "Publicly announced procurement and publicly catalogued inventories. Not an order of battle: nobody publishes how many of each system a country holds, and no count is estimated here.",
  "gap": "SIPRI arms-transfer values (TIV) are not reachable — fourteen candidate slugs were probed across two rounds and all returned 404, and SIPRI's own database sits behind a query form. Deal values come from the news layer with a corroboration grade rather than from SIPRI.",
@@ -206553,7 +206553,7 @@
   {
    "outlet": "Press Information Bureau (India)",
    "ok": true,
-   "items": 0,
+   "items": 20,
    "kept": 0,
    "via": "direct"
   },
@@ -206589,11 +206589,47 @@
    "outlet": "Defence Blog",
    "ok": true,
    "items": 10,
-   "kept": 0,
+   "kept": 2,
    "via": "direct"
   }
  ],
  "events": [
+  {
+   "id": "ev-btlwv5",
+   "kind": "order",
+   "systems": [],
+   "countries": [
+    "South Korea"
+   ],
+   "value": {
+    "amount": 280000000,
+    "currency": "USD",
+    "asWritten": "$280M"
+   },
+   "date": "2026-12-29",
+   "outlet": "Defence Blog",
+   "url": "https://defence-blog.com/south-korea-buys-k2-tanks-for-its-marines-in-279m-deal/",
+   "headline": "South Korea buys K2 tanks for its Marines in $280M deal",
+   "primary": false
+  },
+  {
+   "id": "ev-wqh2zi",
+   "kind": "order",
+   "systems": [],
+   "countries": [
+    "United States"
+   ],
+   "value": {
+    "amount": 1400000000,
+    "currency": "USD",
+    "asWritten": "$1.4B"
+   },
+   "date": "2026-12-29",
+   "outlet": "Defence Blog",
+   "url": "https://defence-blog.com/pentagon-awards-1-4b-contract-to-support-new-weapons-technology/",
+   "headline": "Pentagon awards $1.4B contract to support new weapons technology",
+   "primary": false
+  },
   {
    "id": "ev-12610ma",
    "kind": "order",
@@ -209677,388 +209713,68 @@
  ],
  "groups": [
   {
-   "key": "order|submarine|japan",
-   "systems": [
-    "Submarine"
-   ],
+   "key": "order||south korea",
+   "systems": [],
    "countries": [
-    "Japan"
+    "South Korea"
    ],
    "kind": "order",
    "events": [
     {
-     "id": "ev-12610ma",
+     "id": "ev-btlwv5",
      "kind": "order",
-     "systems": [
-      "Submarine"
-     ],
+     "systems": [],
      "countries": [
-      "Japan"
+      "South Korea"
+     ],
+     "value": {
+      "amount": 280000000,
+      "currency": "USD",
+      "asWritten": "$280M"
+     },
+     "date": "2026-12-29",
+     "outlet": "Defence Blog",
+     "url": "https://defence-blog.com/south-korea-buys-k2-tanks-for-its-marines-in-279m-deal/",
+     "headline": "South Korea buys K2 tanks for its Marines in $280M deal",
+     "primary": false
+    },
+    {
+     "id": "ev-hctu39",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "South Korea"
      ],
      "value": null,
-     "date": "2026-12-25",
+     "date": "2026-12-15",
      "outlet": "Naval News",
-     "url": "https://www.navalnews.com/naval-news/2026/12/japan-fy2027-draft-defense-budget-vls-submarine/",
-     "headline": "Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
+     "url": "https://www.navalnews.com/naval-news/2026/12/south-korea-approves-additional-haeryong-land-attack-missiles-for-ffx-frigates/",
+     "headline": "South Korea Approves Additional Haeryong Land Attack Missiles for FFX Frigates",
+     "primary": false
+    },
+    {
+     "id": "ev-1be1e85",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "South Korea"
+     ],
+     "value": null,
+     "date": "2026-12-03",
+     "outlet": "Defence Blog",
+     "url": "https://defence-blog.com/south-koreas-hanwha-signs-artillery-test-deal-with-nammo/",
+     "headline": "South Korea&#8217;s Hanwha signs artillery test deal with Nammo",
      "primary": false
     }
    ],
    "outlets": [
+    "Defence Blog",
     "Naval News"
    ],
-   "value": null,
-   "verdict": "a single report, uncorroborated"
-  },
-  {
-   "key": "order||bangladesh+china",
-   "systems": [],
-   "countries": [
-    "China",
-    "Bangladesh"
-   ],
-   "kind": "order",
-   "events": [
-    {
-     "id": "ev-1caxp3k",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "China",
-      "Bangladesh"
-     ],
-     "value": null,
-     "date": "2026-12-24",
-     "outlet": "Defence Blog",
-     "url": "https://defence-blog.com/bangladesh-signs-deal-to-buy-20-chinese-j-10ce-fighter-jets/",
-     "headline": "Bangladesh signs deal to buy 20 Chinese J-10CE fighter jets",
-     "primary": false
-    }
-   ],
-   "outlets": [
-    "Defence Blog"
-   ],
-   "value": null,
-   "verdict": "a single report, uncorroborated"
-  },
-  {
-   "key": "order||ukraine",
-   "systems": [],
-   "countries": [
-    "Ukraine"
-   ],
-   "kind": "order",
-   "events": [
-    {
-     "id": "ev-1odyd50",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "Ukraine"
-     ],
-     "value": null,
-     "date": "2026-12-23",
-     "outlet": "Breaking Defense",
-     "url": "https://breakingdefense.com/2026/12/spacex-admits-to-slowing-ukrainian-starshield-speeds-citing-contract-violations/",
-     "headline": "SpaceX acknowledges slowing Ukrainian satellite services, citing contract violations",
-     "primary": false
-    },
-    {
-     "id": "ev-gyor3s",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "Ukraine"
-     ],
-     "value": null,
-     "date": "2026-12-23",
-     "outlet": "Breaking Defense",
-     "url": "https://breakingdefense.com/2026/12/spacex-admits-to-slowing-ukrainian-starshield-speeds-citing-contract-violations/",
-     "headline": "SpaceX acknowledges slowing Ukrainian Starshield speeds, citing contract violations",
-     "primary": false
-    },
-    {
-     "id": "ev-1kkzogw",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "Ukraine"
-     ],
-     "value": null,
-     "date": "2026-12-23",
-     "outlet": "Breaking Defense",
-     "url": "https://breakingdefense.com/2026/12/spacex-admits-to-slowing-ukrainian-starshield-speeds-citing-contract-violations/",
-     "headline": "SpaceX admits to slowing Ukrainian Starshield speeds, citing contract violations",
-     "primary": false
-    },
-    {
-     "id": "ev-wrj4k4",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "Ukraine"
-     ],
-     "value": null,
-     "date": "2026-12-02",
-     "outlet": "Defence Blog",
-     "url": "https://defence-blog.com/ukraine-clears-triton-amphibious-ugv-for-frontline-use/",
-     "headline": "Ukraine clears Triton amphibious UGV for frontline use",
-     "primary": false
-    },
-    {
-     "id": "ev-1kjkg79",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "Ukraine"
-     ],
-     "value": {
-      "amount": 493000000,
-      "currency": "USD",
-      "asWritten": "$493M"
-     },
-     "date": "2026-11-29",
-     "outlet": "Defence Blog",
-     "url": "https://defence-blog.com/saab-to-supply-ukraine-with-giraffe-1x-radars-in-493m-deal/",
-     "headline": "Saab to supply Ukraine with Giraffe 1X radars in $493M deal",
-     "primary": false
-    },
-    {
-     "id": "ev-goj1hl",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "Ukraine"
-     ],
-     "value": null,
-     "date": "2026-11-05",
-     "outlet": "Breaking Defense",
-     "url": "https://breakingdefense.com/2026/11/ukraine-eyeing-new-spacex-starshield-deal-by-mid-2027-still-no-answers-about-october-problems/",
-     "headline": "Ukraine eyeing new SpaceX Starshield deal by mid-2027, still no answers about October problems",
-     "primary": false
-    },
-    {
-     "id": "ev-1kbojfa",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "Ukraine"
-     ],
-     "value": null,
-     "date": "2026-10-31",
-     "outlet": "Defence Blog",
-     "url": "https://defence-blog.com/patriot-sale-to-ukraine-approved-but-first-missiles-may-be-years-away/",
-     "headline": "Patriot sale to Ukraine approved, but first missiles may be years away",
-     "primary": false
-    },
-    {
-     "id": "ev-4dr95f",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "Ukraine"
-     ],
-     "value": null,
-     "date": "2026-10-23",
-     "outlet": "Breaking Defense",
-     "url": "https://breakingdefense.com/2026/10/kyiv-eyes-purchase-of-planned-iceye-nokia-sovereign-communication-sats/",
-     "headline": "Kyiv eyes purchase of planned ICEYE, Nokia &#8216;sovereign&#8217; communication sats",
-     "primary": false
-    },
-    {
-     "id": "ev-13siez9",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "Ukraine"
-     ],
-     "value": null,
-     "date": "2026-10-16",
-     "outlet": "Defense News",
-     "url": "https://www.defensenews.com/pentagon/2026/10/16/order-to-limit-starshield-for-ukraine-came-from-inside-white-house-sources-say/",
-     "headline": "Order to limit Starshield for Ukraine came from inside White House, sources say",
-     "primary": false
-    }
-   ],
-   "outlets": [
-    "Breaking Defense",
-    "Defence Blog",
-    "Defense News"
-   ],
    "value": {
-    "amount": 493000000,
+    "amount": 280000000,
     "currency": "USD",
-    "asWritten": "$493M"
-   },
-   "verdict": "corroborated by independent outlets"
-  },
-  {
-   "key": "order|u.s. navy|united states",
-   "systems": [
-    "U.S. Navy"
-   ],
-   "countries": [
-    "United States"
-   ],
-   "kind": "order",
-   "events": [
-    {
-     "id": "ev-fa4ue",
-     "kind": "order",
-     "systems": [
-      "U.S. Navy"
-     ],
-     "countries": [
-      "United States"
-     ],
-     "value": null,
-     "date": "2026-12-23",
-     "outlet": "Naval News",
-     "url": "https://www.navalnews.com/naval-news/2026/12/desan-ecr-us-navy-frigate-contract/",
-     "headline": "Türkiye’s DESAN and US Firm ECR Sign MoU to Pursue US Navy Frigate Contract",
-     "primary": false
-    },
-    {
-     "id": "ev-r5b5nc",
-     "kind": "order",
-     "systems": [
-      "U.S. Navy"
-     ],
-     "countries": [
-      "United States"
-     ],
-     "value": null,
-     "date": "2026-11-03",
-     "outlet": "Breaking Defense",
-     "url": "https://breakingdefense.com/2026/11/thales-subsidiary-lands-us-navy-contract-for-remote-mine-hunting-modules/",
-     "headline": "Thales subsidiary lands US Navy contract for remote mine hunting modules",
-     "primary": false
-    },
-    {
-     "id": "ev-1a3zzax",
-     "kind": "order",
-     "systems": [
-      "U.S. Navy"
-     ],
-     "countries": [
-      "United States"
-     ],
-     "value": {
-      "amount": 300000000,
-      "currency": "USD",
-      "asWritten": "$300M"
-     },
-     "date": "2026-10-20",
-     "outlet": "Defense News",
-     "url": "https://www.defensenews.com/news/your-navy/2026/10/20/us-navy-gecko-robotics-surge-ai-maintenance-contract-to-300m/",
-     "headline": "US Navy, Gecko Robotics surge AI maintenance contract to $300M",
-     "primary": false
-    },
-    {
-     "id": "ev-1r3bdn2",
-     "kind": "order",
-     "systems": [
-      "U.S. Navy"
-     ],
-     "countries": [
-      "United States"
-     ],
-     "value": null,
-     "date": "2026-09-15",
-     "outlet": "Defense News",
-     "url": "https://www.defensenews.com/industry/techwatch/2026/09/15/us-navy-boeing-ink-first-mq-25a-stingray-production-contract/",
-     "headline": "US Navy, Boeing ink first MQ-25A Stingray production contract",
-     "primary": false
-    }
-   ],
-   "outlets": [
-    "Naval News",
-    "Breaking Defense",
-    "Defense News"
-   ],
-   "value": {
-    "amount": 300000000,
-    "currency": "USD",
-    "asWritten": "$300M"
-   },
-   "verdict": "corroborated by independent outlets"
-  },
-  {
-   "key": "order||italy",
-   "systems": [],
-   "countries": [
-    "Italy"
-   ],
-   "kind": "order",
-   "events": [
-    {
-     "id": "ev-5xxhw6",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "Italy"
-     ],
-     "value": null,
-     "date": "2026-12-23",
-     "outlet": "Naval News",
-     "url": "https://www.navalnews.com/naval-news/2026/12/italy-sixth-next-generation-coastal-minehunter/",
-     "headline": "Italy Signs Contract Addendum for Sixth Next-Generation Coastal Minehunter",
-     "primary": false
-    },
-    {
-     "id": "ev-1m8jfil",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "Italy"
-     ],
-     "value": null,
-     "date": "2026-11-27",
-     "outlet": "Naval News",
-     "url": "https://www.navalnews.com/naval-news/2026/11/fincantieri-signs-contract-to-construct-the-3rd-lss-for-the-italian-navy/",
-     "headline": "Fincantieri signs contract to construct the 3rd LSS for the Italian Navy",
-     "primary": false
-    },
-    {
-     "id": "ev-brlp20",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "Italy"
-     ],
-     "value": {
-      "amount": 4200000000,
-      "currency": "USD",
-      "asWritten": "$4.2 billion"
-     },
-     "date": "2026-09-24",
-     "outlet": "Defense News",
-     "url": "https://www.defensenews.com/global/europe/2026/09/24/italy-taps-state-owned-firms-to-build-two-naval-destroyers-in-42-billion-deal/",
-     "headline": "Italy taps state-owned firms to build two naval destroyers in $4.2 billion deal",
-     "primary": false
-    },
-    {
-     "id": "ev-n572do",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "Italy"
-     ],
-     "value": null,
-     "date": "2026-09-24",
-     "outlet": "Naval News",
-     "url": "https://www.navalnews.com/naval-news/2026/09/italy-signs-e3-7b-contract-for-new-ddx-destroyers/",
-     "headline": "Italy Signs €3.7B Contract for New DDX Destroyers",
-     "primary": false
-    }
-   ],
-   "outlets": [
-    "Naval News",
-    "Defense News"
-   ],
-   "value": {
-    "amount": 4200000000,
-    "currency": "USD",
-    "asWritten": "$4.2 billion"
+    "asWritten": "$280M"
    },
    "verdict": "corroborated by independent outlets"
   },
@@ -210070,6 +209786,24 @@
    ],
    "kind": "order",
    "events": [
+    {
+     "id": "ev-wqh2zi",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "United States"
+     ],
+     "value": {
+      "amount": 1400000000,
+      "currency": "USD",
+      "asWritten": "$1.4B"
+     },
+     "date": "2026-12-29",
+     "outlet": "Defence Blog",
+     "url": "https://defence-blog.com/pentagon-awards-1-4b-contract-to-support-new-weapons-technology/",
+     "headline": "Pentagon awards $1.4B contract to support new weapons technology",
+     "primary": false
+    },
     {
      "id": "ev-1mz1erg",
      "kind": "order",
@@ -211144,6 +210878,392 @@
    "verdict": "outlets disagree on the value"
   },
   {
+   "key": "order|submarine|japan",
+   "systems": [
+    "Submarine"
+   ],
+   "countries": [
+    "Japan"
+   ],
+   "kind": "order",
+   "events": [
+    {
+     "id": "ev-12610ma",
+     "kind": "order",
+     "systems": [
+      "Submarine"
+     ],
+     "countries": [
+      "Japan"
+     ],
+     "value": null,
+     "date": "2026-12-25",
+     "outlet": "Naval News",
+     "url": "https://www.navalnews.com/naval-news/2026/12/japan-fy2027-draft-defense-budget-vls-submarine/",
+     "headline": "Japan Approves Record Draft Defense Budget with VLS Submarine Plans",
+     "primary": false
+    }
+   ],
+   "outlets": [
+    "Naval News"
+   ],
+   "value": null,
+   "verdict": "a single report, uncorroborated"
+  },
+  {
+   "key": "order||bangladesh+china",
+   "systems": [],
+   "countries": [
+    "China",
+    "Bangladesh"
+   ],
+   "kind": "order",
+   "events": [
+    {
+     "id": "ev-1caxp3k",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "China",
+      "Bangladesh"
+     ],
+     "value": null,
+     "date": "2026-12-24",
+     "outlet": "Defence Blog",
+     "url": "https://defence-blog.com/bangladesh-signs-deal-to-buy-20-chinese-j-10ce-fighter-jets/",
+     "headline": "Bangladesh signs deal to buy 20 Chinese J-10CE fighter jets",
+     "primary": false
+    }
+   ],
+   "outlets": [
+    "Defence Blog"
+   ],
+   "value": null,
+   "verdict": "a single report, uncorroborated"
+  },
+  {
+   "key": "order||ukraine",
+   "systems": [],
+   "countries": [
+    "Ukraine"
+   ],
+   "kind": "order",
+   "events": [
+    {
+     "id": "ev-1odyd50",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "Ukraine"
+     ],
+     "value": null,
+     "date": "2026-12-23",
+     "outlet": "Breaking Defense",
+     "url": "https://breakingdefense.com/2026/12/spacex-admits-to-slowing-ukrainian-starshield-speeds-citing-contract-violations/",
+     "headline": "SpaceX acknowledges slowing Ukrainian satellite services, citing contract violations",
+     "primary": false
+    },
+    {
+     "id": "ev-gyor3s",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "Ukraine"
+     ],
+     "value": null,
+     "date": "2026-12-23",
+     "outlet": "Breaking Defense",
+     "url": "https://breakingdefense.com/2026/12/spacex-admits-to-slowing-ukrainian-starshield-speeds-citing-contract-violations/",
+     "headline": "SpaceX acknowledges slowing Ukrainian Starshield speeds, citing contract violations",
+     "primary": false
+    },
+    {
+     "id": "ev-1kkzogw",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "Ukraine"
+     ],
+     "value": null,
+     "date": "2026-12-23",
+     "outlet": "Breaking Defense",
+     "url": "https://breakingdefense.com/2026/12/spacex-admits-to-slowing-ukrainian-starshield-speeds-citing-contract-violations/",
+     "headline": "SpaceX admits to slowing Ukrainian Starshield speeds, citing contract violations",
+     "primary": false
+    },
+    {
+     "id": "ev-wrj4k4",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "Ukraine"
+     ],
+     "value": null,
+     "date": "2026-12-02",
+     "outlet": "Defence Blog",
+     "url": "https://defence-blog.com/ukraine-clears-triton-amphibious-ugv-for-frontline-use/",
+     "headline": "Ukraine clears Triton amphibious UGV for frontline use",
+     "primary": false
+    },
+    {
+     "id": "ev-1kjkg79",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "Ukraine"
+     ],
+     "value": {
+      "amount": 493000000,
+      "currency": "USD",
+      "asWritten": "$493M"
+     },
+     "date": "2026-11-29",
+     "outlet": "Defence Blog",
+     "url": "https://defence-blog.com/saab-to-supply-ukraine-with-giraffe-1x-radars-in-493m-deal/",
+     "headline": "Saab to supply Ukraine with Giraffe 1X radars in $493M deal",
+     "primary": false
+    },
+    {
+     "id": "ev-goj1hl",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "Ukraine"
+     ],
+     "value": null,
+     "date": "2026-11-05",
+     "outlet": "Breaking Defense",
+     "url": "https://breakingdefense.com/2026/11/ukraine-eyeing-new-spacex-starshield-deal-by-mid-2027-still-no-answers-about-october-problems/",
+     "headline": "Ukraine eyeing new SpaceX Starshield deal by mid-2027, still no answers about October problems",
+     "primary": false
+    },
+    {
+     "id": "ev-1kbojfa",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "Ukraine"
+     ],
+     "value": null,
+     "date": "2026-10-31",
+     "outlet": "Defence Blog",
+     "url": "https://defence-blog.com/patriot-sale-to-ukraine-approved-but-first-missiles-may-be-years-away/",
+     "headline": "Patriot sale to Ukraine approved, but first missiles may be years away",
+     "primary": false
+    },
+    {
+     "id": "ev-4dr95f",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "Ukraine"
+     ],
+     "value": null,
+     "date": "2026-10-23",
+     "outlet": "Breaking Defense",
+     "url": "https://breakingdefense.com/2026/10/kyiv-eyes-purchase-of-planned-iceye-nokia-sovereign-communication-sats/",
+     "headline": "Kyiv eyes purchase of planned ICEYE, Nokia &#8216;sovereign&#8217; communication sats",
+     "primary": false
+    },
+    {
+     "id": "ev-13siez9",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "Ukraine"
+     ],
+     "value": null,
+     "date": "2026-10-16",
+     "outlet": "Defense News",
+     "url": "https://www.defensenews.com/pentagon/2026/10/16/order-to-limit-starshield-for-ukraine-came-from-inside-white-house-sources-say/",
+     "headline": "Order to limit Starshield for Ukraine came from inside White House, sources say",
+     "primary": false
+    }
+   ],
+   "outlets": [
+    "Breaking Defense",
+    "Defence Blog",
+    "Defense News"
+   ],
+   "value": {
+    "amount": 493000000,
+    "currency": "USD",
+    "asWritten": "$493M"
+   },
+   "verdict": "corroborated by independent outlets"
+  },
+  {
+   "key": "order|u.s. navy|united states",
+   "systems": [
+    "U.S. Navy"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "kind": "order",
+   "events": [
+    {
+     "id": "ev-fa4ue",
+     "kind": "order",
+     "systems": [
+      "U.S. Navy"
+     ],
+     "countries": [
+      "United States"
+     ],
+     "value": null,
+     "date": "2026-12-23",
+     "outlet": "Naval News",
+     "url": "https://www.navalnews.com/naval-news/2026/12/desan-ecr-us-navy-frigate-contract/",
+     "headline": "Türkiye’s DESAN and US Firm ECR Sign MoU to Pursue US Navy Frigate Contract",
+     "primary": false
+    },
+    {
+     "id": "ev-r5b5nc",
+     "kind": "order",
+     "systems": [
+      "U.S. Navy"
+     ],
+     "countries": [
+      "United States"
+     ],
+     "value": null,
+     "date": "2026-11-03",
+     "outlet": "Breaking Defense",
+     "url": "https://breakingdefense.com/2026/11/thales-subsidiary-lands-us-navy-contract-for-remote-mine-hunting-modules/",
+     "headline": "Thales subsidiary lands US Navy contract for remote mine hunting modules",
+     "primary": false
+    },
+    {
+     "id": "ev-1a3zzax",
+     "kind": "order",
+     "systems": [
+      "U.S. Navy"
+     ],
+     "countries": [
+      "United States"
+     ],
+     "value": {
+      "amount": 300000000,
+      "currency": "USD",
+      "asWritten": "$300M"
+     },
+     "date": "2026-10-20",
+     "outlet": "Defense News",
+     "url": "https://www.defensenews.com/news/your-navy/2026/10/20/us-navy-gecko-robotics-surge-ai-maintenance-contract-to-300m/",
+     "headline": "US Navy, Gecko Robotics surge AI maintenance contract to $300M",
+     "primary": false
+    },
+    {
+     "id": "ev-1r3bdn2",
+     "kind": "order",
+     "systems": [
+      "U.S. Navy"
+     ],
+     "countries": [
+      "United States"
+     ],
+     "value": null,
+     "date": "2026-09-15",
+     "outlet": "Defense News",
+     "url": "https://www.defensenews.com/industry/techwatch/2026/09/15/us-navy-boeing-ink-first-mq-25a-stingray-production-contract/",
+     "headline": "US Navy, Boeing ink first MQ-25A Stingray production contract",
+     "primary": false
+    }
+   ],
+   "outlets": [
+    "Naval News",
+    "Breaking Defense",
+    "Defense News"
+   ],
+   "value": {
+    "amount": 300000000,
+    "currency": "USD",
+    "asWritten": "$300M"
+   },
+   "verdict": "corroborated by independent outlets"
+  },
+  {
+   "key": "order||italy",
+   "systems": [],
+   "countries": [
+    "Italy"
+   ],
+   "kind": "order",
+   "events": [
+    {
+     "id": "ev-5xxhw6",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "Italy"
+     ],
+     "value": null,
+     "date": "2026-12-23",
+     "outlet": "Naval News",
+     "url": "https://www.navalnews.com/naval-news/2026/12/italy-sixth-next-generation-coastal-minehunter/",
+     "headline": "Italy Signs Contract Addendum for Sixth Next-Generation Coastal Minehunter",
+     "primary": false
+    },
+    {
+     "id": "ev-1m8jfil",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "Italy"
+     ],
+     "value": null,
+     "date": "2026-11-27",
+     "outlet": "Naval News",
+     "url": "https://www.navalnews.com/naval-news/2026/11/fincantieri-signs-contract-to-construct-the-3rd-lss-for-the-italian-navy/",
+     "headline": "Fincantieri signs contract to construct the 3rd LSS for the Italian Navy",
+     "primary": false
+    },
+    {
+     "id": "ev-brlp20",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "Italy"
+     ],
+     "value": {
+      "amount": 4200000000,
+      "currency": "USD",
+      "asWritten": "$4.2 billion"
+     },
+     "date": "2026-09-24",
+     "outlet": "Defense News",
+     "url": "https://www.defensenews.com/global/europe/2026/09/24/italy-taps-state-owned-firms-to-build-two-naval-destroyers-in-42-billion-deal/",
+     "headline": "Italy taps state-owned firms to build two naval destroyers in $4.2 billion deal",
+     "primary": false
+    },
+    {
+     "id": "ev-n572do",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "Italy"
+     ],
+     "value": null,
+     "date": "2026-09-24",
+     "outlet": "Naval News",
+     "url": "https://www.navalnews.com/naval-news/2026/09/italy-signs-e3-7b-contract-for-new-ddx-destroyers/",
+     "headline": "Italy Signs €3.7B Contract for New DDX Destroyers",
+     "primary": false
+    }
+   ],
+   "outlets": [
+    "Naval News",
+    "Defense News"
+   ],
+   "value": {
+    "amount": 4200000000,
+    "currency": "USD",
+    "asWritten": "$4.2 billion"
+   },
+   "verdict": "corroborated by independent outlets"
+  },
+  {
    "key": "order||canada+saudi arabia+united kingdom",
    "systems": [],
    "countries": [
@@ -211812,50 +211932,6 @@
    ],
    "value": null,
    "verdict": "a single report, uncorroborated"
-  },
-  {
-   "key": "order||south korea",
-   "systems": [],
-   "countries": [
-    "South Korea"
-   ],
-   "kind": "order",
-   "events": [
-    {
-     "id": "ev-hctu39",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "South Korea"
-     ],
-     "value": null,
-     "date": "2026-12-15",
-     "outlet": "Naval News",
-     "url": "https://www.navalnews.com/naval-news/2026/12/south-korea-approves-additional-haeryong-land-attack-missiles-for-ffx-frigates/",
-     "headline": "South Korea Approves Additional Haeryong Land Attack Missiles for FFX Frigates",
-     "primary": false
-    },
-    {
-     "id": "ev-1be1e85",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "South Korea"
-     ],
-     "value": null,
-     "date": "2026-12-03",
-     "outlet": "Defence Blog",
-     "url": "https://defence-blog.com/south-koreas-hanwha-signs-artillery-test-deal-with-nammo/",
-     "headline": "South Korea&#8217;s Hanwha signs artillery test deal with Nammo",
-     "primary": false
-    }
-   ],
-   "outlets": [
-    "Naval News",
-    "Defence Blog"
-   ],
-   "value": null,
-   "verdict": "corroborated by independent outlets"
   },
   {
    "key": "order||russia+turkey",
