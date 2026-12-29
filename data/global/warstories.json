@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-28T19:01:00.215Z",
-  "previousBuild": "2026-12-28T06:29:45.388Z",
+  "builtAt": "2026-12-29T02:57:53.885Z",
+  "previousBuild": "2026-12-28T19:01:00.215Z",
   "source": "14 defence and security publishers, read as RSS. Each was probed before being added; outlets whose feeds did not answer are absent rather than listed and broken.",
   "method": "Every item is tested twice — once against a military vocabulary and once against five theme vocabularies — and kept only when both match, because 'AI' and 'drone' appear constantly in civil reporting. Items whose headlines are near-duplicates are folded into one story and the outlets behind it are counted, so a story's grade is the number of independent newsrooms carrying it. The register accumulates across scheduled runs and drops stories not seen for two years.",
   "refusal": "Nothing here is written by this project. A story is a headline someone else published, the outlets that published it, and what a keyword classifier made of it. No prose is generated, no claim is verified, and a high corroboration count means many newsrooms carried something — not that it is true.",
@@ -12,14 +12,14 @@
     "Which stories matter. Ordering is by corroboration and recency, both mechanical. Neither is a judgement about significance."
   ],
   "counts": {
-    "stories": 539,
+    "stories": 540,
     "createdThisRun": 1,
     "corroboratedThisRun": 0,
-    "feedsAnswered": 13,
+    "feedsAnswered": 14,
     "feedsTried": 14,
-    "itemsSeen": 168,
+    "itemsSeen": 176,
     "corroboration": {
-      "one": 470,
+      "one": 471,
       "two": 35,
       "threePlus": 34
     }
@@ -33,7 +33,7 @@
     {
       "id": "autonomy",
       "label": "Autonomous and unmanned systems",
-      "n": 158
+      "n": 159
     },
     {
       "id": "cyber-ew",
@@ -147,8 +147,8 @@
     {
       "outlet": "The War Zone",
       "ok": true,
-      "items": 20,
-      "kept": 2
+      "items": 18,
+      "kept": 1
     },
     {
       "outlet": "Indian Defence Research Wing",
@@ -196,7 +196,7 @@
       "outlet": "Breaking Defense",
       "ok": true,
       "items": 15,
-      "kept": 0
+      "kept": 1
     },
     {
       "outlet": "Defense One",
@@ -206,10 +206,9 @@
     },
     {
       "outlet": "Naval News",
-      "ok": false,
-      "items": 0,
-      "kept": 0,
-      "error": "HTTP 503"
+      "ok": true,
+      "items": 10,
+      "kept": 0
     },
     {
       "outlet": "Defence Blog",
@@ -2242,6 +2241,23 @@
         {
           "outlet": "Defence Industry Europe",
           "url": "https://defence-industry.eu/u-s-air-force-tests-ground-control-stations-for-cca-drones-and-builds-new-unit-to-operate-them/",
+          "published": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "https://breakingdefense.com/2026/12/army-leadership-changes-autonomous-warfare-and-the-xm30-2027-preview/",
+      "headline": "Army leadership changes, autonomous warfare and the XM30: 2027 preview",
+      "firstSeen": "2026-12-28",
+      "lastSeen": "2026-12-28",
+      "themes": [
+        "autonomy"
+      ],
+      "countries": [],
+      "sources": [
+        {
+          "outlet": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/army-leadership-changes-autonomous-warfare-and-the-xm30-2027-preview/",
           "published": "2026-12-28"
         }
       ]
