@@ -1,6 +1,6 @@
 {
-  "builtAt": "2026-12-29T12:32:24.445Z",
-  "previousBuild": "2026-12-29T02:57:53.885Z",
+  "builtAt": "2026-12-29T22:13:34.891Z",
+  "previousBuild": "2026-12-29T12:32:24.445Z",
   "source": "14 defence and security publishers, read as RSS. Each was probed before being added; outlets whose feeds did not answer are absent rather than listed and broken.",
   "method": "Every item is tested twice — once against a military vocabulary and once against five theme vocabularies — and kept only when both match, because 'AI' and 'drone' appear constantly in civil reporting. Items whose headlines are near-duplicates are folded into one story and the outlets behind it are counted, so a story's grade is the number of independent newsrooms carrying it. The register accumulates across scheduled runs and drops stories not seen for two years.",
   "refusal": "Nothing here is written by this project. A story is a headline someone else published, the outlets that published it, and what a keyword classifier made of it. No prose is generated, no claim is verified, and a high corroboration count means many newsrooms carried something — not that it is true.",
@@ -12,14 +12,14 @@
     "Which stories matter. Ordering is by corroboration and recency, both mechanical. Neither is a judgement about significance."
   ],
   "counts": {
-    "stories": 543,
+    "stories": 546,
     "createdThisRun": 3,
     "corroboratedThisRun": 0,
     "feedsAnswered": 14,
     "feedsTried": 14,
-    "itemsSeen": 206,
+    "itemsSeen": 207,
     "corroboration": {
-      "one": 474,
+      "one": 477,
       "two": 35,
       "threePlus": 34
     }
@@ -28,7 +28,7 @@
     {
       "id": "drone",
       "label": "Drones and loitering munitions",
-      "n": 289
+      "n": 291
     },
     {
       "id": "autonomy",
@@ -43,7 +43,7 @@
     {
       "id": "targeting",
       "label": "Targeting, ISR and decision systems",
-      "n": 43
+      "n": 44
     },
     {
       "id": "military-ai",
@@ -147,8 +147,8 @@
     {
       "outlet": "The War Zone",
       "ok": true,
-      "items": 18,
-      "kept": 1
+      "items": 19,
+      "kept": 2
     },
     {
       "outlet": "Indian Defence Research Wing",
@@ -178,13 +178,13 @@
       "outlet": "DefenseScoop",
       "ok": true,
       "items": 10,
-      "kept": 3
+      "kept": 4
     },
     {
       "outlet": "Defence Industry Europe",
       "ok": true,
       "items": 10,
-      "kept": 2
+      "kept": 1
     },
     {
       "outlet": "Defense News",
@@ -196,7 +196,7 @@
       "outlet": "Breaking Defense",
       "ok": true,
       "items": 15,
-      "kept": 1
+      "kept": 2
     },
     {
       "outlet": "Defense One",
@@ -2268,6 +2268,57 @@
         {
           "outlet": "Defence Blog",
           "url": "https://defence-blog.com/aeon-says-its-zeus-missile-was-fired-from-an-uncrewed-boat/",
+          "published": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "id": "https://www.twz.com/air/andurils-fury-fighter-drone-spotted-flying-with-unidentified-weapon-under-its-wing",
+      "headline": "Anduril’s Fury Fighter Drone Spotted Flying With Unidentified Weapon Under Its Wing",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "themes": [
+        "drone"
+      ],
+      "countries": [],
+      "sources": [
+        {
+          "outlet": "The War Zone",
+          "url": "https://www.twz.com/air/andurils-fury-fighter-drone-spotted-flying-with-unidentified-weapon-under-its-wing",
+          "published": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "id": "https://defensescoop.com/2026/12/29/army-solicitation-mshorad-increment-4-air-defense-system/",
+      "headline": "Army issues solicitation for drone-killing M-SHORAD Increment 4 capability",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "themes": [
+        "drone"
+      ],
+      "countries": [],
+      "sources": [
+        {
+          "outlet": "DefenseScoop",
+          "url": "https://defensescoop.com/2026/12/29/army-solicitation-mshorad-increment-4-air-defense-system/",
+          "published": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "id": "https://breakingdefense.com/2026/12/when-the-armys-next-generation-c2-will-go-big-2027-preview/",
+      "headline": "When the Army’s Next Generation C2 will go big: 2027 preview",
+      "firstSeen": "2026-12-29",
+      "lastSeen": "2026-12-29",
+      "themes": [
+        "targeting"
+      ],
+      "countries": [],
+      "sources": [
+        {
+          "outlet": "Breaking Defense",
+          "url": "https://breakingdefense.com/2026/12/when-the-armys-next-generation-c2-will-go-big-2027-preview/",
           "published": "2026-12-29"
         }
       ]
