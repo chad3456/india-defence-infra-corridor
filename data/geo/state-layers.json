@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-29T07:33:55.747Z",
+  "builtAt": "2026-12-29T20:13:13.553Z",
   "note": "Named things per state, for the map to answer a click with. Each layer records how its rows reached a state and how many did not, because the join is where this kind of file goes wrong invisibly.",
   "refused": [
     {
@@ -27057,8 +27057,8 @@
       "blurb": "Every railway station the mobility dataset holds a coordinate for, placed into the state whose polygon contains it. Presence only — the source carries a name, a station code and a coordinate, and nothing about how many trains stop or how many people pass through, so a count of stations is a count of stations and not of service.",
       "join": "Point-in-polygon against the map's own topology. A station in no polygon is listed unplaced, never assigned to a neighbour.",
       "source": "OpenStreetMap, via the mobility connector.",
-      "total": 10343,
-      "placed": 10170,
+      "total": 10345,
+      "placed": 10172,
       "unplacedCount": 121,
       "deduped": 52,
       "unplaced": [
@@ -42949,7 +42949,7 @@
             "name": "Dobaspet",
             "why": "Station code DBS.",
             "basis": "OpenStreetMap: name, station code and coordinate only",
-            "lat": 13.2328,
+            "lat": 13.2329,
             "lon": 77.2489
           },
           {
@@ -75619,6 +75619,13 @@
             "lon": 82.6462
           },
           {
+            "name": "Gharghoda Junction",
+            "why": "Station code GGDA.",
+            "basis": "OpenStreetMap: name, station code and coordinate only",
+            "lat": 22.1717,
+            "lon": 83.327
+          },
+          {
             "name": "Ghutku",
             "why": "Station code GTK.",
             "basis": "OpenStreetMap: name, station code and coordinate only",
@@ -75827,6 +75834,13 @@
             "basis": "OpenStreetMap: name, station code and coordinate only",
             "lat": 22.3376,
             "lon": 82.7131
+          },
+          {
+            "name": "Korichhaper",
+            "why": "Station code KCHP.",
+            "basis": "OpenStreetMap: name, station code and coordinate only",
+            "lat": 22.2327,
+            "lon": 83.326
           },
           {
             "name": "Kotarlia",
