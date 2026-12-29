@@ -43,6 +43,8 @@ export interface ConsoleState {
   box: [number, number, number, number];
   neighbours: string[]; entities: string[]; population: number | null;
   noLegislature: boolean; note?: string;
+  /** Jammu and Kashmir only: its districts, because its state polygon still contains Ladakh. */
+  own?: string;
 }
 
 export interface ConsoleData {

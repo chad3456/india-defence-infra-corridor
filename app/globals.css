@@ -3305,6 +3305,7 @@ figcaption .bk-note { margin: 0; font-size: 12px; }
 .ops-sel > path, .ops-other > path { fill: none; vector-effect: non-scaling-stroke; }
 .ops-sel, .ops-other { fill: none; stroke: var(--sel); stroke-width: 2.4; vector-effect: non-scaling-stroke; pointer-events: none; }
 .ops-other { stroke: var(--cmp); }
+.ops-sel[data-halo], .ops-other[data-halo] { stroke-width: 5.5; stroke-linejoin: round; }
 .ops-tiny { stroke: #dfe6ec; stroke-width: 1; cursor: pointer; }
 .ops-tiny[data-on] { stroke: var(--sel); stroke-width: 2.6; }
 .ops-pin { fill: #fff; stroke: #0b0f13; stroke-width: 1.4; vector-effect: non-scaling-stroke; }

@@ -349,7 +349,7 @@ export function loadConsole(): ConsoleData {
       slug: s.slug, name: s.name, ut: UNION_TERRITORIES.has(s.name), d: path(shape) ?? "", cx: Math.round(c[0]), cy: Math.round(c[1]),
       box: [Math.round(x0), Math.round(y0), Math.max(1, Math.round(x1 - x0)), Math.max(1, Math.round(y1 - y0))],
       neighbours: [...near].sort(), entities: ents.filter((e) => e.states.includes(s.slug)).map((e) => e.id), population: pop[s.slug]?.[0] ?? null, noLegislature: none.has(s.slug),
-      ...(s.slug === "ladakh" ? { note: "The state boundary file predates the 2019 split, so Ladakh is drawn from its district outlines and its borders are not listed." } : s.slug === "jammu-and-kashmir" ? { note: "The state boundary file predates the 2019 split, so its borders here are the former state's." } : {}),
+      ...(s.slug === "ladakh" ? { note: "The state boundary file predates the 2019 split, so Ladakh is drawn from its district outlines and its borders are not listed." } : s.slug === "jammu-and-kashmir" ? { note: "The state boundary file predates the 2019 split, so its borders here are the former state's.", own: path(frame) ?? "" } : {}),
     };
   });
   const src = sources();

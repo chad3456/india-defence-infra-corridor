@@ -350,20 +350,20 @@ function MapView({ data, ind, sel, cmp, found, onPick, open, setOpen }: { data: 
 }
 
 /**
- * A state's outline. Jammu and Kashmir's polygon still contains Ladakh, so its
- * line is made of two parts: the old outline away from Ladakh, and Ladakh's
- * own edge where it runs inside the old outline.
+ * A state's outline. Jammu and Kashmir and Ladakh are drawn from district
+ * shapes, so for them the line is a wide stroke with the shapes themselves
+ * masked out: only the outer edge is left, not the borders between districts.
  */
 function Outline({ states, slug, className }: { states: ConsoleState[]; slug: string; className: string }) {
-  const s = states.find((x) => x.slug === slug), l = states.find((x) => x.slug === "ladakh");
+  const s = states.find((x) => x.slug === slug);
   if (!s) return null;
-  if (slug !== "jammu-and-kashmir" || !l) return <path d={s.d} className={className} />;
-  const a = `ops-out-${className}`, b = `ops-in-${className}`;
+  const parts = s.own ?? (slug === "ladakh" ? s.d : null);
+  if (!parts) return <path d={s.d} className={className} />;
+  const id = `ops-edge-${className}`;
   return (
-    <g className={className}>
-      <mask id={a} maskUnits="userSpaceOnUse" x="0" y="0" width="100%" height="100%"><rect width="100%" height="100%" fill="#fff" /><path d={l.d} fill="#000" stroke="#000" strokeWidth="7" /></mask>
-      <mask id={b} maskUnits="userSpaceOnUse" x="0" y="0" width="100%" height="100%"><path d={s.d} fill="#fff" stroke="#000" strokeWidth="7" /></mask>
-      <path d={s.d} mask={`url(#${a})`} /><path d={l.d} mask={`url(#${b})`} />
+    <g className={className} data-halo>
+      <mask id={id} maskUnits="userSpaceOnUse" x="0" y="0" width="100%" height="100%"><rect width="100%" height="100%" fill="#fff" /><path d={parts} fill="#000" stroke="#000" strokeWidth="1.5" /></mask>
+      <path d={parts} mask={`url(#${id})`} />
     </g>
   );
 }
