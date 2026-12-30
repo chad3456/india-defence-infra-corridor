@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-30T07:22:20.009Z",
+  "builtAt": "2026-12-30T16:56:18.147Z",
   "source": "Google News and Bing News keyless RSS, queried separately per tier, three seconds apart, merged across runs. Each item carries the outlet the index names as its source.",
   "method": "Queries are asked separately rather than as one broad search, so the rarest tier — a court finding a complaint false — is reached instead of being buried under the commonest. Every item is classified from its own headline, not from the query that returned it, and an item whose headline is not on subject is dropped and counted.",
   "refusal": "An item here is evidence that an outlet published a headline on a date. It is not a verified fact and it is not a sample of coverage. No rate of any kind is computed from these.",
@@ -10,29 +10,29 @@
     "That a headline is accurate. The register records that it was published, by whom, and when. The link is there so a reader goes and reads it."
   ],
   "counts": {
-    "items": 1806,
-    "addedThisRun": 4,
-    "carriedFromEarlierRuns": 1802,
-    "withOutlet": 1633,
+    "items": 1812,
+    "addedThisRun": 6,
+    "carriedFromEarlierRuns": 1806,
+    "withOutlet": 1638,
     "bySubject": {
-      "scst": 1251,
-      "pmshri": 555
+      "scst": 1255,
+      "pmshri": 557
     },
     "queriesAsked": 20,
-    "offSubjectDropped": 282
+    "offSubjectDropped": 280
   },
   "byFacet": [
     {
       "key": "unclassified",
-      "n": 862
+      "n": 865
     },
     {
       "key": "use",
-      "n": 659
+      "n": 660
     },
     {
       "key": "acquittal",
-      "n": 109
+      "n": 111
     },
     {
       "key": "dispute",
@@ -50,7 +50,7 @@
   "byOutlet": [
     {
       "key": "Lawtext",
-      "n": 179
+      "n": 182
     },
     {
       "key": "The Times of India",
@@ -82,7 +82,7 @@
     },
     {
       "key": "Hindustan Times",
-      "n": 36
+      "n": 37
     },
     {
       "key": "Verdictum",
@@ -285,7 +285,7 @@
       "n": 6
     },
     {
-      "key": "Awaz The Voice",
+      "key": "Kashmir Life",
       "n": 6
     }
   ],
@@ -297,7 +297,7 @@
       "expect": "use",
       "google": 100,
       "bing": 0,
-      "kept": 0,
+      "kept": 1,
       "offSubject": 4
     },
     {
@@ -306,19 +306,19 @@
       "subject": "scst",
       "expect": "use",
       "google": 100,
-      "bing": 0,
-      "kept": 0,
-      "offSubject": 12
+      "bing": 4,
+      "kept": 1,
+      "offSubject": 10
     },
     {
       "id": "act-convicted",
       "label": "Convictions",
       "subject": "scst",
       "expect": "use",
-      "google": 96,
-      "bing": 1,
-      "kept": 2,
-      "offSubject": 37
+      "google": 97,
+      "bing": 2,
+      "kept": 0,
+      "offSubject": 39
     },
     {
       "id": "act-atrocity",
@@ -338,14 +338,14 @@
       "google": 45,
       "bing": 0,
       "kept": 0,
-      "offSubject": 12
+      "offSubject": 11
     },
     {
       "id": "act-pendency",
       "label": "Pendency and special courts",
       "subject": "scst",
       "expect": "use",
-      "google": 50,
+      "google": 51,
       "bing": 0,
       "kept": 0,
       "offSubject": 14
@@ -355,27 +355,27 @@
       "label": "Acquittals",
       "subject": "scst",
       "expect": "acquittal",
-      "google": 94,
+      "google": 100,
       "bing": 0,
-      "kept": 0,
-      "offSubject": 44
+      "kept": 2,
+      "offSubject": 42
     },
     {
       "id": "act-hostile",
       "label": "Hostile witnesses",
       "subject": "scst",
       "expect": "acquittal",
-      "google": 26,
+      "google": 24,
       "bing": 0,
       "kept": 0,
-      "offSubject": 9
+      "offSubject": 8
     },
     {
       "id": "act-misuse-claim",
       "label": "Misuse alleged",
       "subject": "scst",
       "expect": "allegation",
-      "google": 44,
+      "google": 45,
       "bing": 0,
       "kept": 0,
       "offSubject": 11
@@ -395,17 +395,17 @@
       "label": "Complaints found false",
       "subject": "scst",
       "expect": "false-finding",
-      "google": 47,
+      "google": 42,
       "bing": 1,
-      "kept": 1,
-      "offSubject": 15
+      "kept": 0,
+      "offSubject": 14
     },
     {
       "id": "act-fabricated",
       "label": "Fabricated complaints",
       "subject": "scst",
       "expect": "false-finding",
-      "google": 34,
+      "google": 33,
       "bing": 0,
       "kept": 0,
       "offSubject": 24
@@ -416,16 +416,16 @@
       "subject": "pmshri",
       "expect": "use",
       "google": 100,
-      "bing": 10,
-      "kept": 1,
-      "offSubject": 8
+      "bing": 11,
+      "kept": 2,
+      "offSubject": 10
     },
     {
       "id": "shri-sanctioned",
       "label": "Schools sanctioned",
       "subject": "pmshri",
       "expect": "use",
-      "google": 25,
+      "google": 26,
       "bing": 3,
       "kept": 0,
       "offSubject": 4
@@ -445,10 +445,10 @@
       "label": "Upgrades and facilities",
       "subject": "pmshri",
       "expect": "use",
-      "google": 53,
+      "google": 55,
       "bing": 1,
       "kept": 0,
-      "offSubject": 13
+      "offSubject": 15
     },
     {
       "id": "shri-mou",
@@ -468,7 +468,7 @@
       "google": 22,
       "bing": 2,
       "kept": 0,
-      "offSubject": 9
+      "offSubject": 10
     },
     {
       "id": "shri-nep",
@@ -478,17 +478,17 @@
       "google": 51,
       "bing": 3,
       "kept": 0,
-      "offSubject": 9
+      "offSubject": 8
     },
     {
       "id": "shri-criticism",
       "label": "Criticism of the scheme",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 32,
+      "google": 31,
       "bing": 0,
       "kept": 0,
-      "offSubject": 25
+      "offSubject": 24
     }
   ],
   "items": [
@@ -1587,7 +1587,8 @@
       "published": "2026-06-08",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYTRVLUg4bjZFQ05LbW1Qd0RLMXR6RW55d1JfR2V4T3RmelFQbFpLTWFpUXg1S3paWHVSU1pycWxVZHExQTBNRXBZb2F3M290NjFCaHQwZVBsSEQ0VUdVTGVHeWE4anN2dWFIVk5WQjF3dVo3dDZxd0xzNW83RFM1eEhTTktOa0JmNWx2M195Q2t6LTJpYUlMbEk0LVJiRGJMcGQwdTJUSGJzQkhvYXctVWhMWTV4Vl93YkHSAcABQVVfeXFMT1laOWw5SHhKbGJhUkdEM0FwSU1DaGFJQk5zdVh3RlNzZU5pSkZidS0ySHdEcEdOTnpqZHR4WlZoaFlaWldHTWhJcVRhUjJ0ZTRoUnFwQU52U3dvT3NPTFJzQmI5RHI3UXRQbGZ1QS1kZkY0RGw4aGx2aGNVNXdqWlpGbHNzZzFpTXZQb2RhbUNXekRVc0pCWk1rSGcxcHppN3RQb2xaQVJfRkRoNkVFSGNIc2g2bUtBRF9EOWxVajFM?oc=5",
       "queries": [
-        "act-general"
+        "act-general",
+        "act-misuse-claim"
       ],
       "indexes": [
         "google"
@@ -30048,7 +30049,8 @@
       "published": "2026-12-29",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1jVlJob1NfNkoxOGtucloyRXA2SHBfdS1VakszZGtOeU1FWnZOTHFGOFNNaEpfUThkcE41cHlfYUhDd0hubXFZb1EwZ0hTZThUcGplWnZ1X1RUcElZNWxRb2JLRzNzdw?oc=5",
       "queries": [
-        "act-convicted"
+        "act-convicted",
+        "act-acquittal"
       ],
       "indexes": [
         "google"
@@ -30100,6 +30102,103 @@
       ],
       "indexes": [
         "google",
+        "bing"
+      ],
+      "firstSeen": "2026-12-30"
+    },
+    {
+      "id": "telangana police invoke sc st act in illegal oocyte racket case after 36 victims identifie",
+      "headline": "Telangana police invoke SC/ST Act in illegal oocyte racket case after 36 victims identified | India News",
+      "subject": "scst",
+      "facet": "unclassified",
+      "outlet": "Hindustan Times",
+      "published": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNelZ3MWZwaGl3Si1ReXFQTERhS2FwVlVtalpSeFdXRW5ZeWxLQi1ldGVfN3JTcnNEQ3RETzF0RjU2T3R2QVZ0NHJZMllGZVlGeER5WkctQzRRbkphN0VfTzlQekRvdUpEY0JCWS01OFNPVW93U0lhazByYmpOV3RjQkU5WG4zejI3ZWpIeWNHcWR0cTVYcFN1MDB0RWVlZmVtWjlVZ2k3VWFnTzY3UnIySmp5T0FZNkd1a2xFYVBibG9KN0wwM0I2N2s1aDYzRkRVbzhXNW8zeXJsc3ZTR0VYbFNuTnRRVEtBYlHSAe8BQVVfeXFMTUs4SngyUU1XNmEzNnp6b0NCVnU0b2c1VzBTaG05T2VqRjRMWVA3Um9RbUVLeGQyNTdiUU9LRGRWWlhIQ0oxd3BaNU1TUXlqdGw1N281LU5lMGNYZ0ljb2VUcjYzOXdZMEF4RlFVQ2FVTUdzRVVMZFgwLVhQd3V1V3JDN0RHVzNrLXpFV3E4S0dmZWxmSjVfYlNlbERQMWxNcGtWOWJXdWtSaVQ5eW0tUzNKYnhkOXAwZUctVEwwZTM3czZGS21sa0pndTJ4TmQzeXJ1dFp2dnpqcXRxY3A0QnV6QTkzaV80WEd2aWxaaHc?oc=5",
+      "queries": [
+        "act-general"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-30"
+    },
+    {
+      "id": "high court dismisses anticipatory bail appeals in ipc and sc st act case due to serious al",
+      "headline": "High Court Dismisses Anticipatory Bail Appeals in IPC and SC/ST Act Case Due to Serious Allegations. Specific Allegations Against Female Appellants Found Lacking, Leading to Grant of Bail.",
+      "subject": "scst",
+      "facet": "unclassified",
+      "outlet": "Lawtext",
+      "published": "2026-12-29",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaeUh3RFA2Q25Gc1Fmei1JMVZVek5WNzctNW1FZXNkSHp3aGdCeVR3cDVFZjlMZHRrWlhORkRfdHl0anJlWDdTai1jcTFNX1gyN0hMRTRYVThSZzBfSl9QTnFldGxCa3M?oc=5",
+      "queries": [
+        "act-registered"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-30"
+    },
+    {
+      "id": "gujarat high court upholds acquittal in murder and atrocity case prosecution fails to prov",
+      "headline": "Gujarat High Court Upholds Acquittal in Murder and Atrocity Case — Prosecution Fails to Prove Guilt Beyond Reasonable Doubt. Circumstantial Evidence Insufficient to Sustain Conviction Under Sections 302, 120(B), 114 IPC and Section 3(2)(4) of SC/ST Act.",
+      "subject": "scst",
+      "facet": "acquittal",
+      "outlet": "Lawtext",
+      "published": "2026-12-28",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9vTDJxUTJNU2VxODVsZXRrelltRVF1YVJCSWpaREZRQmxEVmdfaFBGSzRoSzFXUDMyQW5CNVpEZjhYbWpGS2k5SXF3NV82dHRJSjFhVWNOa1ZqMDZkN2hla1RuY3BGQQ?oc=5",
+      "queries": [
+        "act-acquittal"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-30"
+    },
+    {
+      "id": "gujarat high court acquits accused in atrocity case due to inconsistent evidence and absen",
+      "headline": "Gujarat High Court Acquits Accused in Atrocity Case Due to Inconsistent Evidence and Absence of Public Witness. Conviction under Sections 332, 504, 506(2) IPC Set Aside as Prosecution Failed to Prove Voluntarily Causing Hurt to Deter Public Servant from",
+      "subject": "scst",
+      "facet": "acquittal",
+      "outlet": "Lawtext",
+      "published": "2026-11-06",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE90cURVUl9ZcmQyQjlHU1RyMTFKM3A0V0pGcEdlSjgzZjV1TWJIcWowU0dpbzFjMnhYWjZmTEljR21TTXAtSk9NWW45bUdzQnBpMlZfemVlUk9lTFhwZEJ0Q3B5UGR2QQ?oc=5",
+      "queries": [
+        "act-acquittal"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-30"
+    },
+    {
+      "id": "centre releases rs 276 80 cr for pm shri schools in jammu kashmir in three years utilisati",
+      "headline": "Centre Releases Rs 276.80 Cr for PM-SHRI Schools in Jammu Kashmir in Three Years; Utilisation Stands at Rs 193 Cr",
+      "subject": "pmshri",
+      "facet": "unclassified",
+      "outlet": "Kashmir Life",
+      "published": "2026-12-30",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNlRWN0h4bXJiZUx1Z09ZQXlBUVVvSmFLcm54RzBFT1ZSckxYQUZNeHhCaVR0YlhiTjh5bTZsbi03UDgzNVJPUXRWME1tRmdpVV9CQ21Fc0RCME1UbkJLckRfWTV3NVBGYWV6UW9jQm44aDRTVHE5X1hNcDVvSVVPWnlhUnhYTFpfUGR3YUFEem9xZUhNdmJERlNhWFZsTWJSR2hfRWY3MjR4U2xzS0VfbEpZRVdrSzNsQUViSEpoQlNIeE9nVHYxdDF2dHAyb0pqUVJ4dlpXb1c1VTMz?oc=5",
+      "queries": [
+        "shri-general"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-30"
+    },
+    {
+      "id": "93 arunachal schools selected for upgradation under pm shri scheme",
+      "headline": "93 Arunachal schools selected for upgradation under PM-SHRI scheme",
+      "subject": "pmshri",
+      "facet": "use",
+      "outlet": null,
+      "published": "2026-12-30",
+      "url": "http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b3537872a0d43dcbb5e865b6c7bebe9&url=https%3a%2f%2fwww.msn.com%2fen-in%2fnews%2fother%2f93-arunachal-schools-selected-for-upgradation-under-pm-shri-scheme%2far-AA2kCChb&c=11680112296504215544&mkt=en-us",
+      "queries": [
+        "shri-general",
+        "shri-sanctioned"
+      ],
+      "indexes": [
         "bing"
       ],
       "firstSeen": "2026-12-30"
