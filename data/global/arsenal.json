@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-29T22:51:02.809Z",
+ "builtAt": "2026-12-30T13:10:14.031Z",
  "egress": "Direct fetch only. No unblocker is configured, so hosts that refuse a direct fetch are simply absent.",
  "note": "Publicly announced procurement and publicly catalogued inventories. Not an order of battle: nobody publishes how many of each system a country holds, and no count is estimated here.",
  "gap": "SIPRI arms-transfer values (TIV) are not reachable — fourteen candidate slugs were probed across two rounds and all returned 404, and SIPRI's own database sits behind a query form. Deal values come from the news layer with a corroboration grade rather than from SIPRI.",
@@ -206589,11 +206589,25 @@
    "outlet": "Defence Blog",
    "ok": true,
    "items": 10,
-   "kept": 2,
+   "kept": 3,
    "via": "direct"
   }
  ],
  "events": [
+  {
+   "id": "ev-mxempz",
+   "kind": "delivery",
+   "systems": [],
+   "countries": [
+    "United States"
+   ],
+   "value": null,
+   "date": "2026-12-30",
+   "outlet": "Defence Blog",
+   "url": "https://defence-blog.com/general-dynamics-delivers-its-first-m1e3-abrams-to-u-s-army/",
+   "headline": "General Dynamics delivers its first M1E3 Abrams to U.S. Army",
+   "primary": false
+  },
   {
    "id": "ev-btlwv5",
    "kind": "order",
@@ -209713,6 +209727,78 @@
  ],
  "groups": [
   {
+   "key": "delivery||united states",
+   "systems": [],
+   "countries": [
+    "United States"
+   ],
+   "kind": "delivery",
+   "events": [
+    {
+     "id": "ev-mxempz",
+     "kind": "delivery",
+     "systems": [],
+     "countries": [
+      "United States"
+     ],
+     "value": null,
+     "date": "2026-12-30",
+     "outlet": "Defence Blog",
+     "url": "https://defence-blog.com/general-dynamics-delivers-its-first-m1e3-abrams-to-u-s-army/",
+     "headline": "General Dynamics delivers its first M1E3 Abrams to U.S. Army",
+     "primary": false
+    },
+    {
+     "id": "ev-16sfchp",
+     "kind": "delivery",
+     "systems": [],
+     "countries": [
+      "United States"
+     ],
+     "value": null,
+     "date": "2026-12-04",
+     "outlet": "Defence Blog",
+     "url": "https://defence-blog.com/raytheon-delivers-10000th-tomahawk-missile-to-u-s-navy/",
+     "headline": "Raytheon delivers 10,000th Tomahawk missile to U.S. Navy",
+     "primary": false
+    },
+    {
+     "id": "ev-nmcze5",
+     "kind": "delivery",
+     "systems": [],
+     "countries": [
+      "United States"
+     ],
+     "value": null,
+     "date": "2026-12-01",
+     "outlet": "Naval News",
+     "url": "https://www.navalnews.com/naval-news/2026/12/u-s-stealthy-anti-ship-missile-program-delivers-500th-lrasm/",
+     "headline": "U.S. Stealthy Anti-Ship Missile Program Delivers 500th LRASM",
+     "primary": false
+    },
+    {
+     "id": "ev-hshsnq",
+     "kind": "delivery",
+     "systems": [],
+     "countries": [
+      "United States"
+     ],
+     "value": null,
+     "date": "2026-10-12",
+     "outlet": "Defence Blog",
+     "url": "https://defence-blog.com/u-s-army-takes-delivery-of-first-korean-built-wheeled-howitzer/",
+     "headline": "U.S. Army takes delivery of first Korean-built wheeled howitzer",
+     "primary": false
+    }
+   ],
+   "outlets": [
+    "Defence Blog",
+    "Naval News"
+   ],
+   "value": null,
+   "verdict": "corroborated by independent outlets"
+  },
+  {
    "key": "order||south korea",
    "systems": [],
    "countries": [
@@ -212365,64 +212451,6 @@
    ],
    "value": null,
    "verdict": "a single report, uncorroborated"
-  },
-  {
-   "key": "delivery||united states",
-   "systems": [],
-   "countries": [
-    "United States"
-   ],
-   "kind": "delivery",
-   "events": [
-    {
-     "id": "ev-16sfchp",
-     "kind": "delivery",
-     "systems": [],
-     "countries": [
-      "United States"
-     ],
-     "value": null,
-     "date": "2026-12-04",
-     "outlet": "Defence Blog",
-     "url": "https://defence-blog.com/raytheon-delivers-10000th-tomahawk-missile-to-u-s-navy/",
-     "headline": "Raytheon delivers 10,000th Tomahawk missile to U.S. Navy",
-     "primary": false
-    },
-    {
-     "id": "ev-nmcze5",
-     "kind": "delivery",
-     "systems": [],
-     "countries": [
-      "United States"
-     ],
-     "value": null,
-     "date": "2026-12-01",
-     "outlet": "Naval News",
-     "url": "https://www.navalnews.com/naval-news/2026/12/u-s-stealthy-anti-ship-missile-program-delivers-500th-lrasm/",
-     "headline": "U.S. Stealthy Anti-Ship Missile Program Delivers 500th LRASM",
-     "primary": false
-    },
-    {
-     "id": "ev-hshsnq",
-     "kind": "delivery",
-     "systems": [],
-     "countries": [
-      "United States"
-     ],
-     "value": null,
-     "date": "2026-10-12",
-     "outlet": "Defence Blog",
-     "url": "https://defence-blog.com/u-s-army-takes-delivery-of-first-korean-built-wheeled-howitzer/",
-     "headline": "U.S. Army takes delivery of first Korean-built wheeled howitzer",
-     "primary": false
-    }
-   ],
-   "outlets": [
-    "Defence Blog",
-    "Naval News"
-   ],
-   "value": null,
-   "verdict": "corroborated by independent outlets"
   },
   {
    "key": "order||poland+united states",
