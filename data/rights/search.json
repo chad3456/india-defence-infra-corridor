@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-31T16:49:23.256Z",
+  "builtAt": "2026-12-31T22:18:28.517Z",
   "source": "Google News and Bing News keyless RSS, queried separately per tier, three seconds apart, merged across runs. Each item carries the outlet the index names as its source.",
   "method": "Queries are asked separately rather than as one broad search, so the rarest tier — a court finding a complaint false — is reached instead of being buried under the commonest. Every item is classified from its own headline, not from the query that returned it, and an item whose headline is not on subject is dropped and counted.",
   "refusal": "An item here is evidence that an outlet published a headline on a date. It is not a verified fact and it is not a sample of coverage. No rate of any kind is computed from these.",
@@ -10,16 +10,16 @@
     "That a headline is accurate. The register records that it was published, by whom, and when. The link is there so a reader goes and reads it."
   ],
   "counts": {
-    "items": 1824,
+    "items": 1825,
     "addedThisRun": 1,
-    "carriedFromEarlierRuns": 1823,
-    "withOutlet": 1648,
+    "carriedFromEarlierRuns": 1824,
+    "withOutlet": 1649,
     "bySubject": {
-      "scst": 1263,
+      "scst": 1264,
       "pmshri": 561
     },
     "queriesAsked": 20,
-    "offSubjectDropped": 277
+    "offSubjectDropped": 275
   },
   "byFacet": [
     {
@@ -28,7 +28,7 @@
     },
     {
       "key": "use",
-      "n": 667
+      "n": 668
     },
     {
       "key": "acquittal",
@@ -50,7 +50,7 @@
   "byOutlet": [
     {
       "key": "Lawtext",
-      "n": 188
+      "n": 189
     },
     {
       "key": "The Times of India",
@@ -308,7 +308,7 @@
       "google": 100,
       "bing": 5,
       "kept": 1,
-      "offSubject": 10
+      "offSubject": 9
     },
     {
       "id": "act-convicted",
@@ -318,7 +318,7 @@
       "google": 100,
       "bing": 2,
       "kept": 0,
-      "offSubject": 39
+      "offSubject": 38
     },
     {
       "id": "act-atrocity",
@@ -326,7 +326,7 @@
       "subject": "scst",
       "expect": "use",
       "google": 50,
-      "bing": 5,
+      "bing": 6,
       "kept": 0,
       "offSubject": 6
     },
@@ -338,7 +338,7 @@
       "google": 45,
       "bing": 0,
       "kept": 0,
-      "offSubject": 10
+      "offSubject": 11
     },
     {
       "id": "act-pendency",
@@ -358,7 +358,7 @@
       "google": 100,
       "bing": 0,
       "kept": 0,
-      "offSubject": 40
+      "offSubject": 39
     },
     {
       "id": "act-hostile",
@@ -385,20 +385,20 @@
       "label": "Dilution and amendment",
       "subject": "scst",
       "expect": "allegation",
-      "google": 24,
+      "google": 25,
       "bing": 0,
       "kept": 0,
-      "offSubject": 2
+      "offSubject": 1
     },
     {
       "id": "act-false",
       "label": "Complaints found false",
       "subject": "scst",
       "expect": "false-finding",
-      "google": 44,
+      "google": 43,
       "bing": 1,
       "kept": 0,
-      "offSubject": 17
+      "offSubject": 16
     },
     {
       "id": "act-fabricated",
@@ -418,14 +418,14 @@
       "google": 100,
       "bing": 11,
       "kept": 0,
-      "offSubject": 8
+      "offSubject": 9
     },
     {
       "id": "shri-sanctioned",
       "label": "Schools sanctioned",
       "subject": "pmshri",
       "expect": "use",
-      "google": 27,
+      "google": 28,
       "bing": 3,
       "kept": 0,
       "offSubject": 4
@@ -435,8 +435,8 @@
       "label": "Funds released",
       "subject": "pmshri",
       "expect": "use",
-      "google": 62,
-      "bing": 6,
+      "google": 63,
+      "bing": 5,
       "kept": 0,
       "offSubject": 21
     },
@@ -445,30 +445,30 @@
       "label": "Upgrades and facilities",
       "subject": "pmshri",
       "expect": "use",
-      "google": 55,
+      "google": 54,
       "bing": 2,
       "kept": 0,
-      "offSubject": 18
+      "offSubject": 16
     },
     {
       "id": "shri-mou",
       "label": "States and the memorandum",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 40,
+      "google": 41,
       "bing": 1,
       "kept": 0,
-      "offSubject": 3
+      "offSubject": 2
     },
     {
       "id": "shri-withheld",
       "label": "Funds withheld",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 22,
+      "google": 23,
       "bing": 2,
       "kept": 0,
-      "offSubject": 9
+      "offSubject": 10
     },
     {
       "id": "shri-nep",
@@ -478,17 +478,17 @@
       "google": 52,
       "bing": 3,
       "kept": 0,
-      "offSubject": 7
+      "offSubject": 8
     },
     {
       "id": "shri-criticism",
       "label": "Criticism of the scheme",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 31,
+      "google": 33,
       "bing": 0,
       "kept": 0,
-      "offSubject": 24
+      "offSubject": 26
     }
   ],
   "items": [
@@ -16407,7 +16407,8 @@
       "published": "2026-09-29",
       "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQOXN6TXM5bmRtazlpZWR2NC10VDdiQXhkMjJJTnZ5eVNhQ3RHZnRBTWs5MVc4UDJzRVZXWllaMDI2Z3p0U3BvTGgtTUNqcXdydGhKbEZTQUVZNl9vR1Q1Q04wZGVJUXRDQ1BVaU1lSnZXWHpCOUk0UjlHQVJiZi14QVoxZzRjU2UtRlFrdHBQQUJsR2M2QTNqZmRlSWQ0a3NHMXBtZ3p3QlZWWUhpdUF5aTYxY00zXzFmSTlxZFlNQkJoalI1UW9XUVBrcEdGdnptbnVIZXRQdjNtOURlTkpfRTI3SQ?oc=5",
       "queries": [
-        "act-registered"
+        "act-registered",
+        "act-misuse-claim"
       ],
       "indexes": [
         "google"
@@ -30200,7 +30201,8 @@
         "shri-sanctioned"
       ],
       "indexes": [
-        "bing"
+        "bing",
+        "google"
       ],
       "firstSeen": "2026-12-30"
     },
@@ -30391,6 +30393,22 @@
       "outlet": "Lawtext",
       "published": "2026-12-27",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPb1VvMExKYmp4aHBiWUNwZkJfN1FUTlg5bnNCeXhZeTB3SHFvMl9NM09Pejk1YmZRZkhfeVVlWmxhSzJyVHZlZmxJbk02OVpXMktKSXNxSmpkbjE0LUVQUnBsLTMxckk?oc=5",
+      "queries": [
+        "act-registered"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2026-12-31"
+    },
+    {
+      "id": "high court grants anticipatory bail in sc st act case due to lack of specific allegations ",
+      "headline": "High Court Grants Anticipatory Bail in SC/ST Act Case Due to Lack of Specific Allegations. Court Found No Direct Involvement of Appellants in Alleged Assault Occurring in Private Setting.",
+      "subject": "scst",
+      "facet": "use",
+      "outlet": "Lawtext",
+      "published": "2026-12-26",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0zSG1JaVN1V2ZsQXdUcWM1LTJ4dTdYYVV4ZkE0Wm9XTXc3LWM2dUFrdFo0eE50TXg3alNHYlIxcGc5SnN5TXRmZXdkaHlVNHF6QnJPQ3drVjBuNWc5c21Kd0lzY252NEk?oc=5",
       "queries": [
         "act-registered"
       ],
