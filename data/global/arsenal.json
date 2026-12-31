@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-30T22:57:54.548Z",
+ "builtAt": "2026-12-31T13:28:58.773Z",
  "egress": "Direct fetch only. No unblocker is configured, so hosts that refuse a direct fetch are simply absent.",
  "note": "Publicly announced procurement and publicly catalogued inventories. Not an order of battle: nobody publishes how many of each system a country holds, and no count is estimated here.",
  "gap": "SIPRI arms-transfer values (TIV) are not reachable — fourteen candidate slugs were probed across two rounds and all returned 404, and SIPRI's own database sits behind a query form. Deal values come from the news layer with a corroboration grade rather than from SIPRI.",
@@ -201810,6 +201810,13 @@
    "source": "List_of_missiles_by_country"
   },
   {
+   "name": "Kheibar",
+   "key": "kheibar",
+   "kind": "mixed",
+   "country": "Iran",
+   "source": "List_of_missiles_by_country"
+  },
+  {
    "name": "Khorramshahr",
    "key": "khorramshahr",
    "kind": "mixed",
@@ -206553,7 +206560,7 @@
   {
    "outlet": "Press Information Bureau (India)",
    "ok": true,
-   "items": 0,
+   "items": 20,
    "kept": 0,
    "via": "direct"
   },
@@ -206580,20 +206587,54 @@
   },
   {
    "outlet": "Naval News",
-   "ok": false,
-   "items": 0,
-   "kept": 0,
-   "via": "unconfigured"
+   "ok": true,
+   "items": 10,
+   "kept": 2,
+   "via": "direct"
   },
   {
    "outlet": "Defence Blog",
    "ok": true,
    "items": 10,
-   "kept": 3,
+   "kept": 2,
    "via": "direct"
   }
  ],
  "events": [
+  {
+   "id": "ev-i8m3bq",
+   "kind": "order",
+   "systems": [],
+   "countries": [
+    "United States"
+   ],
+   "value": {
+    "amount": 548000000,
+    "currency": "USD",
+    "asWritten": "$548M"
+   },
+   "date": "2026-12-31",
+   "outlet": "Defence Blog",
+   "url": "https://defence-blog.com/u-s-navy-orders-new-growler-jamming-pods-in-548m-raytheon-deal/",
+   "headline": "U.S. Navy orders new Growler jamming pods in $548M Raytheon deal",
+   "primary": false
+  },
+  {
+   "id": "ev-1d9d135",
+   "kind": "delivery",
+   "systems": [
+    "U.S. Navy"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "value": null,
+   "date": "2026-12-30",
+   "outlet": "Naval News",
+   "url": "https://www.navalnews.com/naval-news/2026/12/us-navy-eyes-silent-anvil-for-airborne-stand-off-asw-weapon-delivery/",
+   "headline": "US Navy eyes Silent Anvil for airborne stand-off ASW weapon delivery",
+   "primary": false
+  },
   {
    "id": "ev-mxempz",
    "kind": "delivery",
@@ -209727,144 +209768,6 @@
  ],
  "groups": [
   {
-   "key": "delivery||united states",
-   "systems": [],
-   "countries": [
-    "United States"
-   ],
-   "kind": "delivery",
-   "events": [
-    {
-     "id": "ev-mxempz",
-     "kind": "delivery",
-     "systems": [],
-     "countries": [
-      "United States"
-     ],
-     "value": null,
-     "date": "2026-12-30",
-     "outlet": "Defence Blog",
-     "url": "https://defence-blog.com/general-dynamics-delivers-its-first-m1e3-abrams-to-u-s-army/",
-     "headline": "General Dynamics delivers its first M1E3 Abrams to U.S. Army",
-     "primary": false
-    },
-    {
-     "id": "ev-16sfchp",
-     "kind": "delivery",
-     "systems": [],
-     "countries": [
-      "United States"
-     ],
-     "value": null,
-     "date": "2026-12-04",
-     "outlet": "Defence Blog",
-     "url": "https://defence-blog.com/raytheon-delivers-10000th-tomahawk-missile-to-u-s-navy/",
-     "headline": "Raytheon delivers 10,000th Tomahawk missile to U.S. Navy",
-     "primary": false
-    },
-    {
-     "id": "ev-nmcze5",
-     "kind": "delivery",
-     "systems": [],
-     "countries": [
-      "United States"
-     ],
-     "value": null,
-     "date": "2026-12-01",
-     "outlet": "Naval News",
-     "url": "https://www.navalnews.com/naval-news/2026/12/u-s-stealthy-anti-ship-missile-program-delivers-500th-lrasm/",
-     "headline": "U.S. Stealthy Anti-Ship Missile Program Delivers 500th LRASM",
-     "primary": false
-    },
-    {
-     "id": "ev-hshsnq",
-     "kind": "delivery",
-     "systems": [],
-     "countries": [
-      "United States"
-     ],
-     "value": null,
-     "date": "2026-10-12",
-     "outlet": "Defence Blog",
-     "url": "https://defence-blog.com/u-s-army-takes-delivery-of-first-korean-built-wheeled-howitzer/",
-     "headline": "U.S. Army takes delivery of first Korean-built wheeled howitzer",
-     "primary": false
-    }
-   ],
-   "outlets": [
-    "Defence Blog",
-    "Naval News"
-   ],
-   "value": null,
-   "verdict": "corroborated by independent outlets"
-  },
-  {
-   "key": "order||south korea",
-   "systems": [],
-   "countries": [
-    "South Korea"
-   ],
-   "kind": "order",
-   "events": [
-    {
-     "id": "ev-btlwv5",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "South Korea"
-     ],
-     "value": {
-      "amount": 280000000,
-      "currency": "USD",
-      "asWritten": "$280M"
-     },
-     "date": "2026-12-29",
-     "outlet": "Defence Blog",
-     "url": "https://defence-blog.com/south-korea-buys-k2-tanks-for-its-marines-in-279m-deal/",
-     "headline": "South Korea buys K2 tanks for its Marines in $280M deal",
-     "primary": false
-    },
-    {
-     "id": "ev-hctu39",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "South Korea"
-     ],
-     "value": null,
-     "date": "2026-12-15",
-     "outlet": "Naval News",
-     "url": "https://www.navalnews.com/naval-news/2026/12/south-korea-approves-additional-haeryong-land-attack-missiles-for-ffx-frigates/",
-     "headline": "South Korea Approves Additional Haeryong Land Attack Missiles for FFX Frigates",
-     "primary": false
-    },
-    {
-     "id": "ev-1be1e85",
-     "kind": "order",
-     "systems": [],
-     "countries": [
-      "South Korea"
-     ],
-     "value": null,
-     "date": "2026-12-03",
-     "outlet": "Defence Blog",
-     "url": "https://defence-blog.com/south-koreas-hanwha-signs-artillery-test-deal-with-nammo/",
-     "headline": "South Korea&#8217;s Hanwha signs artillery test deal with Nammo",
-     "primary": false
-    }
-   ],
-   "outlets": [
-    "Defence Blog",
-    "Naval News"
-   ],
-   "value": {
-    "amount": 280000000,
-    "currency": "USD",
-    "asWritten": "$280M"
-   },
-   "verdict": "corroborated by independent outlets"
-  },
-  {
    "key": "order||united states",
    "systems": [],
    "countries": [
@@ -209872,6 +209775,24 @@
    ],
    "kind": "order",
    "events": [
+    {
+     "id": "ev-i8m3bq",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "United States"
+     ],
+     "value": {
+      "amount": 548000000,
+      "currency": "USD",
+      "asWritten": "$548M"
+     },
+     "date": "2026-12-31",
+     "outlet": "Defence Blog",
+     "url": "https://defence-blog.com/u-s-navy-orders-new-growler-jamming-pods-in-548m-raytheon-deal/",
+     "headline": "U.S. Navy orders new Growler jamming pods in $548M Raytheon deal",
+     "primary": false
+    },
     {
      "id": "ev-wqh2zi",
      "kind": "order",
@@ -210962,6 +210883,177 @@
    ],
    "value": null,
    "verdict": "outlets disagree on the value"
+  },
+  {
+   "key": "delivery|u.s. navy|united states",
+   "systems": [
+    "U.S. Navy"
+   ],
+   "countries": [
+    "United States"
+   ],
+   "kind": "delivery",
+   "events": [
+    {
+     "id": "ev-1d9d135",
+     "kind": "delivery",
+     "systems": [
+      "U.S. Navy"
+     ],
+     "countries": [
+      "United States"
+     ],
+     "value": null,
+     "date": "2026-12-30",
+     "outlet": "Naval News",
+     "url": "https://www.navalnews.com/naval-news/2026/12/us-navy-eyes-silent-anvil-for-airborne-stand-off-asw-weapon-delivery/",
+     "headline": "US Navy eyes Silent Anvil for airborne stand-off ASW weapon delivery",
+     "primary": false
+    }
+   ],
+   "outlets": [
+    "Naval News"
+   ],
+   "value": null,
+   "verdict": "a single report, uncorroborated"
+  },
+  {
+   "key": "delivery||united states",
+   "systems": [],
+   "countries": [
+    "United States"
+   ],
+   "kind": "delivery",
+   "events": [
+    {
+     "id": "ev-mxempz",
+     "kind": "delivery",
+     "systems": [],
+     "countries": [
+      "United States"
+     ],
+     "value": null,
+     "date": "2026-12-30",
+     "outlet": "Defence Blog",
+     "url": "https://defence-blog.com/general-dynamics-delivers-its-first-m1e3-abrams-to-u-s-army/",
+     "headline": "General Dynamics delivers its first M1E3 Abrams to U.S. Army",
+     "primary": false
+    },
+    {
+     "id": "ev-16sfchp",
+     "kind": "delivery",
+     "systems": [],
+     "countries": [
+      "United States"
+     ],
+     "value": null,
+     "date": "2026-12-04",
+     "outlet": "Defence Blog",
+     "url": "https://defence-blog.com/raytheon-delivers-10000th-tomahawk-missile-to-u-s-navy/",
+     "headline": "Raytheon delivers 10,000th Tomahawk missile to U.S. Navy",
+     "primary": false
+    },
+    {
+     "id": "ev-nmcze5",
+     "kind": "delivery",
+     "systems": [],
+     "countries": [
+      "United States"
+     ],
+     "value": null,
+     "date": "2026-12-01",
+     "outlet": "Naval News",
+     "url": "https://www.navalnews.com/naval-news/2026/12/u-s-stealthy-anti-ship-missile-program-delivers-500th-lrasm/",
+     "headline": "U.S. Stealthy Anti-Ship Missile Program Delivers 500th LRASM",
+     "primary": false
+    },
+    {
+     "id": "ev-hshsnq",
+     "kind": "delivery",
+     "systems": [],
+     "countries": [
+      "United States"
+     ],
+     "value": null,
+     "date": "2026-10-12",
+     "outlet": "Defence Blog",
+     "url": "https://defence-blog.com/u-s-army-takes-delivery-of-first-korean-built-wheeled-howitzer/",
+     "headline": "U.S. Army takes delivery of first Korean-built wheeled howitzer",
+     "primary": false
+    }
+   ],
+   "outlets": [
+    "Defence Blog",
+    "Naval News"
+   ],
+   "value": null,
+   "verdict": "corroborated by independent outlets"
+  },
+  {
+   "key": "order||south korea",
+   "systems": [],
+   "countries": [
+    "South Korea"
+   ],
+   "kind": "order",
+   "events": [
+    {
+     "id": "ev-btlwv5",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "South Korea"
+     ],
+     "value": {
+      "amount": 280000000,
+      "currency": "USD",
+      "asWritten": "$280M"
+     },
+     "date": "2026-12-29",
+     "outlet": "Defence Blog",
+     "url": "https://defence-blog.com/south-korea-buys-k2-tanks-for-its-marines-in-279m-deal/",
+     "headline": "South Korea buys K2 tanks for its Marines in $280M deal",
+     "primary": false
+    },
+    {
+     "id": "ev-hctu39",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "South Korea"
+     ],
+     "value": null,
+     "date": "2026-12-15",
+     "outlet": "Naval News",
+     "url": "https://www.navalnews.com/naval-news/2026/12/south-korea-approves-additional-haeryong-land-attack-missiles-for-ffx-frigates/",
+     "headline": "South Korea Approves Additional Haeryong Land Attack Missiles for FFX Frigates",
+     "primary": false
+    },
+    {
+     "id": "ev-1be1e85",
+     "kind": "order",
+     "systems": [],
+     "countries": [
+      "South Korea"
+     ],
+     "value": null,
+     "date": "2026-12-03",
+     "outlet": "Defence Blog",
+     "url": "https://defence-blog.com/south-koreas-hanwha-signs-artillery-test-deal-with-nammo/",
+     "headline": "South Korea&#8217;s Hanwha signs artillery test deal with Nammo",
+     "primary": false
+    }
+   ],
+   "outlets": [
+    "Defence Blog",
+    "Naval News"
+   ],
+   "value": {
+    "amount": 280000000,
+    "currency": "USD",
+    "asWritten": "$280M"
+   },
+   "verdict": "corroborated by independent outlets"
   },
   {
    "key": "order|submarine|japan",
