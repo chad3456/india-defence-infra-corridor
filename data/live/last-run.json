@@ -1,7 +1,7 @@
 {
-  "id": "run-1798660236042",
-  "startedAt": "2026-12-30T19:38:01.521Z",
-  "finishedAt": "2026-12-30T19:50:36.042Z",
+  "id": "run-1798699203016",
+  "startedAt": "2026-12-31T06:33:47.983Z",
+  "finishedAt": "2026-12-31T06:40:03.016Z",
   "status": "partial",
   "connectorsRun": 9,
   "connectorsFailed": 0,
@@ -11,6 +11,7 @@
     "worldbank: SL.EMP.OWAC.MA.ZS: no Indian observations",
     "satp: terror: https://www.satp.org/datasheet-terrorist-attack/fatalities/india-jammukashmir -> HTTP 403",
     "satp: terror: no candidate URL yielded a full table; keeping previous data",
+    "ingest: OpIndia: HTTP 522",
     "ingest: Business Standard (Economy): HTTP 403",
     "ingest: Business Standard (Companies): HTTP 403",
     "ingest: Business Standard (Industry): HTTP 403",
@@ -31,7 +32,7 @@
     "ingest: Defence Aviation Post: HTTP 502",
     "ingest: Daily Excelsior: HTTP 403",
     "ingest: Search: psu-msme — MSME India cluster launched: feed had no items",
-    "ingest funnel: 1753 items -> 627 candidates -> 69 events (lost: 268 no sector, 169 not an action, 121 no place)",
+    "ingest funnel: 1740 items -> 625 candidates -> 61 events (lost: 279 no sector, 180 not an action, 105 no place)",
     "x: X_BEARER_TOKEN not set — reading X is paid per post since February 2026, so this connector is inactive. Official announcements still arrive via the PIB, PMO and ministry feeds at no cost."
   ]
 }
