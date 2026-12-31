@@ -1,5 +1,5 @@
 {
-  "builtAt": "2026-12-31T07:27:18.101Z",
+  "builtAt": "2026-12-31T16:49:23.256Z",
   "source": "Google News and Bing News keyless RSS, queried separately per tier, three seconds apart, merged across runs. Each item carries the outlet the index names as its source.",
   "method": "Queries are asked separately rather than as one broad search, so the rarest tier — a court finding a complaint false — is reached instead of being buried under the commonest. Every item is classified from its own headline, not from the query that returned it, and an item whose headline is not on subject is dropped and counted.",
   "refusal": "An item here is evidence that an outlet published a headline on a date. It is not a verified fact and it is not a sample of coverage. No rate of any kind is computed from these.",
@@ -10,21 +10,21 @@
     "That a headline is accurate. The register records that it was published, by whom, and when. The link is there so a reader goes and reads it."
   ],
   "counts": {
-    "items": 1823,
-    "addedThisRun": 6,
-    "carriedFromEarlierRuns": 1817,
-    "withOutlet": 1647,
+    "items": 1824,
+    "addedThisRun": 1,
+    "carriedFromEarlierRuns": 1823,
+    "withOutlet": 1648,
     "bySubject": {
-      "scst": 1262,
+      "scst": 1263,
       "pmshri": 561
     },
     "queriesAsked": 20,
-    "offSubjectDropped": 271
+    "offSubjectDropped": 277
   },
   "byFacet": [
     {
       "key": "unclassified",
-      "n": 867
+      "n": 868
     },
     {
       "key": "use",
@@ -50,7 +50,7 @@
   "byOutlet": [
     {
       "key": "Lawtext",
-      "n": 187
+      "n": 188
     },
     {
       "key": "The Times of India",
@@ -308,7 +308,7 @@
       "google": 100,
       "bing": 5,
       "kept": 1,
-      "offSubject": 8
+      "offSubject": 10
     },
     {
       "id": "act-convicted",
@@ -316,9 +316,9 @@
       "subject": "scst",
       "expect": "use",
       "google": 100,
-      "bing": 1,
+      "bing": 2,
       "kept": 0,
-      "offSubject": 38
+      "offSubject": 39
     },
     {
       "id": "act-atrocity",
@@ -326,9 +326,9 @@
       "subject": "scst",
       "expect": "use",
       "google": 50,
-      "bing": 4,
+      "bing": 5,
       "kept": 0,
-      "offSubject": 5
+      "offSubject": 6
     },
     {
       "id": "act-compensation",
@@ -345,7 +345,7 @@
       "label": "Pendency and special courts",
       "subject": "scst",
       "expect": "use",
-      "google": 53,
+      "google": 51,
       "bing": 0,
       "kept": 0,
       "offSubject": 15
@@ -357,18 +357,18 @@
       "expect": "acquittal",
       "google": 100,
       "bing": 0,
-      "kept": 1,
-      "offSubject": 41
+      "kept": 0,
+      "offSubject": 40
     },
     {
       "id": "act-hostile",
       "label": "Hostile witnesses",
       "subject": "scst",
       "expect": "acquittal",
-      "google": 25,
+      "google": 24,
       "bing": 0,
       "kept": 0,
-      "offSubject": 8
+      "offSubject": 7
     },
     {
       "id": "act-misuse-claim",
@@ -377,7 +377,7 @@
       "expect": "allegation",
       "google": 44,
       "bing": 0,
-      "kept": 1,
+      "kept": 0,
       "offSubject": 10
     },
     {
@@ -417,7 +417,7 @@
       "expect": "use",
       "google": 100,
       "bing": 11,
-      "kept": 3,
+      "kept": 0,
       "offSubject": 8
     },
     {
@@ -425,10 +425,10 @@
       "label": "Schools sanctioned",
       "subject": "pmshri",
       "expect": "use",
-      "google": 25,
+      "google": 27,
       "bing": 3,
       "kept": 0,
-      "offSubject": 3
+      "offSubject": 4
     },
     {
       "id": "shri-funds",
@@ -445,10 +445,10 @@
       "label": "Upgrades and facilities",
       "subject": "pmshri",
       "expect": "use",
-      "google": 54,
+      "google": 55,
       "bing": 2,
       "kept": 0,
-      "offSubject": 15
+      "offSubject": 18
     },
     {
       "id": "shri-mou",
@@ -466,7 +466,7 @@
       "subject": "pmshri",
       "expect": "dispute",
       "google": 22,
-      "bing": 1,
+      "bing": 2,
       "kept": 0,
       "offSubject": 9
     },
@@ -30378,7 +30378,24 @@
         "shri-general"
       ],
       "indexes": [
-        "bing"
+        "bing",
+        "google"
+      ],
+      "firstSeen": "2026-12-31"
+    },
+    {
+      "id": "high court allows bail for accused in sc st act case anticipatory bail granted the court f",
+      "headline": "High Court Allows Bail for Accused in SC/ST Act Case — Anticipatory Bail Granted. The court found that the allegations did not substantiate a denial of bail under Section 438 of the Code of Criminal Procedure, 1973.",
+      "subject": "scst",
+      "facet": "unclassified",
+      "outlet": "Lawtext",
+      "published": "2026-12-27",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPb1VvMExKYmp4aHBiWUNwZkJfN1FUTlg5bnNCeXhZeTB3SHFvMl9NM09Pejk1YmZRZkhfeVVlWmxhSzJyVHZlZmxJbk02OVpXMktKSXNxSmpkbjE0LUVQUnBsLTMxckk?oc=5",
+      "queries": [
+        "act-registered"
+      ],
+      "indexes": [
+        "google"
       ],
       "firstSeen": "2026-12-31"
     }
