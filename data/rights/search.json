@@ -1,5 +1,5 @@
 {
-  "builtAt": "2027-01-01T07:42:15.982Z",
+  "builtAt": "2027-01-01T16:58:10.483Z",
   "source": "Google News and Bing News keyless RSS, queried separately per tier, three seconds apart, merged across runs. Each item carries the outlet the index names as its source.",
   "method": "Queries are asked separately rather than as one broad search, so the rarest tier — a court finding a complaint false — is reached instead of being buried under the commonest. Every item is classified from its own headline, not from the query that returned it, and an item whose headline is not on subject is dropped and counted.",
   "refusal": "An item here is evidence that an outlet published a headline on a date. It is not a verified fact and it is not a sample of coverage. No rate of any kind is computed from these.",
@@ -10,16 +10,16 @@
     "That a headline is accurate. The register records that it was published, by whom, and when. The link is there so a reader goes and reads it."
   ],
   "counts": {
-    "items": 1825,
-    "addedThisRun": 0,
+    "items": 1826,
+    "addedThisRun": 1,
     "carriedFromEarlierRuns": 1825,
-    "withOutlet": 1649,
+    "withOutlet": 1650,
     "bySubject": {
       "scst": 1264,
-      "pmshri": 561
+      "pmshri": 562
     },
     "queriesAsked": 20,
-    "offSubjectDropped": 275
+    "offSubjectDropped": 285
   },
   "byFacet": [
     {
@@ -28,7 +28,7 @@
     },
     {
       "key": "use",
-      "n": 668
+      "n": 669
     },
     {
       "key": "acquittal",
@@ -54,7 +54,7 @@
     },
     {
       "key": "The Times of India",
-      "n": 136
+      "n": 137
     },
     {
       "key": "The Indian Express",
@@ -308,7 +308,7 @@
       "google": 100,
       "bing": 7,
       "kept": 0,
-      "offSubject": 9
+      "offSubject": 11
     },
     {
       "id": "act-convicted",
@@ -316,9 +316,9 @@
       "subject": "scst",
       "expect": "use",
       "google": 100,
-      "bing": 2,
+      "bing": 1,
       "kept": 0,
-      "offSubject": 38
+      "offSubject": 40
     },
     {
       "id": "act-atrocity",
@@ -326,7 +326,7 @@
       "subject": "scst",
       "expect": "use",
       "google": 50,
-      "bing": 4,
+      "bing": 3,
       "kept": 0,
       "offSubject": 6
     },
@@ -338,7 +338,7 @@
       "google": 45,
       "bing": 0,
       "kept": 0,
-      "offSubject": 12
+      "offSubject": 10
     },
     {
       "id": "act-pendency",
@@ -365,10 +365,10 @@
       "label": "Hostile witnesses",
       "subject": "scst",
       "expect": "acquittal",
-      "google": 0,
+      "google": 24,
       "bing": 0,
       "kept": 0,
-      "offSubject": 0
+      "offSubject": 7
     },
     {
       "id": "act-misuse-claim",
@@ -385,7 +385,7 @@
       "label": "Dilution and amendment",
       "subject": "scst",
       "expect": "allegation",
-      "google": 24,
+      "google": 25,
       "bing": 0,
       "kept": 0,
       "offSubject": 1
@@ -405,7 +405,7 @@
       "label": "Fabricated complaints",
       "subject": "scst",
       "expect": "false-finding",
-      "google": 35,
+      "google": 34,
       "bing": 0,
       "kept": 0,
       "offSubject": 24
@@ -416,8 +416,8 @@
       "subject": "pmshri",
       "expect": "use",
       "google": 100,
-      "bing": 11,
-      "kept": 0,
+      "bing": 12,
+      "kept": 1,
       "offSubject": 9
     },
     {
@@ -426,7 +426,7 @@
       "subject": "pmshri",
       "expect": "use",
       "google": 30,
-      "bing": 3,
+      "bing": 4,
       "kept": 0,
       "offSubject": 5
     },
@@ -435,7 +435,7 @@
       "label": "Funds released",
       "subject": "pmshri",
       "expect": "use",
-      "google": 66,
+      "google": 67,
       "bing": 5,
       "kept": 0,
       "offSubject": 23
@@ -446,19 +446,19 @@
       "subject": "pmshri",
       "expect": "use",
       "google": 54,
-      "bing": 0,
+      "bing": 1,
       "kept": 0,
-      "offSubject": 16
+      "offSubject": 17
     },
     {
       "id": "shri-mou",
       "label": "States and the memorandum",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 40,
+      "google": 41,
       "bing": 1,
       "kept": 0,
-      "offSubject": 3
+      "offSubject": 2
     },
     {
       "id": "shri-withheld",
@@ -466,16 +466,16 @@
       "subject": "pmshri",
       "expect": "dispute",
       "google": 22,
-      "bing": 2,
+      "bing": 1,
       "kept": 0,
-      "offSubject": 9
+      "offSubject": 8
     },
     {
       "id": "shri-nep",
       "label": "The policy behind it",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 51,
+      "google": 52,
       "bing": 3,
       "kept": 0,
       "offSubject": 8
@@ -485,10 +485,10 @@
       "label": "Criticism of the scheme",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 34,
+      "google": 36,
       "bing": 0,
       "kept": 0,
-      "offSubject": 28
+      "offSubject": 30
     }
   ],
   "items": [
@@ -9730,7 +9730,8 @@
         "shri-upgrade"
       ],
       "indexes": [
-        "google"
+        "google",
+        "bing"
       ],
       "firstSeen": "2026-09-22"
     },
@@ -12929,7 +12930,8 @@
       "published": "2026-09-22",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNVVQxZmxTZ2VxY3BZR08xNUMyWkRFVEhiRVRJZjVtM0FaYW1ZYkxmWmtVSE5mZGZnSHkxR0pzYVpMREFNbzRQV0FDNnM1aEdvaEU3QnE1M0VLa3hoNlN3MzUtaTJsQjlQdFJsZFUzSmFIeVJjbEdpRmFRSHpwczdaVThmZFBJMTAzYVhyNEZnZW1XMnNZSjRWZmg0Rm4wNjhCdnBnUHM4LXBOSmRtUmVfblBUNXlPMmZ4VjZKYWFONkFWV19PR0ktRVcxR2o1VnJ5YnB6N2hPYTlEQlpPLVBsaHl1X1p6RWpBcG5v0gHrAUFVX3lxTE1VVDFmbFNnZXFjcFlHTzE1QzJaREVUSGJFVElmNW0zQVphbVliTGZaa1VITmZkZmdIeTFHSnNhWkxEQU1vNFBXQUM2czVoR29oRTdCcTUzRUtreGg2U3czNS1pMmxCOVB0UmxkVTNKYUh5UmNsR2lGYVFIenBzN1pVOGZkUEkxMDNhWHI0RmdlbVcyc1lKNFZmaDRGbjA2OEJ2cGdQczgtcE5KZG1SZV9uUFQ1eU8yZnhWNkphYU42QVZXX09HSS1FVzFHajVWcnlicHo3aE9hOURCWk8tUGxoeXVfWnpFakFwbm8?oc=5",
       "queries": [
-        "act-pendency"
+        "act-pendency",
+        "act-registered"
       ],
       "indexes": [
         "google"
@@ -30417,6 +30419,23 @@
         "google"
       ],
       "firstSeen": "2026-12-31"
+    },
+    {
+      "id": "centre releases only half of rs 226 crore approved for karnataka pm shri schools",
+      "headline": "Centre releases only half of Rs 226 crore approved for Karnataka PM Shri schools",
+      "subject": "pmshri",
+      "facet": "use",
+      "outlet": "The Times of India",
+      "published": "2027-01-01",
+      "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOcUFRSDI4MlV5a19Bc3ZZWVE5dlVFYzB3ZkdpaUstYnFVd2k2bkFROHllamM5cHR5UmRBXzVlZlFtYnBLWE5OM0FENEtYVjdXVW5uTlRDRGtJdGdWcjdFS0owQ1BqendyT0h1RVlwekdKNENTdXcyc1g4NDQzdTFmMUt6V005U3Ata2NEbXlMbmJDdGVDaDFxYVVmal9aNHRfM1Z5VjM2QWdfMjNoSmlKN0tJbnBoczZCRmpXd0lYT3cteUZ5Z0k0OHJqM1VxRmllRFBIbWhVTEdpTTJkN1NqazBrOEg4bEJxb2RjUjhR0gHzAUFVX3lxTE56ZENQaVZFS3hYQVNESzJKTERnX3Y5Smt3WWo1OGNlZ2dyS1F6YWowR1ZEZUlrZmQzdFljdVhqbVV4Q0VmNmZxLUhzMWRNQmtuTjVQVi1HdThSOUFlNmhGNDhpSHg4NmpINERSUHdsOENIMmJuUU1qa3FhMUlqazdlYTdPZjNZajl0NmRsbjYxdFlIdkE5ZUxfdU80YXFycnowSkYzRzBmMVZLTS04cHBHQi1IUXVpTWNBcm9jOEdpUDVBSENSR2VJTU9KZV9vRGJWUzgwRUdpTlZoNnltUmoxaTZiVGVXbjgzM3RsM09tQ0hMcw?oc=5",
+      "queries": [
+        "shri-general",
+        "shri-funds"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2027-01-01"
     }
   ]
 }
