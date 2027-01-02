@@ -1,5 +1,5 @@
 {
-  "builtAt": "2027-01-02T01:44:39.857Z",
+  "builtAt": "2027-01-02T11:49:00.214Z",
   "source": "Google News and Bing News keyless RSS, queried separately per tier, three seconds apart, merged across runs. Each item carries the outlet the index names as its source.",
   "method": "Queries are asked separately rather than as one broad search, so the rarest tier — a court finding a complaint false — is reached instead of being buried under the commonest. Every item is classified from its own headline, not from the query that returned it, and an item whose headline is not on subject is dropped and counted.",
   "refusal": "An item here is evidence that an outlet published a headline on a date. It is not a verified fact and it is not a sample of coverage. No rate of any kind is computed from these.",
@@ -10,13 +10,13 @@
     "That a headline is accurate. The register records that it was published, by whom, and when. The link is there so a reader goes and reads it."
   ],
   "counts": {
-    "items": 1835,
-    "addedThisRun": 9,
-    "carriedFromEarlierRuns": 1826,
-    "withOutlet": 1659,
+    "items": 1836,
+    "addedThisRun": 1,
+    "carriedFromEarlierRuns": 1835,
+    "withOutlet": 1660,
     "bySubject": {
       "scst": 1265,
-      "pmshri": 570
+      "pmshri": 571
     },
     "queriesAsked": 20,
     "offSubjectDropped": 315
@@ -24,7 +24,7 @@
   "byFacet": [
     {
       "key": "unclassified",
-      "n": 874
+      "n": 875
     },
     {
       "key": "use",
@@ -297,7 +297,7 @@
       "expect": "use",
       "google": 100,
       "bing": 0,
-      "kept": 1,
+      "kept": 0,
       "offSubject": 4
     },
     {
@@ -306,9 +306,9 @@
       "subject": "scst",
       "expect": "use",
       "google": 100,
-      "bing": 6,
+      "bing": 7,
       "kept": 0,
-      "offSubject": 8
+      "offSubject": 9
     },
     {
       "id": "act-convicted",
@@ -316,7 +316,7 @@
       "subject": "scst",
       "expect": "use",
       "google": 100,
-      "bing": 1,
+      "bing": 2,
       "kept": 0,
       "offSubject": 40
     },
@@ -325,10 +325,10 @@
       "label": "Atrocities reported",
       "subject": "scst",
       "expect": "use",
-      "google": 49,
+      "google": 50,
       "bing": 6,
       "kept": 0,
-      "offSubject": 7
+      "offSubject": 6
     },
     {
       "id": "act-compensation",
@@ -345,7 +345,7 @@
       "label": "Pendency and special courts",
       "subject": "scst",
       "expect": "use",
-      "google": 49,
+      "google": 50,
       "bing": 0,
       "kept": 0,
       "offSubject": 15
@@ -385,7 +385,7 @@
       "label": "Dilution and amendment",
       "subject": "scst",
       "expect": "allegation",
-      "google": 25,
+      "google": 24,
       "bing": 0,
       "kept": 0,
       "offSubject": 1
@@ -395,7 +395,7 @@
       "label": "Complaints found false",
       "subject": "scst",
       "expect": "false-finding",
-      "google": 44,
+      "google": 45,
       "bing": 1,
       "kept": 0,
       "offSubject": 17
@@ -405,7 +405,7 @@
       "label": "Fabricated complaints",
       "subject": "scst",
       "expect": "false-finding",
-      "google": 34,
+      "google": 33,
       "bing": 0,
       "kept": 0,
       "offSubject": 23
@@ -417,7 +417,7 @@
       "expect": "use",
       "google": 100,
       "bing": 12,
-      "kept": 0,
+      "kept": 1,
       "offSubject": 10
     },
     {
@@ -425,10 +425,10 @@
       "label": "Schools sanctioned",
       "subject": "pmshri",
       "expect": "use",
-      "google": 30,
-      "bing": 4,
+      "google": 29,
+      "bing": 2,
       "kept": 0,
-      "offSubject": 6
+      "offSubject": 5
     },
     {
       "id": "shri-funds",
@@ -445,10 +445,10 @@
       "label": "Upgrades and facilities",
       "subject": "pmshri",
       "expect": "use",
-      "google": 74,
+      "google": 75,
       "bing": 1,
-      "kept": 4,
-      "offSubject": 23
+      "kept": 0,
+      "offSubject": 24
     },
     {
       "id": "shri-mou",
@@ -465,7 +465,7 @@
       "label": "Funds withheld",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 23,
+      "google": 22,
       "bing": 1,
       "kept": 0,
       "offSubject": 9
@@ -477,7 +477,7 @@
       "expect": "dispute",
       "google": 76,
       "bing": 3,
-      "kept": 4,
+      "kept": 0,
       "offSubject": 17
     },
     {
@@ -10491,7 +10491,8 @@
         "shri-nep"
       ],
       "indexes": [
-        "google"
+        "google",
+        "bing"
       ],
       "firstSeen": "2026-09-22"
     },
@@ -24124,7 +24125,8 @@
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQ0swZ2hTTGRBdVNhcjI5RU55RGV4NFhPbEtIU0o5bGdRVjJUSmdoVnJ5VHRVU1VCbGdkdEZHUUNwOHVHU0M3UGtLd05EbjBPZm1Kb2xzVXFhei1xYlMzZkx3aWhES2g0UV80LXZGc1JQdEVYYzNxMkVkNGwyU20yUmxHTzQxRXVfWTdDQ2U5NUdrN3hPb0l3VzRBVWJ4aFRUQzdRcHRFU1Z4QQ?oc=5",
       "queries": [
         "act-pendency",
-        "act-fabricated"
+        "act-fabricated",
+        "act-false"
       ],
       "indexes": [
         "google"
@@ -30582,6 +30584,22 @@
       "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNa3EyaFdFdHNYVy1sdzBqNEllY0x0eHZoN3ZxX3hhUmJEZVZBVzdPc2xUTW4yaS1VZnBoTDFMZjhEVzRmLTVMSVd0a2wyZF85Z3ZsWUVRX2gtTmp2V1BKSDhnV1RLV0I1cnV6dU9BZkttcG5id3JQcG1vUC14WEhvWS1VZHNWbUxZV1RsZ2tEZnFiMmFRTmxMSmRpX3NOUXQwdTludzFCT01OaG1jX2g0VU5uT0FLdVU3MnliMjRTRk8xR0FtRS1WelZ5OGQzeXVTYWVuUW02ektYZXVRVFg5TzBlS0ZyUdIB6wFBVV95cUxOXzdlQjh2TGVSZmp2dU1BMnNZdm9aZEptT0Z3SVdiOGxSVjM2VWVzaEVPdy1xa2RGZUdscldnWFdVeDVtOWlfSGdHRHVUVmF0R1FGRUw0V2RjRFU4cmpRbmFCQ1VkM3ZFbGVpVHFDcVlHNWpsSzdkM0IzLW5HNjJ1MVlpb000SEtEZXlqOXJLMWtwWWx1Z0xIeTlhSEVqZ3BmNGlKbWhrR1NrRl9EblJ3TE1oYmpXY29ha3pjY2FKeTk5ckdLSXBVNlJfYVV4a28wZVdjZ1hwZVN5cHV6VFJGRVhDaVhXTGo5OGtV?oc=5",
       "queries": [
         "shri-nep"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2027-01-02"
+    },
+    {
+      "id": "pm shri offers kerala funds not a new school model",
+      "headline": "PM SHRI offers Kerala funds, not a new school model",
+      "subject": "pmshri",
+      "facet": "unclassified",
+      "outlet": "Policy Circle",
+      "published": "2026-08-04",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE45NlVaWGJEZWFmNzFET3RpOVZGZWZUaW54U2hFUldJWEZBQmhNTFA4SHF5N0FhTnR2SGVvX1dUUFBjWDk0Z2NRZmFNTlh4c0ZMbm0ycHk0SGk0WERFTExYWWJvOGhnYTFqWFEzSDJDa9IBdEFVX3lxTE5rSUM5em53aEFwM09UNG1CLTFDWm91dG9YTF9rS09JaGV3YWRZT3RvV0xNVGx5alJ4Z2Q5RXEyd19fVWxMMkRZeE9KRG5xRl9PMEYwQUFmR01BMEpSX3k4dmY4TW84d3ZxMWRtNjBVUEN4a3pp?oc=5",
+      "queries": [
+        "shri-general"
       ],
       "indexes": [
         "google"
