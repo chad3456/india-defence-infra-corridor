@@ -1,5 +1,5 @@
 {
-  "builtAt": "2027-01-01T20:26:05.640Z",
+  "builtAt": "2027-01-02T01:35:14.984Z",
   "source": "adsb.lol and adsb.fi, two independent community ADS-B aggregators, each reading its /v2/mil endpoint. Both decide for themselves which ICAO addresses are military, from community-maintained lists that do not agree with each other.",
   "method": "Both feeds are read at each snapshot and combined by ICAO hex. How far they agree is recorded rather than averaged away. Positions are rounded to a tenth of a degree — about eleven kilometres — which is the resolution the claim 'there is military air activity over this region' can carry. Registrations are not kept, and no aircraft is counted against a named installation.",
   "refusal": "Absence from these feeds is not absence from the sky, and nothing here may be read as a count of what is flying. Military aircraft are not obliged to broadcast ADS-B and routinely do not.",
@@ -12,339 +12,6 @@
   "keptSnapshots": 336,
   "keepLimit": 336,
   "snapshots": [
-    {
-      "at": "2026-10-03T07:04:00.724Z",
-      "perFeed": [
-        {
-          "id": "adsb.lol",
-          "ok": true,
-          "aircraft": 69,
-          "withPosition": 32
-        },
-        {
-          "id": "adsb.fi",
-          "ok": true,
-          "aircraft": 68,
-          "withPosition": 34
-        }
-      ],
-      "agreement": {
-        "both": 59,
-        "onlyFirst": 10,
-        "onlySecond": 9
-      },
-      "aircraft": 78,
-      "byRegion": [
-        {
-          "region": "Europe",
-          "n": 19
-        },
-        {
-          "region": "North America",
-          "n": 6
-        },
-        {
-          "region": "West Asia and the Gulf",
-          "n": 5
-        },
-        {
-          "region": "East Asia",
-          "n": 3
-        },
-        {
-          "region": "Africa",
-          "n": 1
-        },
-        {
-          "region": "South Asia",
-          "n": 1
-        }
-      ],
-      "byType": [
-        {
-          "type": "B762",
-          "n": 5
-        },
-        {
-          "type": "TWR",
-          "n": 5
-        },
-        {
-          "type": "C17",
-          "n": 4
-        },
-        {
-          "type": "EC45",
-          "n": 3
-        },
-        {
-          "type": "A139",
-          "n": 3
-        },
-        {
-          "type": "A332",
-          "n": 2
-        },
-        {
-          "type": "C30J",
-          "n": 2
-        },
-        {
-          "type": "CN35",
-          "n": 2
-        },
-        {
-          "type": "K35R",
-          "n": 2
-        },
-        {
-          "type": "C130",
-          "n": 2
-        },
-        {
-          "type": "R135",
-          "n": 1
-        },
-        {
-          "type": "C5M",
-          "n": 1
-        },
-        {
-          "type": "GLF6",
-          "n": 1
-        },
-        {
-          "type": "B788",
-          "n": 1
-        },
-        {
-          "type": "GLF5",
-          "n": 1
-        },
-        {
-          "type": "DH8C",
-          "n": 1
-        },
-        {
-          "type": "E121",
-          "n": 1
-        },
-        {
-          "type": "C295",
-          "n": 1
-        },
-        {
-          "type": "G2CA",
-          "n": 1
-        },
-        {
-          "type": "A319",
-          "n": 1
-        },
-        {
-          "type": "B764",
-          "n": 1
-        },
-        {
-          "type": "AT76",
-          "n": 1
-        },
-        {
-          "type": "CL60",
-          "n": 1
-        },
-        {
-          "type": "IL76",
-          "n": 1
-        },
-        {
-          "type": "B738",
-          "n": 1
-        },
-        {
-          "type": "C172",
-          "n": 1
-        },
-        {
-          "type": "V22",
-          "n": 1
-        },
-        {
-          "type": "C560",
-          "n": 1
-        },
-        {
-          "type": "B742",
-          "n": 1
-        },
-        {
-          "type": "D228",
-          "n": 1
-        },
-        {
-          "type": "ATLA",
-          "n": 1
-        },
-        {
-          "type": "B737",
-          "n": 1
-        },
-        {
-          "type": "AS32",
-          "n": 1
-        },
-        {
-          "type": "GLEX",
-          "n": 1
-        },
-        {
-          "type": "B77L",
-          "n": 1
-        }
-      ],
-      "points": [
-        [
-          -151.6,
-          60.2
-        ],
-        [
-          -136.2,
-          56.9
-        ],
-        [
-          -94.6,
-          38
-        ],
-        [
-          -69.4,
-          44
-        ],
-        [
-          -19.8,
-          63
-        ],
-        [
-          -11,
-          53.6
-        ],
-        [
-          -9.6,
-          58.8
-        ],
-        [
-          -7,
-          44.8
-        ],
-        [
-          -5.5,
-          51.1
-        ],
-        [
-          -4,
-          55.2
-        ],
-        [
-          0.8,
-          50.5
-        ],
-        [
-          1,
-          48.8
-        ],
-        [
-          4.2,
-          44.9
-        ],
-        [
-          4.7,
-          46.1
-        ],
-        [
-          6.8,
-          51
-        ],
-        [
-          7.7,
-          50.8
-        ],
-        [
-          8.9,
-          50.5
-        ],
-        [
-          12.3,
-          59.3
-        ],
-        [
-          18.2,
-          48.2
-        ],
-        [
-          21.2,
-          48.7
-        ],
-        [
-          23.4,
-          37.3
-        ],
-        [
-          30.2,
-          40.9
-        ],
-        [
-          37.4,
-          42.7
-        ],
-        [
-          55.1,
-          25.1
-        ],
-        [
-          55.3,
-          25.1
-        ],
-        [
-          55.3,
-          24.9
-        ],
-        [
-          55.5,
-          25.4
-        ],
-        [
-          56,
-          25.2
-        ],
-        [
-          77.6,
-          12.9
-        ],
-        [
-          100.3,
-          13.4
-        ],
-        [
-          120.4,
-          14.5
-        ],
-        [
-          139.3,
-          35.8
-        ],
-        [
-          -106.4,
-          31.7
-        ],
-        [
-          -74.2,
-          42.8
-        ],
-        [
-          26.4,
-          36.8
-        ]
-      ]
-    },
     {
       "at": "2026-10-03T12:42:33.753Z",
       "perFeed": [
@@ -276659,6 +276326,179 @@
         [
           -106.4,
           31.7
+        ]
+      ]
+    },
+    {
+      "at": "2027-01-02T01:35:14.956Z",
+      "perFeed": [
+        {
+          "id": "adsb.lol",
+          "ok": true,
+          "aircraft": 43,
+          "withPosition": 13
+        },
+        {
+          "id": "adsb.fi",
+          "ok": true,
+          "aircraft": 45,
+          "withPosition": 12
+        }
+      ],
+      "agreement": {
+        "both": 36,
+        "onlyFirst": 7,
+        "onlySecond": 9
+      },
+      "aircraft": 52,
+      "byRegion": [
+        {
+          "region": "North America",
+          "n": 7
+        },
+        {
+          "region": "Europe",
+          "n": 4
+        },
+        {
+          "region": "East Asia",
+          "n": 3
+        }
+      ],
+      "byType": [
+        {
+          "type": "TWR",
+          "n": 9
+        },
+        {
+          "type": "K35R",
+          "n": 5
+        },
+        {
+          "type": "E6",
+          "n": 2
+        },
+        {
+          "type": "EC45",
+          "n": 2
+        },
+        {
+          "type": "B762",
+          "n": 2
+        },
+        {
+          "type": "C17",
+          "n": 2
+        },
+        {
+          "type": "H60",
+          "n": 1
+        },
+        {
+          "type": "CN35",
+          "n": 1
+        },
+        {
+          "type": "E3TF",
+          "n": 1
+        },
+        {
+          "type": "A332",
+          "n": 1
+        },
+        {
+          "type": "S92",
+          "n": 1
+        },
+        {
+          "type": "DA40",
+          "n": 1
+        },
+        {
+          "type": "EH10",
+          "n": 1
+        },
+        {
+          "type": "B763",
+          "n": 1
+        },
+        {
+          "type": "CRJ2",
+          "n": 1
+        },
+        {
+          "type": "Q4",
+          "n": 1
+        },
+        {
+          "type": "C130",
+          "n": 1
+        },
+        {
+          "type": "A748",
+          "n": 1
+        },
+        {
+          "type": "B734",
+          "n": 1
+        }
+      ],
+      "points": [
+        [
+          -121.9,
+          38.6
+        ],
+        [
+          -100.1,
+          28.1
+        ],
+        [
+          -99.9,
+          36.9
+        ],
+        [
+          -99.5,
+          27.6
+        ],
+        [
+          -90.2,
+          29.9
+        ],
+        [
+          -89.6,
+          29.9
+        ],
+        [
+          -81.1,
+          29.8
+        ],
+        [
+          11.5,
+          51
+        ],
+        [
+          17.7,
+          35.9
+        ],
+        [
+          18.5,
+          51
+        ],
+        [
+          18.5,
+          51.1
+        ],
+        [
+          100.6,
+          13.8
+        ],
+        [
+          139.3,
+          35.7
+        ],
+        [
+          124.9,
+          10.4
         ]
       ]
     }
