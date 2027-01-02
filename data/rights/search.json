@@ -1,5 +1,5 @@
 {
-  "builtAt": "2027-01-01T16:58:10.483Z",
+  "builtAt": "2027-01-02T01:44:39.857Z",
   "source": "Google News and Bing News keyless RSS, queried separately per tier, three seconds apart, merged across runs. Each item carries the outlet the index names as its source.",
   "method": "Queries are asked separately rather than as one broad search, so the rarest tier — a court finding a complaint false — is reached instead of being buried under the commonest. Every item is classified from its own headline, not from the query that returned it, and an item whose headline is not on subject is dropped and counted.",
   "refusal": "An item here is evidence that an outlet published a headline on a date. It is not a verified fact and it is not a sample of coverage. No rate of any kind is computed from these.",
@@ -10,25 +10,25 @@
     "That a headline is accurate. The register records that it was published, by whom, and when. The link is there so a reader goes and reads it."
   ],
   "counts": {
-    "items": 1826,
-    "addedThisRun": 1,
-    "carriedFromEarlierRuns": 1825,
-    "withOutlet": 1650,
+    "items": 1835,
+    "addedThisRun": 9,
+    "carriedFromEarlierRuns": 1826,
+    "withOutlet": 1659,
     "bySubject": {
-      "scst": 1264,
-      "pmshri": 562
+      "scst": 1265,
+      "pmshri": 570
     },
     "queriesAsked": 20,
-    "offSubjectDropped": 285
+    "offSubjectDropped": 315
   },
   "byFacet": [
     {
       "key": "unclassified",
-      "n": 868
+      "n": 874
     },
     {
       "key": "use",
-      "n": 669
+      "n": 671
     },
     {
       "key": "acquittal",
@@ -40,7 +40,7 @@
     },
     {
       "key": "allegation",
-      "n": 76
+      "n": 77
     },
     {
       "key": "false-finding",
@@ -66,11 +66,15 @@
     },
     {
       "key": "The Hindu",
-      "n": 62
+      "n": 63
     },
     {
       "key": "LawChakra",
       "n": 39
+    },
+    {
+      "key": "Hindustan Times",
+      "n": 38
     },
     {
       "key": "LawBeat",
@@ -78,10 +82,6 @@
     },
     {
       "key": "India Today",
-      "n": 37
-    },
-    {
-      "key": "Hindustan Times",
       "n": 37
     },
     {
@@ -165,6 +165,14 @@
       "n": 12
     },
     {
+      "key": "The Federal",
+      "n": 12
+    },
+    {
+      "key": "NDTV",
+      "n": 12
+    },
+    {
       "key": "Citizens for Justice and Peace | CJP",
       "n": 11
     },
@@ -173,27 +181,19 @@
       "n": 11
     },
     {
+      "key": "The Tribune",
+      "n": 11
+    },
+    {
+      "key": "The Statesman",
+      "n": 11
+    },
+    {
       "key": "The Economic Times",
       "n": 11
     },
     {
-      "key": "The Federal",
-      "n": 11
-    },
-    {
-      "key": "NDTV",
-      "n": 11
-    },
-    {
       "key": "ndtv.com",
-      "n": 10
-    },
-    {
-      "key": "The Tribune",
-      "n": 10
-    },
-    {
-      "key": "The Statesman",
       "n": 10
     },
     {
@@ -257,6 +257,10 @@
       "n": 7
     },
     {
+      "key": "Free Press Journal",
+      "n": 7
+    },
+    {
       "key": "News18",
       "n": 7
     },
@@ -266,10 +270,6 @@
     },
     {
       "key": "organiser.org",
-      "n": 6
-    },
-    {
-      "key": "Free Press Journal",
       "n": 6
     },
     {
@@ -297,7 +297,7 @@
       "expect": "use",
       "google": 100,
       "bing": 0,
-      "kept": 0,
+      "kept": 1,
       "offSubject": 4
     },
     {
@@ -306,9 +306,9 @@
       "subject": "scst",
       "expect": "use",
       "google": 100,
-      "bing": 7,
+      "bing": 6,
       "kept": 0,
-      "offSubject": 11
+      "offSubject": 8
     },
     {
       "id": "act-convicted",
@@ -325,10 +325,10 @@
       "label": "Atrocities reported",
       "subject": "scst",
       "expect": "use",
-      "google": 50,
-      "bing": 3,
+      "google": 49,
+      "bing": 6,
       "kept": 0,
-      "offSubject": 6
+      "offSubject": 7
     },
     {
       "id": "act-compensation",
@@ -338,14 +338,14 @@
       "google": 45,
       "bing": 0,
       "kept": 0,
-      "offSubject": 10
+      "offSubject": 11
     },
     {
       "id": "act-pendency",
       "label": "Pendency and special courts",
       "subject": "scst",
       "expect": "use",
-      "google": 52,
+      "google": 49,
       "bing": 0,
       "kept": 0,
       "offSubject": 15
@@ -365,10 +365,10 @@
       "label": "Hostile witnesses",
       "subject": "scst",
       "expect": "acquittal",
-      "google": 24,
+      "google": 25,
       "bing": 0,
       "kept": 0,
-      "offSubject": 7
+      "offSubject": 8
     },
     {
       "id": "act-misuse-claim",
@@ -378,7 +378,7 @@
       "google": 44,
       "bing": 0,
       "kept": 0,
-      "offSubject": 10
+      "offSubject": 11
     },
     {
       "id": "act-dilution",
@@ -395,7 +395,7 @@
       "label": "Complaints found false",
       "subject": "scst",
       "expect": "false-finding",
-      "google": 43,
+      "google": 44,
       "bing": 1,
       "kept": 0,
       "offSubject": 17
@@ -408,7 +408,7 @@
       "google": 34,
       "bing": 0,
       "kept": 0,
-      "offSubject": 24
+      "offSubject": 23
     },
     {
       "id": "shri-general",
@@ -417,8 +417,8 @@
       "expect": "use",
       "google": 100,
       "bing": 12,
-      "kept": 1,
-      "offSubject": 9
+      "kept": 0,
+      "offSubject": 10
     },
     {
       "id": "shri-sanctioned",
@@ -428,27 +428,27 @@
       "google": 30,
       "bing": 4,
       "kept": 0,
-      "offSubject": 5
+      "offSubject": 6
     },
     {
       "id": "shri-funds",
       "label": "Funds released",
       "subject": "pmshri",
       "expect": "use",
-      "google": 67,
-      "bing": 5,
+      "google": 78,
+      "bing": 6,
       "kept": 0,
-      "offSubject": 23
+      "offSubject": 32
     },
     {
       "id": "shri-upgrade",
       "label": "Upgrades and facilities",
       "subject": "pmshri",
       "expect": "use",
-      "google": 54,
+      "google": 74,
       "bing": 1,
-      "kept": 0,
-      "offSubject": 17
+      "kept": 4,
+      "offSubject": 23
     },
     {
       "id": "shri-mou",
@@ -465,30 +465,30 @@
       "label": "Funds withheld",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 22,
+      "google": 23,
       "bing": 1,
       "kept": 0,
-      "offSubject": 8
+      "offSubject": 9
     },
     {
       "id": "shri-nep",
       "label": "The policy behind it",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 52,
+      "google": 76,
       "bing": 3,
-      "kept": 0,
-      "offSubject": 8
+      "kept": 4,
+      "offSubject": 17
     },
     {
       "id": "shri-criticism",
       "label": "Criticism of the scheme",
       "subject": "pmshri",
       "expect": "dispute",
-      "google": 36,
+      "google": 41,
       "bing": 0,
       "kept": 0,
-      "offSubject": 30
+      "offSubject": 33
     }
   ],
   "items": [
@@ -7982,7 +7982,8 @@
       "published": "2026-09-07",
       "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQUkZ4eThGV0pGZEFKX3F2TWM4MG53M01velBWRlFNNnZ0VVpzV3g5RVo2M3hJXzNUSUJVcHNHX0VLYldSRFBQZjV4d0FKMnFENXFMd1lXbDNoY0RzQ1p1UTNNOVpZOGJLMkNtS3h4WGZveEdVa2NPQ21EUWhZaWpDWUJPbFlFbVFTSXhfNUVDdUsyLUl2SllNUjdYSjdvU0F5NG1HTUdzOWNkdnBFbjlpX2tvWnlCX3g0NW9rMUJaeDNqUE5WVWJsVk9pLWEweHRZNWpPWWhHN3FwUVFoX0ZUQUN4Mng1QTVlU3l1bWotRdIB9AFBVV95cUxOUHhWdnFRY3Axa0FQRGNnejdsMzA4ZGY0aDdEeGVENWtYNWoxNmJLUkxYSklKV3BDOTB5dXBaQS1sblI0SGN5cmFJNWlIVVpTVWFjNDhMZEhKdTVReFdqcDloQTE0Y0xOOFJCZFd6SDI2SUtyMEhYRkxYZ0c3Y2lEYWw5T2hnYkF6Y0o4dlZEeUlqRE80dE82Wnc2OG9GMFdCa2ROMnFqQUFHTWp2NUZndGZ0Z0xtLVF5MU13YkljN1VWX1NxclAzUGJCdnAzVldva180YzN3RW1yRldvemp6Zk5NMURNcTJUUFM3eldsbVZ4eVpw?oc=5",
       "queries": [
-        "shri-general"
+        "shri-general",
+        "shri-nep"
       ],
       "indexes": [
         "google",
@@ -10486,7 +10487,8 @@
       "published": "2026-06-17",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOY3NFbEp5WWZGMGx3TUFMbnI4bkdMcTYtSzd6Umkxemdlb0NDblBKS3U2RFdXUnJFRnI5MUVWMWEzbVJYRHAxTEVJTFZrX2kyTmY1cDNqNDlFR09jOWkwaW9pMVQ1ZWZ4MWlnYjRnWHZhNFJVejdZRzJ6NGEwRFB3SUtUV0ZXMkRwb2pOVkJ6Z9IBjwFBVV95cUxOY3NFbEp5WWZGMGx3TUFMbnI4bkdMcTYtSzd6Umkxemdlb0NDblBKS3U2RFdXUnJFRnI5MUVWMWEzbVJYRHAxTEVJTFZrX2kyTmY1cDNqNDlFR09jOWkwaW9pMVQ1ZWZ4MWlnYjRnWHZhNFJVejdZRzJ6NGEwRFB3SUtUV0ZXMkRwb2pOVkJ6Zw?oc=5",
       "queries": [
-        "shri-funds"
+        "shri-funds",
+        "shri-nep"
       ],
       "indexes": [
         "google"
@@ -14987,7 +14989,8 @@
       "published": "2026-05-08",
       "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRzRrMG5pckRuYld2UjN6ZXZjX3g0NkhXMmNtQjhWS2VrM29fYk95R2pwM0txY1Rtay1LU3Q0T3hnSmxaNk9JZmpVeWJCNE1EZnFKMUxmTE9mNlQwT1VybTMzQm93TGNUS0k2QU1PU2U4MGNPaUJQYzNTc0U3SDN6QVMtWWZGb2Fvc2E0RzNJeVRXY1VNRnNLT2ptb212Q2lFSll6akFXOWVXMnEtVlZTTFRjUlR5a083dEFPX3FDX2V0LWZwVmxMS2hoUDBwUzFGU0M4XzRCd0RnLW1fS3A4UWp6Zm8?oc=5",
       "queries": [
-        "shri-general"
+        "shri-general",
+        "shri-nep"
       ],
       "indexes": [
         "google"
@@ -16069,7 +16072,8 @@
         "shri-upgrade"
       ],
       "indexes": [
-        "bing"
+        "bing",
+        "google"
       ],
       "firstSeen": "2026-09-29"
     },
@@ -25399,7 +25403,8 @@
       "published": "2022-09-22",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQYWZPdkxMT05DV0ZOaDVaX2pyZmx4RWdxbENMUm91bGdHWHVyWWIzTS1TZEp6MXdMLUF3bzlYN2p1Qkw2VzUwZElERjYwTU5BblZobFNJejVla3JRb2Rvakswckx6Rk1xdnJPOEdmVFdQOE16ODNDd1RJLXBkMmZxcHFiQW5jcV96RWdHTW5qOWVWOTdZMTdPRDBDUkhpY01oMzlzQkNsTV9DNlZIOVBzSUdscUtFV09mVVB4bdIBwwFBVV95cUxNa1daQnNJYVozb19ROHV5N2QtOEk5UFpnc3JYaHFXa3VBNC13X1BPYkRzbmNfa20yRVJRQmV3Y2o2N3FFc2J4MmVNNm9PeHJ5T1JOUUtYUFlzSmJxbldZZkJaRDg0ZTZoUDROM2FRUUR3M1RYaEMwa2ctSHZTT2t3Q3JzNU9RbFF1S1EtYlI1UXB6SHVFbzdGbTkybmx2M3Nxek9tWWtfa2dEVWhQT29VOHNmZjBhZjhIQWdCR09OSlhTVzQ?oc=5",
       "queries": [
-        "shri-sanctioned"
+        "shri-sanctioned",
+        "shri-upgrade"
       ],
       "indexes": [
         "google"
@@ -26434,7 +26439,8 @@
       "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcWt1ZXk3bG5KSjRKWHhZZmxzYnRVOGFnNjZYMG5vdjVJd0Y3NXBaOFpkTWl1eDVWQkx6b1l5cHY3bl93dXhjM1E4MTJGOGxraWZ4WndLRTNHOENVUGh3MUNNR3dYWV9pd3BVcG5ENllGTE9nY0hxLUwxXzJNeDNFcUhDLUVVczhnWTJNbGdkdEFFS2dsSC1vWXl6TkVwdkcyY2l1ZkV5a2kxbzM4Y3ZpNHlpbTlBSURiSThjaXVXREdLOUlWdzZBaDdXWmtielM5UDBrcEpuNlJwd9IB3wFBVV95cUxObUdRMFAtUnVyY241TVpSWEtwUG1VSmlyVFI5aTZVWGtDTlZtcjhMSkNFamFBcDVBeExWUkZ2NFRab2pnaUNPM1IyTHhBbjV1WFdEZERwU2NULUxZVnNkWWtlVjhxQ2szV1hTbDBMN1ZNaEVSSTYwUHV2c0c0cS1oeDN3MlpDY1p2SVBJRjAtYUxudUkyLXpRTnI0RlZYLV8wQlVLQ1BSYnBsMFd6czFDMEw4bElRdHhNZE40U1V1S3RIUGZXdi10dUZxZzBZN2VRYUNqekptTnlmdjVVOXJj?oc=5",
       "queries": [
         "shri-funds",
-        "shri-general"
+        "shri-general",
+        "shri-nep"
       ],
       "indexes": [
         "google"
@@ -29238,7 +29244,8 @@
       "published": "2023-04-13",
       "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNNW5Ya2hMOXBYMElobzNrRXVMaHlTWm9pa3kwOUN1RkQtNFI4SnBmUi1FbVMxWV9EN08tY0ZLQk9MZXIyMXpnNUp1TnUtWXNreGoyX0hEdk4tZms5SzVGdms4eEVDanotc25YWmV1TFhLRFNoV0M1VUlfRmRQTXVPRHlFeU9Yb2NtRGdOU3llZzhwY3NfcENKNzF3VDVNWmhCejNESW52Q0Jfd9IBrwFBVV95cUxPWXZZZlhXMnE2WHMxblh4NTQ1Vndia1MyaDhkTkpBNnNzX2RUS3VjNWFwckpMNTFaNmY5QkdYOUtmUVpkeVBXZklJUmlQSVNycEdHOFRPbXN5b0JPUTJUSG9UZkQwNG9CaG5WV0lpcmpqQTFMSmNPaExUUDhYc3ZEYW9jcmhZTURkYlZHMXdRRk9CRjVaQmNzd2tzTVh5SE4xc29kYjVhLVEyVDhIdV93?oc=5",
       "queries": [
-        "shri-sanctioned"
+        "shri-sanctioned",
+        "shri-upgrade"
       ],
       "indexes": [
         "google"
@@ -30436,6 +30443,150 @@
         "google"
       ],
       "firstSeen": "2027-01-01"
+    },
+    {
+      "id": "ugc regulations misuse of sc st act corruptio uni india",
+      "headline": "UGC regulations, misuse of SC/ST Act, corruptio… | UNI India",
+      "subject": "scst",
+      "facet": "allegation",
+      "outlet": "United News of India",
+      "published": "2026-12-28",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZXhMaDdYbkJoQXlweHF0amlpYmRUYmF0RkJHSF83RU1iZ0swSUVQbjVucXJacGgzWjBDbTk4TUE3NXA5Sk03VXBRSlBXcm41OEotTkRTSzNlcmdObjhYVEtIMFJRRUFSRy1ZLWVKNW96RXk0WjZURGJJY1JNMm1ka1FINExTVE5GSTdlSTBPbHJSZXlFN3dXZHdLb1d2UC1QQk1wSlhXQnB5WXF1UlRkamhSNUJSLXZMams0amJwV1pVRk0?oc=5",
+      "queries": [
+        "act-general"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2027-01-02"
+    },
+    {
+      "id": "uttar pradesh gets 928 pm shri schools with smart classrooms digital labs",
+      "headline": "Uttar Pradesh Gets 928 PM Shri Schools With Smart classrooms, Digital Labs",
+      "subject": "pmshri",
+      "facet": "unclassified",
+      "outlet": "NDTV",
+      "published": "2024-01-05",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZkZtdkdLX0VieWV0VXE4NkU1YXpWMjBjd1lBdEFlbExJc3oyYjU2NDB5TXAyNFJ2M0dCRUpQYW9SOU1lbXY4dlZ0Ti16Z0s4dm9mTTI3ckNTcmRGb0FiZkdycTZQV05OSWFWTlc1M3hQc3hQVkhhOTRwYi1tS1NhSV9lOUc5cHI0Nl9CU0ZLNkdnWVFiUHNCNmtFSEFCWVR2OEhQNXZJWW9oU3pBTlRSQ3dn0gG6AUFVX3lxTE1EYjhpNGhqbThhR2EyUW5SSk90aDNRRzBMM0RtekZfczVZcUU0cWJYV0xpMjZMSTJTTERSeDdjNUkxV0p2YndyeG1ocXNLbFh5R09uMEFxVUlpZDMySGZ4TnFLVVNFUGdoVXpoc3o0ZDVaSVJ1U1MxczZkdm9LX0hhcldfMUtzcmZva0dtY2pWWjZMdG9jQ2NwMWo3eHJ4TnVaY2hBZFBNQ3FNRFNUOHA3WjJRcmR2SExaZw?oc=5",
+      "queries": [
+        "shri-upgrade"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2027-01-02"
+    },
+    {
+      "id": "yogi commits 404 cr to upgrade 928 pm shri schools",
+      "headline": "Yogi commits ₹404 cr to upgrade 928 PM-SHRI schools",
+      "subject": "pmshri",
+      "facet": "use",
+      "outlet": "Hindustan Times",
+      "published": "2024-01-05",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONlo4Y3VpbFRXSUFDMFNiMnM0U1d2VmQzQVdpSXpKVGtQV29OOFQtbXUxUTBEbWtUbFVJOTJKNzN2WDZ2aFpBdnR5dVBaRW9xcDJGWk1zaHhGRnMzaVBtNDRCWGtfZklvaGRqV2RQdWJQd0ttY1ZUczJnenV6ZWFqWVY5UTN4M29NeGtqa1psSVBhY0NqR3lkOWtkdlF3MnVVSHlmelFXM24teUgySnVkdnBVWkpTdFJ3Wkc1YkkwRVBTQWc?oc=5",
+      "queries": [
+        "shri-upgrade"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2027-01-02"
+    },
+    {
+      "id": "4 kendriya vidyalayas in prayagraj selected under pm shri scheme",
+      "headline": "4 Kendriya Vidyalayas in Prayagraj selected under PM-SHRI scheme",
+      "subject": "pmshri",
+      "facet": "use",
+      "outlet": "Cityairnews",
+      "published": "2023-04-30",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZ212bnB2MTlBR192VHBBMVUwZHFGWGlnWkpnR1NULURkTnE2SERiOWxSOGl0N193WmdoYUZTcGdUUlBPSnNCREpkVW1mS2IxVjZEUjRGQl9NcVk1aGFKVkhZd2p1aWJoUVZlRjdodUJXT3VLSlJVUzFxZF92U0xYS0hNYTZCZ043OGx3OXU0Wlh2Yy1YNGMzeDhUU21HWHhFLWc?oc=5",
+      "queries": [
+        "shri-upgrade"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2027-01-02"
+    },
+    {
+      "id": "9 more karnal govt schools elevated to pm shri category",
+      "headline": "9 more Karnal govt schools elevated to PM Shri category",
+      "subject": "pmshri",
+      "facet": "unclassified",
+      "outlet": "The Tribune",
+      "published": "2024-03-23",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQR29uSG5hZlY1LWp3QUw1SVdFZm5qaloyX2ZKMFVUaURLeU9mTS1FQm1uTnh2QVR1RHJVZEFIV1VFRGFFcGctN1BmdFlscGdPVWFXdExUa0JOemRyUEpROHlPXzdWUlpmckdjSHRoR2wxcjhLU2x2OVpTVFIwNW9xb21jS3A2STVkeTJaY090a0tCOEpsTWFma2tVUWRITjdoU0pfZXZwSkbSAawBQVVfeXFMTUhnMzRKX3czUXI1NE0yRzlNNWRBMlpxVndqSllJNDBMdW5iUXZoaks1TWxlTVVBWXRHdjd0bklpN3JuOEwzMkRGaUFwVEhNdWlIMDA5ck1WVVV4NDY1ZTg0dldiMXhsNmFnUTR3dUw2eU1Ebl9mcjBGcElmVEljVTBwanZnX2M3TDM4VFVFRTdPYVJpZ1dJY0NMZGlRajg5T0dWdVliQlFWUERZbA?oc=5",
+      "queries": [
+        "shri-upgrade"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2027-01-02"
+    },
+    {
+      "id": "kerala not to sign mou for pm shri implementation for now",
+      "headline": "Kerala not to sign MoU for PM SHRI implementation for now",
+      "subject": "pmshri",
+      "facet": "unclassified",
+      "outlet": "The Hindu",
+      "published": "2024-12-08",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNcGJmMTc0d2pQbDB2MC1nYjNlMjktOGlfX3BJTF9qUF9mc2Q0QTFIcmhYR3NKWmNFbnJEUjlnR2c3MWQzbzNaSWVEOWt4cEN1cjdPeG9oa0JfbDZGOGJaYVU5NHYxZDRXNDNwMmhUTUxNclRmTHV4M1pHR19INkgxUUFpWFVFcjI0N1EtVGtoZ1U4dmFHNk9WY3hPc3p5WlVib2NlQnVIaFUyVnhJT3FuX2NSZGhlQ095VXFWZEhfeHfSAccBQVVfeXFMTTFwOTk4bm9CWTl3cWFMNmp2eFJwX193bS1EYXJOT0NLWXA0UDkwdl9QdVJmX0cyRkNtSGpEbFZSTUZaVFd0UnZ1OTI3WGFxM1RqbUZ4ZzV6bFJTUFA1NzdRcnhYZVhpZUNCWnl3eTlqTzhlcV9JYzNoNTFyV28zYlhLdUtLM3V4VlhuTGpDWEplUUNIc2hnSzhwc2lvd3d1Uk9YcUlBU0JmUm8yWWUtT2FRbzI2cW1BMzYya0F0bVU2MzhBZWxjRQ?oc=5",
+      "queries": [
+        "shri-nep"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2027-01-02"
+    },
+    {
+      "id": "confusion deepens in ldf after kerala signs pm shri deal with centre",
+      "headline": "Confusion deepens in LDF after Kerala signs PM SHRI deal with Centre",
+      "subject": "pmshri",
+      "facet": "unclassified",
+      "outlet": "The Federal",
+      "published": "2025-10-24",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPanRlODYxZnRvWlh0N1I5UWJrcUxwalMtakpsSkNzQ2kzOWNPNVFveXlmYlJGYU1vcndEX3c1RmZ2Wm5IVVpnNTJYX3J4aC1IcDFYbWNEX3U1eWN6QXphU1AzcXZjNkVzTXo3dDlUaWlIQ2h0aGhxVFBYTVdLaFFCUWh6a3lZMlJ1VzFwM0t4aUpzUFdkdkgzYUdQZkszTHFWTGhpR1dQaHZLZjZaNmVZX2FyVQ?oc=5",
+      "queries": [
+        "shri-nep"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2027-01-02"
+    },
+    {
+      "id": "cpi ministers raise objection against pm shri scheme in kerala cabinet meet",
+      "headline": "CPI ministers raise objection against PM SHRI Scheme in Kerala cabinet meet",
+      "subject": "pmshri",
+      "facet": "unclassified",
+      "outlet": "The Statesman",
+      "published": "2025-10-22",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOQ09MTm1NZ2pLVFlRaWNhOUE3NXJhODlYVVRILU1jREoyOFdtZ21wN3padm5NYTBha005Y3RiczB4V2NvZFBCaHc4MVo4c2poTVVRZ2FDR3JFeV9SdUpnaUUyNGhCWkE0Q1N1Q2h1R2VldWFuZTRGaEM3aXZHMXhFc1FOeWZBU0hzUnJTaTBsN2N0UjRLWC02SWZoWUZHaUZvZ1hPckI4RnNDYmk2Yzc2YmV2N2RlRjMzazUzTHo0dnJETktE0gHKAUFVX3lxTE5GdUpLYXU0dWFXQ29ybWdZdm9qZjZtekl2N1NmQ3laa25EN3RHbW5RU3dIOG83RnlYbzViSmxmdVFRZk85anJvMHhHZUFFbzlnRjNwRkFBMTFpdnhLMWtvbzI4d0g2Q3NvSFdVZ2JKOTRkakdZcm1qSDRYRG9vSVFGZ05EMUhnM2R5ZVkzVWVXZ1NMZ3dYRmtFZHEwaThwMzhIQ1VMRlFRejhkQUxWUzVLeHZLSEhlVWY4WmFCdmpMVkZLbWFHdWNCVGc?oc=5",
+      "queries": [
+        "shri-nep"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2027-01-02"
+    },
+    {
+      "id": "kerala education minister v sivankutty reaffirms state authority over school textbooks ami",
+      "headline": "Kerala Education Minister V Sivankutty Reaffirms State Authority Over School Textbooks Amid PM SHRI Agreement",
+      "subject": "pmshri",
+      "facet": "unclassified",
+      "outlet": "Free Press Journal",
+      "published": "2025-10-27",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNa3EyaFdFdHNYVy1sdzBqNEllY0x0eHZoN3ZxX3hhUmJEZVZBVzdPc2xUTW4yaS1VZnBoTDFMZjhEVzRmLTVMSVd0a2wyZF85Z3ZsWUVRX2gtTmp2V1BKSDhnV1RLV0I1cnV6dU9BZkttcG5id3JQcG1vUC14WEhvWS1VZHNWbUxZV1RsZ2tEZnFiMmFRTmxMSmRpX3NOUXQwdTludzFCT01OaG1jX2g0VU5uT0FLdVU3MnliMjRTRk8xR0FtRS1WelZ5OGQzeXVTYWVuUW02ektYZXVRVFg5TzBlS0ZyUdIB6wFBVV95cUxOXzdlQjh2TGVSZmp2dU1BMnNZdm9aZEptT0Z3SVdiOGxSVjM2VWVzaEVPdy1xa2RGZUdscldnWFdVeDVtOWlfSGdHRHVUVmF0R1FGRUw0V2RjRFU4cmpRbmFCQ1VkM3ZFbGVpVHFDcVlHNWpsSzdkM0IzLW5HNjJ1MVlpb000SEtEZXlqOXJLMWtwWWx1Z0xIeTlhSEVqZ3BmNGlKbWhrR1NrRl9EblJ3TE1oYmpXY29ha3pjY2FKeTk5ckdLSXBVNlJfYVV4a28wZVdjZ1hwZVN5cHV6VFJGRVhDaVhXTGo5OGtV?oc=5",
+      "queries": [
+        "shri-nep"
+      ],
+      "indexes": [
+        "google"
+      ],
+      "firstSeen": "2027-01-02"
     }
   ]
 }
